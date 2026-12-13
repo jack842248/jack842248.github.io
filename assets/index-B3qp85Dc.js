@@ -1,12 +1,12 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/BlogPost-Bgm7CDWI.js","assets/ArrowLeftIcon-Cksp97lt.js","assets/BlogPost-CSRUKxnt.css","assets/AboutView-BBBdPc8I.js","assets/_plugin-vue_export-helper-DlAUqK2U.js","assets/ProjectList-CMmWtakF.js","assets/ProjectOverview-CzFZA8Zc.js","assets/YocueProject-JY_P4oE4.js","assets/effect-coverflow-CEhqhTa7.js","assets/ArrowTopRightOnSquareIcon-Dh5489dw.js","assets/CheckIcon-DzF36MpO.js","assets/DprcProject-DaKWjsfS.js","assets/TjcosProject-D9aYgSrE.js","assets/KingShieldProject-BRzdVFPR.js","assets/House579Project-DgZ-2Cl2.js","assets/HomeServiceProject-0Zb0-KNQ.js","assets/CiazhanProject-Cft0XWHd.js","assets/KumonProject-DlGSMDI2.js","assets/MagicAbcProject-Coa8ioah.js","assets/CycacProject-D7KDxcMp.js","assets/DigitalTravelProject-BbuX5Fgc.js","assets/IkeaProject-BHqzUOj_.js"])))=>i.map(i=>d[i]);
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/BlogPost-DNMo3UMy.js","assets/ArrowLeftIcon-C7ix8qSI.js","assets/BlogPost-CSRUKxnt.css","assets/AboutView-Ct2Cf0uf.js","assets/_plugin-vue_export-helper-DlAUqK2U.js","assets/ProjectList-BrdCdcea.js","assets/ProjectOverview-CS5gwySA.js","assets/YocueProject-CWNhUuO9.js","assets/effect-coverflow-BXLz-Ego.js","assets/ArrowTopRightOnSquareIcon-Dd4frOu3.js","assets/CheckIcon-DlUvK4PX.js","assets/DprcProject-BnX5BbH4.js","assets/TjcosProject-K0ae1PMG.js","assets/KingShieldProject-B8y54ulk.js","assets/House579Project-ZNQAhKhm.js","assets/HomeServiceProject-BiJvDHjo.js","assets/CiazhanProject-CQMmHp8c.js","assets/KumonProject-CR2aLe1r.js","assets/MagicAbcProject-nc-AY4jM.js","assets/CycacProject-M0uuwwb7.js","assets/DigitalTravelProject-CVutvg5p.js","assets/IkeaProject-C6kxh7A2.js"])))=>i.map(i=>d[i]);
 (function(){const a=document.createElement("link").relList;if(a&&a.supports&&a.supports("modulepreload"))return;for(const x of document.querySelectorAll('link[rel="modulepreload"]'))_(x);new MutationObserver(x=>{for(const w of x)if(w.type==="childList")for(const E of w.addedNodes)E.tagName==="LINK"&&E.rel==="modulepreload"&&_(E)}).observe(document,{childList:!0,subtree:!0});function f(x){const w={};return x.integrity&&(w.integrity=x.integrity),x.referrerPolicy&&(w.referrerPolicy=x.referrerPolicy),x.crossOrigin==="use-credentials"?w.credentials="include":x.crossOrigin==="anonymous"?w.credentials="omit":w.credentials="same-origin",w}function _(x){if(x.ep)return;x.ep=!0;const w=f(x);fetch(x.href,w)}})();function makeMap(e){const a=Object.create(null);for(const f of e.split(","))a[f]=1;return f=>f in a}const EMPTY_OBJ={},EMPTY_ARR=[],NOOP=()=>{},NO=()=>!1,isOn=e=>e.charCodeAt(0)===111&&e.charCodeAt(1)===110&&(e.charCodeAt(2)>122||e.charCodeAt(2)<97),isModelListener=e=>e.startsWith("onUpdate:"),extend$3=Object.assign,remove=(e,a)=>{const f=e.indexOf(a);f>-1&&e.splice(f,1)},hasOwnProperty$1=Object.prototype.hasOwnProperty,hasOwn=(e,a)=>hasOwnProperty$1.call(e,a),isArray$1=Array.isArray,isMap=e=>toTypeString(e)==="[object Map]",isSet=e=>toTypeString(e)==="[object Set]",isFunction=e=>typeof e=="function",isString=e=>typeof e=="string",isSymbol=e=>typeof e=="symbol",isObject$3=e=>e!==null&&typeof e=="object",isPromise=e=>(isObject$3(e)||isFunction(e))&&isFunction(e.then)&&isFunction(e.catch),objectToString=Object.prototype.toString,toTypeString=e=>objectToString.call(e),toRawType=e=>toTypeString(e).slice(8,-1),isPlainObject$1=e=>toTypeString(e)==="[object Object]",isIntegerKey=e=>isString(e)&&e!=="NaN"&&e[0]!=="-"&&""+parseInt(e,10)===e,isReservedProp=makeMap(",key,ref,ref_for,ref_key,onVnodeBeforeMount,onVnodeMounted,onVnodeBeforeUpdate,onVnodeUpdated,onVnodeBeforeUnmount,onVnodeUnmounted"),cacheStringFunction=e=>{const a=Object.create(null);return(f=>a[f]||(a[f]=e(f)))},camelizeRE=/-\w/g,camelize=cacheStringFunction(e=>e.replace(camelizeRE,a=>a.slice(1).toUpperCase())),hyphenateRE=/\B([A-Z])/g,hyphenate=cacheStringFunction(e=>e.replace(hyphenateRE,"-$1").toLowerCase()),capitalize=cacheStringFunction(e=>e.charAt(0).toUpperCase()+e.slice(1)),toHandlerKey=cacheStringFunction(e=>e?`on${capitalize(e)}`:""),hasChanged=(e,a)=>!Object.is(e,a),invokeArrayFns=(e,...a)=>{for(let f=0;f<e.length;f++)e[f](...a)},def=(e,a,f,_=!1)=>{Object.defineProperty(e,a,{configurable:!0,enumerable:!1,writable:_,value:f})},looseToNumber=e=>{const a=parseFloat(e);return isNaN(a)?e:a},toNumber=e=>{const a=isString(e)?Number(e):NaN;return isNaN(a)?e:a};let _globalThis;const getGlobalThis=()=>_globalThis||(_globalThis=typeof globalThis<"u"?globalThis:typeof self<"u"?self:typeof window<"u"||typeof window<"u"?window:{});function normalizeStyle(e){if(isArray$1(e)){const a={};for(let f=0;f<e.length;f++){const _=e[f],x=isString(_)?parseStringStyle(_):normalizeStyle(_);if(x)for(const w in x)a[w]=x[w]}return a}else if(isString(e)||isObject$3(e))return e}const listDelimiterRE=/;(?![^(]*\))/g,propertyDelimiterRE=/:([^]+)/,styleCommentRE=/\/\*[^]*?\*\//g;function parseStringStyle(e){const a={};return e.replace(styleCommentRE,"").split(listDelimiterRE).forEach(f=>{if(f){const _=f.split(propertyDelimiterRE);_.length>1&&(a[_[0].trim()]=_[1].trim())}}),a}function normalizeClass(e){let a="";if(isString(e))a=e;else if(isArray$1(e))for(let f=0;f<e.length;f++){const _=normalizeClass(e[f]);_&&(a+=_+" ")}else if(isObject$3(e))for(const f in e)e[f]&&(a+=f+" ");return a.trim()}const specialBooleanAttrs="itemscope,allowfullscreen,formnovalidate,ismap,nomodule,novalidate,readonly",isSpecialBooleanAttr=makeMap(specialBooleanAttrs);function includeBooleanAttr(e){return!!e||e===""}const isRef$1=e=>!!(e&&e.__v_isRef===!0),toDisplayString=e=>isString(e)?e:e==null?"":isArray$1(e)||isObject$3(e)&&(e.toString===objectToString||!isFunction(e.toString))?isRef$1(e)?toDisplayString(e.value):JSON.stringify(e,replacer,2):String(e),replacer=(e,a)=>isRef$1(a)?replacer(e,a.value):isMap(a)?{[`Map(${a.size})`]:[...a.entries()].reduce((f,[_,x],w)=>(f[stringifySymbol(_,w)+" =>"]=x,f),{})}:isSet(a)?{[`Set(${a.size})`]:[...a.values()].map(f=>stringifySymbol(f))}:isSymbol(a)?stringifySymbol(a):isObject$3(a)&&!isArray$1(a)&&!isPlainObject$1(a)?String(a):a,stringifySymbol=(e,a="")=>{var f;return isSymbol(e)?`Symbol(${(f=e.description)!=null?f:a})`:e};let activeEffectScope;class EffectScope{constructor(a=!1){this.detached=a,this._active=!0,this._on=0,this.effects=[],this.cleanups=[],this._isPaused=!1,this.parent=activeEffectScope,!a&&activeEffectScope&&(this.index=(activeEffectScope.scopes||(activeEffectScope.scopes=[])).push(this)-1)}get active(){return this._active}pause(){if(this._active){this._isPaused=!0;let a,f;if(this.scopes)for(a=0,f=this.scopes.length;a<f;a++)this.scopes[a].pause();for(a=0,f=this.effects.length;a<f;a++)this.effects[a].pause()}}resume(){if(this._active&&this._isPaused){this._isPaused=!1;let a,f;if(this.scopes)for(a=0,f=this.scopes.length;a<f;a++)this.scopes[a].resume();for(a=0,f=this.effects.length;a<f;a++)this.effects[a].resume()}}run(a){if(this._active){const f=activeEffectScope;try{return activeEffectScope=this,a()}finally{activeEffectScope=f}}}on(){++this._on===1&&(this.prevScope=activeEffectScope,activeEffectScope=this)}off(){this._on>0&&--this._on===0&&(activeEffectScope=this.prevScope,this.prevScope=void 0)}stop(a){if(this._active){this._active=!1;let f,_;for(f=0,_=this.effects.length;f<_;f++)this.effects[f].stop();for(this.effects.length=0,f=0,_=this.cleanups.length;f<_;f++)this.cleanups[f]();if(this.cleanups.length=0,this.scopes){for(f=0,_=this.scopes.length;f<_;f++)this.scopes[f].stop(!0);this.scopes.length=0}if(!this.detached&&this.parent&&!a){const x=this.parent.scopes.pop();x&&x!==this&&(this.parent.scopes[this.index]=x,x.index=this.index)}this.parent=void 0}}}function effectScope(e){return new EffectScope(e)}function getCurrentScope(){return activeEffectScope}function onScopeDispose(e,a=!1){activeEffectScope&&activeEffectScope.cleanups.push(e)}let activeSub;const pausedQueueEffects=new WeakSet;class ReactiveEffect{constructor(a){this.fn=a,this.deps=void 0,this.depsTail=void 0,this.flags=5,this.next=void 0,this.cleanup=void 0,this.scheduler=void 0,activeEffectScope&&activeEffectScope.active&&activeEffectScope.effects.push(this)}pause(){this.flags|=64}resume(){this.flags&64&&(this.flags&=-65,pausedQueueEffects.has(this)&&(pausedQueueEffects.delete(this),this.trigger()))}notify(){this.flags&2&&!(this.flags&32)||this.flags&8||batch(this)}run(){if(!(this.flags&1))return this.fn();this.flags|=2,cleanupEffect(this),prepareDeps(this);const a=activeSub,f=shouldTrack;activeSub=this,shouldTrack=!0;try{return this.fn()}finally{cleanupDeps(this),activeSub=a,shouldTrack=f,this.flags&=-3}}stop(){if(this.flags&1){for(let a=this.deps;a;a=a.nextDep)removeSub(a);this.deps=this.depsTail=void 0,cleanupEffect(this),this.onStop&&this.onStop(),this.flags&=-2}}trigger(){this.flags&64?pausedQueueEffects.add(this):this.scheduler?this.scheduler():this.runIfDirty()}runIfDirty(){isDirty(this)&&this.run()}get dirty(){return isDirty(this)}}let batchDepth=0,batchedSub,batchedComputed;function batch(e,a=!1){if(e.flags|=8,a){e.next=batchedComputed,batchedComputed=e;return}e.next=batchedSub,batchedSub=e}function startBatch(){batchDepth++}function endBatch(){if(--batchDepth>0)return;if(batchedComputed){let a=batchedComputed;for(batchedComputed=void 0;a;){const f=a.next;a.next=void 0,a.flags&=-9,a=f}}let e;for(;batchedSub;){let a=batchedSub;for(batchedSub=void 0;a;){const f=a.next;if(a.next=void 0,a.flags&=-9,a.flags&1)try{a.trigger()}catch(_){e||(e=_)}a=f}}if(e)throw e}function prepareDeps(e){for(let a=e.deps;a;a=a.nextDep)a.version=-1,a.prevActiveLink=a.dep.activeLink,a.dep.activeLink=a}function cleanupDeps(e){let a,f=e.depsTail,_=f;for(;_;){const x=_.prevDep;_.version===-1?(_===f&&(f=x),removeSub(_),removeDep(_)):a=_,_.dep.activeLink=_.prevActiveLink,_.prevActiveLink=void 0,_=x}e.deps=a,e.depsTail=f}function isDirty(e){for(let a=e.deps;a;a=a.nextDep)if(a.dep.version!==a.version||a.dep.computed&&(refreshComputed(a.dep.computed)||a.dep.version!==a.version))return!0;return!!e._dirty}function refreshComputed(e){if(e.flags&4&&!(e.flags&16)||(e.flags&=-17,e.globalVersion===globalVersion)||(e.globalVersion=globalVersion,!e.isSSR&&e.flags&128&&(!e.deps&&!e._dirty||!isDirty(e))))return;e.flags|=2;const a=e.dep,f=activeSub,_=shouldTrack;activeSub=e,shouldTrack=!0;try{prepareDeps(e);const x=e.fn(e._value);(a.version===0||hasChanged(x,e._value))&&(e.flags|=128,e._value=x,a.version++)}catch(x){throw a.version++,x}finally{activeSub=f,shouldTrack=_,cleanupDeps(e),e.flags&=-3}}function removeSub(e,a=!1){const{dep:f,prevSub:_,nextSub:x}=e;if(_&&(_.nextSub=x,e.prevSub=void 0),x&&(x.prevSub=_,e.nextSub=void 0),f.subs===e&&(f.subs=_,!_&&f.computed)){f.computed.flags&=-5;for(let w=f.computed.deps;w;w=w.nextDep)removeSub(w,!0)}!a&&!--f.sc&&f.map&&f.map.delete(f.key)}function removeDep(e){const{prevDep:a,nextDep:f}=e;a&&(a.nextDep=f,e.prevDep=void 0),f&&(f.prevDep=a,e.nextDep=void 0)}let shouldTrack=!0;const trackStack=[];function pauseTracking(){trackStack.push(shouldTrack),shouldTrack=!1}function resetTracking(){const e=trackStack.pop();shouldTrack=e===void 0?!0:e}function cleanupEffect(e){const{cleanup:a}=e;if(e.cleanup=void 0,a){const f=activeSub;activeSub=void 0;try{a()}finally{activeSub=f}}}let globalVersion=0;class Link{constructor(a,f){this.sub=a,this.dep=f,this.version=f.version,this.nextDep=this.prevDep=this.nextSub=this.prevSub=this.prevActiveLink=void 0}}class Dep{constructor(a){this.computed=a,this.version=0,this.activeLink=void 0,this.subs=void 0,this.map=void 0,this.key=void 0,this.sc=0,this.__v_skip=!0}track(a){if(!activeSub||!shouldTrack||activeSub===this.computed)return;let f=this.activeLink;if(f===void 0||f.sub!==activeSub)f=this.activeLink=new Link(activeSub,this),activeSub.deps?(f.prevDep=activeSub.depsTail,activeSub.depsTail.nextDep=f,activeSub.depsTail=f):activeSub.deps=activeSub.depsTail=f,addSub(f);else if(f.version===-1&&(f.version=this.version,f.nextDep)){const _=f.nextDep;_.prevDep=f.prevDep,f.prevDep&&(f.prevDep.nextDep=_),f.prevDep=activeSub.depsTail,f.nextDep=void 0,activeSub.depsTail.nextDep=f,activeSub.depsTail=f,activeSub.deps===f&&(activeSub.deps=_)}return f}trigger(a){this.version++,globalVersion++,this.notify(a)}notify(a){startBatch();try{for(let f=this.subs;f;f=f.prevSub)f.sub.notify()&&f.sub.dep.notify()}finally{endBatch()}}}function addSub(e){if(e.dep.sc++,e.sub.flags&4){const a=e.dep.computed;if(a&&!e.dep.subs){a.flags|=20;for(let _=a.deps;_;_=_.nextDep)addSub(_)}const f=e.dep.subs;f!==e&&(e.prevSub=f,f&&(f.nextSub=e)),e.dep.subs=e}}const targetMap=new WeakMap,ITERATE_KEY=Symbol(""),MAP_KEY_ITERATE_KEY=Symbol(""),ARRAY_ITERATE_KEY=Symbol("");function track(e,a,f){if(shouldTrack&&activeSub){let _=targetMap.get(e);_||targetMap.set(e,_=new Map);let x=_.get(f);x||(_.set(f,x=new Dep),x.map=_,x.key=f),x.track()}}function trigger(e,a,f,_,x,w){const E=targetMap.get(e);if(!E){globalVersion++;return}const P=C=>{C&&C.trigger()};if(startBatch(),a==="clear")E.forEach(P);else{const C=isArray$1(e),M=C&&isIntegerKey(f);if(C&&f==="length"){const B=Number(_);E.forEach((z,Y)=>{(Y==="length"||Y===ARRAY_ITERATE_KEY||!isSymbol(Y)&&Y>=B)&&P(z)})}else switch((f!==void 0||E.has(void 0))&&P(E.get(f)),M&&P(E.get(ARRAY_ITERATE_KEY)),a){case"add":C?M&&P(E.get("length")):(P(E.get(ITERATE_KEY)),isMap(e)&&P(E.get(MAP_KEY_ITERATE_KEY)));break;case"delete":C||(P(E.get(ITERATE_KEY)),isMap(e)&&P(E.get(MAP_KEY_ITERATE_KEY)));break;case"set":isMap(e)&&P(E.get(ITERATE_KEY));break}}endBatch()}function getDepFromReactive(e,a){const f=targetMap.get(e);return f&&f.get(a)}function reactiveReadArray(e){const a=toRaw(e);return a===e?a:(track(a,"iterate",ARRAY_ITERATE_KEY),isShallow(e)?a:a.map(toReactive))}function shallowReadArray(e){return track(e=toRaw(e),"iterate",ARRAY_ITERATE_KEY),e}function toWrapped(e,a){return isReadonly(e)?isReactive(e)?toReadonly(toReactive(a)):toReadonly(a):toReactive(a)}const arrayInstrumentations={__proto__:null,[Symbol.iterator](){return iterator(this,Symbol.iterator,e=>toWrapped(this,e))},concat(...e){return reactiveReadArray(this).concat(...e.map(a=>isArray$1(a)?reactiveReadArray(a):a))},entries(){return iterator(this,"entries",e=>(e[1]=toWrapped(this,e[1]),e))},every(e,a){return apply(this,"every",e,a,void 0,arguments)},filter(e,a){return apply(this,"filter",e,a,f=>f.map(_=>toWrapped(this,_)),arguments)},find(e,a){return apply(this,"find",e,a,f=>toWrapped(this,f),arguments)},findIndex(e,a){return apply(this,"findIndex",e,a,void 0,arguments)},findLast(e,a){return apply(this,"findLast",e,a,f=>toWrapped(this,f),arguments)},findLastIndex(e,a){return apply(this,"findLastIndex",e,a,void 0,arguments)},forEach(e,a){return apply(this,"forEach",e,a,void 0,arguments)},includes(...e){return searchProxy(this,"includes",e)},indexOf(...e){return searchProxy(this,"indexOf",e)},join(e){return reactiveReadArray(this).join(e)},lastIndexOf(...e){return searchProxy(this,"lastIndexOf",e)},map(e,a){return apply(this,"map",e,a,void 0,arguments)},pop(){return noTracking(this,"pop")},push(...e){return noTracking(this,"push",e)},reduce(e,...a){return reduce(this,"reduce",e,a)},reduceRight(e,...a){return reduce(this,"reduceRight",e,a)},shift(){return noTracking(this,"shift")},some(e,a){return apply(this,"some",e,a,void 0,arguments)},splice(...e){return noTracking(this,"splice",e)},toReversed(){return reactiveReadArray(this).toReversed()},toSorted(e){return reactiveReadArray(this).toSorted(e)},toSpliced(...e){return reactiveReadArray(this).toSpliced(...e)},unshift(...e){return noTracking(this,"unshift",e)},values(){return iterator(this,"values",e=>toWrapped(this,e))}};function iterator(e,a,f){const _=shallowReadArray(e),x=_[a]();return _!==e&&!isShallow(e)&&(x._next=x.next,x.next=()=>{const w=x._next();return w.done||(w.value=f(w.value)),w}),x}const arrayProto=Array.prototype;function apply(e,a,f,_,x,w){const E=shallowReadArray(e),P=E!==e&&!isShallow(e),C=E[a];if(C!==arrayProto[a]){const z=C.apply(e,w);return P?toReactive(z):z}let M=f;E!==e&&(P?M=function(z,Y){return f.call(this,toWrapped(e,z),Y,e)}:f.length>2&&(M=function(z,Y){return f.call(this,z,Y,e)}));const B=C.call(E,M,_);return P&&x?x(B):B}function reduce(e,a,f,_){const x=shallowReadArray(e);let w=f;return x!==e&&(isShallow(e)?f.length>3&&(w=function(E,P,C){return f.call(this,E,P,C,e)}):w=function(E,P,C){return f.call(this,E,toWrapped(e,P),C,e)}),x[a](w,..._)}function searchProxy(e,a,f){const _=toRaw(e);track(_,"iterate",ARRAY_ITERATE_KEY);const x=_[a](...f);return(x===-1||x===!1)&&isProxy(f[0])?(f[0]=toRaw(f[0]),_[a](...f)):x}function noTracking(e,a,f=[]){pauseTracking(),startBatch();const _=toRaw(e)[a].apply(e,f);return endBatch(),resetTracking(),_}const isNonTrackableKeys=makeMap("__proto__,__v_isRef,__isVue"),builtInSymbols=new Set(Object.getOwnPropertyNames(Symbol).filter(e=>e!=="arguments"&&e!=="caller").map(e=>Symbol[e]).filter(isSymbol));function hasOwnProperty(e){isSymbol(e)||(e=String(e));const a=toRaw(this);return track(a,"has",e),a.hasOwnProperty(e)}class BaseReactiveHandler{constructor(a=!1,f=!1){this._isReadonly=a,this._isShallow=f}get(a,f,_){if(f==="__v_skip")return a.__v_skip;const x=this._isReadonly,w=this._isShallow;if(f==="__v_isReactive")return!x;if(f==="__v_isReadonly")return x;if(f==="__v_isShallow")return w;if(f==="__v_raw")return _===(x?w?shallowReadonlyMap:readonlyMap:w?shallowReactiveMap:reactiveMap).get(a)||Object.getPrototypeOf(a)===Object.getPrototypeOf(_)?a:void 0;const E=isArray$1(a);if(!x){let C;if(E&&(C=arrayInstrumentations[f]))return C;if(f==="hasOwnProperty")return hasOwnProperty}const P=Reflect.get(a,f,isRef(a)?a:_);if((isSymbol(f)?builtInSymbols.has(f):isNonTrackableKeys(f))||(x||track(a,"get",f),w))return P;if(isRef(P)){const C=E&&isIntegerKey(f)?P:P.value;return x&&isObject$3(C)?readonly(C):C}return isObject$3(P)?x?readonly(P):reactive(P):P}}class MutableReactiveHandler extends BaseReactiveHandler{constructor(a=!1){super(!1,a)}set(a,f,_,x){let w=a[f];const E=isArray$1(a)&&isIntegerKey(f);if(!this._isShallow){const M=isReadonly(w);if(!isShallow(_)&&!isReadonly(_)&&(w=toRaw(w),_=toRaw(_)),!E&&isRef(w)&&!isRef(_))return M||(w.value=_),!0}const P=E?Number(f)<a.length:hasOwn(a,f),C=Reflect.set(a,f,_,isRef(a)?a:x);return a===toRaw(x)&&(P?hasChanged(_,w)&&trigger(a,"set",f,_):trigger(a,"add",f,_)),C}deleteProperty(a,f){const _=hasOwn(a,f);a[f];const x=Reflect.deleteProperty(a,f);return x&&_&&trigger(a,"delete",f,void 0),x}has(a,f){const _=Reflect.has(a,f);return(!isSymbol(f)||!builtInSymbols.has(f))&&track(a,"has",f),_}ownKeys(a){return track(a,"iterate",isArray$1(a)?"length":ITERATE_KEY),Reflect.ownKeys(a)}}class ReadonlyReactiveHandler extends BaseReactiveHandler{constructor(a=!1){super(!0,a)}set(a,f){return!0}deleteProperty(a,f){return!0}}const mutableHandlers=new MutableReactiveHandler,readonlyHandlers=new ReadonlyReactiveHandler,shallowReactiveHandlers=new MutableReactiveHandler(!0),shallowReadonlyHandlers=new ReadonlyReactiveHandler(!0),toShallow=e=>e,getProto=e=>Reflect.getPrototypeOf(e);function createIterableMethod(e,a,f){return function(..._){const x=this.__v_raw,w=toRaw(x),E=isMap(w),P=e==="entries"||e===Symbol.iterator&&E,C=e==="keys"&&E,M=x[e](..._),B=f?toShallow:a?toReadonly:toReactive;return!a&&track(w,"iterate",C?MAP_KEY_ITERATE_KEY:ITERATE_KEY),{next(){const{value:z,done:Y}=M.next();return Y?{value:z,done:Y}:{value:P?[B(z[0]),B(z[1])]:B(z),done:Y}},[Symbol.iterator](){return this}}}}function createReadonlyMethod(e){return function(...a){return e==="delete"?!1:e==="clear"?void 0:this}}function createInstrumentations(e,a){const f={get(x){const w=this.__v_raw,E=toRaw(w),P=toRaw(x);e||(hasChanged(x,P)&&track(E,"get",x),track(E,"get",P));const{has:C}=getProto(E),M=a?toShallow:e?toReadonly:toReactive;if(C.call(E,x))return M(w.get(x));if(C.call(E,P))return M(w.get(P));w!==E&&w.get(x)},get size(){const x=this.__v_raw;return!e&&track(toRaw(x),"iterate",ITERATE_KEY),x.size},has(x){const w=this.__v_raw,E=toRaw(w),P=toRaw(x);return e||(hasChanged(x,P)&&track(E,"has",x),track(E,"has",P)),x===P?w.has(x):w.has(x)||w.has(P)},forEach(x,w){const E=this,P=E.__v_raw,C=toRaw(P),M=a?toShallow:e?toReadonly:toReactive;return!e&&track(C,"iterate",ITERATE_KEY),P.forEach((B,z)=>x.call(w,M(B),M(z),E))}};return extend$3(f,e?{add:createReadonlyMethod("add"),set:createReadonlyMethod("set"),delete:createReadonlyMethod("delete"),clear:createReadonlyMethod("clear")}:{add(x){!a&&!isShallow(x)&&!isReadonly(x)&&(x=toRaw(x));const w=toRaw(this);return getProto(w).has.call(w,x)||(w.add(x),trigger(w,"add",x,x)),this},set(x,w){!a&&!isShallow(w)&&!isReadonly(w)&&(w=toRaw(w));const E=toRaw(this),{has:P,get:C}=getProto(E);let M=P.call(E,x);M||(x=toRaw(x),M=P.call(E,x));const B=C.call(E,x);return E.set(x,w),M?hasChanged(w,B)&&trigger(E,"set",x,w):trigger(E,"add",x,w),this},delete(x){const w=toRaw(this),{has:E,get:P}=getProto(w);let C=E.call(w,x);C||(x=toRaw(x),C=E.call(w,x)),P&&P.call(w,x);const M=w.delete(x);return C&&trigger(w,"delete",x,void 0),M},clear(){const x=toRaw(this),w=x.size!==0,E=x.clear();return w&&trigger(x,"clear",void 0,void 0),E}}),["keys","values","entries",Symbol.iterator].forEach(x=>{f[x]=createIterableMethod(x,e,a)}),f}function createInstrumentationGetter(e,a){const f=createInstrumentations(e,a);return(_,x,w)=>x==="__v_isReactive"?!e:x==="__v_isReadonly"?e:x==="__v_raw"?_:Reflect.get(hasOwn(f,x)&&x in _?f:_,x,w)}const mutableCollectionHandlers={get:createInstrumentationGetter(!1,!1)},shallowCollectionHandlers={get:createInstrumentationGetter(!1,!0)},readonlyCollectionHandlers={get:createInstrumentationGetter(!0,!1)},shallowReadonlyCollectionHandlers={get:createInstrumentationGetter(!0,!0)},reactiveMap=new WeakMap,shallowReactiveMap=new WeakMap,readonlyMap=new WeakMap,shallowReadonlyMap=new WeakMap;function targetTypeMap(e){switch(e){case"Object":case"Array":return 1;case"Map":case"Set":case"WeakMap":case"WeakSet":return 2;default:return 0}}function getTargetType(e){return e.__v_skip||!Object.isExtensible(e)?0:targetTypeMap(toRawType(e))}function reactive(e){return isReadonly(e)?e:createReactiveObject(e,!1,mutableHandlers,mutableCollectionHandlers,reactiveMap)}function shallowReactive(e){return createReactiveObject(e,!1,shallowReactiveHandlers,shallowCollectionHandlers,shallowReactiveMap)}function readonly(e){return createReactiveObject(e,!0,readonlyHandlers,readonlyCollectionHandlers,readonlyMap)}function shallowReadonly(e){return createReactiveObject(e,!0,shallowReadonlyHandlers,shallowReadonlyCollectionHandlers,shallowReadonlyMap)}function createReactiveObject(e,a,f,_,x){if(!isObject$3(e)||e.__v_raw&&!(a&&e.__v_isReactive))return e;const w=getTargetType(e);if(w===0)return e;const E=x.get(e);if(E)return E;const P=new Proxy(e,w===2?_:f);return x.set(e,P),P}function isReactive(e){return isReadonly(e)?isReactive(e.__v_raw):!!(e&&e.__v_isReactive)}function isReadonly(e){return!!(e&&e.__v_isReadonly)}function isShallow(e){return!!(e&&e.__v_isShallow)}function isProxy(e){return e?!!e.__v_raw:!1}function toRaw(e){const a=e&&e.__v_raw;return a?toRaw(a):e}function markRaw(e){return!hasOwn(e,"__v_skip")&&Object.isExtensible(e)&&def(e,"__v_skip",!0),e}const toReactive=e=>isObject$3(e)?reactive(e):e,toReadonly=e=>isObject$3(e)?readonly(e):e;function isRef(e){return e?e.__v_isRef===!0:!1}function ref(e){return createRef(e,!1)}function shallowRef(e){return createRef(e,!0)}function createRef(e,a){return isRef(e)?e:new RefImpl(e,a)}class RefImpl{constructor(a,f){this.dep=new Dep,this.__v_isRef=!0,this.__v_isShallow=!1,this._rawValue=f?a:toRaw(a),this._value=f?a:toReactive(a),this.__v_isShallow=f}get value(){return this.dep.track(),this._value}set value(a){const f=this._rawValue,_=this.__v_isShallow||isShallow(a)||isReadonly(a);a=_?a:toRaw(a),hasChanged(a,f)&&(this._rawValue=a,this._value=_?a:toReactive(a),this.dep.trigger())}}function unref(e){return isRef(e)?e.value:e}const shallowUnwrapHandlers={get:(e,a,f)=>a==="__v_raw"?e:unref(Reflect.get(e,a,f)),set:(e,a,f,_)=>{const x=e[a];return isRef(x)&&!isRef(f)?(x.value=f,!0):Reflect.set(e,a,f,_)}};function proxyRefs(e){return isReactive(e)?e:new Proxy(e,shallowUnwrapHandlers)}function toRefs(e){const a=isArray$1(e)?new Array(e.length):{};for(const f in e)a[f]=propertyToRef(e,f);return a}class ObjectRefImpl{constructor(a,f,_){this._object=a,this._key=f,this._defaultValue=_,this.__v_isRef=!0,this._value=void 0,this._raw=toRaw(a);let x=!0,w=a;if(!isArray$1(a)||!isIntegerKey(String(f)))do x=!isProxy(w)||isShallow(w);while(x&&(w=w.__v_raw));this._shallow=x}get value(){let a=this._object[this._key];return this._shallow&&(a=unref(a)),this._value=a===void 0?this._defaultValue:a}set value(a){if(this._shallow&&isRef(this._raw[this._key])){const f=this._object[this._key];if(isRef(f)){f.value=a;return}}this._object[this._key]=a}get dep(){return getDepFromReactive(this._raw,this._key)}}function propertyToRef(e,a,f){return new ObjectRefImpl(e,a,f)}class ComputedRefImpl{constructor(a,f,_){this.fn=a,this.setter=f,this._value=void 0,this.dep=new Dep(this),this.__v_isRef=!0,this.deps=void 0,this.depsTail=void 0,this.flags=16,this.globalVersion=globalVersion-1,this.next=void 0,this.effect=this,this.__v_isReadonly=!f,this.isSSR=_}notify(){if(this.flags|=16,!(this.flags&8)&&activeSub!==this)return batch(this,!0),!0}get value(){const a=this.dep.track();return refreshComputed(this),a&&(a.version=this.dep.version),this._value}set value(a){this.setter&&this.setter(a)}}function computed$1(e,a,f=!1){let _,x;return isFunction(e)?_=e:(_=e.get,x=e.set),new ComputedRefImpl(_,x,f)}const INITIAL_WATCHER_VALUE={},cleanupMap=new WeakMap;let activeWatcher;function onWatcherCleanup(e,a=!1,f=activeWatcher){if(f){let _=cleanupMap.get(f);_||cleanupMap.set(f,_=[]),_.push(e)}}function watch$1(e,a,f=EMPTY_OBJ){const{immediate:_,deep:x,once:w,scheduler:E,augmentJob:P,call:C}=f,M=fn=>x?fn:isShallow(fn)||x===!1||x===0?traverse(fn,1):traverse(fn);let B,z,Y,J,X=!1,en=!1;if(isRef(e)?(z=()=>e.value,X=isShallow(e)):isReactive(e)?(z=()=>M(e),X=!0):isArray$1(e)?(en=!0,X=e.some(fn=>isReactive(fn)||isShallow(fn)),z=()=>e.map(fn=>{if(isRef(fn))return fn.value;if(isReactive(fn))return M(fn);if(isFunction(fn))return C?C(fn,2):fn()})):isFunction(e)?a?z=C?()=>C(e,2):e:z=()=>{if(Y){pauseTracking();try{Y()}finally{resetTracking()}}const fn=activeWatcher;activeWatcher=B;try{return C?C(e,3,[J]):e(J)}finally{activeWatcher=fn}}:z=NOOP,a&&x){const fn=z,mn=x===!0?1/0:x;z=()=>traverse(fn(),mn)}const dn=getCurrentScope(),pn=()=>{B.stop(),dn&&dn.active&&remove(dn.effects,B)};if(w&&a){const fn=a;a=(...mn)=>{fn(...mn),pn()}}let an=en?new Array(e.length).fill(INITIAL_WATCHER_VALUE):INITIAL_WATCHER_VALUE;const un=fn=>{if(!(!(B.flags&1)||!B.dirty&&!fn))if(a){const mn=B.run();if(x||X||(en?mn.some((Rn,An)=>hasChanged(Rn,an[An])):hasChanged(mn,an))){Y&&Y();const Rn=activeWatcher;activeWatcher=B;try{const An=[mn,an===INITIAL_WATCHER_VALUE?void 0:en&&an[0]===INITIAL_WATCHER_VALUE?[]:an,J];an=mn,C?C(a,3,An):a(...An)}finally{activeWatcher=Rn}}}else B.run()};return P&&P(un),B=new ReactiveEffect(z),B.scheduler=E?()=>E(un,!1):un,J=fn=>onWatcherCleanup(fn,!1,B),Y=B.onStop=()=>{const fn=cleanupMap.get(B);if(fn){if(C)C(fn,4);else for(const mn of fn)mn();cleanupMap.delete(B)}},a?_?un(!0):an=B.run():E?E(un.bind(null,!0),!0):B.run(),pn.pause=B.pause.bind(B),pn.resume=B.resume.bind(B),pn.stop=pn,pn}function traverse(e,a=1/0,f){if(a<=0||!isObject$3(e)||e.__v_skip||(f=f||new Map,(f.get(e)||0)>=a))return e;if(f.set(e,a),a--,isRef(e))traverse(e.value,a,f);else if(isArray$1(e))for(let _=0;_<e.length;_++)traverse(e[_],a,f);else if(isSet(e)||isMap(e))e.forEach(_=>{traverse(_,a,f)});else if(isPlainObject$1(e)){for(const _ in e)traverse(e[_],a,f);for(const _ of Object.getOwnPropertySymbols(e))Object.prototype.propertyIsEnumerable.call(e,_)&&traverse(e[_],a,f)}return e}const stack=[];let isWarning=!1;function warn$1(e,...a){if(isWarning)return;isWarning=!0,pauseTracking();const f=stack.length?stack[stack.length-1].component:null,_=f&&f.appContext.config.warnHandler,x=getComponentTrace();if(_)callWithErrorHandling(_,f,11,[e+a.map(w=>{var E,P;return(P=(E=w.toString)==null?void 0:E.call(w))!=null?P:JSON.stringify(w)}).join(""),f&&f.proxy,x.map(({vnode:w})=>`at <${formatComponentName(f,w.type)}>`).join(`
 `),x]);else{const w=[`[Vue warn]: ${e}`,...a];x.length&&w.push(`
 `,...formatTrace(x)),console.warn(...w)}resetTracking(),isWarning=!1}function getComponentTrace(){let e=stack[stack.length-1];if(!e)return[];const a=[];for(;e;){const f=a[0];f&&f.vnode===e?f.recurseCount++:a.push({vnode:e,recurseCount:0});const _=e.component&&e.component.parent;e=_&&_.vnode}return a}function formatTrace(e){const a=[];return e.forEach((f,_)=>{a.push(..._===0?[]:[`
-`],...formatTraceEntry(f))}),a}function formatTraceEntry({vnode:e,recurseCount:a}){const f=a>0?`... (${a} recursive calls)`:"",_=e.component?e.component.parent==null:!1,x=` at <${formatComponentName(e.component,e.type,_)}`,w=">"+f;return e.props?[x,...formatProps(e.props),w]:[x+w]}function formatProps(e){const a=[],f=Object.keys(e);return f.slice(0,3).forEach(_=>{a.push(...formatProp(_,e[_]))}),f.length>3&&a.push(" ..."),a}function formatProp(e,a,f){return isString(a)?(a=JSON.stringify(a),f?a:[`${e}=${a}`]):typeof a=="number"||typeof a=="boolean"||a==null?f?a:[`${e}=${a}`]:isRef(a)?(a=formatProp(e,toRaw(a.value),!0),f?a:[`${e}=Ref<`,a,">"]):isFunction(a)?[`${e}=fn${a.name?`<${a.name}>`:""}`]:(a=toRaw(a),f?a:[`${e}=`,a])}function callWithErrorHandling(e,a,f,_){try{return _?e(..._):e()}catch(x){handleError(x,a,f)}}function callWithAsyncErrorHandling(e,a,f,_){if(isFunction(e)){const x=callWithErrorHandling(e,a,f,_);return x&&isPromise(x)&&x.catch(w=>{handleError(w,a,f)}),x}if(isArray$1(e)){const x=[];for(let w=0;w<e.length;w++)x.push(callWithAsyncErrorHandling(e[w],a,f,_));return x}}function handleError(e,a,f,_=!0){const x=a?a.vnode:null,{errorHandler:w,throwUnhandledErrorInProduction:E}=a&&a.appContext.config||EMPTY_OBJ;if(a){let P=a.parent;const C=a.proxy,M=`https://vuejs.org/error-reference/#runtime-${f}`;for(;P;){const B=P.ec;if(B){for(let z=0;z<B.length;z++)if(B[z](e,C,M)===!1)return}P=P.parent}if(w){pauseTracking(),callWithErrorHandling(w,null,10,[e,C,M]),resetTracking();return}}logError(e,f,x,_,E)}function logError(e,a,f,_=!0,x=!1){if(x)throw e;console.error(e)}const queue=[];let flushIndex=-1;const pendingPostFlushCbs=[];let activePostFlushCbs=null,postFlushIndex=0;const resolvedPromise=Promise.resolve();let currentFlushPromise=null;function nextTick$1(e){const a=currentFlushPromise||resolvedPromise;return e?a.then(this?e.bind(this):e):a}function findInsertionIndex$1(e){let a=flushIndex+1,f=queue.length;for(;a<f;){const _=a+f>>>1,x=queue[_],w=getId(x);w<e||w===e&&x.flags&2?a=_+1:f=_}return a}function queueJob(e){if(!(e.flags&1)){const a=getId(e),f=queue[queue.length-1];!f||!(e.flags&2)&&a>=getId(f)?queue.push(e):queue.splice(findInsertionIndex$1(a),0,e),e.flags|=1,queueFlush()}}function queueFlush(){currentFlushPromise||(currentFlushPromise=resolvedPromise.then(flushJobs))}function queuePostFlushCb(e){isArray$1(e)?pendingPostFlushCbs.push(...e):activePostFlushCbs&&e.id===-1?activePostFlushCbs.splice(postFlushIndex+1,0,e):e.flags&1||(pendingPostFlushCbs.push(e),e.flags|=1),queueFlush()}function flushPreFlushCbs(e,a,f=flushIndex+1){for(;f<queue.length;f++){const _=queue[f];if(_&&_.flags&2){if(e&&_.id!==e.uid)continue;queue.splice(f,1),f--,_.flags&4&&(_.flags&=-2),_(),_.flags&4||(_.flags&=-2)}}}function flushPostFlushCbs(e){if(pendingPostFlushCbs.length){const a=[...new Set(pendingPostFlushCbs)].sort((f,_)=>getId(f)-getId(_));if(pendingPostFlushCbs.length=0,activePostFlushCbs){activePostFlushCbs.push(...a);return}for(activePostFlushCbs=a,postFlushIndex=0;postFlushIndex<activePostFlushCbs.length;postFlushIndex++){const f=activePostFlushCbs[postFlushIndex];f.flags&4&&(f.flags&=-2),f.flags&8||f(),f.flags&=-2}activePostFlushCbs=null,postFlushIndex=0}}const getId=e=>e.id==null?e.flags&2?-1:1/0:e.id;function flushJobs(e){try{for(flushIndex=0;flushIndex<queue.length;flushIndex++){const a=queue[flushIndex];a&&!(a.flags&8)&&(a.flags&4&&(a.flags&=-2),callWithErrorHandling(a,a.i,a.i?15:14),a.flags&4||(a.flags&=-2))}}finally{for(;flushIndex<queue.length;flushIndex++){const a=queue[flushIndex];a&&(a.flags&=-2)}flushIndex=-1,queue.length=0,flushPostFlushCbs(),currentFlushPromise=null,(queue.length||pendingPostFlushCbs.length)&&flushJobs()}}let currentRenderingInstance=null,currentScopeId=null;function setCurrentRenderingInstance(e){const a=currentRenderingInstance;return currentRenderingInstance=e,currentScopeId=e&&e.type.__scopeId||null,a}function withCtx(e,a=currentRenderingInstance,f){if(!a||e._n)return e;const _=(...x)=>{_._d&&setBlockTracking(-1);const w=setCurrentRenderingInstance(a);let E;try{E=e(...x)}finally{setCurrentRenderingInstance(w),_._d&&setBlockTracking(1)}return E};return _._n=!0,_._c=!0,_._d=!0,_}function withDirectives(e,a){if(currentRenderingInstance===null)return e;const f=getComponentPublicInstance(currentRenderingInstance),_=e.dirs||(e.dirs=[]);for(let x=0;x<a.length;x++){let[w,E,P,C=EMPTY_OBJ]=a[x];w&&(isFunction(w)&&(w={mounted:w,updated:w}),w.deep&&traverse(E),_.push({dir:w,instance:f,value:E,oldValue:void 0,arg:P,modifiers:C}))}return e}function invokeDirectiveHook(e,a,f,_){const x=e.dirs,w=a&&a.dirs;for(let E=0;E<x.length;E++){const P=x[E];w&&(P.oldValue=w[E].value);let C=P.dir[_];C&&(pauseTracking(),callWithAsyncErrorHandling(C,f,8,[e.el,P,e,a]),resetTracking())}}function provide(e,a){if(currentInstance){let f=currentInstance.provides;const _=currentInstance.parent&&currentInstance.parent.provides;_===f&&(f=currentInstance.provides=Object.create(_)),f[e]=a}}function inject(e,a,f=!1){const _=getCurrentInstance();if(_||currentApp){let x=currentApp?currentApp._context.provides:_?_.parent==null||_.ce?_.vnode.appContext&&_.vnode.appContext.provides:_.parent.provides:void 0;if(x&&e in x)return x[e];if(arguments.length>1)return f&&isFunction(a)?a.call(_&&_.proxy):a}}function hasInjectionContext(){return!!(getCurrentInstance()||currentApp)}const ssrContextKey=Symbol.for("v-scx"),useSSRContext=()=>inject(ssrContextKey);function watchEffect(e,a){return doWatch(e,null,a)}function watch(e,a,f){return doWatch(e,a,f)}function doWatch(e,a,f=EMPTY_OBJ){const{immediate:_,deep:x,flush:w,once:E}=f,P=extend$3({},f),C=a&&_||!a&&w!=="post";let M;if(isInSSRComponentSetup){if(w==="sync"){const J=useSSRContext();M=J.__watcherHandles||(J.__watcherHandles=[])}else if(!C){const J=()=>{};return J.stop=NOOP,J.resume=NOOP,J.pause=NOOP,J}}const B=currentInstance;P.call=(J,X,en)=>callWithAsyncErrorHandling(J,B,X,en);let z=!1;w==="post"?P.scheduler=J=>{queuePostRenderEffect(J,B&&B.suspense)}:w!=="sync"&&(z=!0,P.scheduler=(J,X)=>{X?J():queueJob(J)}),P.augmentJob=J=>{a&&(J.flags|=4),z&&(J.flags|=2,B&&(J.id=B.uid,J.i=B))};const Y=watch$1(e,a,P);return isInSSRComponentSetup&&(M?M.push(Y):C&&Y()),Y}function instanceWatch(e,a,f){const _=this.proxy,x=isString(e)?e.includes(".")?createPathGetter(_,e):()=>_[e]:e.bind(_,_);let w;isFunction(a)?w=a:(w=a.handler,f=a);const E=setCurrentInstance(this),P=doWatch(x,w.bind(_),f);return E(),P}function createPathGetter(e,a){const f=a.split(".");return()=>{let _=e;for(let x=0;x<f.length&&_;x++)_=_[f[x]];return _}}const TeleportEndKey=Symbol("_vte"),isTeleport=e=>e.__isTeleport,leaveCbKey=Symbol("_leaveCb"),enterCbKey=Symbol("_enterCb");function useTransitionState(){const e={isMounted:!1,isLeaving:!1,isUnmounting:!1,leavingVNodes:new Map};return onMounted(()=>{e.isMounted=!0}),onBeforeUnmount(()=>{e.isUnmounting=!0}),e}const TransitionHookValidator=[Function,Array],BaseTransitionPropsValidators={mode:String,appear:Boolean,persisted:Boolean,onBeforeEnter:TransitionHookValidator,onEnter:TransitionHookValidator,onAfterEnter:TransitionHookValidator,onEnterCancelled:TransitionHookValidator,onBeforeLeave:TransitionHookValidator,onLeave:TransitionHookValidator,onAfterLeave:TransitionHookValidator,onLeaveCancelled:TransitionHookValidator,onBeforeAppear:TransitionHookValidator,onAppear:TransitionHookValidator,onAfterAppear:TransitionHookValidator,onAppearCancelled:TransitionHookValidator},recursiveGetSubtree=e=>{const a=e.subTree;return a.component?recursiveGetSubtree(a.component):a},BaseTransitionImpl={name:"BaseTransition",props:BaseTransitionPropsValidators,setup(e,{slots:a}){const f=getCurrentInstance(),_=useTransitionState();return()=>{const x=a.default&&getTransitionRawChildren(a.default(),!0);if(!x||!x.length)return;const w=findNonCommentChild(x),E=toRaw(e),{mode:P}=E;if(_.isLeaving)return emptyPlaceholder(w);const C=getInnerChild$1(w);if(!C)return emptyPlaceholder(w);let M=resolveTransitionHooks(C,E,_,f,z=>M=z);C.type!==Comment$1&&setTransitionHooks(C,M);let B=f.subTree&&getInnerChild$1(f.subTree);if(B&&B.type!==Comment$1&&!isSameVNodeType(B,C)&&recursiveGetSubtree(f).type!==Comment$1){let z=resolveTransitionHooks(B,E,_,f);if(setTransitionHooks(B,z),P==="out-in"&&C.type!==Comment$1)return _.isLeaving=!0,z.afterLeave=()=>{_.isLeaving=!1,f.job.flags&8||f.update(),delete z.afterLeave,B=void 0},emptyPlaceholder(w);P==="in-out"&&C.type!==Comment$1?z.delayLeave=(Y,J,X)=>{const en=getLeavingNodesForType(_,B);en[String(B.key)]=B,Y[leaveCbKey]=()=>{J(),Y[leaveCbKey]=void 0,delete M.delayedLeave,B=void 0},M.delayedLeave=()=>{X(),delete M.delayedLeave,B=void 0}}:B=void 0}else B&&(B=void 0);return w}}};function findNonCommentChild(e){let a=e[0];if(e.length>1){for(const f of e)if(f.type!==Comment$1){a=f;break}}return a}const BaseTransition=BaseTransitionImpl;function getLeavingNodesForType(e,a){const{leavingVNodes:f}=e;let _=f.get(a.type);return _||(_=Object.create(null),f.set(a.type,_)),_}function resolveTransitionHooks(e,a,f,_,x){const{appear:w,mode:E,persisted:P=!1,onBeforeEnter:C,onEnter:M,onAfterEnter:B,onEnterCancelled:z,onBeforeLeave:Y,onLeave:J,onAfterLeave:X,onLeaveCancelled:en,onBeforeAppear:dn,onAppear:pn,onAfterAppear:an,onAppearCancelled:un}=a,fn=String(e.key),mn=getLeavingNodesForType(f,e),Rn=(wn,Tn)=>{wn&&callWithAsyncErrorHandling(wn,_,9,Tn)},An=(wn,Tn)=>{const gn=Tn[1];Rn(wn,Tn),isArray$1(wn)?wn.every(cn=>cn.length<=1)&&gn():wn.length<=1&&gn()},sn={mode:E,persisted:P,beforeEnter(wn){let Tn=C;if(!f.isMounted)if(w)Tn=dn||C;else return;wn[leaveCbKey]&&wn[leaveCbKey](!0);const gn=mn[fn];gn&&isSameVNodeType(e,gn)&&gn.el[leaveCbKey]&&gn.el[leaveCbKey](),Rn(Tn,[wn])},enter(wn){let Tn=M,gn=B,cn=z;if(!f.isMounted)if(w)Tn=pn||M,gn=an||B,cn=un||z;else return;let On=!1;const En=wn[enterCbKey]=Ln=>{On||(On=!0,Ln?Rn(cn,[wn]):Rn(gn,[wn]),sn.delayedLeave&&sn.delayedLeave(),wn[enterCbKey]=void 0)};Tn?An(Tn,[wn,En]):En()},leave(wn,Tn){const gn=String(e.key);if(wn[enterCbKey]&&wn[enterCbKey](!0),f.isUnmounting)return Tn();Rn(Y,[wn]);let cn=!1;const On=wn[leaveCbKey]=En=>{cn||(cn=!0,Tn(),En?Rn(en,[wn]):Rn(X,[wn]),wn[leaveCbKey]=void 0,mn[gn]===e&&delete mn[gn])};mn[gn]=e,J?An(J,[wn,On]):On()},clone(wn){const Tn=resolveTransitionHooks(wn,a,f,_,x);return x&&x(Tn),Tn}};return sn}function emptyPlaceholder(e){if(isKeepAlive(e))return e=cloneVNode(e),e.children=null,e}function getInnerChild$1(e){if(!isKeepAlive(e))return isTeleport(e.type)&&e.children?findNonCommentChild(e.children):e;if(e.component)return e.component.subTree;const{shapeFlag:a,children:f}=e;if(f){if(a&16)return f[0];if(a&32&&isFunction(f.default))return f.default()}}function setTransitionHooks(e,a){e.shapeFlag&6&&e.component?(e.transition=a,setTransitionHooks(e.component.subTree,a)):e.shapeFlag&128?(e.ssContent.transition=a.clone(e.ssContent),e.ssFallback.transition=a.clone(e.ssFallback)):e.transition=a}function getTransitionRawChildren(e,a=!1,f){let _=[],x=0;for(let w=0;w<e.length;w++){let E=e[w];const P=f==null?E.key:String(f)+String(E.key!=null?E.key:w);E.type===Fragment?(E.patchFlag&128&&x++,_=_.concat(getTransitionRawChildren(E.children,a,P))):(a||E.type!==Comment$1)&&_.push(P!=null?cloneVNode(E,{key:P}):E)}if(x>1)for(let w=0;w<_.length;w++)_[w].patchFlag=-2;return _}function defineComponent(e,a){return isFunction(e)?extend$3({name:e.name},a,{setup:e}):e}function useId(){const e=getCurrentInstance();return e?(e.appContext.config.idPrefix||"v")+"-"+e.ids[0]+e.ids[1]++:""}function markAsyncBoundary(e){e.ids=[e.ids[0]+e.ids[2]+++"-",0,0]}const pendingSetRefMap=new WeakMap;function setRef(e,a,f,_,x=!1){if(isArray$1(e)){e.forEach((X,en)=>setRef(X,a&&(isArray$1(a)?a[en]:a),f,_,x));return}if(isAsyncWrapper(_)&&!x){_.shapeFlag&512&&_.type.__asyncResolved&&_.component.subTree.component&&setRef(e,a,f,_.component.subTree);return}const w=_.shapeFlag&4?getComponentPublicInstance(_.component):_.el,E=x?null:w,{i:P,r:C}=e,M=a&&a.r,B=P.refs===EMPTY_OBJ?P.refs={}:P.refs,z=P.setupState,Y=toRaw(z),J=z===EMPTY_OBJ?NO:X=>hasOwn(Y,X);if(M!=null&&M!==C){if(invalidatePendingSetRef(a),isString(M))B[M]=null,J(M)&&(z[M]=null);else if(isRef(M)){M.value=null;const X=a;X.k&&(B[X.k]=null)}}if(isFunction(C))callWithErrorHandling(C,P,12,[E,B]);else{const X=isString(C),en=isRef(C);if(X||en){const dn=()=>{if(e.f){const pn=X?J(C)?z[C]:B[C]:C.value;if(x)isArray$1(pn)&&remove(pn,w);else if(isArray$1(pn))pn.includes(w)||pn.push(w);else if(X)B[C]=[w],J(C)&&(z[C]=B[C]);else{const an=[w];C.value=an,e.k&&(B[e.k]=an)}}else X?(B[C]=E,J(C)&&(z[C]=E)):en&&(C.value=E,e.k&&(B[e.k]=E))};if(E){const pn=()=>{dn(),pendingSetRefMap.delete(e)};pn.id=-1,pendingSetRefMap.set(e,pn),queuePostRenderEffect(pn,f)}else invalidatePendingSetRef(e),dn()}}}function invalidatePendingSetRef(e){const a=pendingSetRefMap.get(e);a&&(a.flags|=8,pendingSetRefMap.delete(e))}getGlobalThis().requestIdleCallback;getGlobalThis().cancelIdleCallback;const isAsyncWrapper=e=>!!e.type.__asyncLoader,isKeepAlive=e=>e.type.__isKeepAlive;function onActivated(e,a){registerKeepAliveHook(e,"a",a)}function onDeactivated(e,a){registerKeepAliveHook(e,"da",a)}function registerKeepAliveHook(e,a,f=currentInstance){const _=e.__wdc||(e.__wdc=()=>{let x=f;for(;x;){if(x.isDeactivated)return;x=x.parent}return e()});if(injectHook(a,_,f),f){let x=f.parent;for(;x&&x.parent;)isKeepAlive(x.parent.vnode)&&injectToKeepAliveRoot(_,a,f,x),x=x.parent}}function injectToKeepAliveRoot(e,a,f,_){const x=injectHook(a,e,_,!0);onUnmounted(()=>{remove(_[a],x)},f)}function injectHook(e,a,f=currentInstance,_=!1){if(f){const x=f[e]||(f[e]=[]),w=a.__weh||(a.__weh=(...E)=>{pauseTracking();const P=setCurrentInstance(f),C=callWithAsyncErrorHandling(a,f,e,E);return P(),resetTracking(),C});return _?x.unshift(w):x.push(w),w}}const createHook=e=>(a,f=currentInstance)=>{(!isInSSRComponentSetup||e==="sp")&&injectHook(e,(..._)=>a(..._),f)},onBeforeMount=createHook("bm"),onMounted=createHook("m"),onBeforeUpdate=createHook("bu"),onUpdated=createHook("u"),onBeforeUnmount=createHook("bum"),onUnmounted=createHook("um"),onServerPrefetch=createHook("sp"),onRenderTriggered=createHook("rtg"),onRenderTracked=createHook("rtc");function onErrorCaptured(e,a=currentInstance){injectHook("ec",e,a)}const COMPONENTS="components";function resolveComponent(e,a){return resolveAsset(COMPONENTS,e,!0,a)||e}const NULL_DYNAMIC_COMPONENT=Symbol.for("v-ndc");function resolveDynamicComponent(e){return isString(e)?resolveAsset(COMPONENTS,e,!1)||e:e||NULL_DYNAMIC_COMPONENT}function resolveAsset(e,a,f=!0,_=!1){const x=currentRenderingInstance||currentInstance;if(x){const w=x.type;{const P=getComponentName(w,!1);if(P&&(P===a||P===camelize(a)||P===capitalize(camelize(a))))return w}const E=resolve(x[e]||w[e],a)||resolve(x.appContext[e],a);return!E&&_?w:E}}function resolve(e,a){return e&&(e[a]||e[camelize(a)]||e[capitalize(camelize(a))])}function renderList(e,a,f,_){let x;const w=f,E=isArray$1(e);if(E||isString(e)){const P=E&&isReactive(e);let C=!1,M=!1;P&&(C=!isShallow(e),M=isReadonly(e),e=shallowReadArray(e)),x=new Array(e.length);for(let B=0,z=e.length;B<z;B++)x[B]=a(C?M?toReadonly(toReactive(e[B])):toReactive(e[B]):e[B],B,void 0,w)}else if(typeof e=="number"){x=new Array(e);for(let P=0;P<e;P++)x[P]=a(P+1,P,void 0,w)}else if(isObject$3(e))if(e[Symbol.iterator])x=Array.from(e,(P,C)=>a(P,C,void 0,w));else{const P=Object.keys(e);x=new Array(P.length);for(let C=0,M=P.length;C<M;C++){const B=P[C];x[C]=a(e[B],B,C,w)}}else x=[];return x}const getPublicInstance=e=>e?isStatefulComponent(e)?getComponentPublicInstance(e):getPublicInstance(e.parent):null,publicPropertiesMap=extend$3(Object.create(null),{$:e=>e,$el:e=>e.vnode.el,$data:e=>e.data,$props:e=>e.props,$attrs:e=>e.attrs,$slots:e=>e.slots,$refs:e=>e.refs,$parent:e=>getPublicInstance(e.parent),$root:e=>getPublicInstance(e.root),$host:e=>e.ce,$emit:e=>e.emit,$options:e=>resolveMergedOptions(e),$forceUpdate:e=>e.f||(e.f=()=>{queueJob(e.update)}),$nextTick:e=>e.n||(e.n=nextTick$1.bind(e.proxy)),$watch:e=>instanceWatch.bind(e)}),hasSetupBinding=(e,a)=>e!==EMPTY_OBJ&&!e.__isScriptSetup&&hasOwn(e,a),PublicInstanceProxyHandlers={get({_:e},a){if(a==="__v_skip")return!0;const{ctx:f,setupState:_,data:x,props:w,accessCache:E,type:P,appContext:C}=e;if(a[0]!=="$"){const Y=E[a];if(Y!==void 0)switch(Y){case 1:return _[a];case 2:return x[a];case 4:return f[a];case 3:return w[a]}else{if(hasSetupBinding(_,a))return E[a]=1,_[a];if(x!==EMPTY_OBJ&&hasOwn(x,a))return E[a]=2,x[a];if(hasOwn(w,a))return E[a]=3,w[a];if(f!==EMPTY_OBJ&&hasOwn(f,a))return E[a]=4,f[a];shouldCacheAccess&&(E[a]=0)}}const M=publicPropertiesMap[a];let B,z;if(M)return a==="$attrs"&&track(e.attrs,"get",""),M(e);if((B=P.__cssModules)&&(B=B[a]))return B;if(f!==EMPTY_OBJ&&hasOwn(f,a))return E[a]=4,f[a];if(z=C.config.globalProperties,hasOwn(z,a))return z[a]},set({_:e},a,f){const{data:_,setupState:x,ctx:w}=e;return hasSetupBinding(x,a)?(x[a]=f,!0):_!==EMPTY_OBJ&&hasOwn(_,a)?(_[a]=f,!0):hasOwn(e.props,a)||a[0]==="$"&&a.slice(1)in e?!1:(w[a]=f,!0)},has({_:{data:e,setupState:a,accessCache:f,ctx:_,appContext:x,props:w,type:E}},P){let C;return!!(f[P]||e!==EMPTY_OBJ&&P[0]!=="$"&&hasOwn(e,P)||hasSetupBinding(a,P)||hasOwn(w,P)||hasOwn(_,P)||hasOwn(publicPropertiesMap,P)||hasOwn(x.config.globalProperties,P)||(C=E.__cssModules)&&C[P])},defineProperty(e,a,f){return f.get!=null?e._.accessCache[a]=0:hasOwn(f,"value")&&this.set(e,a,f.value,null),Reflect.defineProperty(e,a,f)}};function normalizePropsOrEmits(e){return isArray$1(e)?e.reduce((a,f)=>(a[f]=null,a),{}):e}let shouldCacheAccess=!0;function applyOptions(e){const a=resolveMergedOptions(e),f=e.proxy,_=e.ctx;shouldCacheAccess=!1,a.beforeCreate&&callHook$1(a.beforeCreate,e,"bc");const{data:x,computed:w,methods:E,watch:P,provide:C,inject:M,created:B,beforeMount:z,mounted:Y,beforeUpdate:J,updated:X,activated:en,deactivated:dn,beforeDestroy:pn,beforeUnmount:an,destroyed:un,unmounted:fn,render:mn,renderTracked:Rn,renderTriggered:An,errorCaptured:sn,serverPrefetch:wn,expose:Tn,inheritAttrs:gn,components:cn,directives:On,filters:En}=a;if(M&&resolveInjections(M,_,null),E)for(const Mn in E){const _n=E[Mn];isFunction(_n)&&(_[Mn]=_n.bind(f))}if(x){const Mn=x.call(f,f);isObject$3(Mn)&&(e.data=reactive(Mn))}if(shouldCacheAccess=!0,w)for(const Mn in w){const _n=w[Mn],Gn=isFunction(_n)?_n.bind(f,f):isFunction(_n.get)?_n.get.bind(f,f):NOOP,Xn=!isFunction(_n)&&isFunction(_n.set)?_n.set.bind(f):NOOP,Un=computed({get:Gn,set:Xn});Object.defineProperty(_,Mn,{enumerable:!0,configurable:!0,get:()=>Un.value,set:Yn=>Un.value=Yn})}if(P)for(const Mn in P)createWatcher(P[Mn],_,f,Mn);if(C){const Mn=isFunction(C)?C.call(f):C;Reflect.ownKeys(Mn).forEach(_n=>{provide(_n,Mn[_n])})}B&&callHook$1(B,e,"c");function qn(Mn,_n){isArray$1(_n)?_n.forEach(Gn=>Mn(Gn.bind(f))):_n&&Mn(_n.bind(f))}if(qn(onBeforeMount,z),qn(onMounted,Y),qn(onBeforeUpdate,J),qn(onUpdated,X),qn(onActivated,en),qn(onDeactivated,dn),qn(onErrorCaptured,sn),qn(onRenderTracked,Rn),qn(onRenderTriggered,An),qn(onBeforeUnmount,an),qn(onUnmounted,fn),qn(onServerPrefetch,wn),isArray$1(Tn))if(Tn.length){const Mn=e.exposed||(e.exposed={});Tn.forEach(_n=>{Object.defineProperty(Mn,_n,{get:()=>f[_n],set:Gn=>f[_n]=Gn,enumerable:!0})})}else e.exposed||(e.exposed={});mn&&e.render===NOOP&&(e.render=mn),gn!=null&&(e.inheritAttrs=gn),cn&&(e.components=cn),On&&(e.directives=On),wn&&markAsyncBoundary(e)}function resolveInjections(e,a,f=NOOP){isArray$1(e)&&(e=normalizeInject(e));for(const _ in e){const x=e[_];let w;isObject$3(x)?"default"in x?w=inject(x.from||_,x.default,!0):w=inject(x.from||_):w=inject(x),isRef(w)?Object.defineProperty(a,_,{enumerable:!0,configurable:!0,get:()=>w.value,set:E=>w.value=E}):a[_]=w}}function callHook$1(e,a,f){callWithAsyncErrorHandling(isArray$1(e)?e.map(_=>_.bind(a.proxy)):e.bind(a.proxy),a,f)}function createWatcher(e,a,f,_){let x=_.includes(".")?createPathGetter(f,_):()=>f[_];if(isString(e)){const w=a[e];isFunction(w)&&watch(x,w)}else if(isFunction(e))watch(x,e.bind(f));else if(isObject$3(e))if(isArray$1(e))e.forEach(w=>createWatcher(w,a,f,_));else{const w=isFunction(e.handler)?e.handler.bind(f):a[e.handler];isFunction(w)&&watch(x,w,e)}}function resolveMergedOptions(e){const a=e.type,{mixins:f,extends:_}=a,{mixins:x,optionsCache:w,config:{optionMergeStrategies:E}}=e.appContext,P=w.get(a);let C;return P?C=P:!x.length&&!f&&!_?C=a:(C={},x.length&&x.forEach(M=>mergeOptions$1(C,M,E,!0)),mergeOptions$1(C,a,E)),isObject$3(a)&&w.set(a,C),C}function mergeOptions$1(e,a,f,_=!1){const{mixins:x,extends:w}=a;w&&mergeOptions$1(e,w,f,!0),x&&x.forEach(E=>mergeOptions$1(e,E,f,!0));for(const E in a)if(!(_&&E==="expose")){const P=internalOptionMergeStrats[E]||f&&f[E];e[E]=P?P(e[E],a[E]):a[E]}return e}const internalOptionMergeStrats={data:mergeDataFn,props:mergeEmitsOrPropsOptions,emits:mergeEmitsOrPropsOptions,methods:mergeObjectOptions,computed:mergeObjectOptions,beforeCreate:mergeAsArray,created:mergeAsArray,beforeMount:mergeAsArray,mounted:mergeAsArray,beforeUpdate:mergeAsArray,updated:mergeAsArray,beforeDestroy:mergeAsArray,beforeUnmount:mergeAsArray,destroyed:mergeAsArray,unmounted:mergeAsArray,activated:mergeAsArray,deactivated:mergeAsArray,errorCaptured:mergeAsArray,serverPrefetch:mergeAsArray,components:mergeObjectOptions,directives:mergeObjectOptions,watch:mergeWatchOptions,provide:mergeDataFn,inject:mergeInject};function mergeDataFn(e,a){return a?e?function(){return extend$3(isFunction(e)?e.call(this,this):e,isFunction(a)?a.call(this,this):a)}:a:e}function mergeInject(e,a){return mergeObjectOptions(normalizeInject(e),normalizeInject(a))}function normalizeInject(e){if(isArray$1(e)){const a={};for(let f=0;f<e.length;f++)a[e[f]]=e[f];return a}return e}function mergeAsArray(e,a){return e?[...new Set([].concat(e,a))]:a}function mergeObjectOptions(e,a){return e?extend$3(Object.create(null),e,a):a}function mergeEmitsOrPropsOptions(e,a){return e?isArray$1(e)&&isArray$1(a)?[...new Set([...e,...a])]:extend$3(Object.create(null),normalizePropsOrEmits(e),normalizePropsOrEmits(a??{})):a}function mergeWatchOptions(e,a){if(!e)return a;if(!a)return e;const f=extend$3(Object.create(null),e);for(const _ in a)f[_]=mergeAsArray(e[_],a[_]);return f}function createAppContext(){return{app:null,config:{isNativeTag:NO,performance:!1,globalProperties:{},optionMergeStrategies:{},errorHandler:void 0,warnHandler:void 0,compilerOptions:{}},mixins:[],components:{},directives:{},provides:Object.create(null),optionsCache:new WeakMap,propsCache:new WeakMap,emitsCache:new WeakMap}}let uid$1=0;function createAppAPI(e,a){return function(_,x=null){isFunction(_)||(_=extend$3({},_)),x!=null&&!isObject$3(x)&&(x=null);const w=createAppContext(),E=new WeakSet,P=[];let C=!1;const M=w.app={_uid:uid$1++,_component:_,_props:x,_container:null,_context:w,_instance:null,version,get config(){return w.config},set config(B){},use(B,...z){return E.has(B)||(B&&isFunction(B.install)?(E.add(B),B.install(M,...z)):isFunction(B)&&(E.add(B),B(M,...z))),M},mixin(B){return w.mixins.includes(B)||w.mixins.push(B),M},component(B,z){return z?(w.components[B]=z,M):w.components[B]},directive(B,z){return z?(w.directives[B]=z,M):w.directives[B]},mount(B,z,Y){if(!C){const J=M._ceVNode||createVNode(_,x);return J.appContext=w,Y===!0?Y="svg":Y===!1&&(Y=void 0),e(J,B,Y),C=!0,M._container=B,B.__vue_app__=M,getComponentPublicInstance(J.component)}},onUnmount(B){P.push(B)},unmount(){C&&(callWithAsyncErrorHandling(P,M._instance,16),e(null,M._container),delete M._container.__vue_app__)},provide(B,z){return w.provides[B]=z,M},runWithContext(B){const z=currentApp;currentApp=M;try{return B()}finally{currentApp=z}}};return M}}let currentApp=null;const getModelModifiers=(e,a)=>a==="modelValue"||a==="model-value"?e.modelModifiers:e[`${a}Modifiers`]||e[`${camelize(a)}Modifiers`]||e[`${hyphenate(a)}Modifiers`];function emit(e,a,...f){if(e.isUnmounted)return;const _=e.vnode.props||EMPTY_OBJ;let x=f;const w=a.startsWith("update:"),E=w&&getModelModifiers(_,a.slice(7));E&&(E.trim&&(x=f.map(B=>isString(B)?B.trim():B)),E.number&&(x=f.map(looseToNumber)));let P,C=_[P=toHandlerKey(a)]||_[P=toHandlerKey(camelize(a))];!C&&w&&(C=_[P=toHandlerKey(hyphenate(a))]),C&&callWithAsyncErrorHandling(C,e,6,x);const M=_[P+"Once"];if(M){if(!e.emitted)e.emitted={};else if(e.emitted[P])return;e.emitted[P]=!0,callWithAsyncErrorHandling(M,e,6,x)}}const mixinEmitsCache=new WeakMap;function normalizeEmitsOptions(e,a,f=!1){const _=f?mixinEmitsCache:a.emitsCache,x=_.get(e);if(x!==void 0)return x;const w=e.emits;let E={},P=!1;if(!isFunction(e)){const C=M=>{const B=normalizeEmitsOptions(M,a,!0);B&&(P=!0,extend$3(E,B))};!f&&a.mixins.length&&a.mixins.forEach(C),e.extends&&C(e.extends),e.mixins&&e.mixins.forEach(C)}return!w&&!P?(isObject$3(e)&&_.set(e,null),null):(isArray$1(w)?w.forEach(C=>E[C]=null):extend$3(E,w),isObject$3(e)&&_.set(e,E),E)}function isEmitListener(e,a){return!e||!isOn(a)?!1:(a=a.slice(2).replace(/Once$/,""),hasOwn(e,a[0].toLowerCase()+a.slice(1))||hasOwn(e,hyphenate(a))||hasOwn(e,a))}function markAttrsAccessed(){}function renderComponentRoot(e){const{type:a,vnode:f,proxy:_,withProxy:x,propsOptions:[w],slots:E,attrs:P,emit:C,render:M,renderCache:B,props:z,data:Y,setupState:J,ctx:X,inheritAttrs:en}=e,dn=setCurrentRenderingInstance(e);let pn,an;try{if(f.shapeFlag&4){const fn=x||_,mn=fn;pn=normalizeVNode(M.call(mn,fn,B,z,J,Y,X)),an=P}else{const fn=a;pn=normalizeVNode(fn.length>1?fn(z,{attrs:P,slots:E,emit:C}):fn(z,null)),an=a.props?P:getFunctionalFallthrough(P)}}catch(fn){blockStack.length=0,handleError(fn,e,1),pn=createVNode(Comment$1)}let un=pn;if(an&&en!==!1){const fn=Object.keys(an),{shapeFlag:mn}=un;fn.length&&mn&7&&(w&&fn.some(isModelListener)&&(an=filterModelListeners(an,w)),un=cloneVNode(un,an,!1,!0))}return f.dirs&&(un=cloneVNode(un,null,!1,!0),un.dirs=un.dirs?un.dirs.concat(f.dirs):f.dirs),f.transition&&setTransitionHooks(un,f.transition),pn=un,setCurrentRenderingInstance(dn),pn}const getFunctionalFallthrough=e=>{let a;for(const f in e)(f==="class"||f==="style"||isOn(f))&&((a||(a={}))[f]=e[f]);return a},filterModelListeners=(e,a)=>{const f={};for(const _ in e)(!isModelListener(_)||!(_.slice(9)in a))&&(f[_]=e[_]);return f};function shouldUpdateComponent(e,a,f){const{props:_,children:x,component:w}=e,{props:E,children:P,patchFlag:C}=a,M=w.emitsOptions;if(a.dirs||a.transition)return!0;if(f&&C>=0){if(C&1024)return!0;if(C&16)return _?hasPropsChanged(_,E,M):!!E;if(C&8){const B=a.dynamicProps;for(let z=0;z<B.length;z++){const Y=B[z];if(E[Y]!==_[Y]&&!isEmitListener(M,Y))return!0}}}else return(x||P)&&(!P||!P.$stable)?!0:_===E?!1:_?E?hasPropsChanged(_,E,M):!0:!!E;return!1}function hasPropsChanged(e,a,f){const _=Object.keys(a);if(_.length!==Object.keys(e).length)return!0;for(let x=0;x<_.length;x++){const w=_[x];if(a[w]!==e[w]&&!isEmitListener(f,w))return!0}return!1}function updateHOCHostEl({vnode:e,parent:a},f){for(;a;){const _=a.subTree;if(_.suspense&&_.suspense.activeBranch===e&&(_.el=e.el),_===e)(e=a.vnode).el=f,a=a.parent;else break}}const internalObjectProto={},createInternalObject=()=>Object.create(internalObjectProto),isInternalObject=e=>Object.getPrototypeOf(e)===internalObjectProto;function initProps(e,a,f,_=!1){const x={},w=createInternalObject();e.propsDefaults=Object.create(null),setFullProps(e,a,x,w);for(const E in e.propsOptions[0])E in x||(x[E]=void 0);f?e.props=_?x:shallowReactive(x):e.type.props?e.props=x:e.props=w,e.attrs=w}function updateProps(e,a,f,_){const{props:x,attrs:w,vnode:{patchFlag:E}}=e,P=toRaw(x),[C]=e.propsOptions;let M=!1;if((_||E>0)&&!(E&16)){if(E&8){const B=e.vnode.dynamicProps;for(let z=0;z<B.length;z++){let Y=B[z];if(isEmitListener(e.emitsOptions,Y))continue;const J=a[Y];if(C)if(hasOwn(w,Y))J!==w[Y]&&(w[Y]=J,M=!0);else{const X=camelize(Y);x[X]=resolvePropValue(C,P,X,J,e,!1)}else J!==w[Y]&&(w[Y]=J,M=!0)}}}else{setFullProps(e,a,x,w)&&(M=!0);let B;for(const z in P)(!a||!hasOwn(a,z)&&((B=hyphenate(z))===z||!hasOwn(a,B)))&&(C?f&&(f[z]!==void 0||f[B]!==void 0)&&(x[z]=resolvePropValue(C,P,z,void 0,e,!0)):delete x[z]);if(w!==P)for(const z in w)(!a||!hasOwn(a,z))&&(delete w[z],M=!0)}M&&trigger(e.attrs,"set","")}function setFullProps(e,a,f,_){const[x,w]=e.propsOptions;let E=!1,P;if(a)for(let C in a){if(isReservedProp(C))continue;const M=a[C];let B;x&&hasOwn(x,B=camelize(C))?!w||!w.includes(B)?f[B]=M:(P||(P={}))[B]=M:isEmitListener(e.emitsOptions,C)||(!(C in _)||M!==_[C])&&(_[C]=M,E=!0)}if(w){const C=toRaw(f),M=P||EMPTY_OBJ;for(let B=0;B<w.length;B++){const z=w[B];f[z]=resolvePropValue(x,C,z,M[z],e,!hasOwn(M,z))}}return E}function resolvePropValue(e,a,f,_,x,w){const E=e[f];if(E!=null){const P=hasOwn(E,"default");if(P&&_===void 0){const C=E.default;if(E.type!==Function&&!E.skipFactory&&isFunction(C)){const{propsDefaults:M}=x;if(f in M)_=M[f];else{const B=setCurrentInstance(x);_=M[f]=C.call(null,a),B()}}else _=C;x.ce&&x.ce._setProp(f,_)}E[0]&&(w&&!P?_=!1:E[1]&&(_===""||_===hyphenate(f))&&(_=!0))}return _}const mixinPropsCache=new WeakMap;function normalizePropsOptions(e,a,f=!1){const _=f?mixinPropsCache:a.propsCache,x=_.get(e);if(x)return x;const w=e.props,E={},P=[];let C=!1;if(!isFunction(e)){const B=z=>{C=!0;const[Y,J]=normalizePropsOptions(z,a,!0);extend$3(E,Y),J&&P.push(...J)};!f&&a.mixins.length&&a.mixins.forEach(B),e.extends&&B(e.extends),e.mixins&&e.mixins.forEach(B)}if(!w&&!C)return isObject$3(e)&&_.set(e,EMPTY_ARR),EMPTY_ARR;if(isArray$1(w))for(let B=0;B<w.length;B++){const z=camelize(w[B]);validatePropName(z)&&(E[z]=EMPTY_OBJ)}else if(w)for(const B in w){const z=camelize(B);if(validatePropName(z)){const Y=w[B],J=E[z]=isArray$1(Y)||isFunction(Y)?{type:Y}:extend$3({},Y),X=J.type;let en=!1,dn=!0;if(isArray$1(X))for(let pn=0;pn<X.length;++pn){const an=X[pn],un=isFunction(an)&&an.name;if(un==="Boolean"){en=!0;break}else un==="String"&&(dn=!1)}else en=isFunction(X)&&X.name==="Boolean";J[0]=en,J[1]=dn,(en||hasOwn(J,"default"))&&P.push(z)}}const M=[E,P];return isObject$3(e)&&_.set(e,M),M}function validatePropName(e){return e[0]!=="$"&&!isReservedProp(e)}const isInternalKey=e=>e==="_"||e==="_ctx"||e==="$stable",normalizeSlotValue=e=>isArray$1(e)?e.map(normalizeVNode):[normalizeVNode(e)],normalizeSlot$1=(e,a,f)=>{if(a._n)return a;const _=withCtx((...x)=>normalizeSlotValue(a(...x)),f);return _._c=!1,_},normalizeObjectSlots=(e,a,f)=>{const _=e._ctx;for(const x in e){if(isInternalKey(x))continue;const w=e[x];if(isFunction(w))a[x]=normalizeSlot$1(x,w,_);else if(w!=null){const E=normalizeSlotValue(w);a[x]=()=>E}}},normalizeVNodeSlots=(e,a)=>{const f=normalizeSlotValue(a);e.slots.default=()=>f},assignSlots=(e,a,f)=>{for(const _ in a)(f||!isInternalKey(_))&&(e[_]=a[_])},initSlots=(e,a,f)=>{const _=e.slots=createInternalObject();if(e.vnode.shapeFlag&32){const x=a._;x?(assignSlots(_,a,f),f&&def(_,"_",x,!0)):normalizeObjectSlots(a,_)}else a&&normalizeVNodeSlots(e,a)},updateSlots=(e,a,f)=>{const{vnode:_,slots:x}=e;let w=!0,E=EMPTY_OBJ;if(_.shapeFlag&32){const P=a._;P?f&&P===1?w=!1:assignSlots(x,a,f):(w=!a.$stable,normalizeObjectSlots(a,x)),E=a}else a&&(normalizeVNodeSlots(e,a),E={default:1});if(w)for(const P in x)!isInternalKey(P)&&E[P]==null&&delete x[P]},queuePostRenderEffect=queueEffectWithSuspense;function createRenderer(e){return baseCreateRenderer(e)}function baseCreateRenderer(e,a){const f=getGlobalThis();f.__VUE__=!0;const{insert:_,remove:x,patchProp:w,createElement:E,createText:P,createComment:C,setText:M,setElementText:B,parentNode:z,nextSibling:Y,setScopeId:J=NOOP,insertStaticContent:X}=e,en=(nn,tn,rn,yn=null,kn=null,Sn=null,Bn=void 0,Vn=null,In=!!tn.dynamicChildren)=>{if(nn===tn)return;nn&&!isSameVNodeType(nn,tn)&&(yn=vn(nn),Yn(nn,kn,Sn,!0),nn=null),tn.patchFlag===-2&&(In=!1,tn.dynamicChildren=null);const{type:Cn,ref:Fn,shapeFlag:$n}=tn;switch(Cn){case Text:dn(nn,tn,rn,yn);break;case Comment$1:pn(nn,tn,rn,yn);break;case Static:nn==null&&an(tn,rn,yn,Bn);break;case Fragment:cn(nn,tn,rn,yn,kn,Sn,Bn,Vn,In);break;default:$n&1?mn(nn,tn,rn,yn,kn,Sn,Bn,Vn,In):$n&6?On(nn,tn,rn,yn,kn,Sn,Bn,Vn,In):($n&64||$n&128)&&Cn.process(nn,tn,rn,yn,kn,Sn,Bn,Vn,In,Hn)}Fn!=null&&kn?setRef(Fn,nn&&nn.ref,Sn,tn||nn,!tn):Fn==null&&nn&&nn.ref!=null&&setRef(nn.ref,null,Sn,nn,!0)},dn=(nn,tn,rn,yn)=>{if(nn==null)_(tn.el=P(tn.children),rn,yn);else{const kn=tn.el=nn.el;tn.children!==nn.children&&M(kn,tn.children)}},pn=(nn,tn,rn,yn)=>{nn==null?_(tn.el=C(tn.children||""),rn,yn):tn.el=nn.el},an=(nn,tn,rn,yn)=>{[nn.el,nn.anchor]=X(nn.children,tn,rn,yn,nn.el,nn.anchor)},un=({el:nn,anchor:tn},rn,yn)=>{let kn;for(;nn&&nn!==tn;)kn=Y(nn),_(nn,rn,yn),nn=kn;_(tn,rn,yn)},fn=({el:nn,anchor:tn})=>{let rn;for(;nn&&nn!==tn;)rn=Y(nn),x(nn),nn=rn;x(tn)},mn=(nn,tn,rn,yn,kn,Sn,Bn,Vn,In)=>{if(tn.type==="svg"?Bn="svg":tn.type==="math"&&(Bn="mathml"),nn==null)Rn(tn,rn,yn,kn,Sn,Bn,Vn,In);else{const Cn=nn.el&&nn.el._isVueCE?nn.el:null;try{Cn&&Cn._beginPatch(),wn(nn,tn,kn,Sn,Bn,Vn,In)}finally{Cn&&Cn._endPatch()}}},Rn=(nn,tn,rn,yn,kn,Sn,Bn,Vn)=>{let In,Cn;const{props:Fn,shapeFlag:$n,transition:zn,dirs:D}=nn;if(In=nn.el=E(nn.type,Sn,Fn&&Fn.is,Fn),$n&8?B(In,nn.children):$n&16&&sn(nn.children,In,null,yn,kn,resolveChildrenNamespace(nn,Sn),Bn,Vn),D&&invokeDirectiveHook(nn,null,yn,"created"),An(In,nn,nn.scopeId,Bn,yn),Fn){for(const G in Fn)G!=="value"&&!isReservedProp(G)&&w(In,G,null,Fn[G],Sn,yn);"value"in Fn&&w(In,"value",null,Fn.value,Sn),(Cn=Fn.onVnodeBeforeMount)&&invokeVNodeHook(Cn,yn,nn)}D&&invokeDirectiveHook(nn,null,yn,"beforeMount");const ln=needTransition(kn,zn);ln&&zn.beforeEnter(In),_(In,tn,rn),((Cn=Fn&&Fn.onVnodeMounted)||ln||D)&&queuePostRenderEffect(()=>{Cn&&invokeVNodeHook(Cn,yn,nn),ln&&zn.enter(In),D&&invokeDirectiveHook(nn,null,yn,"mounted")},kn)},An=(nn,tn,rn,yn,kn)=>{if(rn&&J(nn,rn),yn)for(let Sn=0;Sn<yn.length;Sn++)J(nn,yn[Sn]);if(kn){let Sn=kn.subTree;if(tn===Sn||isSuspense(Sn.type)&&(Sn.ssContent===tn||Sn.ssFallback===tn)){const Bn=kn.vnode;An(nn,Bn,Bn.scopeId,Bn.slotScopeIds,kn.parent)}}},sn=(nn,tn,rn,yn,kn,Sn,Bn,Vn,In=0)=>{for(let Cn=In;Cn<nn.length;Cn++){const Fn=nn[Cn]=Vn?cloneIfMounted(nn[Cn]):normalizeVNode(nn[Cn]);en(null,Fn,tn,rn,yn,kn,Sn,Bn,Vn)}},wn=(nn,tn,rn,yn,kn,Sn,Bn)=>{const Vn=tn.el=nn.el;let{patchFlag:In,dynamicChildren:Cn,dirs:Fn}=tn;In|=nn.patchFlag&16;const $n=nn.props||EMPTY_OBJ,zn=tn.props||EMPTY_OBJ;let D;if(rn&&toggleRecurse(rn,!1),(D=zn.onVnodeBeforeUpdate)&&invokeVNodeHook(D,rn,tn,nn),Fn&&invokeDirectiveHook(tn,nn,rn,"beforeUpdate"),rn&&toggleRecurse(rn,!0),($n.innerHTML&&zn.innerHTML==null||$n.textContent&&zn.textContent==null)&&B(Vn,""),Cn?Tn(nn.dynamicChildren,Cn,Vn,rn,yn,resolveChildrenNamespace(tn,kn),Sn):Bn||_n(nn,tn,Vn,null,rn,yn,resolveChildrenNamespace(tn,kn),Sn,!1),In>0){if(In&16)gn(Vn,$n,zn,rn,kn);else if(In&2&&$n.class!==zn.class&&w(Vn,"class",null,zn.class,kn),In&4&&w(Vn,"style",$n.style,zn.style,kn),In&8){const ln=tn.dynamicProps;for(let G=0;G<ln.length;G++){const I=ln[G],H=$n[I],q=zn[I];(q!==H||I==="value")&&w(Vn,I,H,q,kn,rn)}}In&1&&nn.children!==tn.children&&B(Vn,tn.children)}else!Bn&&Cn==null&&gn(Vn,$n,zn,rn,kn);((D=zn.onVnodeUpdated)||Fn)&&queuePostRenderEffect(()=>{D&&invokeVNodeHook(D,rn,tn,nn),Fn&&invokeDirectiveHook(tn,nn,rn,"updated")},yn)},Tn=(nn,tn,rn,yn,kn,Sn,Bn)=>{for(let Vn=0;Vn<tn.length;Vn++){const In=nn[Vn],Cn=tn[Vn],Fn=In.el&&(In.type===Fragment||!isSameVNodeType(In,Cn)||In.shapeFlag&198)?z(In.el):rn;en(In,Cn,Fn,null,yn,kn,Sn,Bn,!0)}},gn=(nn,tn,rn,yn,kn)=>{if(tn!==rn){if(tn!==EMPTY_OBJ)for(const Sn in tn)!isReservedProp(Sn)&&!(Sn in rn)&&w(nn,Sn,tn[Sn],null,kn,yn);for(const Sn in rn){if(isReservedProp(Sn))continue;const Bn=rn[Sn],Vn=tn[Sn];Bn!==Vn&&Sn!=="value"&&w(nn,Sn,Vn,Bn,kn,yn)}"value"in rn&&w(nn,"value",tn.value,rn.value,kn)}},cn=(nn,tn,rn,yn,kn,Sn,Bn,Vn,In)=>{const Cn=tn.el=nn?nn.el:P(""),Fn=tn.anchor=nn?nn.anchor:P("");let{patchFlag:$n,dynamicChildren:zn,slotScopeIds:D}=tn;D&&(Vn=Vn?Vn.concat(D):D),nn==null?(_(Cn,rn,yn),_(Fn,rn,yn),sn(tn.children||[],rn,Fn,kn,Sn,Bn,Vn,In)):$n>0&&$n&64&&zn&&nn.dynamicChildren&&nn.dynamicChildren.length===zn.length?(Tn(nn.dynamicChildren,zn,rn,kn,Sn,Bn,Vn),(tn.key!=null||kn&&tn===kn.subTree)&&traverseStaticChildren(nn,tn,!0)):_n(nn,tn,rn,Fn,kn,Sn,Bn,Vn,In)},On=(nn,tn,rn,yn,kn,Sn,Bn,Vn,In)=>{tn.slotScopeIds=Vn,nn==null?tn.shapeFlag&512?kn.ctx.activate(tn,rn,yn,Bn,In):En(tn,rn,yn,kn,Sn,Bn,In):Ln(nn,tn,In)},En=(nn,tn,rn,yn,kn,Sn,Bn)=>{const Vn=nn.component=createComponentInstance(nn,yn,kn);if(isKeepAlive(nn)&&(Vn.ctx.renderer=Hn),setupComponent(Vn,!1,Bn),Vn.asyncDep){if(kn&&kn.registerDep(Vn,qn,Bn),!nn.el){const In=Vn.subTree=createVNode(Comment$1);pn(null,In,tn,rn),nn.placeholder=In.el}}else qn(Vn,nn,tn,rn,kn,Sn,Bn)},Ln=(nn,tn,rn)=>{const yn=tn.component=nn.component;if(shouldUpdateComponent(nn,tn,rn))if(yn.asyncDep&&!yn.asyncResolved){Mn(yn,tn,rn);return}else yn.next=tn,yn.update();else tn.el=nn.el,yn.vnode=tn},qn=(nn,tn,rn,yn,kn,Sn,Bn)=>{const Vn=()=>{if(nn.isMounted){let{next:$n,bu:zn,u:D,parent:ln,vnode:G}=nn;{const Z=locateNonHydratedAsyncRoot(nn);if(Z){$n&&($n.el=G.el,Mn(nn,$n,Bn)),Z.asyncDep.then(()=>{nn.isUnmounted||Vn()});return}}let I=$n,H;toggleRecurse(nn,!1),$n?($n.el=G.el,Mn(nn,$n,Bn)):$n=G,zn&&invokeArrayFns(zn),(H=$n.props&&$n.props.onVnodeBeforeUpdate)&&invokeVNodeHook(H,ln,$n,G),toggleRecurse(nn,!0);const q=renderComponentRoot(nn),K=nn.subTree;nn.subTree=q,en(K,q,z(K.el),vn(K),nn,kn,Sn),$n.el=q.el,I===null&&updateHOCHostEl(nn,q.el),D&&queuePostRenderEffect(D,kn),(H=$n.props&&$n.props.onVnodeUpdated)&&queuePostRenderEffect(()=>invokeVNodeHook(H,ln,$n,G),kn)}else{let $n;const{el:zn,props:D}=tn,{bm:ln,m:G,parent:I,root:H,type:q}=nn,K=isAsyncWrapper(tn);toggleRecurse(nn,!1),ln&&invokeArrayFns(ln),!K&&($n=D&&D.onVnodeBeforeMount)&&invokeVNodeHook($n,I,tn),toggleRecurse(nn,!0);{H.ce&&H.ce._def.shadowRoot!==!1&&H.ce._injectChildStyle(q);const Z=nn.subTree=renderComponentRoot(nn);en(null,Z,rn,yn,nn,kn,Sn),tn.el=Z.el}if(G&&queuePostRenderEffect(G,kn),!K&&($n=D&&D.onVnodeMounted)){const Z=tn;queuePostRenderEffect(()=>invokeVNodeHook($n,I,Z),kn)}(tn.shapeFlag&256||I&&isAsyncWrapper(I.vnode)&&I.vnode.shapeFlag&256)&&nn.a&&queuePostRenderEffect(nn.a,kn),nn.isMounted=!0,tn=rn=yn=null}};nn.scope.on();const In=nn.effect=new ReactiveEffect(Vn);nn.scope.off();const Cn=nn.update=In.run.bind(In),Fn=nn.job=In.runIfDirty.bind(In);Fn.i=nn,Fn.id=nn.uid,In.scheduler=()=>queueJob(Fn),toggleRecurse(nn,!0),Cn()},Mn=(nn,tn,rn)=>{tn.component=nn;const yn=nn.vnode.props;nn.vnode=tn,nn.next=null,updateProps(nn,tn.props,yn,rn),updateSlots(nn,tn.children,rn),pauseTracking(),flushPreFlushCbs(nn),resetTracking()},_n=(nn,tn,rn,yn,kn,Sn,Bn,Vn,In=!1)=>{const Cn=nn&&nn.children,Fn=nn?nn.shapeFlag:0,$n=tn.children,{patchFlag:zn,shapeFlag:D}=tn;if(zn>0){if(zn&128){Xn(Cn,$n,rn,yn,kn,Sn,Bn,Vn,In);return}else if(zn&256){Gn(Cn,$n,rn,yn,kn,Sn,Bn,Vn,In);return}}D&8?(Fn&16&&ne(Cn,kn,Sn),$n!==Cn&&B(rn,$n)):Fn&16?D&16?Xn(Cn,$n,rn,yn,kn,Sn,Bn,Vn,In):ne(Cn,kn,Sn,!0):(Fn&8&&B(rn,""),D&16&&sn($n,rn,yn,kn,Sn,Bn,Vn,In))},Gn=(nn,tn,rn,yn,kn,Sn,Bn,Vn,In)=>{nn=nn||EMPTY_ARR,tn=tn||EMPTY_ARR;const Cn=nn.length,Fn=tn.length,$n=Math.min(Cn,Fn);let zn;for(zn=0;zn<$n;zn++){const D=tn[zn]=In?cloneIfMounted(tn[zn]):normalizeVNode(tn[zn]);en(nn[zn],D,rn,null,kn,Sn,Bn,Vn,In)}Cn>Fn?ne(nn,kn,Sn,!0,!1,$n):sn(tn,rn,yn,kn,Sn,Bn,Vn,In,$n)},Xn=(nn,tn,rn,yn,kn,Sn,Bn,Vn,In)=>{let Cn=0;const Fn=tn.length;let $n=nn.length-1,zn=Fn-1;for(;Cn<=$n&&Cn<=zn;){const D=nn[Cn],ln=tn[Cn]=In?cloneIfMounted(tn[Cn]):normalizeVNode(tn[Cn]);if(isSameVNodeType(D,ln))en(D,ln,rn,null,kn,Sn,Bn,Vn,In);else break;Cn++}for(;Cn<=$n&&Cn<=zn;){const D=nn[$n],ln=tn[zn]=In?cloneIfMounted(tn[zn]):normalizeVNode(tn[zn]);if(isSameVNodeType(D,ln))en(D,ln,rn,null,kn,Sn,Bn,Vn,In);else break;$n--,zn--}if(Cn>$n){if(Cn<=zn){const D=zn+1,ln=D<Fn?tn[D].el:yn;for(;Cn<=zn;)en(null,tn[Cn]=In?cloneIfMounted(tn[Cn]):normalizeVNode(tn[Cn]),rn,ln,kn,Sn,Bn,Vn,In),Cn++}}else if(Cn>zn)for(;Cn<=$n;)Yn(nn[Cn],kn,Sn,!0),Cn++;else{const D=Cn,ln=Cn,G=new Map;for(Cn=ln;Cn<=zn;Cn++){const xn=tn[Cn]=In?cloneIfMounted(tn[Cn]):normalizeVNode(tn[Cn]);xn.key!=null&&G.set(xn.key,Cn)}let I,H=0;const q=zn-ln+1;let K=!1,Z=0;const on=new Array(q);for(Cn=0;Cn<q;Cn++)on[Cn]=0;for(Cn=D;Cn<=$n;Cn++){const xn=nn[Cn];if(H>=q){Yn(xn,kn,Sn,!0);continue}let hn;if(xn.key!=null)hn=G.get(xn.key);else for(I=ln;I<=zn;I++)if(on[I-ln]===0&&isSameVNodeType(xn,tn[I])){hn=I;break}hn===void 0?Yn(xn,kn,Sn,!0):(on[hn-ln]=Cn+1,hn>=Z?Z=hn:K=!0,en(xn,tn[hn],rn,null,kn,Sn,Bn,Vn,In),H++)}const bn=K?getSequence(on):EMPTY_ARR;for(I=bn.length-1,Cn=q-1;Cn>=0;Cn--){const xn=ln+Cn,hn=tn[xn],Pn=tn[xn+1],jn=xn+1<Fn?Pn.el||resolveAsyncComponentPlaceholder(Pn):yn;on[Cn]===0?en(null,hn,rn,jn,kn,Sn,Bn,Vn,In):K&&(I<0||Cn!==bn[I]?Un(hn,rn,jn,2):I--)}}},Un=(nn,tn,rn,yn,kn=null)=>{const{el:Sn,type:Bn,transition:Vn,children:In,shapeFlag:Cn}=nn;if(Cn&6){Un(nn.component.subTree,tn,rn,yn);return}if(Cn&128){nn.suspense.move(tn,rn,yn);return}if(Cn&64){Bn.move(nn,tn,rn,Hn);return}if(Bn===Fragment){_(Sn,tn,rn);for(let $n=0;$n<In.length;$n++)Un(In[$n],tn,rn,yn);_(nn.anchor,tn,rn);return}if(Bn===Static){un(nn,tn,rn);return}if(yn!==2&&Cn&1&&Vn)if(yn===0)Vn.beforeEnter(Sn),_(Sn,tn,rn),queuePostRenderEffect(()=>Vn.enter(Sn),kn);else{const{leave:$n,delayLeave:zn,afterLeave:D}=Vn,ln=()=>{nn.ctx.isUnmounted?x(Sn):_(Sn,tn,rn)},G=()=>{Sn._isLeaving&&Sn[leaveCbKey](!0),$n(Sn,()=>{ln(),D&&D()})};zn?zn(Sn,ln,G):G()}else _(Sn,tn,rn)},Yn=(nn,tn,rn,yn=!1,kn=!1)=>{const{type:Sn,props:Bn,ref:Vn,children:In,dynamicChildren:Cn,shapeFlag:Fn,patchFlag:$n,dirs:zn,cacheIndex:D}=nn;if($n===-2&&(kn=!1),Vn!=null&&(pauseTracking(),setRef(Vn,null,rn,nn,!0),resetTracking()),D!=null&&(tn.renderCache[D]=void 0),Fn&256){tn.ctx.deactivate(nn);return}const ln=Fn&1&&zn,G=!isAsyncWrapper(nn);let I;if(G&&(I=Bn&&Bn.onVnodeBeforeUnmount)&&invokeVNodeHook(I,tn,nn),Fn&6)Kn(nn.component,rn,yn);else{if(Fn&128){nn.suspense.unmount(rn,yn);return}ln&&invokeDirectiveHook(nn,null,tn,"beforeUnmount"),Fn&64?nn.type.remove(nn,tn,rn,Hn,yn):Cn&&!Cn.hasOnce&&(Sn!==Fragment||$n>0&&$n&64)?ne(Cn,tn,rn,!1,!0):(Sn===Fragment&&$n&384||!kn&&Fn&16)&&ne(In,tn,rn),yn&&Zn(nn)}(G&&(I=Bn&&Bn.onVnodeUnmounted)||ln)&&queuePostRenderEffect(()=>{I&&invokeVNodeHook(I,tn,nn),ln&&invokeDirectiveHook(nn,null,tn,"unmounted")},rn)},Zn=nn=>{const{type:tn,el:rn,anchor:yn,transition:kn}=nn;if(tn===Fragment){te(rn,yn);return}if(tn===Static){fn(nn);return}const Sn=()=>{x(rn),kn&&!kn.persisted&&kn.afterLeave&&kn.afterLeave()};if(nn.shapeFlag&1&&kn&&!kn.persisted){const{leave:Bn,delayLeave:Vn}=kn,In=()=>Bn(rn,Sn);Vn?Vn(nn.el,Sn,In):In()}else Sn()},te=(nn,tn)=>{let rn;for(;nn!==tn;)rn=Y(nn),x(nn),nn=rn;x(tn)},Kn=(nn,tn,rn)=>{const{bum:yn,scope:kn,job:Sn,subTree:Bn,um:Vn,m:In,a:Cn}=nn;invalidateMount(In),invalidateMount(Cn),yn&&invokeArrayFns(yn),kn.stop(),Sn&&(Sn.flags|=8,Yn(Bn,nn,tn,rn)),Vn&&queuePostRenderEffect(Vn,tn),queuePostRenderEffect(()=>{nn.isUnmounted=!0},tn)},ne=(nn,tn,rn,yn=!1,kn=!1,Sn=0)=>{for(let Bn=Sn;Bn<nn.length;Bn++)Yn(nn[Bn],tn,rn,yn,kn)},vn=nn=>{if(nn.shapeFlag&6)return vn(nn.component.subTree);if(nn.shapeFlag&128)return nn.suspense.next();const tn=Y(nn.anchor||nn.el),rn=tn&&tn[TeleportEndKey];return rn?Y(rn):tn};let Nn=!1;const Dn=(nn,tn,rn)=>{let yn;nn==null?tn._vnode&&(Yn(tn._vnode,null,null,!0),yn=tn._vnode.component):en(tn._vnode||null,nn,tn,null,null,null,rn),tn._vnode=nn,Nn||(Nn=!0,flushPreFlushCbs(yn),flushPostFlushCbs(),Nn=!1)},Hn={p:en,um:Yn,m:Un,r:Zn,mt:En,mc:sn,pc:_n,pbc:Tn,n:vn,o:e};return{render:Dn,hydrate:void 0,createApp:createAppAPI(Dn)}}function resolveChildrenNamespace({type:e,props:a},f){return f==="svg"&&e==="foreignObject"||f==="mathml"&&e==="annotation-xml"&&a&&a.encoding&&a.encoding.includes("html")?void 0:f}function toggleRecurse({effect:e,job:a},f){f?(e.flags|=32,a.flags|=4):(e.flags&=-33,a.flags&=-5)}function needTransition(e,a){return(!e||e&&!e.pendingBranch)&&a&&!a.persisted}function traverseStaticChildren(e,a,f=!1){const _=e.children,x=a.children;if(isArray$1(_)&&isArray$1(x))for(let w=0;w<_.length;w++){const E=_[w];let P=x[w];P.shapeFlag&1&&!P.dynamicChildren&&((P.patchFlag<=0||P.patchFlag===32)&&(P=x[w]=cloneIfMounted(x[w]),P.el=E.el),!f&&P.patchFlag!==-2&&traverseStaticChildren(E,P)),P.type===Text&&(P.patchFlag!==-1?P.el=E.el:P.__elIndex=w+(e.type===Fragment?1:0)),P.type===Comment$1&&!P.el&&(P.el=E.el)}}function getSequence(e){const a=e.slice(),f=[0];let _,x,w,E,P;const C=e.length;for(_=0;_<C;_++){const M=e[_];if(M!==0){if(x=f[f.length-1],e[x]<M){a[_]=x,f.push(_);continue}for(w=0,E=f.length-1;w<E;)P=w+E>>1,e[f[P]]<M?w=P+1:E=P;M<e[f[w]]&&(w>0&&(a[_]=f[w-1]),f[w]=_)}}for(w=f.length,E=f[w-1];w-- >0;)f[w]=E,E=a[E];return f}function locateNonHydratedAsyncRoot(e){const a=e.subTree.component;if(a)return a.asyncDep&&!a.asyncResolved?a:locateNonHydratedAsyncRoot(a)}function invalidateMount(e){if(e)for(let a=0;a<e.length;a++)e[a].flags|=8}function resolveAsyncComponentPlaceholder(e){if(e.placeholder)return e.placeholder;const a=e.component;return a?resolveAsyncComponentPlaceholder(a.subTree):null}const isSuspense=e=>e.__isSuspense;function queueEffectWithSuspense(e,a){a&&a.pendingBranch?isArray$1(e)?a.effects.push(...e):a.effects.push(e):queuePostFlushCb(e)}const Fragment=Symbol.for("v-fgt"),Text=Symbol.for("v-txt"),Comment$1=Symbol.for("v-cmt"),Static=Symbol.for("v-stc"),blockStack=[];let currentBlock=null;function openBlock(e=!1){blockStack.push(currentBlock=e?null:[])}function closeBlock(){blockStack.pop(),currentBlock=blockStack[blockStack.length-1]||null}let isBlockTreeEnabled=1;function setBlockTracking(e,a=!1){isBlockTreeEnabled+=e,e<0&&currentBlock&&a&&(currentBlock.hasOnce=!0)}function setupBlock(e){return e.dynamicChildren=isBlockTreeEnabled>0?currentBlock||EMPTY_ARR:null,closeBlock(),isBlockTreeEnabled>0&&currentBlock&&currentBlock.push(e),e}function createElementBlock(e,a,f,_,x,w){return setupBlock(createBaseVNode(e,a,f,_,x,w,!0))}function createBlock(e,a,f,_,x){return setupBlock(createVNode(e,a,f,_,x,!0))}function isVNode(e){return e?e.__v_isVNode===!0:!1}function isSameVNodeType(e,a){return e.type===a.type&&e.key===a.key}const normalizeKey=({key:e})=>e??null,normalizeRef=({ref:e,ref_key:a,ref_for:f})=>(typeof e=="number"&&(e=""+e),e!=null?isString(e)||isRef(e)||isFunction(e)?{i:currentRenderingInstance,r:e,k:a,f:!!f}:e:null);function createBaseVNode(e,a=null,f=null,_=0,x=null,w=e===Fragment?0:1,E=!1,P=!1){const C={__v_isVNode:!0,__v_skip:!0,type:e,props:a,key:a&&normalizeKey(a),ref:a&&normalizeRef(a),scopeId:currentScopeId,slotScopeIds:null,children:f,component:null,suspense:null,ssContent:null,ssFallback:null,dirs:null,transition:null,el:null,anchor:null,target:null,targetStart:null,targetAnchor:null,staticCount:0,shapeFlag:w,patchFlag:_,dynamicProps:x,dynamicChildren:null,appContext:null,ctx:currentRenderingInstance};return P?(normalizeChildren(C,f),w&128&&e.normalize(C)):f&&(C.shapeFlag|=isString(f)?8:16),isBlockTreeEnabled>0&&!E&&currentBlock&&(C.patchFlag>0||w&6)&&C.patchFlag!==32&&currentBlock.push(C),C}const createVNode=_createVNode;function _createVNode(e,a=null,f=null,_=0,x=null,w=!1){if((!e||e===NULL_DYNAMIC_COMPONENT)&&(e=Comment$1),isVNode(e)){const P=cloneVNode(e,a,!0);return f&&normalizeChildren(P,f),isBlockTreeEnabled>0&&!w&&currentBlock&&(P.shapeFlag&6?currentBlock[currentBlock.indexOf(e)]=P:currentBlock.push(P)),P.patchFlag=-2,P}if(isClassComponent(e)&&(e=e.__vccOpts),a){a=guardReactiveProps(a);let{class:P,style:C}=a;P&&!isString(P)&&(a.class=normalizeClass(P)),isObject$3(C)&&(isProxy(C)&&!isArray$1(C)&&(C=extend$3({},C)),a.style=normalizeStyle(C))}const E=isString(e)?1:isSuspense(e)?128:isTeleport(e)?64:isObject$3(e)?4:isFunction(e)?2:0;return createBaseVNode(e,a,f,_,x,E,w,!0)}function guardReactiveProps(e){return e?isProxy(e)||isInternalObject(e)?extend$3({},e):e:null}function cloneVNode(e,a,f=!1,_=!1){const{props:x,ref:w,patchFlag:E,children:P,transition:C}=e,M=a?mergeProps(x||{},a):x,B={__v_isVNode:!0,__v_skip:!0,type:e.type,props:M,key:M&&normalizeKey(M),ref:a&&a.ref?f&&w?isArray$1(w)?w.concat(normalizeRef(a)):[w,normalizeRef(a)]:normalizeRef(a):w,scopeId:e.scopeId,slotScopeIds:e.slotScopeIds,children:P,target:e.target,targetStart:e.targetStart,targetAnchor:e.targetAnchor,staticCount:e.staticCount,shapeFlag:e.shapeFlag,patchFlag:a&&e.type!==Fragment?E===-1?16:E|16:E,dynamicProps:e.dynamicProps,dynamicChildren:e.dynamicChildren,appContext:e.appContext,dirs:e.dirs,transition:C,component:e.component,suspense:e.suspense,ssContent:e.ssContent&&cloneVNode(e.ssContent),ssFallback:e.ssFallback&&cloneVNode(e.ssFallback),placeholder:e.placeholder,el:e.el,anchor:e.anchor,ctx:e.ctx,ce:e.ce};return C&&_&&setTransitionHooks(B,C.clone(B)),B}function createTextVNode(e=" ",a=0){return createVNode(Text,null,e,a)}function createStaticVNode(e,a){const f=createVNode(Static,null,e);return f.staticCount=a,f}function createCommentVNode(e="",a=!1){return a?(openBlock(),createBlock(Comment$1,null,e)):createVNode(Comment$1,null,e)}function normalizeVNode(e){return e==null||typeof e=="boolean"?createVNode(Comment$1):isArray$1(e)?createVNode(Fragment,null,e.slice()):isVNode(e)?cloneIfMounted(e):createVNode(Text,null,String(e))}function cloneIfMounted(e){return e.el===null&&e.patchFlag!==-1||e.memo?e:cloneVNode(e)}function normalizeChildren(e,a){let f=0;const{shapeFlag:_}=e;if(a==null)a=null;else if(isArray$1(a))f=16;else if(typeof a=="object")if(_&65){const x=a.default;x&&(x._c&&(x._d=!1),normalizeChildren(e,x()),x._c&&(x._d=!0));return}else{f=32;const x=a._;!x&&!isInternalObject(a)?a._ctx=currentRenderingInstance:x===3&&currentRenderingInstance&&(currentRenderingInstance.slots._===1?a._=1:(a._=2,e.patchFlag|=1024))}else isFunction(a)?(a={default:a,_ctx:currentRenderingInstance},f=32):(a=String(a),_&64?(f=16,a=[createTextVNode(a)]):f=8);e.children=a,e.shapeFlag|=f}function mergeProps(...e){const a={};for(let f=0;f<e.length;f++){const _=e[f];for(const x in _)if(x==="class")a.class!==_.class&&(a.class=normalizeClass([a.class,_.class]));else if(x==="style")a.style=normalizeStyle([a.style,_.style]);else if(isOn(x)){const w=a[x],E=_[x];E&&w!==E&&!(isArray$1(w)&&w.includes(E))&&(a[x]=w?[].concat(w,E):E)}else x!==""&&(a[x]=_[x])}return a}function invokeVNodeHook(e,a,f,_=null){callWithAsyncErrorHandling(e,a,7,[f,_])}const emptyAppContext=createAppContext();let uid=0;function createComponentInstance(e,a,f){const _=e.type,x=(a?a.appContext:e.appContext)||emptyAppContext,w={uid:uid++,vnode:e,type:_,parent:a,appContext:x,root:null,next:null,subTree:null,effect:null,update:null,job:null,scope:new EffectScope(!0),render:null,proxy:null,exposed:null,exposeProxy:null,withProxy:null,provides:a?a.provides:Object.create(x.provides),ids:a?a.ids:["",0,0],accessCache:null,renderCache:[],components:null,directives:null,propsOptions:normalizePropsOptions(_,x),emitsOptions:normalizeEmitsOptions(_,x),emit:null,emitted:null,propsDefaults:EMPTY_OBJ,inheritAttrs:_.inheritAttrs,ctx:EMPTY_OBJ,data:EMPTY_OBJ,props:EMPTY_OBJ,attrs:EMPTY_OBJ,slots:EMPTY_OBJ,refs:EMPTY_OBJ,setupState:EMPTY_OBJ,setupContext:null,suspense:f,suspenseId:f?f.pendingId:0,asyncDep:null,asyncResolved:!1,isMounted:!1,isUnmounted:!1,isDeactivated:!1,bc:null,c:null,bm:null,m:null,bu:null,u:null,um:null,bum:null,da:null,a:null,rtg:null,rtc:null,ec:null,sp:null};return w.ctx={_:w},w.root=a?a.root:w,w.emit=emit.bind(null,w),e.ce&&e.ce(w),w}let currentInstance=null;const getCurrentInstance=()=>currentInstance||currentRenderingInstance;let internalSetCurrentInstance,setInSSRSetupState;{const e=getGlobalThis(),a=(f,_)=>{let x;return(x=e[f])||(x=e[f]=[]),x.push(_),w=>{x.length>1?x.forEach(E=>E(w)):x[0](w)}};internalSetCurrentInstance=a("__VUE_INSTANCE_SETTERS__",f=>currentInstance=f),setInSSRSetupState=a("__VUE_SSR_SETTERS__",f=>isInSSRComponentSetup=f)}const setCurrentInstance=e=>{const a=currentInstance;return internalSetCurrentInstance(e),e.scope.on(),()=>{e.scope.off(),internalSetCurrentInstance(a)}},unsetCurrentInstance=()=>{currentInstance&&currentInstance.scope.off(),internalSetCurrentInstance(null)};function isStatefulComponent(e){return e.vnode.shapeFlag&4}let isInSSRComponentSetup=!1;function setupComponent(e,a=!1,f=!1){a&&setInSSRSetupState(a);const{props:_,children:x}=e.vnode,w=isStatefulComponent(e);initProps(e,_,w,a),initSlots(e,x,f||a);const E=w?setupStatefulComponent(e,a):void 0;return a&&setInSSRSetupState(!1),E}function setupStatefulComponent(e,a){const f=e.type;e.accessCache=Object.create(null),e.proxy=new Proxy(e.ctx,PublicInstanceProxyHandlers);const{setup:_}=f;if(_){pauseTracking();const x=e.setupContext=_.length>1?createSetupContext(e):null,w=setCurrentInstance(e),E=callWithErrorHandling(_,e,0,[e.props,x]),P=isPromise(E);if(resetTracking(),w(),(P||e.sp)&&!isAsyncWrapper(e)&&markAsyncBoundary(e),P){if(E.then(unsetCurrentInstance,unsetCurrentInstance),a)return E.then(C=>{handleSetupResult(e,C)}).catch(C=>{handleError(C,e,0)});e.asyncDep=E}else handleSetupResult(e,E)}else finishComponentSetup(e)}function handleSetupResult(e,a,f){isFunction(a)?e.type.__ssrInlineRender?e.ssrRender=a:e.render=a:isObject$3(a)&&(e.setupState=proxyRefs(a)),finishComponentSetup(e)}function finishComponentSetup(e,a,f){const _=e.type;e.render||(e.render=_.render||NOOP);{const x=setCurrentInstance(e);pauseTracking();try{applyOptions(e)}finally{resetTracking(),x()}}}const attrsProxyHandlers={get(e,a){return track(e,"get",""),e[a]}};function createSetupContext(e){const a=f=>{e.exposed=f||{}};return{attrs:new Proxy(e.attrs,attrsProxyHandlers),slots:e.slots,emit:e.emit,expose:a}}function getComponentPublicInstance(e){return e.exposed?e.exposeProxy||(e.exposeProxy=new Proxy(proxyRefs(markRaw(e.exposed)),{get(a,f){if(f in a)return a[f];if(f in publicPropertiesMap)return publicPropertiesMap[f](e)},has(a,f){return f in a||f in publicPropertiesMap}})):e.proxy}const classifyRE=/(?:^|[-_])\w/g,classify=e=>e.replace(classifyRE,a=>a.toUpperCase()).replace(/[-_]/g,"");function getComponentName(e,a=!0){return isFunction(e)?e.displayName||e.name:e.name||a&&e.__name}function formatComponentName(e,a,f=!1){let _=getComponentName(a);if(!_&&a.__file){const x=a.__file.match(/([^/\\]+)\.\w+$/);x&&(_=x[1])}if(!_&&e){const x=w=>{for(const E in w)if(w[E]===a)return E};_=x(e.components)||e.parent&&x(e.parent.type.components)||x(e.appContext.components)}return _?classify(_):f?"App":"Anonymous"}function isClassComponent(e){return isFunction(e)&&"__vccOpts"in e}const computed=(e,a)=>computed$1(e,a,isInSSRComponentSetup);function h(e,a,f){try{setBlockTracking(-1);const _=arguments.length;return _===2?isObject$3(a)&&!isArray$1(a)?isVNode(a)?createVNode(e,null,[a]):createVNode(e,a):createVNode(e,null,a):(_>3?f=Array.prototype.slice.call(arguments,2):_===3&&isVNode(f)&&(f=[f]),createVNode(e,a,f))}finally{setBlockTracking(1)}}const version="3.5.26";let policy;const tt=typeof window<"u"&&window.trustedTypes;if(tt)try{policy=tt.createPolicy("vue",{createHTML:e=>e})}catch{}const unsafeToTrustedHTML=policy?e=>policy.createHTML(e):e=>e,svgNS="http://www.w3.org/2000/svg",mathmlNS="http://www.w3.org/1998/Math/MathML",doc=typeof document<"u"?document:null,templateContainer=doc&&doc.createElement("template"),nodeOps={insert:(e,a,f)=>{a.insertBefore(e,f||null)},remove:e=>{const a=e.parentNode;a&&a.removeChild(e)},createElement:(e,a,f,_)=>{const x=a==="svg"?doc.createElementNS(svgNS,e):a==="mathml"?doc.createElementNS(mathmlNS,e):f?doc.createElement(e,{is:f}):doc.createElement(e);return e==="select"&&_&&_.multiple!=null&&x.setAttribute("multiple",_.multiple),x},createText:e=>doc.createTextNode(e),createComment:e=>doc.createComment(e),setText:(e,a)=>{e.nodeValue=a},setElementText:(e,a)=>{e.textContent=a},parentNode:e=>e.parentNode,nextSibling:e=>e.nextSibling,querySelector:e=>doc.querySelector(e),setScopeId(e,a){e.setAttribute(a,"")},insertStaticContent(e,a,f,_,x,w){const E=f?f.previousSibling:a.lastChild;if(x&&(x===w||x.nextSibling))for(;a.insertBefore(x.cloneNode(!0),f),!(x===w||!(x=x.nextSibling)););else{templateContainer.innerHTML=unsafeToTrustedHTML(_==="svg"?`<svg>${e}</svg>`:_==="mathml"?`<math>${e}</math>`:e);const P=templateContainer.content;if(_==="svg"||_==="mathml"){const C=P.firstChild;for(;C.firstChild;)P.appendChild(C.firstChild);P.removeChild(C)}a.insertBefore(P,f)}return[E?E.nextSibling:a.firstChild,f?f.previousSibling:a.lastChild]}},TRANSITION="transition",ANIMATION="animation",vtcKey=Symbol("_vtc"),DOMTransitionPropsValidators={name:String,type:String,css:{type:Boolean,default:!0},duration:[String,Number,Object],enterFromClass:String,enterActiveClass:String,enterToClass:String,appearFromClass:String,appearActiveClass:String,appearToClass:String,leaveFromClass:String,leaveActiveClass:String,leaveToClass:String},TransitionPropsValidators=extend$3({},BaseTransitionPropsValidators,DOMTransitionPropsValidators),decorate$1=e=>(e.displayName="Transition",e.props=TransitionPropsValidators,e),Transition=decorate$1((e,{slots:a})=>h(BaseTransition,resolveTransitionProps(e),a)),callHook=(e,a=[])=>{isArray$1(e)?e.forEach(f=>f(...a)):e&&e(...a)},hasExplicitCallback=e=>e?isArray$1(e)?e.some(a=>a.length>1):e.length>1:!1;function resolveTransitionProps(e){const a={};for(const cn in e)cn in DOMTransitionPropsValidators||(a[cn]=e[cn]);if(e.css===!1)return a;const{name:f="v",type:_,duration:x,enterFromClass:w=`${f}-enter-from`,enterActiveClass:E=`${f}-enter-active`,enterToClass:P=`${f}-enter-to`,appearFromClass:C=w,appearActiveClass:M=E,appearToClass:B=P,leaveFromClass:z=`${f}-leave-from`,leaveActiveClass:Y=`${f}-leave-active`,leaveToClass:J=`${f}-leave-to`}=e,X=normalizeDuration(x),en=X&&X[0],dn=X&&X[1],{onBeforeEnter:pn,onEnter:an,onEnterCancelled:un,onLeave:fn,onLeaveCancelled:mn,onBeforeAppear:Rn=pn,onAppear:An=an,onAppearCancelled:sn=un}=a,wn=(cn,On,En,Ln)=>{cn._enterCancelled=Ln,removeTransitionClass(cn,On?B:P),removeTransitionClass(cn,On?M:E),En&&En()},Tn=(cn,On)=>{cn._isLeaving=!1,removeTransitionClass(cn,z),removeTransitionClass(cn,J),removeTransitionClass(cn,Y),On&&On()},gn=cn=>(On,En)=>{const Ln=cn?An:an,qn=()=>wn(On,cn,En);callHook(Ln,[On,qn]),nextFrame(()=>{removeTransitionClass(On,cn?C:w),addTransitionClass(On,cn?B:P),hasExplicitCallback(Ln)||whenTransitionEnds(On,_,en,qn)})};return extend$3(a,{onBeforeEnter(cn){callHook(pn,[cn]),addTransitionClass(cn,w),addTransitionClass(cn,E)},onBeforeAppear(cn){callHook(Rn,[cn]),addTransitionClass(cn,C),addTransitionClass(cn,M)},onEnter:gn(!1),onAppear:gn(!0),onLeave(cn,On){cn._isLeaving=!0;const En=()=>Tn(cn,On);addTransitionClass(cn,z),cn._enterCancelled?(addTransitionClass(cn,Y),forceReflow(cn)):(forceReflow(cn),addTransitionClass(cn,Y)),nextFrame(()=>{cn._isLeaving&&(removeTransitionClass(cn,z),addTransitionClass(cn,J),hasExplicitCallback(fn)||whenTransitionEnds(cn,_,dn,En))}),callHook(fn,[cn,En])},onEnterCancelled(cn){wn(cn,!1,void 0,!0),callHook(un,[cn])},onAppearCancelled(cn){wn(cn,!0,void 0,!0),callHook(sn,[cn])},onLeaveCancelled(cn){Tn(cn),callHook(mn,[cn])}})}function normalizeDuration(e){if(e==null)return null;if(isObject$3(e))return[NumberOf(e.enter),NumberOf(e.leave)];{const a=NumberOf(e);return[a,a]}}function NumberOf(e){return toNumber(e)}function addTransitionClass(e,a){a.split(/\s+/).forEach(f=>f&&e.classList.add(f)),(e[vtcKey]||(e[vtcKey]=new Set)).add(a)}function removeTransitionClass(e,a){a.split(/\s+/).forEach(_=>_&&e.classList.remove(_));const f=e[vtcKey];f&&(f.delete(a),f.size||(e[vtcKey]=void 0))}function nextFrame(e){requestAnimationFrame(()=>{requestAnimationFrame(e)})}let endId=0;function whenTransitionEnds(e,a,f,_){const x=e._endId=++endId,w=()=>{x===e._endId&&_()};if(f!=null)return setTimeout(w,f);const{type:E,timeout:P,propCount:C}=getTransitionInfo(e,a);if(!E)return _();const M=E+"end";let B=0;const z=()=>{e.removeEventListener(M,Y),w()},Y=J=>{J.target===e&&++B>=C&&z()};setTimeout(()=>{B<C&&z()},P+1),e.addEventListener(M,Y)}function getTransitionInfo(e,a){const f=window.getComputedStyle(e),_=X=>(f[X]||"").split(", "),x=_(`${TRANSITION}Delay`),w=_(`${TRANSITION}Duration`),E=getTimeout(x,w),P=_(`${ANIMATION}Delay`),C=_(`${ANIMATION}Duration`),M=getTimeout(P,C);let B=null,z=0,Y=0;a===TRANSITION?E>0&&(B=TRANSITION,z=E,Y=w.length):a===ANIMATION?M>0&&(B=ANIMATION,z=M,Y=C.length):(z=Math.max(E,M),B=z>0?E>M?TRANSITION:ANIMATION:null,Y=B?B===TRANSITION?w.length:C.length:0);const J=B===TRANSITION&&/\b(?:transform|all)(?:,|$)/.test(_(`${TRANSITION}Property`).toString());return{type:B,timeout:z,propCount:Y,hasTransform:J}}function getTimeout(e,a){for(;e.length<a.length;)e=e.concat(e);return Math.max(...a.map((f,_)=>toMs(f)+toMs(e[_])))}function toMs(e){return e==="auto"?0:Number(e.slice(0,-1).replace(",","."))*1e3}function forceReflow(e){return(e?e.ownerDocument:document).body.offsetHeight}function patchClass(e,a,f){const _=e[vtcKey];_&&(a=(a?[a,..._]:[..._]).join(" ")),a==null?e.removeAttribute("class"):f?e.setAttribute("class",a):e.className=a}const vShowOriginalDisplay=Symbol("_vod"),vShowHidden=Symbol("_vsh"),vShow={name:"show",beforeMount(e,{value:a},{transition:f}){e[vShowOriginalDisplay]=e.style.display==="none"?"":e.style.display,f&&a?f.beforeEnter(e):setDisplay(e,a)},mounted(e,{value:a},{transition:f}){f&&a&&f.enter(e)},updated(e,{value:a,oldValue:f},{transition:_}){!a!=!f&&(_?a?(_.beforeEnter(e),setDisplay(e,!0),_.enter(e)):_.leave(e,()=>{setDisplay(e,!1)}):setDisplay(e,a))},beforeUnmount(e,{value:a}){setDisplay(e,a)}};function setDisplay(e,a){e.style.display=a?e[vShowOriginalDisplay]:"none",e[vShowHidden]=!a}const CSS_VAR_TEXT=Symbol(""),displayRE=/(?:^|;)\s*display\s*:/;function patchStyle(e,a,f){const _=e.style,x=isString(f);let w=!1;if(f&&!x){if(a)if(isString(a))for(const E of a.split(";")){const P=E.slice(0,E.indexOf(":")).trim();f[P]==null&&setStyle(_,P,"")}else for(const E in a)f[E]==null&&setStyle(_,E,"");for(const E in f)E==="display"&&(w=!0),setStyle(_,E,f[E])}else if(x){if(a!==f){const E=_[CSS_VAR_TEXT];E&&(f+=";"+E),_.cssText=f,w=displayRE.test(f)}}else a&&e.removeAttribute("style");vShowOriginalDisplay in e&&(e[vShowOriginalDisplay]=w?_.display:"",e[vShowHidden]&&(_.display="none"))}const importantRE=/\s*!important$/;function setStyle(e,a,f){if(isArray$1(f))f.forEach(_=>setStyle(e,a,_));else if(f==null&&(f=""),a.startsWith("--"))e.setProperty(a,f);else{const _=autoPrefix(e,a);importantRE.test(f)?e.setProperty(hyphenate(_),f.replace(importantRE,""),"important"):e[_]=f}}const prefixes=["Webkit","Moz","ms"],prefixCache={};function autoPrefix(e,a){const f=prefixCache[a];if(f)return f;let _=camelize(a);if(_!=="filter"&&_ in e)return prefixCache[a]=_;_=capitalize(_);for(let x=0;x<prefixes.length;x++){const w=prefixes[x]+_;if(w in e)return prefixCache[a]=w}return a}const xlinkNS="http://www.w3.org/1999/xlink";function patchAttr(e,a,f,_,x,w=isSpecialBooleanAttr(a)){_&&a.startsWith("xlink:")?f==null?e.removeAttributeNS(xlinkNS,a.slice(6,a.length)):e.setAttributeNS(xlinkNS,a,f):f==null||w&&!includeBooleanAttr(f)?e.removeAttribute(a):e.setAttribute(a,w?"":isSymbol(f)?String(f):f)}function patchDOMProp(e,a,f,_,x){if(a==="innerHTML"||a==="textContent"){f!=null&&(e[a]=a==="innerHTML"?unsafeToTrustedHTML(f):f);return}const w=e.tagName;if(a==="value"&&w!=="PROGRESS"&&!w.includes("-")){const P=w==="OPTION"?e.getAttribute("value")||"":e.value,C=f==null?e.type==="checkbox"?"on":"":String(f);(P!==C||!("_value"in e))&&(e.value=C),f==null&&e.removeAttribute(a),e._value=f;return}let E=!1;if(f===""||f==null){const P=typeof e[a];P==="boolean"?f=includeBooleanAttr(f):f==null&&P==="string"?(f="",E=!0):P==="number"&&(f=0,E=!0)}try{e[a]=f}catch{}E&&e.removeAttribute(x||a)}function addEventListener(e,a,f,_){e.addEventListener(a,f,_)}function removeEventListener(e,a,f,_){e.removeEventListener(a,f,_)}const veiKey=Symbol("_vei");function patchEvent(e,a,f,_,x=null){const w=e[veiKey]||(e[veiKey]={}),E=w[a];if(_&&E)E.value=_;else{const[P,C]=parseName(a);if(_){const M=w[a]=createInvoker(_,x);addEventListener(e,P,M,C)}else E&&(removeEventListener(e,P,E,C),w[a]=void 0)}}const optionsModifierRE=/(?:Once|Passive|Capture)$/;function parseName(e){let a;if(optionsModifierRE.test(e)){a={};let _;for(;_=e.match(optionsModifierRE);)e=e.slice(0,e.length-_[0].length),a[_[0].toLowerCase()]=!0}return[e[2]===":"?e.slice(3):hyphenate(e.slice(2)),a]}let cachedNow=0;const p=Promise.resolve(),getNow=()=>cachedNow||(p.then(()=>cachedNow=0),cachedNow=Date.now());function createInvoker(e,a){const f=_=>{if(!_._vts)_._vts=Date.now();else if(_._vts<=f.attached)return;callWithAsyncErrorHandling(patchStopImmediatePropagation(_,f.value),a,5,[_])};return f.value=e,f.attached=getNow(),f}function patchStopImmediatePropagation(e,a){if(isArray$1(a)){const f=e.stopImmediatePropagation;return e.stopImmediatePropagation=()=>{f.call(e),e._stopped=!0},a.map(_=>x=>!x._stopped&&_&&_(x))}else return a}const isNativeOn=e=>e.charCodeAt(0)===111&&e.charCodeAt(1)===110&&e.charCodeAt(2)>96&&e.charCodeAt(2)<123,patchProp=(e,a,f,_,x,w)=>{const E=x==="svg";a==="class"?patchClass(e,_,E):a==="style"?patchStyle(e,f,_):isOn(a)?isModelListener(a)||patchEvent(e,a,f,_,w):(a[0]==="."?(a=a.slice(1),!0):a[0]==="^"?(a=a.slice(1),!1):shouldSetAsProp(e,a,_,E))?(patchDOMProp(e,a,_),!e.tagName.includes("-")&&(a==="value"||a==="checked"||a==="selected")&&patchAttr(e,a,_,E,w,a!=="value")):e._isVueCE&&(/[A-Z]/.test(a)||!isString(_))?patchDOMProp(e,camelize(a),_,w,a):(a==="true-value"?e._trueValue=_:a==="false-value"&&(e._falseValue=_),patchAttr(e,a,_,E))};function shouldSetAsProp(e,a,f,_){if(_)return!!(a==="innerHTML"||a==="textContent"||a in e&&isNativeOn(a)&&isFunction(f));if(a==="spellcheck"||a==="draggable"||a==="translate"||a==="autocorrect"||a==="sandbox"&&e.tagName==="IFRAME"||a==="form"||a==="list"&&e.tagName==="INPUT"||a==="type"&&e.tagName==="TEXTAREA")return!1;if(a==="width"||a==="height"){const x=e.tagName;if(x==="IMG"||x==="VIDEO"||x==="CANVAS"||x==="SOURCE")return!1}return isNativeOn(a)&&isString(f)?!1:a in e}const getModelAssigner=e=>{const a=e.props["onUpdate:modelValue"]||!1;return isArray$1(a)?f=>invokeArrayFns(a,f):a};function onCompositionStart(e){e.target.composing=!0}function onCompositionEnd(e){const a=e.target;a.composing&&(a.composing=!1,a.dispatchEvent(new Event("input")))}const assignKey=Symbol("_assign");function castValue(e,a,f){return a&&(e=e.trim()),f&&(e=looseToNumber(e)),e}const vModelText={created(e,{modifiers:{lazy:a,trim:f,number:_}},x){e[assignKey]=getModelAssigner(x);const w=_||x.props&&x.props.type==="number";addEventListener(e,a?"change":"input",E=>{E.target.composing||e[assignKey](castValue(e.value,f,w))}),(f||w)&&addEventListener(e,"change",()=>{e.value=castValue(e.value,f,w)}),a||(addEventListener(e,"compositionstart",onCompositionStart),addEventListener(e,"compositionend",onCompositionEnd),addEventListener(e,"change",onCompositionEnd))},mounted(e,{value:a}){e.value=a??""},beforeUpdate(e,{value:a,oldValue:f,modifiers:{lazy:_,trim:x,number:w}},E){if(e[assignKey]=getModelAssigner(E),e.composing)return;const P=(w||e.type==="number")&&!/^0\d/.test(e.value)?looseToNumber(e.value):e.value,C=a??"";P!==C&&(document.activeElement===e&&e.type!=="range"&&(_&&a===f||x&&e.value.trim()===C)||(e.value=C))}},systemModifiers=["ctrl","shift","alt","meta"],modifierGuards={stop:e=>e.stopPropagation(),prevent:e=>e.preventDefault(),self:e=>e.target!==e.currentTarget,ctrl:e=>!e.ctrlKey,shift:e=>!e.shiftKey,alt:e=>!e.altKey,meta:e=>!e.metaKey,left:e=>"button"in e&&e.button!==0,middle:e=>"button"in e&&e.button!==1,right:e=>"button"in e&&e.button!==2,exact:(e,a)=>systemModifiers.some(f=>e[`${f}Key`]&&!a.includes(f))},withModifiers=(e,a)=>{const f=e._withMods||(e._withMods={}),_=a.join(".");return f[_]||(f[_]=((x,...w)=>{for(let E=0;E<a.length;E++){const P=modifierGuards[a[E]];if(P&&P(x,a))return}return e(x,...w)}))},rendererOptions=extend$3({patchProp},nodeOps);let renderer;function ensureRenderer(){return renderer||(renderer=createRenderer(rendererOptions))}const createApp=((...e)=>{const a=ensureRenderer().createApp(...e),{mount:f}=a;return a.mount=_=>{const x=normalizeContainer(_);if(!x)return;const w=a._component;!isFunction(w)&&!w.render&&!w.template&&(w.template=x.innerHTML),x.nodeType===1&&(x.textContent="");const E=f(x,!1,resolveRootNamespace(x));return x instanceof Element&&(x.removeAttribute("v-cloak"),x.setAttribute("data-v-app","")),E},a});function resolveRootNamespace(e){if(e instanceof SVGElement)return"svg";if(typeof MathMLElement=="function"&&e instanceof MathMLElement)return"mathml"}function normalizeContainer(e){return isString(e)?document.querySelector(e):e}let activePinia;const setActivePinia=e=>activePinia=e,piniaSymbol=Symbol();function isPlainObject(e){return e&&typeof e=="object"&&Object.prototype.toString.call(e)==="[object Object]"&&typeof e.toJSON!="function"}var MutationType;(function(e){e.direct="direct",e.patchObject="patch object",e.patchFunction="patch function"})(MutationType||(MutationType={}));function createPinia(){const e=effectScope(!0),a=e.run(()=>ref({}));let f=[],_=[];const x=markRaw({install(w){setActivePinia(x),x._a=w,w.provide(piniaSymbol,x),w.config.globalProperties.$pinia=x,_.forEach(E=>f.push(E)),_=[]},use(w){return this._a?f.push(w):_.push(w),this},_p:f,_a:null,_e:e,_s:new Map,state:a});return x}const noop$1=()=>{};function addSubscription(e,a,f,_=noop$1){e.add(a);const x=()=>{e.delete(a)&&_()};return!f&&getCurrentScope()&&onScopeDispose(x),x}function triggerSubscriptions(e,...a){e.forEach(f=>{f(...a)})}const fallbackRunWithContext=e=>e(),ACTION_MARKER=Symbol(),ACTION_NAME=Symbol();function mergeReactiveObjects(e,a){e instanceof Map&&a instanceof Map?a.forEach((f,_)=>e.set(_,f)):e instanceof Set&&a instanceof Set&&a.forEach(e.add,e);for(const f in a){if(!a.hasOwnProperty(f))continue;const _=a[f],x=e[f];isPlainObject(x)&&isPlainObject(_)&&e.hasOwnProperty(f)&&!isRef(_)&&!isReactive(_)?e[f]=mergeReactiveObjects(x,_):e[f]=_}return e}const skipHydrateSymbol=Symbol();function shouldHydrate(e){return!isPlainObject(e)||!Object.prototype.hasOwnProperty.call(e,skipHydrateSymbol)}const{assign:assign$1}=Object;function isComputed(e){return!!(isRef(e)&&e.effect)}function createOptionsStore(e,a,f,_){const{state:x,actions:w,getters:E}=a,P=f.state.value[e];let C;function M(){P||(f.state.value[e]=x?x():{});const B=toRefs(f.state.value[e]);return assign$1(B,w,Object.keys(E||{}).reduce((z,Y)=>(z[Y]=markRaw(computed(()=>{setActivePinia(f);const J=f._s.get(e);return E[Y].call(J,J)})),z),{}))}return C=createSetupStore(e,M,a,f,_,!0),C}function createSetupStore(e,a,f={},_,x,w){let E;const P=assign$1({actions:{}},f),C={deep:!0};let M,B,z=new Set,Y=new Set,J;const X=_.state.value[e];!w&&!X&&(_.state.value[e]={}),ref({});let en;function dn(sn){let wn;M=B=!1,typeof sn=="function"?(sn(_.state.value[e]),wn={type:MutationType.patchFunction,storeId:e,events:J}):(mergeReactiveObjects(_.state.value[e],sn),wn={type:MutationType.patchObject,payload:sn,storeId:e,events:J});const Tn=en=Symbol();nextTick$1().then(()=>{en===Tn&&(M=!0)}),B=!0,triggerSubscriptions(z,wn,_.state.value[e])}const pn=w?function(){const{state:wn}=f,Tn=wn?wn():{};this.$patch(gn=>{assign$1(gn,Tn)})}:noop$1;function an(){E.stop(),z.clear(),Y.clear(),_._s.delete(e)}const un=(sn,wn="")=>{if(ACTION_MARKER in sn)return sn[ACTION_NAME]=wn,sn;const Tn=function(){setActivePinia(_);const gn=Array.from(arguments),cn=new Set,On=new Set;function En(Mn){cn.add(Mn)}function Ln(Mn){On.add(Mn)}triggerSubscriptions(Y,{args:gn,name:Tn[ACTION_NAME],store:mn,after:En,onError:Ln});let qn;try{qn=sn.apply(this&&this.$id===e?this:mn,gn)}catch(Mn){throw triggerSubscriptions(On,Mn),Mn}return qn instanceof Promise?qn.then(Mn=>(triggerSubscriptions(cn,Mn),Mn)).catch(Mn=>(triggerSubscriptions(On,Mn),Promise.reject(Mn))):(triggerSubscriptions(cn,qn),qn)};return Tn[ACTION_MARKER]=!0,Tn[ACTION_NAME]=wn,Tn},fn={_p:_,$id:e,$onAction:addSubscription.bind(null,Y),$patch:dn,$reset:pn,$subscribe(sn,wn={}){const Tn=addSubscription(z,sn,wn.detached,()=>gn()),gn=E.run(()=>watch(()=>_.state.value[e],cn=>{(wn.flush==="sync"?B:M)&&sn({storeId:e,type:MutationType.direct,events:J},cn)},assign$1({},C,wn)));return Tn},$dispose:an},mn=reactive(fn);_._s.set(e,mn);const An=(_._a&&_._a.runWithContext||fallbackRunWithContext)(()=>_._e.run(()=>(E=effectScope()).run(()=>a({action:un}))));for(const sn in An){const wn=An[sn];if(isRef(wn)&&!isComputed(wn)||isReactive(wn))w||(X&&shouldHydrate(wn)&&(isRef(wn)?wn.value=X[sn]:mergeReactiveObjects(wn,X[sn])),_.state.value[e][sn]=wn);else if(typeof wn=="function"){const Tn=un(wn,sn);An[sn]=Tn,P.actions[sn]=wn}}return assign$1(mn,An),assign$1(toRaw(mn),An),Object.defineProperty(mn,"$state",{get:()=>_.state.value[e],set:sn=>{dn(wn=>{assign$1(wn,sn)})}}),_._p.forEach(sn=>{assign$1(mn,E.run(()=>sn({store:mn,app:_._a,pinia:_,options:P})))}),X&&w&&f.hydrate&&f.hydrate(mn.$state,X),M=!0,B=!0,mn}function defineStore(e,a,f){let _;const x=typeof a=="function";_=x?f:a;function w(E,P){const C=hasInjectionContext();return E=E||(C?inject(piniaSymbol,null):null),E&&setActivePinia(E),E=activePinia,E._s.has(e)||(x?createSetupStore(e,a,_,E):createOptionsStore(e,_,E)),E._s.get(e)}return w.$id=e,w}function getDefaultExportFromCjs(e){return e&&e.__esModule&&Object.prototype.hasOwnProperty.call(e,"default")?e.default:e}function getAugmentedNamespace(e){if(Object.prototype.hasOwnProperty.call(e,"__esModule"))return e;var a=e.default;if(typeof a=="function"){var f=function _(){var x=!1;try{x=this instanceof _}catch{}return x?Reflect.construct(a,arguments,this.constructor):a.apply(this,arguments)};f.prototype=a.prototype}else f={};return Object.defineProperty(f,"__esModule",{value:!0}),Object.keys(e).forEach(function(_){var x=Object.getOwnPropertyDescriptor(e,_);Object.defineProperty(f,_,x.get?x:{enumerable:!0,get:function(){return e[_]}})}),f}var buffer={},base64Js={},hasRequiredBase64Js;function requireBase64Js(){if(hasRequiredBase64Js)return base64Js;hasRequiredBase64Js=1,base64Js.byteLength=P,base64Js.toByteArray=M,base64Js.fromByteArray=Y;for(var e=[],a=[],f=typeof Uint8Array<"u"?Uint8Array:Array,_="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/",x=0,w=_.length;x<w;++x)e[x]=_[x],a[_.charCodeAt(x)]=x;a[45]=62,a[95]=63;function E(J){var X=J.length;if(X%4>0)throw new Error("Invalid string. Length must be a multiple of 4");var en=J.indexOf("=");en===-1&&(en=X);var dn=en===X?0:4-en%4;return[en,dn]}function P(J){var X=E(J),en=X[0],dn=X[1];return(en+dn)*3/4-dn}function C(J,X,en){return(X+en)*3/4-en}function M(J){var X,en=E(J),dn=en[0],pn=en[1],an=new f(C(J,dn,pn)),un=0,fn=pn>0?dn-4:dn,mn;for(mn=0;mn<fn;mn+=4)X=a[J.charCodeAt(mn)]<<18|a[J.charCodeAt(mn+1)]<<12|a[J.charCodeAt(mn+2)]<<6|a[J.charCodeAt(mn+3)],an[un++]=X>>16&255,an[un++]=X>>8&255,an[un++]=X&255;return pn===2&&(X=a[J.charCodeAt(mn)]<<2|a[J.charCodeAt(mn+1)]>>4,an[un++]=X&255),pn===1&&(X=a[J.charCodeAt(mn)]<<10|a[J.charCodeAt(mn+1)]<<4|a[J.charCodeAt(mn+2)]>>2,an[un++]=X>>8&255,an[un++]=X&255),an}function B(J){return e[J>>18&63]+e[J>>12&63]+e[J>>6&63]+e[J&63]}function z(J,X,en){for(var dn,pn=[],an=X;an<en;an+=3)dn=(J[an]<<16&16711680)+(J[an+1]<<8&65280)+(J[an+2]&255),pn.push(B(dn));return pn.join("")}function Y(J){for(var X,en=J.length,dn=en%3,pn=[],an=16383,un=0,fn=en-dn;un<fn;un+=an)pn.push(z(J,un,un+an>fn?fn:un+an));return dn===1?(X=J[en-1],pn.push(e[X>>2]+e[X<<4&63]+"==")):dn===2&&(X=(J[en-2]<<8)+J[en-1],pn.push(e[X>>10]+e[X>>4&63]+e[X<<2&63]+"=")),pn.join("")}return base64Js}var ieee754={};var hasRequiredIeee754;function requireIeee754(){return hasRequiredIeee754||(hasRequiredIeee754=1,ieee754.read=function(e,a,f,_,x){var w,E,P=x*8-_-1,C=(1<<P)-1,M=C>>1,B=-7,z=f?x-1:0,Y=f?-1:1,J=e[a+z];for(z+=Y,w=J&(1<<-B)-1,J>>=-B,B+=P;B>0;w=w*256+e[a+z],z+=Y,B-=8);for(E=w&(1<<-B)-1,w>>=-B,B+=_;B>0;E=E*256+e[a+z],z+=Y,B-=8);if(w===0)w=1-M;else{if(w===C)return E?NaN:(J?-1:1)*(1/0);E=E+Math.pow(2,_),w=w-M}return(J?-1:1)*E*Math.pow(2,w-_)},ieee754.write=function(e,a,f,_,x,w){var E,P,C,M=w*8-x-1,B=(1<<M)-1,z=B>>1,Y=x===23?Math.pow(2,-24)-Math.pow(2,-77):0,J=_?0:w-1,X=_?1:-1,en=a<0||a===0&&1/a<0?1:0;for(a=Math.abs(a),isNaN(a)||a===1/0?(P=isNaN(a)?1:0,E=B):(E=Math.floor(Math.log(a)/Math.LN2),a*(C=Math.pow(2,-E))<1&&(E--,C*=2),E+z>=1?a+=Y/C:a+=Y*Math.pow(2,1-z),a*C>=2&&(E++,C/=2),E+z>=B?(P=0,E=B):E+z>=1?(P=(a*C-1)*Math.pow(2,x),E=E+z):(P=a*Math.pow(2,z-1)*Math.pow(2,x),E=0));x>=8;e[f+J]=P&255,J+=X,P/=256,x-=8);for(E=E<<x|P,M+=x;M>0;e[f+J]=E&255,J+=X,E/=256,M-=8);e[f+J-X]|=en*128}),ieee754}var hasRequiredBuffer;function requireBuffer(){return hasRequiredBuffer||(hasRequiredBuffer=1,(function(e){const a=requireBase64Js(),f=requireIeee754(),_=typeof Symbol=="function"&&typeof Symbol.for=="function"?Symbol.for("nodejs.util.inspect.custom"):null;e.Buffer=P,e.SlowBuffer=an,e.INSPECT_MAX_BYTES=50;const x=2147483647;e.kMaxLength=x,P.TYPED_ARRAY_SUPPORT=w(),!P.TYPED_ARRAY_SUPPORT&&typeof console<"u"&&typeof console.error=="function"&&console.error("This browser lacks typed array (Uint8Array) support which is required by `buffer` v5.x. Use `buffer` v4.x if you require old browser support.");function w(){try{const G=new Uint8Array(1),I={foo:function(){return 42}};return Object.setPrototypeOf(I,Uint8Array.prototype),Object.setPrototypeOf(G,I),G.foo()===42}catch{return!1}}Object.defineProperty(P.prototype,"parent",{enumerable:!0,get:function(){if(P.isBuffer(this))return this.buffer}}),Object.defineProperty(P.prototype,"offset",{enumerable:!0,get:function(){if(P.isBuffer(this))return this.byteOffset}});function E(G){if(G>x)throw new RangeError('The value "'+G+'" is invalid for option "size"');const I=new Uint8Array(G);return Object.setPrototypeOf(I,P.prototype),I}function P(G,I,H){if(typeof G=="number"){if(typeof I=="string")throw new TypeError('The "string" argument must be of type string. Received type number');return z(G)}return C(G,I,H)}P.poolSize=8192;function C(G,I,H){if(typeof G=="string")return Y(G,I);if(ArrayBuffer.isView(G))return X(G);if(G==null)throw new TypeError("The first argument must be one of type string, Buffer, ArrayBuffer, Array, or Array-like Object. Received type "+typeof G);if(Fn(G,ArrayBuffer)||G&&Fn(G.buffer,ArrayBuffer)||typeof SharedArrayBuffer<"u"&&(Fn(G,SharedArrayBuffer)||G&&Fn(G.buffer,SharedArrayBuffer)))return en(G,I,H);if(typeof G=="number")throw new TypeError('The "value" argument must not be of type number. Received type number');const q=G.valueOf&&G.valueOf();if(q!=null&&q!==G)return P.from(q,I,H);const K=dn(G);if(K)return K;if(typeof Symbol<"u"&&Symbol.toPrimitive!=null&&typeof G[Symbol.toPrimitive]=="function")return P.from(G[Symbol.toPrimitive]("string"),I,H);throw new TypeError("The first argument must be one of type string, Buffer, ArrayBuffer, Array, or Array-like Object. Received type "+typeof G)}P.from=function(G,I,H){return C(G,I,H)},Object.setPrototypeOf(P.prototype,Uint8Array.prototype),Object.setPrototypeOf(P,Uint8Array);function M(G){if(typeof G!="number")throw new TypeError('"size" argument must be of type number');if(G<0)throw new RangeError('The value "'+G+'" is invalid for option "size"')}function B(G,I,H){return M(G),G<=0?E(G):I!==void 0?typeof H=="string"?E(G).fill(I,H):E(G).fill(I):E(G)}P.alloc=function(G,I,H){return B(G,I,H)};function z(G){return M(G),E(G<0?0:pn(G)|0)}P.allocUnsafe=function(G){return z(G)},P.allocUnsafeSlow=function(G){return z(G)};function Y(G,I){if((typeof I!="string"||I==="")&&(I="utf8"),!P.isEncoding(I))throw new TypeError("Unknown encoding: "+I);const H=un(G,I)|0;let q=E(H);const K=q.write(G,I);return K!==H&&(q=q.slice(0,K)),q}function J(G){const I=G.length<0?0:pn(G.length)|0,H=E(I);for(let q=0;q<I;q+=1)H[q]=G[q]&255;return H}function X(G){if(Fn(G,Uint8Array)){const I=new Uint8Array(G);return en(I.buffer,I.byteOffset,I.byteLength)}return J(G)}function en(G,I,H){if(I<0||G.byteLength<I)throw new RangeError('"offset" is outside of buffer bounds');if(G.byteLength<I+(H||0))throw new RangeError('"length" is outside of buffer bounds');let q;return I===void 0&&H===void 0?q=new Uint8Array(G):H===void 0?q=new Uint8Array(G,I):q=new Uint8Array(G,I,H),Object.setPrototypeOf(q,P.prototype),q}function dn(G){if(P.isBuffer(G)){const I=pn(G.length)|0,H=E(I);return H.length===0||G.copy(H,0,0,I),H}if(G.length!==void 0)return typeof G.length!="number"||$n(G.length)?E(0):J(G);if(G.type==="Buffer"&&Array.isArray(G.data))return J(G.data)}function pn(G){if(G>=x)throw new RangeError("Attempt to allocate Buffer larger than maximum size: 0x"+x.toString(16)+" bytes");return G|0}function an(G){return+G!=G&&(G=0),P.alloc(+G)}P.isBuffer=function(I){return I!=null&&I._isBuffer===!0&&I!==P.prototype},P.compare=function(I,H){if(Fn(I,Uint8Array)&&(I=P.from(I,I.offset,I.byteLength)),Fn(H,Uint8Array)&&(H=P.from(H,H.offset,H.byteLength)),!P.isBuffer(I)||!P.isBuffer(H))throw new TypeError('The "buf1", "buf2" arguments must be one of type Buffer or Uint8Array');if(I===H)return 0;let q=I.length,K=H.length;for(let Z=0,on=Math.min(q,K);Z<on;++Z)if(I[Z]!==H[Z]){q=I[Z],K=H[Z];break}return q<K?-1:K<q?1:0},P.isEncoding=function(I){switch(String(I).toLowerCase()){case"hex":case"utf8":case"utf-8":case"ascii":case"latin1":case"binary":case"base64":case"ucs2":case"ucs-2":case"utf16le":case"utf-16le":return!0;default:return!1}},P.concat=function(I,H){if(!Array.isArray(I))throw new TypeError('"list" argument must be an Array of Buffers');if(I.length===0)return P.alloc(0);let q;if(H===void 0)for(H=0,q=0;q<I.length;++q)H+=I[q].length;const K=P.allocUnsafe(H);let Z=0;for(q=0;q<I.length;++q){let on=I[q];if(Fn(on,Uint8Array))Z+on.length>K.length?(P.isBuffer(on)||(on=P.from(on)),on.copy(K,Z)):Uint8Array.prototype.set.call(K,on,Z);else if(P.isBuffer(on))on.copy(K,Z);else throw new TypeError('"list" argument must be an Array of Buffers');Z+=on.length}return K};function un(G,I){if(P.isBuffer(G))return G.length;if(ArrayBuffer.isView(G)||Fn(G,ArrayBuffer))return G.byteLength;if(typeof G!="string")throw new TypeError('The "string" argument must be one of type string, Buffer, or ArrayBuffer. Received type '+typeof G);const H=G.length,q=arguments.length>2&&arguments[2]===!0;if(!q&&H===0)return 0;let K=!1;for(;;)switch(I){case"ascii":case"latin1":case"binary":return H;case"utf8":case"utf-8":return Sn(G).length;case"ucs2":case"ucs-2":case"utf16le":case"utf-16le":return H*2;case"hex":return H>>>1;case"base64":return In(G).length;default:if(K)return q?-1:Sn(G).length;I=(""+I).toLowerCase(),K=!0}}P.byteLength=un;function fn(G,I,H){let q=!1;if((I===void 0||I<0)&&(I=0),I>this.length||((H===void 0||H>this.length)&&(H=this.length),H<=0)||(H>>>=0,I>>>=0,H<=I))return"";for(G||(G="utf8");;)switch(G){case"hex":return Gn(this,I,H);case"utf8":case"utf-8":return En(this,I,H);case"ascii":return Mn(this,I,H);case"latin1":case"binary":return _n(this,I,H);case"base64":return On(this,I,H);case"ucs2":case"ucs-2":case"utf16le":case"utf-16le":return Xn(this,I,H);default:if(q)throw new TypeError("Unknown encoding: "+G);G=(G+"").toLowerCase(),q=!0}}P.prototype._isBuffer=!0;function mn(G,I,H){const q=G[I];G[I]=G[H],G[H]=q}P.prototype.swap16=function(){const I=this.length;if(I%2!==0)throw new RangeError("Buffer size must be a multiple of 16-bits");for(let H=0;H<I;H+=2)mn(this,H,H+1);return this},P.prototype.swap32=function(){const I=this.length;if(I%4!==0)throw new RangeError("Buffer size must be a multiple of 32-bits");for(let H=0;H<I;H+=4)mn(this,H,H+3),mn(this,H+1,H+2);return this},P.prototype.swap64=function(){const I=this.length;if(I%8!==0)throw new RangeError("Buffer size must be a multiple of 64-bits");for(let H=0;H<I;H+=8)mn(this,H,H+7),mn(this,H+1,H+6),mn(this,H+2,H+5),mn(this,H+3,H+4);return this},P.prototype.toString=function(){const I=this.length;return I===0?"":arguments.length===0?En(this,0,I):fn.apply(this,arguments)},P.prototype.toLocaleString=P.prototype.toString,P.prototype.equals=function(I){if(!P.isBuffer(I))throw new TypeError("Argument must be a Buffer");return this===I?!0:P.compare(this,I)===0},P.prototype.inspect=function(){let I="";const H=e.INSPECT_MAX_BYTES;return I=this.toString("hex",0,H).replace(/(.{2})/g,"$1 ").trim(),this.length>H&&(I+=" ... "),"<Buffer "+I+">"},_&&(P.prototype[_]=P.prototype.inspect),P.prototype.compare=function(I,H,q,K,Z){if(Fn(I,Uint8Array)&&(I=P.from(I,I.offset,I.byteLength)),!P.isBuffer(I))throw new TypeError('The "target" argument must be one of type Buffer or Uint8Array. Received type '+typeof I);if(H===void 0&&(H=0),q===void 0&&(q=I?I.length:0),K===void 0&&(K=0),Z===void 0&&(Z=this.length),H<0||q>I.length||K<0||Z>this.length)throw new RangeError("out of range index");if(K>=Z&&H>=q)return 0;if(K>=Z)return-1;if(H>=q)return 1;if(H>>>=0,q>>>=0,K>>>=0,Z>>>=0,this===I)return 0;let on=Z-K,bn=q-H;const xn=Math.min(on,bn),hn=this.slice(K,Z),Pn=I.slice(H,q);for(let jn=0;jn<xn;++jn)if(hn[jn]!==Pn[jn]){on=hn[jn],bn=Pn[jn];break}return on<bn?-1:bn<on?1:0};function Rn(G,I,H,q,K){if(G.length===0)return-1;if(typeof H=="string"?(q=H,H=0):H>2147483647?H=2147483647:H<-2147483648&&(H=-2147483648),H=+H,$n(H)&&(H=K?0:G.length-1),H<0&&(H=G.length+H),H>=G.length){if(K)return-1;H=G.length-1}else if(H<0)if(K)H=0;else return-1;if(typeof I=="string"&&(I=P.from(I,q)),P.isBuffer(I))return I.length===0?-1:An(G,I,H,q,K);if(typeof I=="number")return I=I&255,typeof Uint8Array.prototype.indexOf=="function"?K?Uint8Array.prototype.indexOf.call(G,I,H):Uint8Array.prototype.lastIndexOf.call(G,I,H):An(G,[I],H,q,K);throw new TypeError("val must be string, number or Buffer")}function An(G,I,H,q,K){let Z=1,on=G.length,bn=I.length;if(q!==void 0&&(q=String(q).toLowerCase(),q==="ucs2"||q==="ucs-2"||q==="utf16le"||q==="utf-16le")){if(G.length<2||I.length<2)return-1;Z=2,on/=2,bn/=2,H/=2}function xn(Pn,jn){return Z===1?Pn[jn]:Pn.readUInt16BE(jn*Z)}let hn;if(K){let Pn=-1;for(hn=H;hn<on;hn++)if(xn(G,hn)===xn(I,Pn===-1?0:hn-Pn)){if(Pn===-1&&(Pn=hn),hn-Pn+1===bn)return Pn*Z}else Pn!==-1&&(hn-=hn-Pn),Pn=-1}else for(H+bn>on&&(H=on-bn),hn=H;hn>=0;hn--){let Pn=!0;for(let jn=0;jn<bn;jn++)if(xn(G,hn+jn)!==xn(I,jn)){Pn=!1;break}if(Pn)return hn}return-1}P.prototype.includes=function(I,H,q){return this.indexOf(I,H,q)!==-1},P.prototype.indexOf=function(I,H,q){return Rn(this,I,H,q,!0)},P.prototype.lastIndexOf=function(I,H,q){return Rn(this,I,H,q,!1)};function sn(G,I,H,q){H=Number(H)||0;const K=G.length-H;q?(q=Number(q),q>K&&(q=K)):q=K;const Z=I.length;q>Z/2&&(q=Z/2);let on;for(on=0;on<q;++on){const bn=parseInt(I.substr(on*2,2),16);if($n(bn))return on;G[H+on]=bn}return on}function wn(G,I,H,q){return Cn(Sn(I,G.length-H),G,H,q)}function Tn(G,I,H,q){return Cn(Bn(I),G,H,q)}function gn(G,I,H,q){return Cn(In(I),G,H,q)}function cn(G,I,H,q){return Cn(Vn(I,G.length-H),G,H,q)}P.prototype.write=function(I,H,q,K){if(H===void 0)K="utf8",q=this.length,H=0;else if(q===void 0&&typeof H=="string")K=H,q=this.length,H=0;else if(isFinite(H))H=H>>>0,isFinite(q)?(q=q>>>0,K===void 0&&(K="utf8")):(K=q,q=void 0);else throw new Error("Buffer.write(string, encoding, offset[, length]) is no longer supported");const Z=this.length-H;if((q===void 0||q>Z)&&(q=Z),I.length>0&&(q<0||H<0)||H>this.length)throw new RangeError("Attempt to write outside buffer bounds");K||(K="utf8");let on=!1;for(;;)switch(K){case"hex":return sn(this,I,H,q);case"utf8":case"utf-8":return wn(this,I,H,q);case"ascii":case"latin1":case"binary":return Tn(this,I,H,q);case"base64":return gn(this,I,H,q);case"ucs2":case"ucs-2":case"utf16le":case"utf-16le":return cn(this,I,H,q);default:if(on)throw new TypeError("Unknown encoding: "+K);K=(""+K).toLowerCase(),on=!0}},P.prototype.toJSON=function(){return{type:"Buffer",data:Array.prototype.slice.call(this._arr||this,0)}};function On(G,I,H){return I===0&&H===G.length?a.fromByteArray(G):a.fromByteArray(G.slice(I,H))}function En(G,I,H){H=Math.min(G.length,H);const q=[];let K=I;for(;K<H;){const Z=G[K];let on=null,bn=Z>239?4:Z>223?3:Z>191?2:1;if(K+bn<=H){let xn,hn,Pn,jn;switch(bn){case 1:Z<128&&(on=Z);break;case 2:xn=G[K+1],(xn&192)===128&&(jn=(Z&31)<<6|xn&63,jn>127&&(on=jn));break;case 3:xn=G[K+1],hn=G[K+2],(xn&192)===128&&(hn&192)===128&&(jn=(Z&15)<<12|(xn&63)<<6|hn&63,jn>2047&&(jn<55296||jn>57343)&&(on=jn));break;case 4:xn=G[K+1],hn=G[K+2],Pn=G[K+3],(xn&192)===128&&(hn&192)===128&&(Pn&192)===128&&(jn=(Z&15)<<18|(xn&63)<<12|(hn&63)<<6|Pn&63,jn>65535&&jn<1114112&&(on=jn))}}on===null?(on=65533,bn=1):on>65535&&(on-=65536,q.push(on>>>10&1023|55296),on=56320|on&1023),q.push(on),K+=bn}return qn(q)}const Ln=4096;function qn(G){const I=G.length;if(I<=Ln)return String.fromCharCode.apply(String,G);let H="",q=0;for(;q<I;)H+=String.fromCharCode.apply(String,G.slice(q,q+=Ln));return H}function Mn(G,I,H){let q="";H=Math.min(G.length,H);for(let K=I;K<H;++K)q+=String.fromCharCode(G[K]&127);return q}function _n(G,I,H){let q="";H=Math.min(G.length,H);for(let K=I;K<H;++K)q+=String.fromCharCode(G[K]);return q}function Gn(G,I,H){const q=G.length;(!I||I<0)&&(I=0),(!H||H<0||H>q)&&(H=q);let K="";for(let Z=I;Z<H;++Z)K+=zn[G[Z]];return K}function Xn(G,I,H){const q=G.slice(I,H);let K="";for(let Z=0;Z<q.length-1;Z+=2)K+=String.fromCharCode(q[Z]+q[Z+1]*256);return K}P.prototype.slice=function(I,H){const q=this.length;I=~~I,H=H===void 0?q:~~H,I<0?(I+=q,I<0&&(I=0)):I>q&&(I=q),H<0?(H+=q,H<0&&(H=0)):H>q&&(H=q),H<I&&(H=I);const K=this.subarray(I,H);return Object.setPrototypeOf(K,P.prototype),K};function Un(G,I,H){if(G%1!==0||G<0)throw new RangeError("offset is not uint");if(G+I>H)throw new RangeError("Trying to access beyond buffer length")}P.prototype.readUintLE=P.prototype.readUIntLE=function(I,H,q){I=I>>>0,H=H>>>0,q||Un(I,H,this.length);let K=this[I],Z=1,on=0;for(;++on<H&&(Z*=256);)K+=this[I+on]*Z;return K},P.prototype.readUintBE=P.prototype.readUIntBE=function(I,H,q){I=I>>>0,H=H>>>0,q||Un(I,H,this.length);let K=this[I+--H],Z=1;for(;H>0&&(Z*=256);)K+=this[I+--H]*Z;return K},P.prototype.readUint8=P.prototype.readUInt8=function(I,H){return I=I>>>0,H||Un(I,1,this.length),this[I]},P.prototype.readUint16LE=P.prototype.readUInt16LE=function(I,H){return I=I>>>0,H||Un(I,2,this.length),this[I]|this[I+1]<<8},P.prototype.readUint16BE=P.prototype.readUInt16BE=function(I,H){return I=I>>>0,H||Un(I,2,this.length),this[I]<<8|this[I+1]},P.prototype.readUint32LE=P.prototype.readUInt32LE=function(I,H){return I=I>>>0,H||Un(I,4,this.length),(this[I]|this[I+1]<<8|this[I+2]<<16)+this[I+3]*16777216},P.prototype.readUint32BE=P.prototype.readUInt32BE=function(I,H){return I=I>>>0,H||Un(I,4,this.length),this[I]*16777216+(this[I+1]<<16|this[I+2]<<8|this[I+3])},P.prototype.readBigUInt64LE=D(function(I){I=I>>>0,tn(I,"offset");const H=this[I],q=this[I+7];(H===void 0||q===void 0)&&rn(I,this.length-8);const K=H+this[++I]*2**8+this[++I]*2**16+this[++I]*2**24,Z=this[++I]+this[++I]*2**8+this[++I]*2**16+q*2**24;return BigInt(K)+(BigInt(Z)<<BigInt(32))}),P.prototype.readBigUInt64BE=D(function(I){I=I>>>0,tn(I,"offset");const H=this[I],q=this[I+7];(H===void 0||q===void 0)&&rn(I,this.length-8);const K=H*2**24+this[++I]*2**16+this[++I]*2**8+this[++I],Z=this[++I]*2**24+this[++I]*2**16+this[++I]*2**8+q;return(BigInt(K)<<BigInt(32))+BigInt(Z)}),P.prototype.readIntLE=function(I,H,q){I=I>>>0,H=H>>>0,q||Un(I,H,this.length);let K=this[I],Z=1,on=0;for(;++on<H&&(Z*=256);)K+=this[I+on]*Z;return Z*=128,K>=Z&&(K-=Math.pow(2,8*H)),K},P.prototype.readIntBE=function(I,H,q){I=I>>>0,H=H>>>0,q||Un(I,H,this.length);let K=H,Z=1,on=this[I+--K];for(;K>0&&(Z*=256);)on+=this[I+--K]*Z;return Z*=128,on>=Z&&(on-=Math.pow(2,8*H)),on},P.prototype.readInt8=function(I,H){return I=I>>>0,H||Un(I,1,this.length),this[I]&128?(255-this[I]+1)*-1:this[I]},P.prototype.readInt16LE=function(I,H){I=I>>>0,H||Un(I,2,this.length);const q=this[I]|this[I+1]<<8;return q&32768?q|4294901760:q},P.prototype.readInt16BE=function(I,H){I=I>>>0,H||Un(I,2,this.length);const q=this[I+1]|this[I]<<8;return q&32768?q|4294901760:q},P.prototype.readInt32LE=function(I,H){return I=I>>>0,H||Un(I,4,this.length),this[I]|this[I+1]<<8|this[I+2]<<16|this[I+3]<<24},P.prototype.readInt32BE=function(I,H){return I=I>>>0,H||Un(I,4,this.length),this[I]<<24|this[I+1]<<16|this[I+2]<<8|this[I+3]},P.prototype.readBigInt64LE=D(function(I){I=I>>>0,tn(I,"offset");const H=this[I],q=this[I+7];(H===void 0||q===void 0)&&rn(I,this.length-8);const K=this[I+4]+this[I+5]*2**8+this[I+6]*2**16+(q<<24);return(BigInt(K)<<BigInt(32))+BigInt(H+this[++I]*2**8+this[++I]*2**16+this[++I]*2**24)}),P.prototype.readBigInt64BE=D(function(I){I=I>>>0,tn(I,"offset");const H=this[I],q=this[I+7];(H===void 0||q===void 0)&&rn(I,this.length-8);const K=(H<<24)+this[++I]*2**16+this[++I]*2**8+this[++I];return(BigInt(K)<<BigInt(32))+BigInt(this[++I]*2**24+this[++I]*2**16+this[++I]*2**8+q)}),P.prototype.readFloatLE=function(I,H){return I=I>>>0,H||Un(I,4,this.length),f.read(this,I,!0,23,4)},P.prototype.readFloatBE=function(I,H){return I=I>>>0,H||Un(I,4,this.length),f.read(this,I,!1,23,4)},P.prototype.readDoubleLE=function(I,H){return I=I>>>0,H||Un(I,8,this.length),f.read(this,I,!0,52,8)},P.prototype.readDoubleBE=function(I,H){return I=I>>>0,H||Un(I,8,this.length),f.read(this,I,!1,52,8)};function Yn(G,I,H,q,K,Z){if(!P.isBuffer(G))throw new TypeError('"buffer" argument must be a Buffer instance');if(I>K||I<Z)throw new RangeError('"value" argument is out of bounds');if(H+q>G.length)throw new RangeError("Index out of range")}P.prototype.writeUintLE=P.prototype.writeUIntLE=function(I,H,q,K){if(I=+I,H=H>>>0,q=q>>>0,!K){const bn=Math.pow(2,8*q)-1;Yn(this,I,H,q,bn,0)}let Z=1,on=0;for(this[H]=I&255;++on<q&&(Z*=256);)this[H+on]=I/Z&255;return H+q},P.prototype.writeUintBE=P.prototype.writeUIntBE=function(I,H,q,K){if(I=+I,H=H>>>0,q=q>>>0,!K){const bn=Math.pow(2,8*q)-1;Yn(this,I,H,q,bn,0)}let Z=q-1,on=1;for(this[H+Z]=I&255;--Z>=0&&(on*=256);)this[H+Z]=I/on&255;return H+q},P.prototype.writeUint8=P.prototype.writeUInt8=function(I,H,q){return I=+I,H=H>>>0,q||Yn(this,I,H,1,255,0),this[H]=I&255,H+1},P.prototype.writeUint16LE=P.prototype.writeUInt16LE=function(I,H,q){return I=+I,H=H>>>0,q||Yn(this,I,H,2,65535,0),this[H]=I&255,this[H+1]=I>>>8,H+2},P.prototype.writeUint16BE=P.prototype.writeUInt16BE=function(I,H,q){return I=+I,H=H>>>0,q||Yn(this,I,H,2,65535,0),this[H]=I>>>8,this[H+1]=I&255,H+2},P.prototype.writeUint32LE=P.prototype.writeUInt32LE=function(I,H,q){return I=+I,H=H>>>0,q||Yn(this,I,H,4,4294967295,0),this[H+3]=I>>>24,this[H+2]=I>>>16,this[H+1]=I>>>8,this[H]=I&255,H+4},P.prototype.writeUint32BE=P.prototype.writeUInt32BE=function(I,H,q){return I=+I,H=H>>>0,q||Yn(this,I,H,4,4294967295,0),this[H]=I>>>24,this[H+1]=I>>>16,this[H+2]=I>>>8,this[H+3]=I&255,H+4};function Zn(G,I,H,q,K){nn(I,q,K,G,H,7);let Z=Number(I&BigInt(4294967295));G[H++]=Z,Z=Z>>8,G[H++]=Z,Z=Z>>8,G[H++]=Z,Z=Z>>8,G[H++]=Z;let on=Number(I>>BigInt(32)&BigInt(4294967295));return G[H++]=on,on=on>>8,G[H++]=on,on=on>>8,G[H++]=on,on=on>>8,G[H++]=on,H}function te(G,I,H,q,K){nn(I,q,K,G,H,7);let Z=Number(I&BigInt(4294967295));G[H+7]=Z,Z=Z>>8,G[H+6]=Z,Z=Z>>8,G[H+5]=Z,Z=Z>>8,G[H+4]=Z;let on=Number(I>>BigInt(32)&BigInt(4294967295));return G[H+3]=on,on=on>>8,G[H+2]=on,on=on>>8,G[H+1]=on,on=on>>8,G[H]=on,H+8}P.prototype.writeBigUInt64LE=D(function(I,H=0){return Zn(this,I,H,BigInt(0),BigInt("0xffffffffffffffff"))}),P.prototype.writeBigUInt64BE=D(function(I,H=0){return te(this,I,H,BigInt(0),BigInt("0xffffffffffffffff"))}),P.prototype.writeIntLE=function(I,H,q,K){if(I=+I,H=H>>>0,!K){const xn=Math.pow(2,8*q-1);Yn(this,I,H,q,xn-1,-xn)}let Z=0,on=1,bn=0;for(this[H]=I&255;++Z<q&&(on*=256);)I<0&&bn===0&&this[H+Z-1]!==0&&(bn=1),this[H+Z]=(I/on>>0)-bn&255;return H+q},P.prototype.writeIntBE=function(I,H,q,K){if(I=+I,H=H>>>0,!K){const xn=Math.pow(2,8*q-1);Yn(this,I,H,q,xn-1,-xn)}let Z=q-1,on=1,bn=0;for(this[H+Z]=I&255;--Z>=0&&(on*=256);)I<0&&bn===0&&this[H+Z+1]!==0&&(bn=1),this[H+Z]=(I/on>>0)-bn&255;return H+q},P.prototype.writeInt8=function(I,H,q){return I=+I,H=H>>>0,q||Yn(this,I,H,1,127,-128),I<0&&(I=255+I+1),this[H]=I&255,H+1},P.prototype.writeInt16LE=function(I,H,q){return I=+I,H=H>>>0,q||Yn(this,I,H,2,32767,-32768),this[H]=I&255,this[H+1]=I>>>8,H+2},P.prototype.writeInt16BE=function(I,H,q){return I=+I,H=H>>>0,q||Yn(this,I,H,2,32767,-32768),this[H]=I>>>8,this[H+1]=I&255,H+2},P.prototype.writeInt32LE=function(I,H,q){return I=+I,H=H>>>0,q||Yn(this,I,H,4,2147483647,-2147483648),this[H]=I&255,this[H+1]=I>>>8,this[H+2]=I>>>16,this[H+3]=I>>>24,H+4},P.prototype.writeInt32BE=function(I,H,q){return I=+I,H=H>>>0,q||Yn(this,I,H,4,2147483647,-2147483648),I<0&&(I=4294967295+I+1),this[H]=I>>>24,this[H+1]=I>>>16,this[H+2]=I>>>8,this[H+3]=I&255,H+4},P.prototype.writeBigInt64LE=D(function(I,H=0){return Zn(this,I,H,-BigInt("0x8000000000000000"),BigInt("0x7fffffffffffffff"))}),P.prototype.writeBigInt64BE=D(function(I,H=0){return te(this,I,H,-BigInt("0x8000000000000000"),BigInt("0x7fffffffffffffff"))});function Kn(G,I,H,q,K,Z){if(H+q>G.length)throw new RangeError("Index out of range");if(H<0)throw new RangeError("Index out of range")}function ne(G,I,H,q,K){return I=+I,H=H>>>0,K||Kn(G,I,H,4),f.write(G,I,H,q,23,4),H+4}P.prototype.writeFloatLE=function(I,H,q){return ne(this,I,H,!0,q)},P.prototype.writeFloatBE=function(I,H,q){return ne(this,I,H,!1,q)};function vn(G,I,H,q,K){return I=+I,H=H>>>0,K||Kn(G,I,H,8),f.write(G,I,H,q,52,8),H+8}P.prototype.writeDoubleLE=function(I,H,q){return vn(this,I,H,!0,q)},P.prototype.writeDoubleBE=function(I,H,q){return vn(this,I,H,!1,q)},P.prototype.copy=function(I,H,q,K){if(!P.isBuffer(I))throw new TypeError("argument should be a Buffer");if(q||(q=0),!K&&K!==0&&(K=this.length),H>=I.length&&(H=I.length),H||(H=0),K>0&&K<q&&(K=q),K===q||I.length===0||this.length===0)return 0;if(H<0)throw new RangeError("targetStart out of bounds");if(q<0||q>=this.length)throw new RangeError("Index out of range");if(K<0)throw new RangeError("sourceEnd out of bounds");K>this.length&&(K=this.length),I.length-H<K-q&&(K=I.length-H+q);const Z=K-q;return this===I&&typeof Uint8Array.prototype.copyWithin=="function"?this.copyWithin(H,q,K):Uint8Array.prototype.set.call(I,this.subarray(q,K),H),Z},P.prototype.fill=function(I,H,q,K){if(typeof I=="string"){if(typeof H=="string"?(K=H,H=0,q=this.length):typeof q=="string"&&(K=q,q=this.length),K!==void 0&&typeof K!="string")throw new TypeError("encoding must be a string");if(typeof K=="string"&&!P.isEncoding(K))throw new TypeError("Unknown encoding: "+K);if(I.length===1){const on=I.charCodeAt(0);(K==="utf8"&&on<128||K==="latin1")&&(I=on)}}else typeof I=="number"?I=I&255:typeof I=="boolean"&&(I=Number(I));if(H<0||this.length<H||this.length<q)throw new RangeError("Out of range index");if(q<=H)return this;H=H>>>0,q=q===void 0?this.length:q>>>0,I||(I=0);let Z;if(typeof I=="number")for(Z=H;Z<q;++Z)this[Z]=I;else{const on=P.isBuffer(I)?I:P.from(I,K),bn=on.length;if(bn===0)throw new TypeError('The value "'+I+'" is invalid for argument "value"');for(Z=0;Z<q-H;++Z)this[Z+H]=on[Z%bn]}return this};const Nn={};function Dn(G,I,H){Nn[G]=class extends H{constructor(){super(),Object.defineProperty(this,"message",{value:I.apply(this,arguments),writable:!0,configurable:!0}),this.name=`${this.name} [${G}]`,this.stack,delete this.name}get code(){return G}set code(K){Object.defineProperty(this,"code",{configurable:!0,enumerable:!0,value:K,writable:!0})}toString(){return`${this.name} [${G}]: ${this.message}`}}}Dn("ERR_BUFFER_OUT_OF_BOUNDS",function(G){return G?`${G} is outside of buffer bounds`:"Attempt to access memory outside buffer bounds"},RangeError),Dn("ERR_INVALID_ARG_TYPE",function(G,I){return`The "${G}" argument must be of type number. Received type ${typeof I}`},TypeError),Dn("ERR_OUT_OF_RANGE",function(G,I,H){let q=`The value of "${G}" is out of range.`,K=H;return Number.isInteger(H)&&Math.abs(H)>2**32?K=Hn(String(H)):typeof H=="bigint"&&(K=String(H),(H>BigInt(2)**BigInt(32)||H<-(BigInt(2)**BigInt(32)))&&(K=Hn(K)),K+="n"),q+=` It must be ${I}. Received ${K}`,q},RangeError);function Hn(G){let I="",H=G.length;const q=G[0]==="-"?1:0;for(;H>=q+4;H-=3)I=`_${G.slice(H-3,H)}${I}`;return`${G.slice(0,H)}${I}`}function Wn(G,I,H){tn(I,"offset"),(G[I]===void 0||G[I+H]===void 0)&&rn(I,G.length-(H+1))}function nn(G,I,H,q,K,Z){if(G>H||G<I){const on=typeof I=="bigint"?"n":"";let bn;throw I===0||I===BigInt(0)?bn=`>= 0${on} and < 2${on} ** ${(Z+1)*8}${on}`:bn=`>= -(2${on} ** ${(Z+1)*8-1}${on}) and < 2 ** ${(Z+1)*8-1}${on}`,new Nn.ERR_OUT_OF_RANGE("value",bn,G)}Wn(q,K,Z)}function tn(G,I){if(typeof G!="number")throw new Nn.ERR_INVALID_ARG_TYPE(I,"number",G)}function rn(G,I,H){throw Math.floor(G)!==G?(tn(G,H),new Nn.ERR_OUT_OF_RANGE("offset","an integer",G)):I<0?new Nn.ERR_BUFFER_OUT_OF_BOUNDS:new Nn.ERR_OUT_OF_RANGE("offset",`>= 0 and <= ${I}`,G)}const yn=/[^+/0-9A-Za-z-_]/g;function kn(G){if(G=G.split("=")[0],G=G.trim().replace(yn,""),G.length<2)return"";for(;G.length%4!==0;)G=G+"=";return G}function Sn(G,I){I=I||1/0;let H;const q=G.length;let K=null;const Z=[];for(let on=0;on<q;++on){if(H=G.charCodeAt(on),H>55295&&H<57344){if(!K){if(H>56319){(I-=3)>-1&&Z.push(239,191,189);continue}else if(on+1===q){(I-=3)>-1&&Z.push(239,191,189);continue}K=H;continue}if(H<56320){(I-=3)>-1&&Z.push(239,191,189),K=H;continue}H=(K-55296<<10|H-56320)+65536}else K&&(I-=3)>-1&&Z.push(239,191,189);if(K=null,H<128){if((I-=1)<0)break;Z.push(H)}else if(H<2048){if((I-=2)<0)break;Z.push(H>>6|192,H&63|128)}else if(H<65536){if((I-=3)<0)break;Z.push(H>>12|224,H>>6&63|128,H&63|128)}else if(H<1114112){if((I-=4)<0)break;Z.push(H>>18|240,H>>12&63|128,H>>6&63|128,H&63|128)}else throw new Error("Invalid code point")}return Z}function Bn(G){const I=[];for(let H=0;H<G.length;++H)I.push(G.charCodeAt(H)&255);return I}function Vn(G,I){let H,q,K;const Z=[];for(let on=0;on<G.length&&!((I-=2)<0);++on)H=G.charCodeAt(on),q=H>>8,K=H%256,Z.push(K),Z.push(q);return Z}function In(G){return a.toByteArray(kn(G))}function Cn(G,I,H,q){let K;for(K=0;K<q&&!(K+H>=I.length||K>=G.length);++K)I[K+H]=G[K];return K}function Fn(G,I){return G instanceof I||G!=null&&G.constructor!=null&&G.constructor.name!=null&&G.constructor.name===I.name}function $n(G){return G!==G}const zn=(function(){const G="0123456789abcdef",I=new Array(256);for(let H=0;H<16;++H){const q=H*16;for(let K=0;K<16;++K)I[q+K]=G[H]+G[K]}return I})();function D(G){return typeof BigInt>"u"?ln:G}function ln(){throw new Error("BigInt not supported")}})(buffer)),buffer}var bufferExports=requireBuffer();function render$1(e,a){return openBlock(),createElementBlock("svg",{xmlns:"http://www.w3.org/2000/svg",viewBox:"0 0 20 20",fill:"currentColor","aria-hidden":"true","data-slot":"icon"},[createBaseVNode("path",{"fill-rule":"evenodd",d:"M4.72 9.47a.75.75 0 0 0 0 1.06l4.25 4.25a.75.75 0 1 0 1.06-1.06L6.31 10l3.72-3.72a.75.75 0 1 0-1.06-1.06L4.72 9.47Zm9.25-4.25L9.72 9.47a.75.75 0 0 0 0 1.06l4.25 4.25a.75.75 0 1 0 1.06-1.06L11.31 10l3.72-3.72a.75.75 0 0 0-1.06-1.06Z","clip-rule":"evenodd"})])}function render(e,a){return openBlock(),createElementBlock("svg",{xmlns:"http://www.w3.org/2000/svg",viewBox:"0 0 20 20",fill:"currentColor","aria-hidden":"true","data-slot":"icon"},[createBaseVNode("path",{"fill-rule":"evenodd",d:"M15.28 9.47a.75.75 0 0 1 0 1.06l-4.25 4.25a.75.75 0 1 1-1.06-1.06L13.69 10 9.97 6.28a.75.75 0 0 1 1.06-1.06l4.25 4.25ZM6.03 5.22l4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.75.75 0 0 1-1.06-1.06L8.69 10 4.97 6.28a.75.75 0 0 1 1.06-1.06Z","clip-rule":"evenodd"})])}const isBrowser=typeof document<"u";function isRouteComponent(e){return typeof e=="object"||"displayName"in e||"props"in e||"__vccOpts"in e}function isESModule(e){return e.__esModule||e[Symbol.toStringTag]==="Module"||e.default&&isRouteComponent(e.default)}const assign=Object.assign;function applyToParams(e,a){const f={};for(const _ in a){const x=a[_];f[_]=isArray(x)?x.map(e):e(x)}return f}const noop=()=>{},isArray=Array.isArray;function mergeOptions(e,a){const f={};for(const _ in e)f[_]=_ in a?a[_]:e[_];return f}const HASH_RE=/#/g,AMPERSAND_RE=/&/g,SLASH_RE=/\//g,EQUAL_RE=/=/g,IM_RE=/\?/g,PLUS_RE=/\+/g,ENC_BRACKET_OPEN_RE=/%5B/g,ENC_BRACKET_CLOSE_RE=/%5D/g,ENC_CARET_RE=/%5E/g,ENC_BACKTICK_RE=/%60/g,ENC_CURLY_OPEN_RE=/%7B/g,ENC_PIPE_RE=/%7C/g,ENC_CURLY_CLOSE_RE=/%7D/g,ENC_SPACE_RE=/%20/g;function commonEncode(e){return e==null?"":encodeURI(""+e).replace(ENC_PIPE_RE,"|").replace(ENC_BRACKET_OPEN_RE,"[").replace(ENC_BRACKET_CLOSE_RE,"]")}function encodeHash(e){return commonEncode(e).replace(ENC_CURLY_OPEN_RE,"{").replace(ENC_CURLY_CLOSE_RE,"}").replace(ENC_CARET_RE,"^")}function encodeQueryValue(e){return commonEncode(e).replace(PLUS_RE,"%2B").replace(ENC_SPACE_RE,"+").replace(HASH_RE,"%23").replace(AMPERSAND_RE,"%26").replace(ENC_BACKTICK_RE,"`").replace(ENC_CURLY_OPEN_RE,"{").replace(ENC_CURLY_CLOSE_RE,"}").replace(ENC_CARET_RE,"^")}function encodeQueryKey(e){return encodeQueryValue(e).replace(EQUAL_RE,"%3D")}function encodePath(e){return commonEncode(e).replace(HASH_RE,"%23").replace(IM_RE,"%3F")}function encodeParam(e){return encodePath(e).replace(SLASH_RE,"%2F")}function decode(e){if(e==null)return null;try{return decodeURIComponent(""+e)}catch{}return""+e}const TRAILING_SLASH_RE=/\/$/,removeTrailingSlash=e=>e.replace(TRAILING_SLASH_RE,"");function parseURL(e,a,f="/"){let _,x={},w="",E="";const P=a.indexOf("#");let C=a.indexOf("?");return C=P>=0&&C>P?-1:C,C>=0&&(_=a.slice(0,C),w=a.slice(C,P>0?P:a.length),x=e(w.slice(1))),P>=0&&(_=_||a.slice(0,P),E=a.slice(P,a.length)),_=resolveRelativePath(_??a,f),{fullPath:_+w+E,path:_,query:x,hash:decode(E)}}function stringifyURL(e,a){const f=a.query?e(a.query):"";return a.path+(f&&"?")+f+(a.hash||"")}function stripBase(e,a){return!a||!e.toLowerCase().startsWith(a.toLowerCase())?e:e.slice(a.length)||"/"}function isSameRouteLocation(e,a,f){const _=a.matched.length-1,x=f.matched.length-1;return _>-1&&_===x&&isSameRouteRecord(a.matched[_],f.matched[x])&&isSameRouteLocationParams(a.params,f.params)&&e(a.query)===e(f.query)&&a.hash===f.hash}function isSameRouteRecord(e,a){return(e.aliasOf||e)===(a.aliasOf||a)}function isSameRouteLocationParams(e,a){if(Object.keys(e).length!==Object.keys(a).length)return!1;for(var f in e)if(!isSameRouteLocationParamsValue(e[f],a[f]))return!1;return!0}function isSameRouteLocationParamsValue(e,a){return isArray(e)?isEquivalentArray(e,a):isArray(a)?isEquivalentArray(a,e):e?.valueOf()===a?.valueOf()}function isEquivalentArray(e,a){return isArray(a)?e.length===a.length&&e.every((f,_)=>f===a[_]):e.length===1&&e[0]===a}function resolveRelativePath(e,a){if(e.startsWith("/"))return e;if(!e)return a;const f=a.split("/"),_=e.split("/"),x=_[_.length-1];(x===".."||x===".")&&_.push("");let w=f.length-1,E,P;for(E=0;E<_.length;E++)if(P=_[E],P!==".")if(P==="..")w>1&&w--;else break;return f.slice(0,w).join("/")+"/"+_.slice(E).join("/")}const START_LOCATION_NORMALIZED={path:"/",name:void 0,params:{},query:{},hash:"",fullPath:"/",matched:[],meta:{},redirectedFrom:void 0};let NavigationType=(function(e){return e.pop="pop",e.push="push",e})({}),NavigationDirection=(function(e){return e.back="back",e.forward="forward",e.unknown="",e})({});function normalizeBase(e){if(!e)if(isBrowser){const a=document.querySelector("base");e=a&&a.getAttribute("href")||"/",e=e.replace(/^\w+:\/\/[^\/]+/,"")}else e="/";return e[0]!=="/"&&e[0]!=="#"&&(e="/"+e),removeTrailingSlash(e)}const BEFORE_HASH_RE=/^[^#]+#/;function createHref(e,a){return e.replace(BEFORE_HASH_RE,"#")+a}function getElementPosition(e,a){const f=document.documentElement.getBoundingClientRect(),_=e.getBoundingClientRect();return{behavior:a.behavior,left:_.left-f.left-(a.left||0),top:_.top-f.top-(a.top||0)}}const computeScrollPosition=()=>({left:window.scrollX,top:window.scrollY});function scrollToPosition(e){let a;if("el"in e){const f=e.el,_=typeof f=="string"&&f.startsWith("#"),x=typeof f=="string"?_?document.getElementById(f.slice(1)):document.querySelector(f):f;if(!x)return;a=getElementPosition(x,e)}else a=e;"scrollBehavior"in document.documentElement.style?window.scrollTo(a):window.scrollTo(a.left!=null?a.left:window.scrollX,a.top!=null?a.top:window.scrollY)}function getScrollKey(e,a){return(history.state?history.state.position-a:-1)+e}const scrollPositions=new Map;function saveScrollPosition(e,a){scrollPositions.set(e,a)}function getSavedScrollPosition(e){const a=scrollPositions.get(e);return scrollPositions.delete(e),a}function isRouteLocation(e){return typeof e=="string"||e&&typeof e=="object"}function isRouteName(e){return typeof e=="string"||typeof e=="symbol"}let ErrorTypes=(function(e){return e[e.MATCHER_NOT_FOUND=1]="MATCHER_NOT_FOUND",e[e.NAVIGATION_GUARD_REDIRECT=2]="NAVIGATION_GUARD_REDIRECT",e[e.NAVIGATION_ABORTED=4]="NAVIGATION_ABORTED",e[e.NAVIGATION_CANCELLED=8]="NAVIGATION_CANCELLED",e[e.NAVIGATION_DUPLICATED=16]="NAVIGATION_DUPLICATED",e})({});const NavigationFailureSymbol=Symbol("");ErrorTypes.MATCHER_NOT_FOUND+"",ErrorTypes.NAVIGATION_GUARD_REDIRECT+"",ErrorTypes.NAVIGATION_ABORTED+"",ErrorTypes.NAVIGATION_CANCELLED+"",ErrorTypes.NAVIGATION_DUPLICATED+"";function createRouterError(e,a){return assign(new Error,{type:e,[NavigationFailureSymbol]:!0},a)}function isNavigationFailure(e,a){return e instanceof Error&&NavigationFailureSymbol in e&&(a==null||!!(e.type&a))}const propertiesToLog=["params","query","hash"];function stringifyRoute(e){if(typeof e=="string")return e;if(e.path!=null)return e.path;const a={};for(const f of propertiesToLog)f in e&&(a[f]=e[f]);return JSON.stringify(a,null,2)}function parseQuery(e){const a={};if(e===""||e==="?")return a;const f=(e[0]==="?"?e.slice(1):e).split("&");for(let _=0;_<f.length;++_){const x=f[_].replace(PLUS_RE," "),w=x.indexOf("="),E=decode(w<0?x:x.slice(0,w)),P=w<0?null:decode(x.slice(w+1));if(E in a){let C=a[E];isArray(C)||(C=a[E]=[C]),C.push(P)}else a[E]=P}return a}function stringifyQuery(e){let a="";for(let f in e){const _=e[f];if(f=encodeQueryKey(f),_==null){_!==void 0&&(a+=(a.length?"&":"")+f);continue}(isArray(_)?_.map(x=>x&&encodeQueryValue(x)):[_&&encodeQueryValue(_)]).forEach(x=>{x!==void 0&&(a+=(a.length?"&":"")+f,x!=null&&(a+="="+x))})}return a}function normalizeQuery(e){const a={};for(const f in e){const _=e[f];_!==void 0&&(a[f]=isArray(_)?_.map(x=>x==null?null:""+x):_==null?_:""+_)}return a}const matchedRouteKey=Symbol(""),viewDepthKey=Symbol(""),routerKey=Symbol(""),routeLocationKey=Symbol(""),routerViewLocationKey=Symbol("");function useCallbacks(){let e=[];function a(_){return e.push(_),()=>{const x=e.indexOf(_);x>-1&&e.splice(x,1)}}function f(){e=[]}return{add:a,list:()=>e.slice(),reset:f}}function guardToPromiseFn(e,a,f,_,x,w=E=>E()){const E=_&&(_.enterCallbacks[x]=_.enterCallbacks[x]||[]);return()=>new Promise((P,C)=>{const M=Y=>{Y===!1?C(createRouterError(ErrorTypes.NAVIGATION_ABORTED,{from:f,to:a})):Y instanceof Error?C(Y):isRouteLocation(Y)?C(createRouterError(ErrorTypes.NAVIGATION_GUARD_REDIRECT,{from:a,to:Y})):(E&&_.enterCallbacks[x]===E&&typeof Y=="function"&&E.push(Y),P())},B=w(()=>e.call(_&&_.instances[x],a,f,M));let z=Promise.resolve(B);e.length<3&&(z=z.then(M)),z.catch(Y=>C(Y))})}function extractComponentsGuards(e,a,f,_,x=w=>w()){const w=[];for(const E of e)for(const P in E.components){let C=E.components[P];if(!(a!=="beforeRouteEnter"&&!E.instances[P]))if(isRouteComponent(C)){const M=(C.__vccOpts||C)[a];M&&w.push(guardToPromiseFn(M,f,_,E,P,x))}else{let M=C();w.push(()=>M.then(B=>{if(!B)throw new Error(`Couldn't resolve component "${P}" at "${E.path}"`);const z=isESModule(B)?B.default:B;E.mods[P]=B,E.components[P]=z;const Y=(z.__vccOpts||z)[a];return Y&&guardToPromiseFn(Y,f,_,E,P,x)()}))}}return w}function extractChangingRecords(e,a){const f=[],_=[],x=[],w=Math.max(a.matched.length,e.matched.length);for(let E=0;E<w;E++){const P=a.matched[E];P&&(e.matched.find(M=>isSameRouteRecord(M,P))?_.push(P):f.push(P));const C=e.matched[E];C&&(a.matched.find(M=>isSameRouteRecord(M,C))||x.push(C))}return[f,_,x]}let createBaseLocation=()=>location.protocol+"//"+location.host;function createCurrentLocation(e,a){const{pathname:f,search:_,hash:x}=a,w=e.indexOf("#");if(w>-1){let E=x.includes(e.slice(w))?e.slice(w).length:1,P=x.slice(E);return P[0]!=="/"&&(P="/"+P),stripBase(P,"")}return stripBase(f,e)+_+x}function useHistoryListeners(e,a,f,_){let x=[],w=[],E=null;const P=({state:Y})=>{const J=createCurrentLocation(e,location),X=f.value,en=a.value;let dn=0;if(Y){if(f.value=J,a.value=Y,E&&E===X){E=null;return}dn=en?Y.position-en.position:0}else _(J);x.forEach(pn=>{pn(f.value,X,{delta:dn,type:NavigationType.pop,direction:dn?dn>0?NavigationDirection.forward:NavigationDirection.back:NavigationDirection.unknown})})};function C(){E=f.value}function M(Y){x.push(Y);const J=()=>{const X=x.indexOf(Y);X>-1&&x.splice(X,1)};return w.push(J),J}function B(){if(document.visibilityState==="hidden"){const{history:Y}=window;if(!Y.state)return;Y.replaceState(assign({},Y.state,{scroll:computeScrollPosition()}),"")}}function z(){for(const Y of w)Y();w=[],window.removeEventListener("popstate",P),window.removeEventListener("pagehide",B),document.removeEventListener("visibilitychange",B)}return window.addEventListener("popstate",P),window.addEventListener("pagehide",B),document.addEventListener("visibilitychange",B),{pauseListeners:C,listen:M,destroy:z}}function buildState(e,a,f,_=!1,x=!1){return{back:e,current:a,forward:f,replaced:_,position:window.history.length,scroll:x?computeScrollPosition():null}}function useHistoryStateNavigation(e){const{history:a,location:f}=window,_={value:createCurrentLocation(e,f)},x={value:a.state};x.value||w(_.value,{back:null,current:_.value,forward:null,position:a.length-1,replaced:!0,scroll:null},!0);function w(C,M,B){const z=e.indexOf("#"),Y=z>-1?(f.host&&document.querySelector("base")?e:e.slice(z))+C:createBaseLocation()+e+C;try{a[B?"replaceState":"pushState"](M,"",Y),x.value=M}catch(J){console.error(J),f[B?"replace":"assign"](Y)}}function E(C,M){w(C,assign({},a.state,buildState(x.value.back,C,x.value.forward,!0),M,{position:x.value.position}),!0),_.value=C}function P(C,M){const B=assign({},x.value,a.state,{forward:C,scroll:computeScrollPosition()});w(B.current,B,!0),w(C,assign({},buildState(_.value,C,null),{position:B.position+1},M),!1),_.value=C}return{location:_,state:x,push:P,replace:E}}function createWebHistory(e){e=normalizeBase(e);const a=useHistoryStateNavigation(e),f=useHistoryListeners(e,a.state,a.location,a.replace);function _(w,E=!0){E||f.pauseListeners(),history.go(w)}const x=assign({location:"",base:e,go:_,createHref:createHref.bind(null,e)},a,f);return Object.defineProperty(x,"location",{enumerable:!0,get:()=>a.location.value}),Object.defineProperty(x,"state",{enumerable:!0,get:()=>a.state.value}),x}function createWebHashHistory(e){return e=location.host?e||location.pathname+location.search:"",e.includes("#")||(e+="#"),createWebHistory(e)}let TokenType=(function(e){return e[e.Static=0]="Static",e[e.Param=1]="Param",e[e.Group=2]="Group",e})({});var TokenizerState=(function(e){return e[e.Static=0]="Static",e[e.Param=1]="Param",e[e.ParamRegExp=2]="ParamRegExp",e[e.ParamRegExpEnd=3]="ParamRegExpEnd",e[e.EscapeNext=4]="EscapeNext",e})(TokenizerState||{});const ROOT_TOKEN={type:TokenType.Static,value:""},VALID_PARAM_RE=/[a-zA-Z0-9_]/;function tokenizePath(e){if(!e)return[[]];if(e==="/")return[[ROOT_TOKEN]];if(!e.startsWith("/"))throw new Error(`Invalid path "${e}"`);function a(J){throw new Error(`ERR (${f})/"${M}": ${J}`)}let f=TokenizerState.Static,_=f;const x=[];let w;function E(){w&&x.push(w),w=[]}let P=0,C,M="",B="";function z(){M&&(f===TokenizerState.Static?w.push({type:TokenType.Static,value:M}):f===TokenizerState.Param||f===TokenizerState.ParamRegExp||f===TokenizerState.ParamRegExpEnd?(w.length>1&&(C==="*"||C==="+")&&a(`A repeatable param (${M}) must be alone in its segment. eg: '/:ids+.`),w.push({type:TokenType.Param,value:M,regexp:B,repeatable:C==="*"||C==="+",optional:C==="*"||C==="?"})):a("Invalid state to consume buffer"),M="")}function Y(){M+=C}for(;P<e.length;){if(C=e[P++],C==="\\"&&f!==TokenizerState.ParamRegExp){_=f,f=TokenizerState.EscapeNext;continue}switch(f){case TokenizerState.Static:C==="/"?(M&&z(),E()):C===":"?(z(),f=TokenizerState.Param):Y();break;case TokenizerState.EscapeNext:Y(),f=_;break;case TokenizerState.Param:C==="("?f=TokenizerState.ParamRegExp:VALID_PARAM_RE.test(C)?Y():(z(),f=TokenizerState.Static,C!=="*"&&C!=="?"&&C!=="+"&&P--);break;case TokenizerState.ParamRegExp:C===")"?B[B.length-1]=="\\"?B=B.slice(0,-1)+C:f=TokenizerState.ParamRegExpEnd:B+=C;break;case TokenizerState.ParamRegExpEnd:z(),f=TokenizerState.Static,C!=="*"&&C!=="?"&&C!=="+"&&P--,B="";break;default:a("Unknown state");break}}return f===TokenizerState.ParamRegExp&&a(`Unfinished custom RegExp for param "${M}"`),z(),E(),x}const BASE_PARAM_PATTERN="[^/]+?",BASE_PATH_PARSER_OPTIONS={sensitive:!1,strict:!1,start:!0,end:!0};var PathScore=(function(e){return e[e._multiplier=10]="_multiplier",e[e.Root=90]="Root",e[e.Segment=40]="Segment",e[e.SubSegment=30]="SubSegment",e[e.Static=40]="Static",e[e.Dynamic=20]="Dynamic",e[e.BonusCustomRegExp=10]="BonusCustomRegExp",e[e.BonusWildcard=-50]="BonusWildcard",e[e.BonusRepeatable=-20]="BonusRepeatable",e[e.BonusOptional=-8]="BonusOptional",e[e.BonusStrict=.7000000000000001]="BonusStrict",e[e.BonusCaseSensitive=.25]="BonusCaseSensitive",e})(PathScore||{});const REGEX_CHARS_RE=/[.+*?^${}()[\]/\\]/g;function tokensToParser(e,a){const f=assign({},BASE_PATH_PARSER_OPTIONS,a),_=[];let x=f.start?"^":"";const w=[];for(const M of e){const B=M.length?[]:[PathScore.Root];f.strict&&!M.length&&(x+="/");for(let z=0;z<M.length;z++){const Y=M[z];let J=PathScore.Segment+(f.sensitive?PathScore.BonusCaseSensitive:0);if(Y.type===TokenType.Static)z||(x+="/"),x+=Y.value.replace(REGEX_CHARS_RE,"\\$&"),J+=PathScore.Static;else if(Y.type===TokenType.Param){const{value:X,repeatable:en,optional:dn,regexp:pn}=Y;w.push({name:X,repeatable:en,optional:dn});const an=pn||BASE_PARAM_PATTERN;if(an!==BASE_PARAM_PATTERN){J+=PathScore.BonusCustomRegExp;try{`${an}`}catch(fn){throw new Error(`Invalid custom RegExp for param "${X}" (${an}): `+fn.message)}}let un=en?`((?:${an})(?:/(?:${an}))*)`:`(${an})`;z||(un=dn&&M.length<2?`(?:/${un})`:"/"+un),dn&&(un+="?"),x+=un,J+=PathScore.Dynamic,dn&&(J+=PathScore.BonusOptional),en&&(J+=PathScore.BonusRepeatable),an===".*"&&(J+=PathScore.BonusWildcard)}B.push(J)}_.push(B)}if(f.strict&&f.end){const M=_.length-1;_[M][_[M].length-1]+=PathScore.BonusStrict}f.strict||(x+="/?"),f.end?x+="$":f.strict&&!x.endsWith("/")&&(x+="(?:/|$)");const E=new RegExp(x,f.sensitive?"":"i");function P(M){const B=M.match(E),z={};if(!B)return null;for(let Y=1;Y<B.length;Y++){const J=B[Y]||"",X=w[Y-1];z[X.name]=J&&X.repeatable?J.split("/"):J}return z}function C(M){let B="",z=!1;for(const Y of e){(!z||!B.endsWith("/"))&&(B+="/"),z=!1;for(const J of Y)if(J.type===TokenType.Static)B+=J.value;else if(J.type===TokenType.Param){const{value:X,repeatable:en,optional:dn}=J,pn=X in M?M[X]:"";if(isArray(pn)&&!en)throw new Error(`Provided param "${X}" is an array but it is not repeatable (* or + modifiers)`);const an=isArray(pn)?pn.join("/"):pn;if(!an)if(dn)Y.length<2&&(B.endsWith("/")?B=B.slice(0,-1):z=!0);else throw new Error(`Missing required param "${X}"`);B+=an}}return B||"/"}return{re:E,score:_,keys:w,parse:P,stringify:C}}function compareScoreArray(e,a){let f=0;for(;f<e.length&&f<a.length;){const _=a[f]-e[f];if(_)return _;f++}return e.length<a.length?e.length===1&&e[0]===PathScore.Static+PathScore.Segment?-1:1:e.length>a.length?a.length===1&&a[0]===PathScore.Static+PathScore.Segment?1:-1:0}function comparePathParserScore(e,a){let f=0;const _=e.score,x=a.score;for(;f<_.length&&f<x.length;){const w=compareScoreArray(_[f],x[f]);if(w)return w;f++}if(Math.abs(x.length-_.length)===1){if(isLastScoreNegative(_))return 1;if(isLastScoreNegative(x))return-1}return x.length-_.length}function isLastScoreNegative(e){const a=e[e.length-1];return e.length>0&&a[a.length-1]<0}const PATH_PARSER_OPTIONS_DEFAULTS={strict:!1,end:!0,sensitive:!1};function createRouteRecordMatcher(e,a,f){const _=tokensToParser(tokenizePath(e.path),f),x=assign(_,{record:e,parent:a,children:[],alias:[]});return a&&!x.record.aliasOf==!a.record.aliasOf&&a.children.push(x),x}function createRouterMatcher(e,a){const f=[],_=new Map;a=mergeOptions(PATH_PARSER_OPTIONS_DEFAULTS,a);function x(z){return _.get(z)}function w(z,Y,J){const X=!J,en=normalizeRouteRecord(z);en.aliasOf=J&&J.record;const dn=mergeOptions(a,z),pn=[en];if("alias"in z){const fn=typeof z.alias=="string"?[z.alias]:z.alias;for(const mn of fn)pn.push(normalizeRouteRecord(assign({},en,{components:J?J.record.components:en.components,path:mn,aliasOf:J?J.record:en})))}let an,un;for(const fn of pn){const{path:mn}=fn;if(Y&&mn[0]!=="/"){const Rn=Y.record.path,An=Rn[Rn.length-1]==="/"?"":"/";fn.path=Y.record.path+(mn&&An+mn)}if(an=createRouteRecordMatcher(fn,Y,dn),J?J.alias.push(an):(un=un||an,un!==an&&un.alias.push(an),X&&z.name&&!isAliasRecord(an)&&E(z.name)),isMatchable(an)&&C(an),en.children){const Rn=en.children;for(let An=0;An<Rn.length;An++)w(Rn[An],an,J&&J.children[An])}J=J||an}return un?()=>{E(un)}:noop}function E(z){if(isRouteName(z)){const Y=_.get(z);Y&&(_.delete(z),f.splice(f.indexOf(Y),1),Y.children.forEach(E),Y.alias.forEach(E))}else{const Y=f.indexOf(z);Y>-1&&(f.splice(Y,1),z.record.name&&_.delete(z.record.name),z.children.forEach(E),z.alias.forEach(E))}}function P(){return f}function C(z){const Y=findInsertionIndex(z,f);f.splice(Y,0,z),z.record.name&&!isAliasRecord(z)&&_.set(z.record.name,z)}function M(z,Y){let J,X={},en,dn;if("name"in z&&z.name){if(J=_.get(z.name),!J)throw createRouterError(ErrorTypes.MATCHER_NOT_FOUND,{location:z});dn=J.record.name,X=assign(pickParams(Y.params,J.keys.filter(un=>!un.optional).concat(J.parent?J.parent.keys.filter(un=>un.optional):[]).map(un=>un.name)),z.params&&pickParams(z.params,J.keys.map(un=>un.name))),en=J.stringify(X)}else if(z.path!=null)en=z.path,J=f.find(un=>un.re.test(en)),J&&(X=J.parse(en),dn=J.record.name);else{if(J=Y.name?_.get(Y.name):f.find(un=>un.re.test(Y.path)),!J)throw createRouterError(ErrorTypes.MATCHER_NOT_FOUND,{location:z,currentLocation:Y});dn=J.record.name,X=assign({},Y.params,z.params),en=J.stringify(X)}const pn=[];let an=J;for(;an;)pn.unshift(an.record),an=an.parent;return{name:dn,path:en,params:X,matched:pn,meta:mergeMetaFields(pn)}}e.forEach(z=>w(z));function B(){f.length=0,_.clear()}return{addRoute:w,resolve:M,removeRoute:E,clearRoutes:B,getRoutes:P,getRecordMatcher:x}}function pickParams(e,a){const f={};for(const _ of a)_ in e&&(f[_]=e[_]);return f}function normalizeRouteRecord(e){const a={path:e.path,redirect:e.redirect,name:e.name,meta:e.meta||{},aliasOf:e.aliasOf,beforeEnter:e.beforeEnter,props:normalizeRecordProps(e),children:e.children||[],instances:{},leaveGuards:new Set,updateGuards:new Set,enterCallbacks:{},components:"components"in e?e.components||null:e.component&&{default:e.component}};return Object.defineProperty(a,"mods",{value:{}}),a}function normalizeRecordProps(e){const a={},f=e.props||!1;if("component"in e)a.default=f;else for(const _ in e.components)a[_]=typeof f=="object"?f[_]:f;return a}function isAliasRecord(e){for(;e;){if(e.record.aliasOf)return!0;e=e.parent}return!1}function mergeMetaFields(e){return e.reduce((a,f)=>assign(a,f.meta),{})}function findInsertionIndex(e,a){let f=0,_=a.length;for(;f!==_;){const w=f+_>>1;comparePathParserScore(e,a[w])<0?_=w:f=w+1}const x=getInsertionAncestor(e);return x&&(_=a.lastIndexOf(x,_-1)),_}function getInsertionAncestor(e){let a=e;for(;a=a.parent;)if(isMatchable(a)&&comparePathParserScore(e,a)===0)return a}function isMatchable({record:e}){return!!(e.name||e.components&&Object.keys(e.components).length||e.redirect)}function useLink(e){const a=inject(routerKey),f=inject(routeLocationKey),_=computed(()=>{const C=unref(e.to);return a.resolve(C)}),x=computed(()=>{const{matched:C}=_.value,{length:M}=C,B=C[M-1],z=f.matched;if(!B||!z.length)return-1;const Y=z.findIndex(isSameRouteRecord.bind(null,B));if(Y>-1)return Y;const J=getOriginalPath(C[M-2]);return M>1&&getOriginalPath(B)===J&&z[z.length-1].path!==J?z.findIndex(isSameRouteRecord.bind(null,C[M-2])):Y}),w=computed(()=>x.value>-1&&includesParams(f.params,_.value.params)),E=computed(()=>x.value>-1&&x.value===f.matched.length-1&&isSameRouteLocationParams(f.params,_.value.params));function P(C={}){if(guardEvent(C)){const M=a[unref(e.replace)?"replace":"push"](unref(e.to)).catch(noop);return e.viewTransition&&typeof document<"u"&&"startViewTransition"in document&&document.startViewTransition(()=>M),M}return Promise.resolve()}return{route:_,href:computed(()=>_.value.href),isActive:w,isExactActive:E,navigate:P}}function preferSingleVNode(e){return e.length===1?e[0]:e}const RouterLinkImpl=defineComponent({name:"RouterLink",compatConfig:{MODE:3},props:{to:{type:[String,Object],required:!0},replace:Boolean,activeClass:String,exactActiveClass:String,custom:Boolean,ariaCurrentValue:{type:String,default:"page"},viewTransition:Boolean},useLink,setup(e,{slots:a}){const f=reactive(useLink(e)),{options:_}=inject(routerKey),x=computed(()=>({[getLinkClass(e.activeClass,_.linkActiveClass,"router-link-active")]:f.isActive,[getLinkClass(e.exactActiveClass,_.linkExactActiveClass,"router-link-exact-active")]:f.isExactActive}));return()=>{const w=a.default&&preferSingleVNode(a.default(f));return e.custom?w:h("a",{"aria-current":f.isExactActive?e.ariaCurrentValue:null,href:f.href,onClick:f.navigate,class:x.value},w)}}}),RouterLink=RouterLinkImpl;function guardEvent(e){if(!(e.metaKey||e.altKey||e.ctrlKey||e.shiftKey)&&!e.defaultPrevented&&!(e.button!==void 0&&e.button!==0)){if(e.currentTarget&&e.currentTarget.getAttribute){const a=e.currentTarget.getAttribute("target");if(/\b_blank\b/i.test(a))return}return e.preventDefault&&e.preventDefault(),!0}}function includesParams(e,a){for(const f in a){const _=a[f],x=e[f];if(typeof _=="string"){if(_!==x)return!1}else if(!isArray(x)||x.length!==_.length||_.some((w,E)=>w.valueOf()!==x[E].valueOf()))return!1}return!0}function getOriginalPath(e){return e?e.aliasOf?e.aliasOf.path:e.path:""}const getLinkClass=(e,a,f)=>e??a??f,RouterViewImpl=defineComponent({name:"RouterView",inheritAttrs:!1,props:{name:{type:String,default:"default"},route:Object},compatConfig:{MODE:3},setup(e,{attrs:a,slots:f}){const _=inject(routerViewLocationKey),x=computed(()=>e.route||_.value),w=inject(viewDepthKey,0),E=computed(()=>{let M=unref(w);const{matched:B}=x.value;let z;for(;(z=B[M])&&!z.components;)M++;return M}),P=computed(()=>x.value.matched[E.value]);provide(viewDepthKey,computed(()=>E.value+1)),provide(matchedRouteKey,P),provide(routerViewLocationKey,x);const C=ref();return watch(()=>[C.value,P.value,e.name],([M,B,z],[Y,J,X])=>{B&&(B.instances[z]=M,J&&J!==B&&M&&M===Y&&(B.leaveGuards.size||(B.leaveGuards=J.leaveGuards),B.updateGuards.size||(B.updateGuards=J.updateGuards))),M&&B&&(!J||!isSameRouteRecord(B,J)||!Y)&&(B.enterCallbacks[z]||[]).forEach(en=>en(M))},{flush:"post"}),()=>{const M=x.value,B=e.name,z=P.value,Y=z&&z.components[B];if(!Y)return normalizeSlot(f.default,{Component:Y,route:M});const J=z.props[B],X=J?J===!0?M.params:typeof J=="function"?J(M):J:null,dn=h(Y,assign({},X,a,{onVnodeUnmounted:pn=>{pn.component.isUnmounted&&(z.instances[B]=null)},ref:C}));return normalizeSlot(f.default,{Component:dn,route:M})||dn}}});function normalizeSlot(e,a){if(!e)return null;const f=e(a);return f.length===1?f[0]:f}const RouterView=RouterViewImpl;function createRouter(e){const a=createRouterMatcher(e.routes,e),f=e.parseQuery||parseQuery,_=e.stringifyQuery||stringifyQuery,x=e.history,w=useCallbacks(),E=useCallbacks(),P=useCallbacks(),C=shallowRef(START_LOCATION_NORMALIZED);let M=START_LOCATION_NORMALIZED;isBrowser&&e.scrollBehavior&&"scrollRestoration"in history&&(history.scrollRestoration="manual");const B=applyToParams.bind(null,vn=>""+vn),z=applyToParams.bind(null,encodeParam),Y=applyToParams.bind(null,decode);function J(vn,Nn){let Dn,Hn;return isRouteName(vn)?(Dn=a.getRecordMatcher(vn),Hn=Nn):Hn=vn,a.addRoute(Hn,Dn)}function X(vn){const Nn=a.getRecordMatcher(vn);Nn&&a.removeRoute(Nn)}function en(){return a.getRoutes().map(vn=>vn.record)}function dn(vn){return!!a.getRecordMatcher(vn)}function pn(vn,Nn){if(Nn=assign({},Nn||C.value),typeof vn=="string"){const rn=parseURL(f,vn,Nn.path),yn=a.resolve({path:rn.path},Nn),kn=x.createHref(rn.fullPath);return assign(rn,yn,{params:Y(yn.params),hash:decode(rn.hash),redirectedFrom:void 0,href:kn})}let Dn;if(vn.path!=null)Dn=assign({},vn,{path:parseURL(f,vn.path,Nn.path).path});else{const rn=assign({},vn.params);for(const yn in rn)rn[yn]==null&&delete rn[yn];Dn=assign({},vn,{params:z(rn)}),Nn.params=z(Nn.params)}const Hn=a.resolve(Dn,Nn),Wn=vn.hash||"";Hn.params=B(Y(Hn.params));const nn=stringifyURL(_,assign({},vn,{hash:encodeHash(Wn),path:Hn.path})),tn=x.createHref(nn);return assign({fullPath:nn,hash:Wn,query:_===stringifyQuery?normalizeQuery(vn.query):vn.query||{}},Hn,{redirectedFrom:void 0,href:tn})}function an(vn){return typeof vn=="string"?parseURL(f,vn,C.value.path):assign({},vn)}function un(vn,Nn){if(M!==vn)return createRouterError(ErrorTypes.NAVIGATION_CANCELLED,{from:Nn,to:vn})}function fn(vn){return An(vn)}function mn(vn){return fn(assign(an(vn),{replace:!0}))}function Rn(vn,Nn){const Dn=vn.matched[vn.matched.length-1];if(Dn&&Dn.redirect){const{redirect:Hn}=Dn;let Wn=typeof Hn=="function"?Hn(vn,Nn):Hn;return typeof Wn=="string"&&(Wn=Wn.includes("?")||Wn.includes("#")?Wn=an(Wn):{path:Wn},Wn.params={}),assign({query:vn.query,hash:vn.hash,params:Wn.path!=null?{}:vn.params},Wn)}}function An(vn,Nn){const Dn=M=pn(vn),Hn=C.value,Wn=vn.state,nn=vn.force,tn=vn.replace===!0,rn=Rn(Dn,Hn);if(rn)return An(assign(an(rn),{state:typeof rn=="object"?assign({},Wn,rn.state):Wn,force:nn,replace:tn}),Nn||Dn);const yn=Dn;yn.redirectedFrom=Nn;let kn;return!nn&&isSameRouteLocation(_,Hn,Dn)&&(kn=createRouterError(ErrorTypes.NAVIGATION_DUPLICATED,{to:yn,from:Hn}),Un(Hn,Hn,!0,!1)),(kn?Promise.resolve(kn):Tn(yn,Hn)).catch(Sn=>isNavigationFailure(Sn)?isNavigationFailure(Sn,ErrorTypes.NAVIGATION_GUARD_REDIRECT)?Sn:Xn(Sn):_n(Sn,yn,Hn)).then(Sn=>{if(Sn){if(isNavigationFailure(Sn,ErrorTypes.NAVIGATION_GUARD_REDIRECT))return An(assign({replace:tn},an(Sn.to),{state:typeof Sn.to=="object"?assign({},Wn,Sn.to.state):Wn,force:nn}),Nn||yn)}else Sn=cn(yn,Hn,!0,tn,Wn);return gn(yn,Hn,Sn),Sn})}function sn(vn,Nn){const Dn=un(vn,Nn);return Dn?Promise.reject(Dn):Promise.resolve()}function wn(vn){const Nn=te.values().next().value;return Nn&&typeof Nn.runWithContext=="function"?Nn.runWithContext(vn):vn()}function Tn(vn,Nn){let Dn;const[Hn,Wn,nn]=extractChangingRecords(vn,Nn);Dn=extractComponentsGuards(Hn.reverse(),"beforeRouteLeave",vn,Nn);for(const rn of Hn)rn.leaveGuards.forEach(yn=>{Dn.push(guardToPromiseFn(yn,vn,Nn))});const tn=sn.bind(null,vn,Nn);return Dn.push(tn),ne(Dn).then(()=>{Dn=[];for(const rn of w.list())Dn.push(guardToPromiseFn(rn,vn,Nn));return Dn.push(tn),ne(Dn)}).then(()=>{Dn=extractComponentsGuards(Wn,"beforeRouteUpdate",vn,Nn);for(const rn of Wn)rn.updateGuards.forEach(yn=>{Dn.push(guardToPromiseFn(yn,vn,Nn))});return Dn.push(tn),ne(Dn)}).then(()=>{Dn=[];for(const rn of nn)if(rn.beforeEnter)if(isArray(rn.beforeEnter))for(const yn of rn.beforeEnter)Dn.push(guardToPromiseFn(yn,vn,Nn));else Dn.push(guardToPromiseFn(rn.beforeEnter,vn,Nn));return Dn.push(tn),ne(Dn)}).then(()=>(vn.matched.forEach(rn=>rn.enterCallbacks={}),Dn=extractComponentsGuards(nn,"beforeRouteEnter",vn,Nn,wn),Dn.push(tn),ne(Dn))).then(()=>{Dn=[];for(const rn of E.list())Dn.push(guardToPromiseFn(rn,vn,Nn));return Dn.push(tn),ne(Dn)}).catch(rn=>isNavigationFailure(rn,ErrorTypes.NAVIGATION_CANCELLED)?rn:Promise.reject(rn))}function gn(vn,Nn,Dn){P.list().forEach(Hn=>wn(()=>Hn(vn,Nn,Dn)))}function cn(vn,Nn,Dn,Hn,Wn){const nn=un(vn,Nn);if(nn)return nn;const tn=Nn===START_LOCATION_NORMALIZED,rn=isBrowser?history.state:{};Dn&&(Hn||tn?x.replace(vn.fullPath,assign({scroll:tn&&rn&&rn.scroll},Wn)):x.push(vn.fullPath,Wn)),C.value=vn,Un(vn,Nn,Dn,tn),Xn()}let On;function En(){On||(On=x.listen((vn,Nn,Dn)=>{if(!Kn.listening)return;const Hn=pn(vn),Wn=Rn(Hn,Kn.currentRoute.value);if(Wn){An(assign(Wn,{replace:!0,force:!0}),Hn).catch(noop);return}M=Hn;const nn=C.value;isBrowser&&saveScrollPosition(getScrollKey(nn.fullPath,Dn.delta),computeScrollPosition()),Tn(Hn,nn).catch(tn=>isNavigationFailure(tn,ErrorTypes.NAVIGATION_ABORTED|ErrorTypes.NAVIGATION_CANCELLED)?tn:isNavigationFailure(tn,ErrorTypes.NAVIGATION_GUARD_REDIRECT)?(An(assign(an(tn.to),{force:!0}),Hn).then(rn=>{isNavigationFailure(rn,ErrorTypes.NAVIGATION_ABORTED|ErrorTypes.NAVIGATION_DUPLICATED)&&!Dn.delta&&Dn.type===NavigationType.pop&&x.go(-1,!1)}).catch(noop),Promise.reject()):(Dn.delta&&x.go(-Dn.delta,!1),_n(tn,Hn,nn))).then(tn=>{tn=tn||cn(Hn,nn,!1),tn&&(Dn.delta&&!isNavigationFailure(tn,ErrorTypes.NAVIGATION_CANCELLED)?x.go(-Dn.delta,!1):Dn.type===NavigationType.pop&&isNavigationFailure(tn,ErrorTypes.NAVIGATION_ABORTED|ErrorTypes.NAVIGATION_DUPLICATED)&&x.go(-1,!1)),gn(Hn,nn,tn)}).catch(noop)}))}let Ln=useCallbacks(),qn=useCallbacks(),Mn;function _n(vn,Nn,Dn){Xn(vn);const Hn=qn.list();return Hn.length?Hn.forEach(Wn=>Wn(vn,Nn,Dn)):console.error(vn),Promise.reject(vn)}function Gn(){return Mn&&C.value!==START_LOCATION_NORMALIZED?Promise.resolve():new Promise((vn,Nn)=>{Ln.add([vn,Nn])})}function Xn(vn){return Mn||(Mn=!vn,En(),Ln.list().forEach(([Nn,Dn])=>vn?Dn(vn):Nn()),Ln.reset()),vn}function Un(vn,Nn,Dn,Hn){const{scrollBehavior:Wn}=e;if(!isBrowser||!Wn)return Promise.resolve();const nn=!Dn&&getSavedScrollPosition(getScrollKey(vn.fullPath,0))||(Hn||!Dn)&&history.state&&history.state.scroll||null;return nextTick$1().then(()=>Wn(vn,Nn,nn)).then(tn=>tn&&scrollToPosition(tn)).catch(tn=>_n(tn,vn,Nn))}const Yn=vn=>x.go(vn);let Zn;const te=new Set,Kn={currentRoute:C,listening:!0,addRoute:J,removeRoute:X,clearRoutes:a.clearRoutes,hasRoute:dn,getRoutes:en,resolve:pn,options:e,push:fn,replace:mn,go:Yn,back:()=>Yn(-1),forward:()=>Yn(1),beforeEach:w.add,beforeResolve:E.add,afterEach:P.add,onError:qn.add,isReady:Gn,install(vn){vn.component("RouterLink",RouterLink),vn.component("RouterView",RouterView),vn.config.globalProperties.$router=Kn,Object.defineProperty(vn.config.globalProperties,"$route",{enumerable:!0,get:()=>unref(C)}),isBrowser&&!Zn&&C.value===START_LOCATION_NORMALIZED&&(Zn=!0,fn(x.location).catch(Hn=>{}));const Nn={};for(const Hn in START_LOCATION_NORMALIZED)Object.defineProperty(Nn,Hn,{get:()=>C.value[Hn],enumerable:!0});vn.provide(routerKey,Kn),vn.provide(routeLocationKey,shallowReactive(Nn)),vn.provide(routerViewLocationKey,C);const Dn=vn.unmount;te.add(vn),vn.unmount=function(){te.delete(vn),te.size<1&&(M=START_LOCATION_NORMALIZED,On&&On(),On=null,C.value=START_LOCATION_NORMALIZED,Zn=!1,Mn=!1),Dn()}}};function ne(vn){return vn.reduce((Nn,Dn)=>Nn.then(()=>wn(Dn)),Promise.resolve())}return Kn}function useRouter(){return inject(routerKey)}function useRoute(e){return inject(routeLocationKey)}const _imports_0="/images/img-headshot.jpg",_imports_1="/images/icon-line.svg",_imports_2="/images/icon-github.svg",_imports_3="/images/icon-codepen.svg",_imports_4="/images/icon-instagram.svg";function t$1(e){typeof queueMicrotask=="function"?queueMicrotask(e):Promise.resolve().then(e).catch(a=>setTimeout(()=>{throw a}))}function o$3(){let e=[],a={addEventListener(f,_,x,w){return f.addEventListener(_,x,w),a.add(()=>f.removeEventListener(_,x,w))},requestAnimationFrame(...f){let _=requestAnimationFrame(...f);a.add(()=>cancelAnimationFrame(_))},nextFrame(...f){a.requestAnimationFrame(()=>{a.requestAnimationFrame(...f)})},setTimeout(...f){let _=setTimeout(...f);a.add(()=>clearTimeout(_))},microTask(...f){let _={current:!0};return t$1(()=>{_.current&&f[0]()}),a.add(()=>{_.current=!1})},style(f,_,x){let w=f.style.getPropertyValue(_);return Object.assign(f.style,{[_]:x}),this.add(()=>{Object.assign(f.style,{[_]:w})})},group(f){let _=o$3();return f(_),this.add(()=>_.dispose())},add(f){return e.push(f),()=>{let _=e.indexOf(f);if(_>=0)for(let x of e.splice(_,1))x()}},dispose(){for(let f of e.splice(0))f()}};return a}var r$1;let n$2=Symbol("headlessui.useid"),o$2=0;const i$2=(r$1=useId)!=null?r$1:function(){return inject(n$2,()=>`${++o$2}`)()};function o$1(e){var a;if(e==null||e.value==null)return null;let f=(a=e.value.$el)!=null?a:e.value;return f instanceof Node?f:null}function u(e,a,...f){if(e in a){let x=a[e];return typeof x=="function"?x(...f):x}let _=new Error(`Tried to handle "${e}" but there is no handler defined. Only defined handlers are: ${Object.keys(a).map(x=>`"${x}"`).join(", ")}.`);throw Error.captureStackTrace&&Error.captureStackTrace(_,u),_}var i$1=Object.defineProperty,d$1=(e,a,f)=>a in e?i$1(e,a,{enumerable:!0,configurable:!0,writable:!0,value:f}):e[a]=f,n$1=(e,a,f)=>(d$1(e,typeof a!="symbol"?a+"":a,f),f);let s$2=class{constructor(){n$1(this,"current",this.detect()),n$1(this,"currentId",0)}set(a){this.current!==a&&(this.currentId=0,this.current=a)}reset(){this.set(this.detect())}nextId(){return++this.currentId}get isServer(){return this.current==="server"}get isClient(){return this.current==="client"}detect(){return typeof window>"u"||typeof document>"u"?"server":"client"}},c=new s$2;function r(e,a){if(e)return e;let f=a??"button";if(typeof f=="string"&&f.toLowerCase()==="button")return"button"}function s$1(e,a){let f=ref(r(e.value.type,e.value.as));return onMounted(()=>{f.value=r(e.value.type,e.value.as)}),watchEffect(()=>{var _;f.value||o$1(a)&&o$1(a)instanceof HTMLButtonElement&&!((_=o$1(a))!=null&&_.hasAttribute("type"))&&(f.value="button")}),f}var N$2=(e=>(e[e.None=0]="None",e[e.RenderStrategy=1]="RenderStrategy",e[e.Static=2]="Static",e))(N$2||{}),S=(e=>(e[e.Unmount=0]="Unmount",e[e.Hidden=1]="Hidden",e))(S||{});function A({visible:e=!0,features:a=0,ourProps:f,theirProps:_,...x}){var w;let E=j(_,f),P=Object.assign(x,{props:E});if(e||a&2&&E.static)return y(P);if(a&1){let C=(w=E.unmount)==null||w?0:1;return u(C,{0(){return null},1(){return y({...x,props:{...E,hidden:!0,style:{display:"none"}}})}})}return y(P)}function y({props:e,attrs:a,slots:f,slot:_,name:x}){var w,E;let{as:P,...C}=T$1(e,["unmount","static"]),M=(w=f.default)==null?void 0:w.call(f,_),B={};if(_){let z=!1,Y=[];for(let[J,X]of Object.entries(_))typeof X=="boolean"&&(z=!0),X===!0&&Y.push(J);z&&(B["data-headlessui-state"]=Y.join(" "))}if(P==="template"){if(M=b(M??[]),Object.keys(C).length>0||Object.keys(a).length>0){let[z,...Y]=M??[];if(!v(z)||Y.length>0)throw new Error(['Passing props on "template"!',"",`The current component <${x} /> is rendering a "template".`,"However we need to passthrough the following props:",Object.keys(C).concat(Object.keys(a)).map(en=>en.trim()).filter((en,dn,pn)=>pn.indexOf(en)===dn).sort((en,dn)=>en.localeCompare(dn)).map(en=>`  - ${en}`).join(`
+`],...formatTraceEntry(f))}),a}function formatTraceEntry({vnode:e,recurseCount:a}){const f=a>0?`... (${a} recursive calls)`:"",_=e.component?e.component.parent==null:!1,x=` at <${formatComponentName(e.component,e.type,_)}`,w=">"+f;return e.props?[x,...formatProps(e.props),w]:[x+w]}function formatProps(e){const a=[],f=Object.keys(e);return f.slice(0,3).forEach(_=>{a.push(...formatProp(_,e[_]))}),f.length>3&&a.push(" ..."),a}function formatProp(e,a,f){return isString(a)?(a=JSON.stringify(a),f?a:[`${e}=${a}`]):typeof a=="number"||typeof a=="boolean"||a==null?f?a:[`${e}=${a}`]:isRef(a)?(a=formatProp(e,toRaw(a.value),!0),f?a:[`${e}=Ref<`,a,">"]):isFunction(a)?[`${e}=fn${a.name?`<${a.name}>`:""}`]:(a=toRaw(a),f?a:[`${e}=`,a])}function callWithErrorHandling(e,a,f,_){try{return _?e(..._):e()}catch(x){handleError(x,a,f)}}function callWithAsyncErrorHandling(e,a,f,_){if(isFunction(e)){const x=callWithErrorHandling(e,a,f,_);return x&&isPromise(x)&&x.catch(w=>{handleError(w,a,f)}),x}if(isArray$1(e)){const x=[];for(let w=0;w<e.length;w++)x.push(callWithAsyncErrorHandling(e[w],a,f,_));return x}}function handleError(e,a,f,_=!0){const x=a?a.vnode:null,{errorHandler:w,throwUnhandledErrorInProduction:E}=a&&a.appContext.config||EMPTY_OBJ;if(a){let P=a.parent;const C=a.proxy,M=`https://vuejs.org/error-reference/#runtime-${f}`;for(;P;){const B=P.ec;if(B){for(let z=0;z<B.length;z++)if(B[z](e,C,M)===!1)return}P=P.parent}if(w){pauseTracking(),callWithErrorHandling(w,null,10,[e,C,M]),resetTracking();return}}logError(e,f,x,_,E)}function logError(e,a,f,_=!0,x=!1){if(x)throw e;console.error(e)}const queue=[];let flushIndex=-1;const pendingPostFlushCbs=[];let activePostFlushCbs=null,postFlushIndex=0;const resolvedPromise=Promise.resolve();let currentFlushPromise=null;function nextTick$1(e){const a=currentFlushPromise||resolvedPromise;return e?a.then(this?e.bind(this):e):a}function findInsertionIndex$1(e){let a=flushIndex+1,f=queue.length;for(;a<f;){const _=a+f>>>1,x=queue[_],w=getId(x);w<e||w===e&&x.flags&2?a=_+1:f=_}return a}function queueJob(e){if(!(e.flags&1)){const a=getId(e),f=queue[queue.length-1];!f||!(e.flags&2)&&a>=getId(f)?queue.push(e):queue.splice(findInsertionIndex$1(a),0,e),e.flags|=1,queueFlush()}}function queueFlush(){currentFlushPromise||(currentFlushPromise=resolvedPromise.then(flushJobs))}function queuePostFlushCb(e){isArray$1(e)?pendingPostFlushCbs.push(...e):activePostFlushCbs&&e.id===-1?activePostFlushCbs.splice(postFlushIndex+1,0,e):e.flags&1||(pendingPostFlushCbs.push(e),e.flags|=1),queueFlush()}function flushPreFlushCbs(e,a,f=flushIndex+1){for(;f<queue.length;f++){const _=queue[f];if(_&&_.flags&2){if(e&&_.id!==e.uid)continue;queue.splice(f,1),f--,_.flags&4&&(_.flags&=-2),_(),_.flags&4||(_.flags&=-2)}}}function flushPostFlushCbs(e){if(pendingPostFlushCbs.length){const a=[...new Set(pendingPostFlushCbs)].sort((f,_)=>getId(f)-getId(_));if(pendingPostFlushCbs.length=0,activePostFlushCbs){activePostFlushCbs.push(...a);return}for(activePostFlushCbs=a,postFlushIndex=0;postFlushIndex<activePostFlushCbs.length;postFlushIndex++){const f=activePostFlushCbs[postFlushIndex];f.flags&4&&(f.flags&=-2),f.flags&8||f(),f.flags&=-2}activePostFlushCbs=null,postFlushIndex=0}}const getId=e=>e.id==null?e.flags&2?-1:1/0:e.id;function flushJobs(e){try{for(flushIndex=0;flushIndex<queue.length;flushIndex++){const a=queue[flushIndex];a&&!(a.flags&8)&&(a.flags&4&&(a.flags&=-2),callWithErrorHandling(a,a.i,a.i?15:14),a.flags&4||(a.flags&=-2))}}finally{for(;flushIndex<queue.length;flushIndex++){const a=queue[flushIndex];a&&(a.flags&=-2)}flushIndex=-1,queue.length=0,flushPostFlushCbs(),currentFlushPromise=null,(queue.length||pendingPostFlushCbs.length)&&flushJobs()}}let currentRenderingInstance=null,currentScopeId=null;function setCurrentRenderingInstance(e){const a=currentRenderingInstance;return currentRenderingInstance=e,currentScopeId=e&&e.type.__scopeId||null,a}function withCtx(e,a=currentRenderingInstance,f){if(!a||e._n)return e;const _=(...x)=>{_._d&&setBlockTracking(-1);const w=setCurrentRenderingInstance(a);let E;try{E=e(...x)}finally{setCurrentRenderingInstance(w),_._d&&setBlockTracking(1)}return E};return _._n=!0,_._c=!0,_._d=!0,_}function withDirectives(e,a){if(currentRenderingInstance===null)return e;const f=getComponentPublicInstance(currentRenderingInstance),_=e.dirs||(e.dirs=[]);for(let x=0;x<a.length;x++){let[w,E,P,C=EMPTY_OBJ]=a[x];w&&(isFunction(w)&&(w={mounted:w,updated:w}),w.deep&&traverse(E),_.push({dir:w,instance:f,value:E,oldValue:void 0,arg:P,modifiers:C}))}return e}function invokeDirectiveHook(e,a,f,_){const x=e.dirs,w=a&&a.dirs;for(let E=0;E<x.length;E++){const P=x[E];w&&(P.oldValue=w[E].value);let C=P.dir[_];C&&(pauseTracking(),callWithAsyncErrorHandling(C,f,8,[e.el,P,e,a]),resetTracking())}}function provide(e,a){if(currentInstance){let f=currentInstance.provides;const _=currentInstance.parent&&currentInstance.parent.provides;_===f&&(f=currentInstance.provides=Object.create(_)),f[e]=a}}function inject(e,a,f=!1){const _=getCurrentInstance();if(_||currentApp){let x=currentApp?currentApp._context.provides:_?_.parent==null||_.ce?_.vnode.appContext&&_.vnode.appContext.provides:_.parent.provides:void 0;if(x&&e in x)return x[e];if(arguments.length>1)return f&&isFunction(a)?a.call(_&&_.proxy):a}}function hasInjectionContext(){return!!(getCurrentInstance()||currentApp)}const ssrContextKey=Symbol.for("v-scx"),useSSRContext=()=>inject(ssrContextKey);function watchEffect(e,a){return doWatch(e,null,a)}function watch(e,a,f){return doWatch(e,a,f)}function doWatch(e,a,f=EMPTY_OBJ){const{immediate:_,deep:x,flush:w,once:E}=f,P=extend$3({},f),C=a&&_||!a&&w!=="post";let M;if(isInSSRComponentSetup){if(w==="sync"){const J=useSSRContext();M=J.__watcherHandles||(J.__watcherHandles=[])}else if(!C){const J=()=>{};return J.stop=NOOP,J.resume=NOOP,J.pause=NOOP,J}}const B=currentInstance;P.call=(J,X,en)=>callWithAsyncErrorHandling(J,B,X,en);let z=!1;w==="post"?P.scheduler=J=>{queuePostRenderEffect(J,B&&B.suspense)}:w!=="sync"&&(z=!0,P.scheduler=(J,X)=>{X?J():queueJob(J)}),P.augmentJob=J=>{a&&(J.flags|=4),z&&(J.flags|=2,B&&(J.id=B.uid,J.i=B))};const Y=watch$1(e,a,P);return isInSSRComponentSetup&&(M?M.push(Y):C&&Y()),Y}function instanceWatch(e,a,f){const _=this.proxy,x=isString(e)?e.includes(".")?createPathGetter(_,e):()=>_[e]:e.bind(_,_);let w;isFunction(a)?w=a:(w=a.handler,f=a);const E=setCurrentInstance(this),P=doWatch(x,w.bind(_),f);return E(),P}function createPathGetter(e,a){const f=a.split(".");return()=>{let _=e;for(let x=0;x<f.length&&_;x++)_=_[f[x]];return _}}const TeleportEndKey=Symbol("_vte"),isTeleport=e=>e.__isTeleport,leaveCbKey=Symbol("_leaveCb"),enterCbKey=Symbol("_enterCb");function useTransitionState(){const e={isMounted:!1,isLeaving:!1,isUnmounting:!1,leavingVNodes:new Map};return onMounted(()=>{e.isMounted=!0}),onBeforeUnmount(()=>{e.isUnmounting=!0}),e}const TransitionHookValidator=[Function,Array],BaseTransitionPropsValidators={mode:String,appear:Boolean,persisted:Boolean,onBeforeEnter:TransitionHookValidator,onEnter:TransitionHookValidator,onAfterEnter:TransitionHookValidator,onEnterCancelled:TransitionHookValidator,onBeforeLeave:TransitionHookValidator,onLeave:TransitionHookValidator,onAfterLeave:TransitionHookValidator,onLeaveCancelled:TransitionHookValidator,onBeforeAppear:TransitionHookValidator,onAppear:TransitionHookValidator,onAfterAppear:TransitionHookValidator,onAppearCancelled:TransitionHookValidator},recursiveGetSubtree=e=>{const a=e.subTree;return a.component?recursiveGetSubtree(a.component):a},BaseTransitionImpl={name:"BaseTransition",props:BaseTransitionPropsValidators,setup(e,{slots:a}){const f=getCurrentInstance(),_=useTransitionState();return()=>{const x=a.default&&getTransitionRawChildren(a.default(),!0);if(!x||!x.length)return;const w=findNonCommentChild(x),E=toRaw(e),{mode:P}=E;if(_.isLeaving)return emptyPlaceholder(w);const C=getInnerChild$1(w);if(!C)return emptyPlaceholder(w);let M=resolveTransitionHooks(C,E,_,f,z=>M=z);C.type!==Comment$1&&setTransitionHooks(C,M);let B=f.subTree&&getInnerChild$1(f.subTree);if(B&&B.type!==Comment$1&&!isSameVNodeType(B,C)&&recursiveGetSubtree(f).type!==Comment$1){let z=resolveTransitionHooks(B,E,_,f);if(setTransitionHooks(B,z),P==="out-in"&&C.type!==Comment$1)return _.isLeaving=!0,z.afterLeave=()=>{_.isLeaving=!1,f.job.flags&8||f.update(),delete z.afterLeave,B=void 0},emptyPlaceholder(w);P==="in-out"&&C.type!==Comment$1?z.delayLeave=(Y,J,X)=>{const en=getLeavingNodesForType(_,B);en[String(B.key)]=B,Y[leaveCbKey]=()=>{J(),Y[leaveCbKey]=void 0,delete M.delayedLeave,B=void 0},M.delayedLeave=()=>{X(),delete M.delayedLeave,B=void 0}}:B=void 0}else B&&(B=void 0);return w}}};function findNonCommentChild(e){let a=e[0];if(e.length>1){for(const f of e)if(f.type!==Comment$1){a=f;break}}return a}const BaseTransition=BaseTransitionImpl;function getLeavingNodesForType(e,a){const{leavingVNodes:f}=e;let _=f.get(a.type);return _||(_=Object.create(null),f.set(a.type,_)),_}function resolveTransitionHooks(e,a,f,_,x){const{appear:w,mode:E,persisted:P=!1,onBeforeEnter:C,onEnter:M,onAfterEnter:B,onEnterCancelled:z,onBeforeLeave:Y,onLeave:J,onAfterLeave:X,onLeaveCancelled:en,onBeforeAppear:dn,onAppear:pn,onAfterAppear:an,onAppearCancelled:un}=a,fn=String(e.key),mn=getLeavingNodesForType(f,e),Rn=(wn,Tn)=>{wn&&callWithAsyncErrorHandling(wn,_,9,Tn)},An=(wn,Tn)=>{const _n=Tn[1];Rn(wn,Tn),isArray$1(wn)?wn.every(cn=>cn.length<=1)&&_n():wn.length<=1&&_n()},sn={mode:E,persisted:P,beforeEnter(wn){let Tn=C;if(!f.isMounted)if(w)Tn=dn||C;else return;wn[leaveCbKey]&&wn[leaveCbKey](!0);const _n=mn[fn];_n&&isSameVNodeType(e,_n)&&_n.el[leaveCbKey]&&_n.el[leaveCbKey](),Rn(Tn,[wn])},enter(wn){let Tn=M,_n=B,cn=z;if(!f.isMounted)if(w)Tn=pn||M,_n=an||B,cn=un||z;else return;let On=!1;const En=wn[enterCbKey]=Ln=>{On||(On=!0,Ln?Rn(cn,[wn]):Rn(_n,[wn]),sn.delayedLeave&&sn.delayedLeave(),wn[enterCbKey]=void 0)};Tn?An(Tn,[wn,En]):En()},leave(wn,Tn){const _n=String(e.key);if(wn[enterCbKey]&&wn[enterCbKey](!0),f.isUnmounting)return Tn();Rn(Y,[wn]);let cn=!1;const On=wn[leaveCbKey]=En=>{cn||(cn=!0,Tn(),En?Rn(en,[wn]):Rn(X,[wn]),wn[leaveCbKey]=void 0,mn[_n]===e&&delete mn[_n])};mn[_n]=e,J?An(J,[wn,On]):On()},clone(wn){const Tn=resolveTransitionHooks(wn,a,f,_,x);return x&&x(Tn),Tn}};return sn}function emptyPlaceholder(e){if(isKeepAlive(e))return e=cloneVNode(e),e.children=null,e}function getInnerChild$1(e){if(!isKeepAlive(e))return isTeleport(e.type)&&e.children?findNonCommentChild(e.children):e;if(e.component)return e.component.subTree;const{shapeFlag:a,children:f}=e;if(f){if(a&16)return f[0];if(a&32&&isFunction(f.default))return f.default()}}function setTransitionHooks(e,a){e.shapeFlag&6&&e.component?(e.transition=a,setTransitionHooks(e.component.subTree,a)):e.shapeFlag&128?(e.ssContent.transition=a.clone(e.ssContent),e.ssFallback.transition=a.clone(e.ssFallback)):e.transition=a}function getTransitionRawChildren(e,a=!1,f){let _=[],x=0;for(let w=0;w<e.length;w++){let E=e[w];const P=f==null?E.key:String(f)+String(E.key!=null?E.key:w);E.type===Fragment?(E.patchFlag&128&&x++,_=_.concat(getTransitionRawChildren(E.children,a,P))):(a||E.type!==Comment$1)&&_.push(P!=null?cloneVNode(E,{key:P}):E)}if(x>1)for(let w=0;w<_.length;w++)_[w].patchFlag=-2;return _}function defineComponent(e,a){return isFunction(e)?extend$3({name:e.name},a,{setup:e}):e}function useId(){const e=getCurrentInstance();return e?(e.appContext.config.idPrefix||"v")+"-"+e.ids[0]+e.ids[1]++:""}function markAsyncBoundary(e){e.ids=[e.ids[0]+e.ids[2]+++"-",0,0]}const pendingSetRefMap=new WeakMap;function setRef(e,a,f,_,x=!1){if(isArray$1(e)){e.forEach((X,en)=>setRef(X,a&&(isArray$1(a)?a[en]:a),f,_,x));return}if(isAsyncWrapper(_)&&!x){_.shapeFlag&512&&_.type.__asyncResolved&&_.component.subTree.component&&setRef(e,a,f,_.component.subTree);return}const w=_.shapeFlag&4?getComponentPublicInstance(_.component):_.el,E=x?null:w,{i:P,r:C}=e,M=a&&a.r,B=P.refs===EMPTY_OBJ?P.refs={}:P.refs,z=P.setupState,Y=toRaw(z),J=z===EMPTY_OBJ?NO:X=>hasOwn(Y,X);if(M!=null&&M!==C){if(invalidatePendingSetRef(a),isString(M))B[M]=null,J(M)&&(z[M]=null);else if(isRef(M)){M.value=null;const X=a;X.k&&(B[X.k]=null)}}if(isFunction(C))callWithErrorHandling(C,P,12,[E,B]);else{const X=isString(C),en=isRef(C);if(X||en){const dn=()=>{if(e.f){const pn=X?J(C)?z[C]:B[C]:C.value;if(x)isArray$1(pn)&&remove(pn,w);else if(isArray$1(pn))pn.includes(w)||pn.push(w);else if(X)B[C]=[w],J(C)&&(z[C]=B[C]);else{const an=[w];C.value=an,e.k&&(B[e.k]=an)}}else X?(B[C]=E,J(C)&&(z[C]=E)):en&&(C.value=E,e.k&&(B[e.k]=E))};if(E){const pn=()=>{dn(),pendingSetRefMap.delete(e)};pn.id=-1,pendingSetRefMap.set(e,pn),queuePostRenderEffect(pn,f)}else invalidatePendingSetRef(e),dn()}}}function invalidatePendingSetRef(e){const a=pendingSetRefMap.get(e);a&&(a.flags|=8,pendingSetRefMap.delete(e))}getGlobalThis().requestIdleCallback;getGlobalThis().cancelIdleCallback;const isAsyncWrapper=e=>!!e.type.__asyncLoader,isKeepAlive=e=>e.type.__isKeepAlive;function onActivated(e,a){registerKeepAliveHook(e,"a",a)}function onDeactivated(e,a){registerKeepAliveHook(e,"da",a)}function registerKeepAliveHook(e,a,f=currentInstance){const _=e.__wdc||(e.__wdc=()=>{let x=f;for(;x;){if(x.isDeactivated)return;x=x.parent}return e()});if(injectHook(a,_,f),f){let x=f.parent;for(;x&&x.parent;)isKeepAlive(x.parent.vnode)&&injectToKeepAliveRoot(_,a,f,x),x=x.parent}}function injectToKeepAliveRoot(e,a,f,_){const x=injectHook(a,e,_,!0);onUnmounted(()=>{remove(_[a],x)},f)}function injectHook(e,a,f=currentInstance,_=!1){if(f){const x=f[e]||(f[e]=[]),w=a.__weh||(a.__weh=(...E)=>{pauseTracking();const P=setCurrentInstance(f),C=callWithAsyncErrorHandling(a,f,e,E);return P(),resetTracking(),C});return _?x.unshift(w):x.push(w),w}}const createHook=e=>(a,f=currentInstance)=>{(!isInSSRComponentSetup||e==="sp")&&injectHook(e,(..._)=>a(..._),f)},onBeforeMount=createHook("bm"),onMounted=createHook("m"),onBeforeUpdate=createHook("bu"),onUpdated=createHook("u"),onBeforeUnmount=createHook("bum"),onUnmounted=createHook("um"),onServerPrefetch=createHook("sp"),onRenderTriggered=createHook("rtg"),onRenderTracked=createHook("rtc");function onErrorCaptured(e,a=currentInstance){injectHook("ec",e,a)}const COMPONENTS="components";function resolveComponent(e,a){return resolveAsset(COMPONENTS,e,!0,a)||e}const NULL_DYNAMIC_COMPONENT=Symbol.for("v-ndc");function resolveDynamicComponent(e){return isString(e)?resolveAsset(COMPONENTS,e,!1)||e:e||NULL_DYNAMIC_COMPONENT}function resolveAsset(e,a,f=!0,_=!1){const x=currentRenderingInstance||currentInstance;if(x){const w=x.type;{const P=getComponentName(w,!1);if(P&&(P===a||P===camelize(a)||P===capitalize(camelize(a))))return w}const E=resolve(x[e]||w[e],a)||resolve(x.appContext[e],a);return!E&&_?w:E}}function resolve(e,a){return e&&(e[a]||e[camelize(a)]||e[capitalize(camelize(a))])}function renderList(e,a,f,_){let x;const w=f,E=isArray$1(e);if(E||isString(e)){const P=E&&isReactive(e);let C=!1,M=!1;P&&(C=!isShallow(e),M=isReadonly(e),e=shallowReadArray(e)),x=new Array(e.length);for(let B=0,z=e.length;B<z;B++)x[B]=a(C?M?toReadonly(toReactive(e[B])):toReactive(e[B]):e[B],B,void 0,w)}else if(typeof e=="number"){x=new Array(e);for(let P=0;P<e;P++)x[P]=a(P+1,P,void 0,w)}else if(isObject$3(e))if(e[Symbol.iterator])x=Array.from(e,(P,C)=>a(P,C,void 0,w));else{const P=Object.keys(e);x=new Array(P.length);for(let C=0,M=P.length;C<M;C++){const B=P[C];x[C]=a(e[B],B,C,w)}}else x=[];return x}const getPublicInstance=e=>e?isStatefulComponent(e)?getComponentPublicInstance(e):getPublicInstance(e.parent):null,publicPropertiesMap=extend$3(Object.create(null),{$:e=>e,$el:e=>e.vnode.el,$data:e=>e.data,$props:e=>e.props,$attrs:e=>e.attrs,$slots:e=>e.slots,$refs:e=>e.refs,$parent:e=>getPublicInstance(e.parent),$root:e=>getPublicInstance(e.root),$host:e=>e.ce,$emit:e=>e.emit,$options:e=>resolveMergedOptions(e),$forceUpdate:e=>e.f||(e.f=()=>{queueJob(e.update)}),$nextTick:e=>e.n||(e.n=nextTick$1.bind(e.proxy)),$watch:e=>instanceWatch.bind(e)}),hasSetupBinding=(e,a)=>e!==EMPTY_OBJ&&!e.__isScriptSetup&&hasOwn(e,a),PublicInstanceProxyHandlers={get({_:e},a){if(a==="__v_skip")return!0;const{ctx:f,setupState:_,data:x,props:w,accessCache:E,type:P,appContext:C}=e;if(a[0]!=="$"){const Y=E[a];if(Y!==void 0)switch(Y){case 1:return _[a];case 2:return x[a];case 4:return f[a];case 3:return w[a]}else{if(hasSetupBinding(_,a))return E[a]=1,_[a];if(x!==EMPTY_OBJ&&hasOwn(x,a))return E[a]=2,x[a];if(hasOwn(w,a))return E[a]=3,w[a];if(f!==EMPTY_OBJ&&hasOwn(f,a))return E[a]=4,f[a];shouldCacheAccess&&(E[a]=0)}}const M=publicPropertiesMap[a];let B,z;if(M)return a==="$attrs"&&track(e.attrs,"get",""),M(e);if((B=P.__cssModules)&&(B=B[a]))return B;if(f!==EMPTY_OBJ&&hasOwn(f,a))return E[a]=4,f[a];if(z=C.config.globalProperties,hasOwn(z,a))return z[a]},set({_:e},a,f){const{data:_,setupState:x,ctx:w}=e;return hasSetupBinding(x,a)?(x[a]=f,!0):_!==EMPTY_OBJ&&hasOwn(_,a)?(_[a]=f,!0):hasOwn(e.props,a)||a[0]==="$"&&a.slice(1)in e?!1:(w[a]=f,!0)},has({_:{data:e,setupState:a,accessCache:f,ctx:_,appContext:x,props:w,type:E}},P){let C;return!!(f[P]||e!==EMPTY_OBJ&&P[0]!=="$"&&hasOwn(e,P)||hasSetupBinding(a,P)||hasOwn(w,P)||hasOwn(_,P)||hasOwn(publicPropertiesMap,P)||hasOwn(x.config.globalProperties,P)||(C=E.__cssModules)&&C[P])},defineProperty(e,a,f){return f.get!=null?e._.accessCache[a]=0:hasOwn(f,"value")&&this.set(e,a,f.value,null),Reflect.defineProperty(e,a,f)}};function normalizePropsOrEmits(e){return isArray$1(e)?e.reduce((a,f)=>(a[f]=null,a),{}):e}let shouldCacheAccess=!0;function applyOptions(e){const a=resolveMergedOptions(e),f=e.proxy,_=e.ctx;shouldCacheAccess=!1,a.beforeCreate&&callHook$1(a.beforeCreate,e,"bc");const{data:x,computed:w,methods:E,watch:P,provide:C,inject:M,created:B,beforeMount:z,mounted:Y,beforeUpdate:J,updated:X,activated:en,deactivated:dn,beforeDestroy:pn,beforeUnmount:an,destroyed:un,unmounted:fn,render:mn,renderTracked:Rn,renderTriggered:An,errorCaptured:sn,serverPrefetch:wn,expose:Tn,inheritAttrs:_n,components:cn,directives:On,filters:En}=a;if(M&&resolveInjections(M,_,null),E)for(const Mn in E){const gn=E[Mn];isFunction(gn)&&(_[Mn]=gn.bind(f))}if(x){const Mn=x.call(f,f);isObject$3(Mn)&&(e.data=reactive(Mn))}if(shouldCacheAccess=!0,w)for(const Mn in w){const gn=w[Mn],Gn=isFunction(gn)?gn.bind(f,f):isFunction(gn.get)?gn.get.bind(f,f):NOOP,Xn=!isFunction(gn)&&isFunction(gn.set)?gn.set.bind(f):NOOP,Un=computed({get:Gn,set:Xn});Object.defineProperty(_,Mn,{enumerable:!0,configurable:!0,get:()=>Un.value,set:Yn=>Un.value=Yn})}if(P)for(const Mn in P)createWatcher(P[Mn],_,f,Mn);if(C){const Mn=isFunction(C)?C.call(f):C;Reflect.ownKeys(Mn).forEach(gn=>{provide(gn,Mn[gn])})}B&&callHook$1(B,e,"c");function qn(Mn,gn){isArray$1(gn)?gn.forEach(Gn=>Mn(Gn.bind(f))):gn&&Mn(gn.bind(f))}if(qn(onBeforeMount,z),qn(onMounted,Y),qn(onBeforeUpdate,J),qn(onUpdated,X),qn(onActivated,en),qn(onDeactivated,dn),qn(onErrorCaptured,sn),qn(onRenderTracked,Rn),qn(onRenderTriggered,An),qn(onBeforeUnmount,an),qn(onUnmounted,fn),qn(onServerPrefetch,wn),isArray$1(Tn))if(Tn.length){const Mn=e.exposed||(e.exposed={});Tn.forEach(gn=>{Object.defineProperty(Mn,gn,{get:()=>f[gn],set:Gn=>f[gn]=Gn,enumerable:!0})})}else e.exposed||(e.exposed={});mn&&e.render===NOOP&&(e.render=mn),_n!=null&&(e.inheritAttrs=_n),cn&&(e.components=cn),On&&(e.directives=On),wn&&markAsyncBoundary(e)}function resolveInjections(e,a,f=NOOP){isArray$1(e)&&(e=normalizeInject(e));for(const _ in e){const x=e[_];let w;isObject$3(x)?"default"in x?w=inject(x.from||_,x.default,!0):w=inject(x.from||_):w=inject(x),isRef(w)?Object.defineProperty(a,_,{enumerable:!0,configurable:!0,get:()=>w.value,set:E=>w.value=E}):a[_]=w}}function callHook$1(e,a,f){callWithAsyncErrorHandling(isArray$1(e)?e.map(_=>_.bind(a.proxy)):e.bind(a.proxy),a,f)}function createWatcher(e,a,f,_){let x=_.includes(".")?createPathGetter(f,_):()=>f[_];if(isString(e)){const w=a[e];isFunction(w)&&watch(x,w)}else if(isFunction(e))watch(x,e.bind(f));else if(isObject$3(e))if(isArray$1(e))e.forEach(w=>createWatcher(w,a,f,_));else{const w=isFunction(e.handler)?e.handler.bind(f):a[e.handler];isFunction(w)&&watch(x,w,e)}}function resolveMergedOptions(e){const a=e.type,{mixins:f,extends:_}=a,{mixins:x,optionsCache:w,config:{optionMergeStrategies:E}}=e.appContext,P=w.get(a);let C;return P?C=P:!x.length&&!f&&!_?C=a:(C={},x.length&&x.forEach(M=>mergeOptions$1(C,M,E,!0)),mergeOptions$1(C,a,E)),isObject$3(a)&&w.set(a,C),C}function mergeOptions$1(e,a,f,_=!1){const{mixins:x,extends:w}=a;w&&mergeOptions$1(e,w,f,!0),x&&x.forEach(E=>mergeOptions$1(e,E,f,!0));for(const E in a)if(!(_&&E==="expose")){const P=internalOptionMergeStrats[E]||f&&f[E];e[E]=P?P(e[E],a[E]):a[E]}return e}const internalOptionMergeStrats={data:mergeDataFn,props:mergeEmitsOrPropsOptions,emits:mergeEmitsOrPropsOptions,methods:mergeObjectOptions,computed:mergeObjectOptions,beforeCreate:mergeAsArray,created:mergeAsArray,beforeMount:mergeAsArray,mounted:mergeAsArray,beforeUpdate:mergeAsArray,updated:mergeAsArray,beforeDestroy:mergeAsArray,beforeUnmount:mergeAsArray,destroyed:mergeAsArray,unmounted:mergeAsArray,activated:mergeAsArray,deactivated:mergeAsArray,errorCaptured:mergeAsArray,serverPrefetch:mergeAsArray,components:mergeObjectOptions,directives:mergeObjectOptions,watch:mergeWatchOptions,provide:mergeDataFn,inject:mergeInject};function mergeDataFn(e,a){return a?e?function(){return extend$3(isFunction(e)?e.call(this,this):e,isFunction(a)?a.call(this,this):a)}:a:e}function mergeInject(e,a){return mergeObjectOptions(normalizeInject(e),normalizeInject(a))}function normalizeInject(e){if(isArray$1(e)){const a={};for(let f=0;f<e.length;f++)a[e[f]]=e[f];return a}return e}function mergeAsArray(e,a){return e?[...new Set([].concat(e,a))]:a}function mergeObjectOptions(e,a){return e?extend$3(Object.create(null),e,a):a}function mergeEmitsOrPropsOptions(e,a){return e?isArray$1(e)&&isArray$1(a)?[...new Set([...e,...a])]:extend$3(Object.create(null),normalizePropsOrEmits(e),normalizePropsOrEmits(a??{})):a}function mergeWatchOptions(e,a){if(!e)return a;if(!a)return e;const f=extend$3(Object.create(null),e);for(const _ in a)f[_]=mergeAsArray(e[_],a[_]);return f}function createAppContext(){return{app:null,config:{isNativeTag:NO,performance:!1,globalProperties:{},optionMergeStrategies:{},errorHandler:void 0,warnHandler:void 0,compilerOptions:{}},mixins:[],components:{},directives:{},provides:Object.create(null),optionsCache:new WeakMap,propsCache:new WeakMap,emitsCache:new WeakMap}}let uid$1=0;function createAppAPI(e,a){return function(_,x=null){isFunction(_)||(_=extend$3({},_)),x!=null&&!isObject$3(x)&&(x=null);const w=createAppContext(),E=new WeakSet,P=[];let C=!1;const M=w.app={_uid:uid$1++,_component:_,_props:x,_container:null,_context:w,_instance:null,version,get config(){return w.config},set config(B){},use(B,...z){return E.has(B)||(B&&isFunction(B.install)?(E.add(B),B.install(M,...z)):isFunction(B)&&(E.add(B),B(M,...z))),M},mixin(B){return w.mixins.includes(B)||w.mixins.push(B),M},component(B,z){return z?(w.components[B]=z,M):w.components[B]},directive(B,z){return z?(w.directives[B]=z,M):w.directives[B]},mount(B,z,Y){if(!C){const J=M._ceVNode||createVNode(_,x);return J.appContext=w,Y===!0?Y="svg":Y===!1&&(Y=void 0),e(J,B,Y),C=!0,M._container=B,B.__vue_app__=M,getComponentPublicInstance(J.component)}},onUnmount(B){P.push(B)},unmount(){C&&(callWithAsyncErrorHandling(P,M._instance,16),e(null,M._container),delete M._container.__vue_app__)},provide(B,z){return w.provides[B]=z,M},runWithContext(B){const z=currentApp;currentApp=M;try{return B()}finally{currentApp=z}}};return M}}let currentApp=null;const getModelModifiers=(e,a)=>a==="modelValue"||a==="model-value"?e.modelModifiers:e[`${a}Modifiers`]||e[`${camelize(a)}Modifiers`]||e[`${hyphenate(a)}Modifiers`];function emit(e,a,...f){if(e.isUnmounted)return;const _=e.vnode.props||EMPTY_OBJ;let x=f;const w=a.startsWith("update:"),E=w&&getModelModifiers(_,a.slice(7));E&&(E.trim&&(x=f.map(B=>isString(B)?B.trim():B)),E.number&&(x=f.map(looseToNumber)));let P,C=_[P=toHandlerKey(a)]||_[P=toHandlerKey(camelize(a))];!C&&w&&(C=_[P=toHandlerKey(hyphenate(a))]),C&&callWithAsyncErrorHandling(C,e,6,x);const M=_[P+"Once"];if(M){if(!e.emitted)e.emitted={};else if(e.emitted[P])return;e.emitted[P]=!0,callWithAsyncErrorHandling(M,e,6,x)}}const mixinEmitsCache=new WeakMap;function normalizeEmitsOptions(e,a,f=!1){const _=f?mixinEmitsCache:a.emitsCache,x=_.get(e);if(x!==void 0)return x;const w=e.emits;let E={},P=!1;if(!isFunction(e)){const C=M=>{const B=normalizeEmitsOptions(M,a,!0);B&&(P=!0,extend$3(E,B))};!f&&a.mixins.length&&a.mixins.forEach(C),e.extends&&C(e.extends),e.mixins&&e.mixins.forEach(C)}return!w&&!P?(isObject$3(e)&&_.set(e,null),null):(isArray$1(w)?w.forEach(C=>E[C]=null):extend$3(E,w),isObject$3(e)&&_.set(e,E),E)}function isEmitListener(e,a){return!e||!isOn(a)?!1:(a=a.slice(2).replace(/Once$/,""),hasOwn(e,a[0].toLowerCase()+a.slice(1))||hasOwn(e,hyphenate(a))||hasOwn(e,a))}function markAttrsAccessed(){}function renderComponentRoot(e){const{type:a,vnode:f,proxy:_,withProxy:x,propsOptions:[w],slots:E,attrs:P,emit:C,render:M,renderCache:B,props:z,data:Y,setupState:J,ctx:X,inheritAttrs:en}=e,dn=setCurrentRenderingInstance(e);let pn,an;try{if(f.shapeFlag&4){const fn=x||_,mn=fn;pn=normalizeVNode(M.call(mn,fn,B,z,J,Y,X)),an=P}else{const fn=a;pn=normalizeVNode(fn.length>1?fn(z,{attrs:P,slots:E,emit:C}):fn(z,null)),an=a.props?P:getFunctionalFallthrough(P)}}catch(fn){blockStack.length=0,handleError(fn,e,1),pn=createVNode(Comment$1)}let un=pn;if(an&&en!==!1){const fn=Object.keys(an),{shapeFlag:mn}=un;fn.length&&mn&7&&(w&&fn.some(isModelListener)&&(an=filterModelListeners(an,w)),un=cloneVNode(un,an,!1,!0))}return f.dirs&&(un=cloneVNode(un,null,!1,!0),un.dirs=un.dirs?un.dirs.concat(f.dirs):f.dirs),f.transition&&setTransitionHooks(un,f.transition),pn=un,setCurrentRenderingInstance(dn),pn}const getFunctionalFallthrough=e=>{let a;for(const f in e)(f==="class"||f==="style"||isOn(f))&&((a||(a={}))[f]=e[f]);return a},filterModelListeners=(e,a)=>{const f={};for(const _ in e)(!isModelListener(_)||!(_.slice(9)in a))&&(f[_]=e[_]);return f};function shouldUpdateComponent(e,a,f){const{props:_,children:x,component:w}=e,{props:E,children:P,patchFlag:C}=a,M=w.emitsOptions;if(a.dirs||a.transition)return!0;if(f&&C>=0){if(C&1024)return!0;if(C&16)return _?hasPropsChanged(_,E,M):!!E;if(C&8){const B=a.dynamicProps;for(let z=0;z<B.length;z++){const Y=B[z];if(E[Y]!==_[Y]&&!isEmitListener(M,Y))return!0}}}else return(x||P)&&(!P||!P.$stable)?!0:_===E?!1:_?E?hasPropsChanged(_,E,M):!0:!!E;return!1}function hasPropsChanged(e,a,f){const _=Object.keys(a);if(_.length!==Object.keys(e).length)return!0;for(let x=0;x<_.length;x++){const w=_[x];if(a[w]!==e[w]&&!isEmitListener(f,w))return!0}return!1}function updateHOCHostEl({vnode:e,parent:a},f){for(;a;){const _=a.subTree;if(_.suspense&&_.suspense.activeBranch===e&&(_.el=e.el),_===e)(e=a.vnode).el=f,a=a.parent;else break}}const internalObjectProto={},createInternalObject=()=>Object.create(internalObjectProto),isInternalObject=e=>Object.getPrototypeOf(e)===internalObjectProto;function initProps(e,a,f,_=!1){const x={},w=createInternalObject();e.propsDefaults=Object.create(null),setFullProps(e,a,x,w);for(const E in e.propsOptions[0])E in x||(x[E]=void 0);f?e.props=_?x:shallowReactive(x):e.type.props?e.props=x:e.props=w,e.attrs=w}function updateProps(e,a,f,_){const{props:x,attrs:w,vnode:{patchFlag:E}}=e,P=toRaw(x),[C]=e.propsOptions;let M=!1;if((_||E>0)&&!(E&16)){if(E&8){const B=e.vnode.dynamicProps;for(let z=0;z<B.length;z++){let Y=B[z];if(isEmitListener(e.emitsOptions,Y))continue;const J=a[Y];if(C)if(hasOwn(w,Y))J!==w[Y]&&(w[Y]=J,M=!0);else{const X=camelize(Y);x[X]=resolvePropValue(C,P,X,J,e,!1)}else J!==w[Y]&&(w[Y]=J,M=!0)}}}else{setFullProps(e,a,x,w)&&(M=!0);let B;for(const z in P)(!a||!hasOwn(a,z)&&((B=hyphenate(z))===z||!hasOwn(a,B)))&&(C?f&&(f[z]!==void 0||f[B]!==void 0)&&(x[z]=resolvePropValue(C,P,z,void 0,e,!0)):delete x[z]);if(w!==P)for(const z in w)(!a||!hasOwn(a,z))&&(delete w[z],M=!0)}M&&trigger(e.attrs,"set","")}function setFullProps(e,a,f,_){const[x,w]=e.propsOptions;let E=!1,P;if(a)for(let C in a){if(isReservedProp(C))continue;const M=a[C];let B;x&&hasOwn(x,B=camelize(C))?!w||!w.includes(B)?f[B]=M:(P||(P={}))[B]=M:isEmitListener(e.emitsOptions,C)||(!(C in _)||M!==_[C])&&(_[C]=M,E=!0)}if(w){const C=toRaw(f),M=P||EMPTY_OBJ;for(let B=0;B<w.length;B++){const z=w[B];f[z]=resolvePropValue(x,C,z,M[z],e,!hasOwn(M,z))}}return E}function resolvePropValue(e,a,f,_,x,w){const E=e[f];if(E!=null){const P=hasOwn(E,"default");if(P&&_===void 0){const C=E.default;if(E.type!==Function&&!E.skipFactory&&isFunction(C)){const{propsDefaults:M}=x;if(f in M)_=M[f];else{const B=setCurrentInstance(x);_=M[f]=C.call(null,a),B()}}else _=C;x.ce&&x.ce._setProp(f,_)}E[0]&&(w&&!P?_=!1:E[1]&&(_===""||_===hyphenate(f))&&(_=!0))}return _}const mixinPropsCache=new WeakMap;function normalizePropsOptions(e,a,f=!1){const _=f?mixinPropsCache:a.propsCache,x=_.get(e);if(x)return x;const w=e.props,E={},P=[];let C=!1;if(!isFunction(e)){const B=z=>{C=!0;const[Y,J]=normalizePropsOptions(z,a,!0);extend$3(E,Y),J&&P.push(...J)};!f&&a.mixins.length&&a.mixins.forEach(B),e.extends&&B(e.extends),e.mixins&&e.mixins.forEach(B)}if(!w&&!C)return isObject$3(e)&&_.set(e,EMPTY_ARR),EMPTY_ARR;if(isArray$1(w))for(let B=0;B<w.length;B++){const z=camelize(w[B]);validatePropName(z)&&(E[z]=EMPTY_OBJ)}else if(w)for(const B in w){const z=camelize(B);if(validatePropName(z)){const Y=w[B],J=E[z]=isArray$1(Y)||isFunction(Y)?{type:Y}:extend$3({},Y),X=J.type;let en=!1,dn=!0;if(isArray$1(X))for(let pn=0;pn<X.length;++pn){const an=X[pn],un=isFunction(an)&&an.name;if(un==="Boolean"){en=!0;break}else un==="String"&&(dn=!1)}else en=isFunction(X)&&X.name==="Boolean";J[0]=en,J[1]=dn,(en||hasOwn(J,"default"))&&P.push(z)}}const M=[E,P];return isObject$3(e)&&_.set(e,M),M}function validatePropName(e){return e[0]!=="$"&&!isReservedProp(e)}const isInternalKey=e=>e==="_"||e==="_ctx"||e==="$stable",normalizeSlotValue=e=>isArray$1(e)?e.map(normalizeVNode):[normalizeVNode(e)],normalizeSlot$1=(e,a,f)=>{if(a._n)return a;const _=withCtx((...x)=>normalizeSlotValue(a(...x)),f);return _._c=!1,_},normalizeObjectSlots=(e,a,f)=>{const _=e._ctx;for(const x in e){if(isInternalKey(x))continue;const w=e[x];if(isFunction(w))a[x]=normalizeSlot$1(x,w,_);else if(w!=null){const E=normalizeSlotValue(w);a[x]=()=>E}}},normalizeVNodeSlots=(e,a)=>{const f=normalizeSlotValue(a);e.slots.default=()=>f},assignSlots=(e,a,f)=>{for(const _ in a)(f||!isInternalKey(_))&&(e[_]=a[_])},initSlots=(e,a,f)=>{const _=e.slots=createInternalObject();if(e.vnode.shapeFlag&32){const x=a._;x?(assignSlots(_,a,f),f&&def(_,"_",x,!0)):normalizeObjectSlots(a,_)}else a&&normalizeVNodeSlots(e,a)},updateSlots=(e,a,f)=>{const{vnode:_,slots:x}=e;let w=!0,E=EMPTY_OBJ;if(_.shapeFlag&32){const P=a._;P?f&&P===1?w=!1:assignSlots(x,a,f):(w=!a.$stable,normalizeObjectSlots(a,x)),E=a}else a&&(normalizeVNodeSlots(e,a),E={default:1});if(w)for(const P in x)!isInternalKey(P)&&E[P]==null&&delete x[P]},queuePostRenderEffect=queueEffectWithSuspense;function createRenderer(e){return baseCreateRenderer(e)}function baseCreateRenderer(e,a){const f=getGlobalThis();f.__VUE__=!0;const{insert:_,remove:x,patchProp:w,createElement:E,createText:P,createComment:C,setText:M,setElementText:B,parentNode:z,nextSibling:Y,setScopeId:J=NOOP,insertStaticContent:X}=e,en=(nn,tn,rn,yn=null,kn=null,Sn=null,Bn=void 0,Vn=null,In=!!tn.dynamicChildren)=>{if(nn===tn)return;nn&&!isSameVNodeType(nn,tn)&&(yn=vn(nn),Yn(nn,kn,Sn,!0),nn=null),tn.patchFlag===-2&&(In=!1,tn.dynamicChildren=null);const{type:Cn,ref:Fn,shapeFlag:$n}=tn;switch(Cn){case Text:dn(nn,tn,rn,yn);break;case Comment$1:pn(nn,tn,rn,yn);break;case Static:nn==null&&an(tn,rn,yn,Bn);break;case Fragment:cn(nn,tn,rn,yn,kn,Sn,Bn,Vn,In);break;default:$n&1?mn(nn,tn,rn,yn,kn,Sn,Bn,Vn,In):$n&6?On(nn,tn,rn,yn,kn,Sn,Bn,Vn,In):($n&64||$n&128)&&Cn.process(nn,tn,rn,yn,kn,Sn,Bn,Vn,In,Hn)}Fn!=null&&kn?setRef(Fn,nn&&nn.ref,Sn,tn||nn,!tn):Fn==null&&nn&&nn.ref!=null&&setRef(nn.ref,null,Sn,nn,!0)},dn=(nn,tn,rn,yn)=>{if(nn==null)_(tn.el=P(tn.children),rn,yn);else{const kn=tn.el=nn.el;tn.children!==nn.children&&M(kn,tn.children)}},pn=(nn,tn,rn,yn)=>{nn==null?_(tn.el=C(tn.children||""),rn,yn):tn.el=nn.el},an=(nn,tn,rn,yn)=>{[nn.el,nn.anchor]=X(nn.children,tn,rn,yn,nn.el,nn.anchor)},un=({el:nn,anchor:tn},rn,yn)=>{let kn;for(;nn&&nn!==tn;)kn=Y(nn),_(nn,rn,yn),nn=kn;_(tn,rn,yn)},fn=({el:nn,anchor:tn})=>{let rn;for(;nn&&nn!==tn;)rn=Y(nn),x(nn),nn=rn;x(tn)},mn=(nn,tn,rn,yn,kn,Sn,Bn,Vn,In)=>{if(tn.type==="svg"?Bn="svg":tn.type==="math"&&(Bn="mathml"),nn==null)Rn(tn,rn,yn,kn,Sn,Bn,Vn,In);else{const Cn=nn.el&&nn.el._isVueCE?nn.el:null;try{Cn&&Cn._beginPatch(),wn(nn,tn,kn,Sn,Bn,Vn,In)}finally{Cn&&Cn._endPatch()}}},Rn=(nn,tn,rn,yn,kn,Sn,Bn,Vn)=>{let In,Cn;const{props:Fn,shapeFlag:$n,transition:zn,dirs:D}=nn;if(In=nn.el=E(nn.type,Sn,Fn&&Fn.is,Fn),$n&8?B(In,nn.children):$n&16&&sn(nn.children,In,null,yn,kn,resolveChildrenNamespace(nn,Sn),Bn,Vn),D&&invokeDirectiveHook(nn,null,yn,"created"),An(In,nn,nn.scopeId,Bn,yn),Fn){for(const G in Fn)G!=="value"&&!isReservedProp(G)&&w(In,G,null,Fn[G],Sn,yn);"value"in Fn&&w(In,"value",null,Fn.value,Sn),(Cn=Fn.onVnodeBeforeMount)&&invokeVNodeHook(Cn,yn,nn)}D&&invokeDirectiveHook(nn,null,yn,"beforeMount");const ln=needTransition(kn,zn);ln&&zn.beforeEnter(In),_(In,tn,rn),((Cn=Fn&&Fn.onVnodeMounted)||ln||D)&&queuePostRenderEffect(()=>{Cn&&invokeVNodeHook(Cn,yn,nn),ln&&zn.enter(In),D&&invokeDirectiveHook(nn,null,yn,"mounted")},kn)},An=(nn,tn,rn,yn,kn)=>{if(rn&&J(nn,rn),yn)for(let Sn=0;Sn<yn.length;Sn++)J(nn,yn[Sn]);if(kn){let Sn=kn.subTree;if(tn===Sn||isSuspense(Sn.type)&&(Sn.ssContent===tn||Sn.ssFallback===tn)){const Bn=kn.vnode;An(nn,Bn,Bn.scopeId,Bn.slotScopeIds,kn.parent)}}},sn=(nn,tn,rn,yn,kn,Sn,Bn,Vn,In=0)=>{for(let Cn=In;Cn<nn.length;Cn++){const Fn=nn[Cn]=Vn?cloneIfMounted(nn[Cn]):normalizeVNode(nn[Cn]);en(null,Fn,tn,rn,yn,kn,Sn,Bn,Vn)}},wn=(nn,tn,rn,yn,kn,Sn,Bn)=>{const Vn=tn.el=nn.el;let{patchFlag:In,dynamicChildren:Cn,dirs:Fn}=tn;In|=nn.patchFlag&16;const $n=nn.props||EMPTY_OBJ,zn=tn.props||EMPTY_OBJ;let D;if(rn&&toggleRecurse(rn,!1),(D=zn.onVnodeBeforeUpdate)&&invokeVNodeHook(D,rn,tn,nn),Fn&&invokeDirectiveHook(tn,nn,rn,"beforeUpdate"),rn&&toggleRecurse(rn,!0),($n.innerHTML&&zn.innerHTML==null||$n.textContent&&zn.textContent==null)&&B(Vn,""),Cn?Tn(nn.dynamicChildren,Cn,Vn,rn,yn,resolveChildrenNamespace(tn,kn),Sn):Bn||gn(nn,tn,Vn,null,rn,yn,resolveChildrenNamespace(tn,kn),Sn,!1),In>0){if(In&16)_n(Vn,$n,zn,rn,kn);else if(In&2&&$n.class!==zn.class&&w(Vn,"class",null,zn.class,kn),In&4&&w(Vn,"style",$n.style,zn.style,kn),In&8){const ln=tn.dynamicProps;for(let G=0;G<ln.length;G++){const I=ln[G],H=$n[I],q=zn[I];(q!==H||I==="value")&&w(Vn,I,H,q,kn,rn)}}In&1&&nn.children!==tn.children&&B(Vn,tn.children)}else!Bn&&Cn==null&&_n(Vn,$n,zn,rn,kn);((D=zn.onVnodeUpdated)||Fn)&&queuePostRenderEffect(()=>{D&&invokeVNodeHook(D,rn,tn,nn),Fn&&invokeDirectiveHook(tn,nn,rn,"updated")},yn)},Tn=(nn,tn,rn,yn,kn,Sn,Bn)=>{for(let Vn=0;Vn<tn.length;Vn++){const In=nn[Vn],Cn=tn[Vn],Fn=In.el&&(In.type===Fragment||!isSameVNodeType(In,Cn)||In.shapeFlag&198)?z(In.el):rn;en(In,Cn,Fn,null,yn,kn,Sn,Bn,!0)}},_n=(nn,tn,rn,yn,kn)=>{if(tn!==rn){if(tn!==EMPTY_OBJ)for(const Sn in tn)!isReservedProp(Sn)&&!(Sn in rn)&&w(nn,Sn,tn[Sn],null,kn,yn);for(const Sn in rn){if(isReservedProp(Sn))continue;const Bn=rn[Sn],Vn=tn[Sn];Bn!==Vn&&Sn!=="value"&&w(nn,Sn,Vn,Bn,kn,yn)}"value"in rn&&w(nn,"value",tn.value,rn.value,kn)}},cn=(nn,tn,rn,yn,kn,Sn,Bn,Vn,In)=>{const Cn=tn.el=nn?nn.el:P(""),Fn=tn.anchor=nn?nn.anchor:P("");let{patchFlag:$n,dynamicChildren:zn,slotScopeIds:D}=tn;D&&(Vn=Vn?Vn.concat(D):D),nn==null?(_(Cn,rn,yn),_(Fn,rn,yn),sn(tn.children||[],rn,Fn,kn,Sn,Bn,Vn,In)):$n>0&&$n&64&&zn&&nn.dynamicChildren&&nn.dynamicChildren.length===zn.length?(Tn(nn.dynamicChildren,zn,rn,kn,Sn,Bn,Vn),(tn.key!=null||kn&&tn===kn.subTree)&&traverseStaticChildren(nn,tn,!0)):gn(nn,tn,rn,Fn,kn,Sn,Bn,Vn,In)},On=(nn,tn,rn,yn,kn,Sn,Bn,Vn,In)=>{tn.slotScopeIds=Vn,nn==null?tn.shapeFlag&512?kn.ctx.activate(tn,rn,yn,Bn,In):En(tn,rn,yn,kn,Sn,Bn,In):Ln(nn,tn,In)},En=(nn,tn,rn,yn,kn,Sn,Bn)=>{const Vn=nn.component=createComponentInstance(nn,yn,kn);if(isKeepAlive(nn)&&(Vn.ctx.renderer=Hn),setupComponent(Vn,!1,Bn),Vn.asyncDep){if(kn&&kn.registerDep(Vn,qn,Bn),!nn.el){const In=Vn.subTree=createVNode(Comment$1);pn(null,In,tn,rn),nn.placeholder=In.el}}else qn(Vn,nn,tn,rn,kn,Sn,Bn)},Ln=(nn,tn,rn)=>{const yn=tn.component=nn.component;if(shouldUpdateComponent(nn,tn,rn))if(yn.asyncDep&&!yn.asyncResolved){Mn(yn,tn,rn);return}else yn.next=tn,yn.update();else tn.el=nn.el,yn.vnode=tn},qn=(nn,tn,rn,yn,kn,Sn,Bn)=>{const Vn=()=>{if(nn.isMounted){let{next:$n,bu:zn,u:D,parent:ln,vnode:G}=nn;{const Z=locateNonHydratedAsyncRoot(nn);if(Z){$n&&($n.el=G.el,Mn(nn,$n,Bn)),Z.asyncDep.then(()=>{nn.isUnmounted||Vn()});return}}let I=$n,H;toggleRecurse(nn,!1),$n?($n.el=G.el,Mn(nn,$n,Bn)):$n=G,zn&&invokeArrayFns(zn),(H=$n.props&&$n.props.onVnodeBeforeUpdate)&&invokeVNodeHook(H,ln,$n,G),toggleRecurse(nn,!0);const q=renderComponentRoot(nn),K=nn.subTree;nn.subTree=q,en(K,q,z(K.el),vn(K),nn,kn,Sn),$n.el=q.el,I===null&&updateHOCHostEl(nn,q.el),D&&queuePostRenderEffect(D,kn),(H=$n.props&&$n.props.onVnodeUpdated)&&queuePostRenderEffect(()=>invokeVNodeHook(H,ln,$n,G),kn)}else{let $n;const{el:zn,props:D}=tn,{bm:ln,m:G,parent:I,root:H,type:q}=nn,K=isAsyncWrapper(tn);toggleRecurse(nn,!1),ln&&invokeArrayFns(ln),!K&&($n=D&&D.onVnodeBeforeMount)&&invokeVNodeHook($n,I,tn),toggleRecurse(nn,!0);{H.ce&&H.ce._def.shadowRoot!==!1&&H.ce._injectChildStyle(q);const Z=nn.subTree=renderComponentRoot(nn);en(null,Z,rn,yn,nn,kn,Sn),tn.el=Z.el}if(G&&queuePostRenderEffect(G,kn),!K&&($n=D&&D.onVnodeMounted)){const Z=tn;queuePostRenderEffect(()=>invokeVNodeHook($n,I,Z),kn)}(tn.shapeFlag&256||I&&isAsyncWrapper(I.vnode)&&I.vnode.shapeFlag&256)&&nn.a&&queuePostRenderEffect(nn.a,kn),nn.isMounted=!0,tn=rn=yn=null}};nn.scope.on();const In=nn.effect=new ReactiveEffect(Vn);nn.scope.off();const Cn=nn.update=In.run.bind(In),Fn=nn.job=In.runIfDirty.bind(In);Fn.i=nn,Fn.id=nn.uid,In.scheduler=()=>queueJob(Fn),toggleRecurse(nn,!0),Cn()},Mn=(nn,tn,rn)=>{tn.component=nn;const yn=nn.vnode.props;nn.vnode=tn,nn.next=null,updateProps(nn,tn.props,yn,rn),updateSlots(nn,tn.children,rn),pauseTracking(),flushPreFlushCbs(nn),resetTracking()},gn=(nn,tn,rn,yn,kn,Sn,Bn,Vn,In=!1)=>{const Cn=nn&&nn.children,Fn=nn?nn.shapeFlag:0,$n=tn.children,{patchFlag:zn,shapeFlag:D}=tn;if(zn>0){if(zn&128){Xn(Cn,$n,rn,yn,kn,Sn,Bn,Vn,In);return}else if(zn&256){Gn(Cn,$n,rn,yn,kn,Sn,Bn,Vn,In);return}}D&8?(Fn&16&&ne(Cn,kn,Sn),$n!==Cn&&B(rn,$n)):Fn&16?D&16?Xn(Cn,$n,rn,yn,kn,Sn,Bn,Vn,In):ne(Cn,kn,Sn,!0):(Fn&8&&B(rn,""),D&16&&sn($n,rn,yn,kn,Sn,Bn,Vn,In))},Gn=(nn,tn,rn,yn,kn,Sn,Bn,Vn,In)=>{nn=nn||EMPTY_ARR,tn=tn||EMPTY_ARR;const Cn=nn.length,Fn=tn.length,$n=Math.min(Cn,Fn);let zn;for(zn=0;zn<$n;zn++){const D=tn[zn]=In?cloneIfMounted(tn[zn]):normalizeVNode(tn[zn]);en(nn[zn],D,rn,null,kn,Sn,Bn,Vn,In)}Cn>Fn?ne(nn,kn,Sn,!0,!1,$n):sn(tn,rn,yn,kn,Sn,Bn,Vn,In,$n)},Xn=(nn,tn,rn,yn,kn,Sn,Bn,Vn,In)=>{let Cn=0;const Fn=tn.length;let $n=nn.length-1,zn=Fn-1;for(;Cn<=$n&&Cn<=zn;){const D=nn[Cn],ln=tn[Cn]=In?cloneIfMounted(tn[Cn]):normalizeVNode(tn[Cn]);if(isSameVNodeType(D,ln))en(D,ln,rn,null,kn,Sn,Bn,Vn,In);else break;Cn++}for(;Cn<=$n&&Cn<=zn;){const D=nn[$n],ln=tn[zn]=In?cloneIfMounted(tn[zn]):normalizeVNode(tn[zn]);if(isSameVNodeType(D,ln))en(D,ln,rn,null,kn,Sn,Bn,Vn,In);else break;$n--,zn--}if(Cn>$n){if(Cn<=zn){const D=zn+1,ln=D<Fn?tn[D].el:yn;for(;Cn<=zn;)en(null,tn[Cn]=In?cloneIfMounted(tn[Cn]):normalizeVNode(tn[Cn]),rn,ln,kn,Sn,Bn,Vn,In),Cn++}}else if(Cn>zn)for(;Cn<=$n;)Yn(nn[Cn],kn,Sn,!0),Cn++;else{const D=Cn,ln=Cn,G=new Map;for(Cn=ln;Cn<=zn;Cn++){const xn=tn[Cn]=In?cloneIfMounted(tn[Cn]):normalizeVNode(tn[Cn]);xn.key!=null&&G.set(xn.key,Cn)}let I,H=0;const q=zn-ln+1;let K=!1,Z=0;const on=new Array(q);for(Cn=0;Cn<q;Cn++)on[Cn]=0;for(Cn=D;Cn<=$n;Cn++){const xn=nn[Cn];if(H>=q){Yn(xn,kn,Sn,!0);continue}let hn;if(xn.key!=null)hn=G.get(xn.key);else for(I=ln;I<=zn;I++)if(on[I-ln]===0&&isSameVNodeType(xn,tn[I])){hn=I;break}hn===void 0?Yn(xn,kn,Sn,!0):(on[hn-ln]=Cn+1,hn>=Z?Z=hn:K=!0,en(xn,tn[hn],rn,null,kn,Sn,Bn,Vn,In),H++)}const bn=K?getSequence(on):EMPTY_ARR;for(I=bn.length-1,Cn=q-1;Cn>=0;Cn--){const xn=ln+Cn,hn=tn[xn],Pn=tn[xn+1],jn=xn+1<Fn?Pn.el||resolveAsyncComponentPlaceholder(Pn):yn;on[Cn]===0?en(null,hn,rn,jn,kn,Sn,Bn,Vn,In):K&&(I<0||Cn!==bn[I]?Un(hn,rn,jn,2):I--)}}},Un=(nn,tn,rn,yn,kn=null)=>{const{el:Sn,type:Bn,transition:Vn,children:In,shapeFlag:Cn}=nn;if(Cn&6){Un(nn.component.subTree,tn,rn,yn);return}if(Cn&128){nn.suspense.move(tn,rn,yn);return}if(Cn&64){Bn.move(nn,tn,rn,Hn);return}if(Bn===Fragment){_(Sn,tn,rn);for(let $n=0;$n<In.length;$n++)Un(In[$n],tn,rn,yn);_(nn.anchor,tn,rn);return}if(Bn===Static){un(nn,tn,rn);return}if(yn!==2&&Cn&1&&Vn)if(yn===0)Vn.beforeEnter(Sn),_(Sn,tn,rn),queuePostRenderEffect(()=>Vn.enter(Sn),kn);else{const{leave:$n,delayLeave:zn,afterLeave:D}=Vn,ln=()=>{nn.ctx.isUnmounted?x(Sn):_(Sn,tn,rn)},G=()=>{Sn._isLeaving&&Sn[leaveCbKey](!0),$n(Sn,()=>{ln(),D&&D()})};zn?zn(Sn,ln,G):G()}else _(Sn,tn,rn)},Yn=(nn,tn,rn,yn=!1,kn=!1)=>{const{type:Sn,props:Bn,ref:Vn,children:In,dynamicChildren:Cn,shapeFlag:Fn,patchFlag:$n,dirs:zn,cacheIndex:D}=nn;if($n===-2&&(kn=!1),Vn!=null&&(pauseTracking(),setRef(Vn,null,rn,nn,!0),resetTracking()),D!=null&&(tn.renderCache[D]=void 0),Fn&256){tn.ctx.deactivate(nn);return}const ln=Fn&1&&zn,G=!isAsyncWrapper(nn);let I;if(G&&(I=Bn&&Bn.onVnodeBeforeUnmount)&&invokeVNodeHook(I,tn,nn),Fn&6)Kn(nn.component,rn,yn);else{if(Fn&128){nn.suspense.unmount(rn,yn);return}ln&&invokeDirectiveHook(nn,null,tn,"beforeUnmount"),Fn&64?nn.type.remove(nn,tn,rn,Hn,yn):Cn&&!Cn.hasOnce&&(Sn!==Fragment||$n>0&&$n&64)?ne(Cn,tn,rn,!1,!0):(Sn===Fragment&&$n&384||!kn&&Fn&16)&&ne(In,tn,rn),yn&&Zn(nn)}(G&&(I=Bn&&Bn.onVnodeUnmounted)||ln)&&queuePostRenderEffect(()=>{I&&invokeVNodeHook(I,tn,nn),ln&&invokeDirectiveHook(nn,null,tn,"unmounted")},rn)},Zn=nn=>{const{type:tn,el:rn,anchor:yn,transition:kn}=nn;if(tn===Fragment){te(rn,yn);return}if(tn===Static){fn(nn);return}const Sn=()=>{x(rn),kn&&!kn.persisted&&kn.afterLeave&&kn.afterLeave()};if(nn.shapeFlag&1&&kn&&!kn.persisted){const{leave:Bn,delayLeave:Vn}=kn,In=()=>Bn(rn,Sn);Vn?Vn(nn.el,Sn,In):In()}else Sn()},te=(nn,tn)=>{let rn;for(;nn!==tn;)rn=Y(nn),x(nn),nn=rn;x(tn)},Kn=(nn,tn,rn)=>{const{bum:yn,scope:kn,job:Sn,subTree:Bn,um:Vn,m:In,a:Cn}=nn;invalidateMount(In),invalidateMount(Cn),yn&&invokeArrayFns(yn),kn.stop(),Sn&&(Sn.flags|=8,Yn(Bn,nn,tn,rn)),Vn&&queuePostRenderEffect(Vn,tn),queuePostRenderEffect(()=>{nn.isUnmounted=!0},tn)},ne=(nn,tn,rn,yn=!1,kn=!1,Sn=0)=>{for(let Bn=Sn;Bn<nn.length;Bn++)Yn(nn[Bn],tn,rn,yn,kn)},vn=nn=>{if(nn.shapeFlag&6)return vn(nn.component.subTree);if(nn.shapeFlag&128)return nn.suspense.next();const tn=Y(nn.anchor||nn.el),rn=tn&&tn[TeleportEndKey];return rn?Y(rn):tn};let Nn=!1;const Dn=(nn,tn,rn)=>{let yn;nn==null?tn._vnode&&(Yn(tn._vnode,null,null,!0),yn=tn._vnode.component):en(tn._vnode||null,nn,tn,null,null,null,rn),tn._vnode=nn,Nn||(Nn=!0,flushPreFlushCbs(yn),flushPostFlushCbs(),Nn=!1)},Hn={p:en,um:Yn,m:Un,r:Zn,mt:En,mc:sn,pc:gn,pbc:Tn,n:vn,o:e};return{render:Dn,hydrate:void 0,createApp:createAppAPI(Dn)}}function resolveChildrenNamespace({type:e,props:a},f){return f==="svg"&&e==="foreignObject"||f==="mathml"&&e==="annotation-xml"&&a&&a.encoding&&a.encoding.includes("html")?void 0:f}function toggleRecurse({effect:e,job:a},f){f?(e.flags|=32,a.flags|=4):(e.flags&=-33,a.flags&=-5)}function needTransition(e,a){return(!e||e&&!e.pendingBranch)&&a&&!a.persisted}function traverseStaticChildren(e,a,f=!1){const _=e.children,x=a.children;if(isArray$1(_)&&isArray$1(x))for(let w=0;w<_.length;w++){const E=_[w];let P=x[w];P.shapeFlag&1&&!P.dynamicChildren&&((P.patchFlag<=0||P.patchFlag===32)&&(P=x[w]=cloneIfMounted(x[w]),P.el=E.el),!f&&P.patchFlag!==-2&&traverseStaticChildren(E,P)),P.type===Text&&(P.patchFlag!==-1?P.el=E.el:P.__elIndex=w+(e.type===Fragment?1:0)),P.type===Comment$1&&!P.el&&(P.el=E.el)}}function getSequence(e){const a=e.slice(),f=[0];let _,x,w,E,P;const C=e.length;for(_=0;_<C;_++){const M=e[_];if(M!==0){if(x=f[f.length-1],e[x]<M){a[_]=x,f.push(_);continue}for(w=0,E=f.length-1;w<E;)P=w+E>>1,e[f[P]]<M?w=P+1:E=P;M<e[f[w]]&&(w>0&&(a[_]=f[w-1]),f[w]=_)}}for(w=f.length,E=f[w-1];w-- >0;)f[w]=E,E=a[E];return f}function locateNonHydratedAsyncRoot(e){const a=e.subTree.component;if(a)return a.asyncDep&&!a.asyncResolved?a:locateNonHydratedAsyncRoot(a)}function invalidateMount(e){if(e)for(let a=0;a<e.length;a++)e[a].flags|=8}function resolveAsyncComponentPlaceholder(e){if(e.placeholder)return e.placeholder;const a=e.component;return a?resolveAsyncComponentPlaceholder(a.subTree):null}const isSuspense=e=>e.__isSuspense;function queueEffectWithSuspense(e,a){a&&a.pendingBranch?isArray$1(e)?a.effects.push(...e):a.effects.push(e):queuePostFlushCb(e)}const Fragment=Symbol.for("v-fgt"),Text=Symbol.for("v-txt"),Comment$1=Symbol.for("v-cmt"),Static=Symbol.for("v-stc"),blockStack=[];let currentBlock=null;function openBlock(e=!1){blockStack.push(currentBlock=e?null:[])}function closeBlock(){blockStack.pop(),currentBlock=blockStack[blockStack.length-1]||null}let isBlockTreeEnabled=1;function setBlockTracking(e,a=!1){isBlockTreeEnabled+=e,e<0&&currentBlock&&a&&(currentBlock.hasOnce=!0)}function setupBlock(e){return e.dynamicChildren=isBlockTreeEnabled>0?currentBlock||EMPTY_ARR:null,closeBlock(),isBlockTreeEnabled>0&&currentBlock&&currentBlock.push(e),e}function createElementBlock(e,a,f,_,x,w){return setupBlock(createBaseVNode(e,a,f,_,x,w,!0))}function createBlock(e,a,f,_,x){return setupBlock(createVNode(e,a,f,_,x,!0))}function isVNode(e){return e?e.__v_isVNode===!0:!1}function isSameVNodeType(e,a){return e.type===a.type&&e.key===a.key}const normalizeKey=({key:e})=>e??null,normalizeRef=({ref:e,ref_key:a,ref_for:f})=>(typeof e=="number"&&(e=""+e),e!=null?isString(e)||isRef(e)||isFunction(e)?{i:currentRenderingInstance,r:e,k:a,f:!!f}:e:null);function createBaseVNode(e,a=null,f=null,_=0,x=null,w=e===Fragment?0:1,E=!1,P=!1){const C={__v_isVNode:!0,__v_skip:!0,type:e,props:a,key:a&&normalizeKey(a),ref:a&&normalizeRef(a),scopeId:currentScopeId,slotScopeIds:null,children:f,component:null,suspense:null,ssContent:null,ssFallback:null,dirs:null,transition:null,el:null,anchor:null,target:null,targetStart:null,targetAnchor:null,staticCount:0,shapeFlag:w,patchFlag:_,dynamicProps:x,dynamicChildren:null,appContext:null,ctx:currentRenderingInstance};return P?(normalizeChildren(C,f),w&128&&e.normalize(C)):f&&(C.shapeFlag|=isString(f)?8:16),isBlockTreeEnabled>0&&!E&&currentBlock&&(C.patchFlag>0||w&6)&&C.patchFlag!==32&&currentBlock.push(C),C}const createVNode=_createVNode;function _createVNode(e,a=null,f=null,_=0,x=null,w=!1){if((!e||e===NULL_DYNAMIC_COMPONENT)&&(e=Comment$1),isVNode(e)){const P=cloneVNode(e,a,!0);return f&&normalizeChildren(P,f),isBlockTreeEnabled>0&&!w&&currentBlock&&(P.shapeFlag&6?currentBlock[currentBlock.indexOf(e)]=P:currentBlock.push(P)),P.patchFlag=-2,P}if(isClassComponent(e)&&(e=e.__vccOpts),a){a=guardReactiveProps(a);let{class:P,style:C}=a;P&&!isString(P)&&(a.class=normalizeClass(P)),isObject$3(C)&&(isProxy(C)&&!isArray$1(C)&&(C=extend$3({},C)),a.style=normalizeStyle(C))}const E=isString(e)?1:isSuspense(e)?128:isTeleport(e)?64:isObject$3(e)?4:isFunction(e)?2:0;return createBaseVNode(e,a,f,_,x,E,w,!0)}function guardReactiveProps(e){return e?isProxy(e)||isInternalObject(e)?extend$3({},e):e:null}function cloneVNode(e,a,f=!1,_=!1){const{props:x,ref:w,patchFlag:E,children:P,transition:C}=e,M=a?mergeProps(x||{},a):x,B={__v_isVNode:!0,__v_skip:!0,type:e.type,props:M,key:M&&normalizeKey(M),ref:a&&a.ref?f&&w?isArray$1(w)?w.concat(normalizeRef(a)):[w,normalizeRef(a)]:normalizeRef(a):w,scopeId:e.scopeId,slotScopeIds:e.slotScopeIds,children:P,target:e.target,targetStart:e.targetStart,targetAnchor:e.targetAnchor,staticCount:e.staticCount,shapeFlag:e.shapeFlag,patchFlag:a&&e.type!==Fragment?E===-1?16:E|16:E,dynamicProps:e.dynamicProps,dynamicChildren:e.dynamicChildren,appContext:e.appContext,dirs:e.dirs,transition:C,component:e.component,suspense:e.suspense,ssContent:e.ssContent&&cloneVNode(e.ssContent),ssFallback:e.ssFallback&&cloneVNode(e.ssFallback),placeholder:e.placeholder,el:e.el,anchor:e.anchor,ctx:e.ctx,ce:e.ce};return C&&_&&setTransitionHooks(B,C.clone(B)),B}function createTextVNode(e=" ",a=0){return createVNode(Text,null,e,a)}function createStaticVNode(e,a){const f=createVNode(Static,null,e);return f.staticCount=a,f}function createCommentVNode(e="",a=!1){return a?(openBlock(),createBlock(Comment$1,null,e)):createVNode(Comment$1,null,e)}function normalizeVNode(e){return e==null||typeof e=="boolean"?createVNode(Comment$1):isArray$1(e)?createVNode(Fragment,null,e.slice()):isVNode(e)?cloneIfMounted(e):createVNode(Text,null,String(e))}function cloneIfMounted(e){return e.el===null&&e.patchFlag!==-1||e.memo?e:cloneVNode(e)}function normalizeChildren(e,a){let f=0;const{shapeFlag:_}=e;if(a==null)a=null;else if(isArray$1(a))f=16;else if(typeof a=="object")if(_&65){const x=a.default;x&&(x._c&&(x._d=!1),normalizeChildren(e,x()),x._c&&(x._d=!0));return}else{f=32;const x=a._;!x&&!isInternalObject(a)?a._ctx=currentRenderingInstance:x===3&&currentRenderingInstance&&(currentRenderingInstance.slots._===1?a._=1:(a._=2,e.patchFlag|=1024))}else isFunction(a)?(a={default:a,_ctx:currentRenderingInstance},f=32):(a=String(a),_&64?(f=16,a=[createTextVNode(a)]):f=8);e.children=a,e.shapeFlag|=f}function mergeProps(...e){const a={};for(let f=0;f<e.length;f++){const _=e[f];for(const x in _)if(x==="class")a.class!==_.class&&(a.class=normalizeClass([a.class,_.class]));else if(x==="style")a.style=normalizeStyle([a.style,_.style]);else if(isOn(x)){const w=a[x],E=_[x];E&&w!==E&&!(isArray$1(w)&&w.includes(E))&&(a[x]=w?[].concat(w,E):E)}else x!==""&&(a[x]=_[x])}return a}function invokeVNodeHook(e,a,f,_=null){callWithAsyncErrorHandling(e,a,7,[f,_])}const emptyAppContext=createAppContext();let uid=0;function createComponentInstance(e,a,f){const _=e.type,x=(a?a.appContext:e.appContext)||emptyAppContext,w={uid:uid++,vnode:e,type:_,parent:a,appContext:x,root:null,next:null,subTree:null,effect:null,update:null,job:null,scope:new EffectScope(!0),render:null,proxy:null,exposed:null,exposeProxy:null,withProxy:null,provides:a?a.provides:Object.create(x.provides),ids:a?a.ids:["",0,0],accessCache:null,renderCache:[],components:null,directives:null,propsOptions:normalizePropsOptions(_,x),emitsOptions:normalizeEmitsOptions(_,x),emit:null,emitted:null,propsDefaults:EMPTY_OBJ,inheritAttrs:_.inheritAttrs,ctx:EMPTY_OBJ,data:EMPTY_OBJ,props:EMPTY_OBJ,attrs:EMPTY_OBJ,slots:EMPTY_OBJ,refs:EMPTY_OBJ,setupState:EMPTY_OBJ,setupContext:null,suspense:f,suspenseId:f?f.pendingId:0,asyncDep:null,asyncResolved:!1,isMounted:!1,isUnmounted:!1,isDeactivated:!1,bc:null,c:null,bm:null,m:null,bu:null,u:null,um:null,bum:null,da:null,a:null,rtg:null,rtc:null,ec:null,sp:null};return w.ctx={_:w},w.root=a?a.root:w,w.emit=emit.bind(null,w),e.ce&&e.ce(w),w}let currentInstance=null;const getCurrentInstance=()=>currentInstance||currentRenderingInstance;let internalSetCurrentInstance,setInSSRSetupState;{const e=getGlobalThis(),a=(f,_)=>{let x;return(x=e[f])||(x=e[f]=[]),x.push(_),w=>{x.length>1?x.forEach(E=>E(w)):x[0](w)}};internalSetCurrentInstance=a("__VUE_INSTANCE_SETTERS__",f=>currentInstance=f),setInSSRSetupState=a("__VUE_SSR_SETTERS__",f=>isInSSRComponentSetup=f)}const setCurrentInstance=e=>{const a=currentInstance;return internalSetCurrentInstance(e),e.scope.on(),()=>{e.scope.off(),internalSetCurrentInstance(a)}},unsetCurrentInstance=()=>{currentInstance&&currentInstance.scope.off(),internalSetCurrentInstance(null)};function isStatefulComponent(e){return e.vnode.shapeFlag&4}let isInSSRComponentSetup=!1;function setupComponent(e,a=!1,f=!1){a&&setInSSRSetupState(a);const{props:_,children:x}=e.vnode,w=isStatefulComponent(e);initProps(e,_,w,a),initSlots(e,x,f||a);const E=w?setupStatefulComponent(e,a):void 0;return a&&setInSSRSetupState(!1),E}function setupStatefulComponent(e,a){const f=e.type;e.accessCache=Object.create(null),e.proxy=new Proxy(e.ctx,PublicInstanceProxyHandlers);const{setup:_}=f;if(_){pauseTracking();const x=e.setupContext=_.length>1?createSetupContext(e):null,w=setCurrentInstance(e),E=callWithErrorHandling(_,e,0,[e.props,x]),P=isPromise(E);if(resetTracking(),w(),(P||e.sp)&&!isAsyncWrapper(e)&&markAsyncBoundary(e),P){if(E.then(unsetCurrentInstance,unsetCurrentInstance),a)return E.then(C=>{handleSetupResult(e,C)}).catch(C=>{handleError(C,e,0)});e.asyncDep=E}else handleSetupResult(e,E)}else finishComponentSetup(e)}function handleSetupResult(e,a,f){isFunction(a)?e.type.__ssrInlineRender?e.ssrRender=a:e.render=a:isObject$3(a)&&(e.setupState=proxyRefs(a)),finishComponentSetup(e)}function finishComponentSetup(e,a,f){const _=e.type;e.render||(e.render=_.render||NOOP);{const x=setCurrentInstance(e);pauseTracking();try{applyOptions(e)}finally{resetTracking(),x()}}}const attrsProxyHandlers={get(e,a){return track(e,"get",""),e[a]}};function createSetupContext(e){const a=f=>{e.exposed=f||{}};return{attrs:new Proxy(e.attrs,attrsProxyHandlers),slots:e.slots,emit:e.emit,expose:a}}function getComponentPublicInstance(e){return e.exposed?e.exposeProxy||(e.exposeProxy=new Proxy(proxyRefs(markRaw(e.exposed)),{get(a,f){if(f in a)return a[f];if(f in publicPropertiesMap)return publicPropertiesMap[f](e)},has(a,f){return f in a||f in publicPropertiesMap}})):e.proxy}const classifyRE=/(?:^|[-_])\w/g,classify=e=>e.replace(classifyRE,a=>a.toUpperCase()).replace(/[-_]/g,"");function getComponentName(e,a=!0){return isFunction(e)?e.displayName||e.name:e.name||a&&e.__name}function formatComponentName(e,a,f=!1){let _=getComponentName(a);if(!_&&a.__file){const x=a.__file.match(/([^/\\]+)\.\w+$/);x&&(_=x[1])}if(!_&&e){const x=w=>{for(const E in w)if(w[E]===a)return E};_=x(e.components)||e.parent&&x(e.parent.type.components)||x(e.appContext.components)}return _?classify(_):f?"App":"Anonymous"}function isClassComponent(e){return isFunction(e)&&"__vccOpts"in e}const computed=(e,a)=>computed$1(e,a,isInSSRComponentSetup);function h(e,a,f){try{setBlockTracking(-1);const _=arguments.length;return _===2?isObject$3(a)&&!isArray$1(a)?isVNode(a)?createVNode(e,null,[a]):createVNode(e,a):createVNode(e,null,a):(_>3?f=Array.prototype.slice.call(arguments,2):_===3&&isVNode(f)&&(f=[f]),createVNode(e,a,f))}finally{setBlockTracking(1)}}const version="3.5.26";let policy;const tt=typeof window<"u"&&window.trustedTypes;if(tt)try{policy=tt.createPolicy("vue",{createHTML:e=>e})}catch{}const unsafeToTrustedHTML=policy?e=>policy.createHTML(e):e=>e,svgNS="http://www.w3.org/2000/svg",mathmlNS="http://www.w3.org/1998/Math/MathML",doc=typeof document<"u"?document:null,templateContainer=doc&&doc.createElement("template"),nodeOps={insert:(e,a,f)=>{a.insertBefore(e,f||null)},remove:e=>{const a=e.parentNode;a&&a.removeChild(e)},createElement:(e,a,f,_)=>{const x=a==="svg"?doc.createElementNS(svgNS,e):a==="mathml"?doc.createElementNS(mathmlNS,e):f?doc.createElement(e,{is:f}):doc.createElement(e);return e==="select"&&_&&_.multiple!=null&&x.setAttribute("multiple",_.multiple),x},createText:e=>doc.createTextNode(e),createComment:e=>doc.createComment(e),setText:(e,a)=>{e.nodeValue=a},setElementText:(e,a)=>{e.textContent=a},parentNode:e=>e.parentNode,nextSibling:e=>e.nextSibling,querySelector:e=>doc.querySelector(e),setScopeId(e,a){e.setAttribute(a,"")},insertStaticContent(e,a,f,_,x,w){const E=f?f.previousSibling:a.lastChild;if(x&&(x===w||x.nextSibling))for(;a.insertBefore(x.cloneNode(!0),f),!(x===w||!(x=x.nextSibling)););else{templateContainer.innerHTML=unsafeToTrustedHTML(_==="svg"?`<svg>${e}</svg>`:_==="mathml"?`<math>${e}</math>`:e);const P=templateContainer.content;if(_==="svg"||_==="mathml"){const C=P.firstChild;for(;C.firstChild;)P.appendChild(C.firstChild);P.removeChild(C)}a.insertBefore(P,f)}return[E?E.nextSibling:a.firstChild,f?f.previousSibling:a.lastChild]}},TRANSITION="transition",ANIMATION="animation",vtcKey=Symbol("_vtc"),DOMTransitionPropsValidators={name:String,type:String,css:{type:Boolean,default:!0},duration:[String,Number,Object],enterFromClass:String,enterActiveClass:String,enterToClass:String,appearFromClass:String,appearActiveClass:String,appearToClass:String,leaveFromClass:String,leaveActiveClass:String,leaveToClass:String},TransitionPropsValidators=extend$3({},BaseTransitionPropsValidators,DOMTransitionPropsValidators),decorate$1=e=>(e.displayName="Transition",e.props=TransitionPropsValidators,e),Transition=decorate$1((e,{slots:a})=>h(BaseTransition,resolveTransitionProps(e),a)),callHook=(e,a=[])=>{isArray$1(e)?e.forEach(f=>f(...a)):e&&e(...a)},hasExplicitCallback=e=>e?isArray$1(e)?e.some(a=>a.length>1):e.length>1:!1;function resolveTransitionProps(e){const a={};for(const cn in e)cn in DOMTransitionPropsValidators||(a[cn]=e[cn]);if(e.css===!1)return a;const{name:f="v",type:_,duration:x,enterFromClass:w=`${f}-enter-from`,enterActiveClass:E=`${f}-enter-active`,enterToClass:P=`${f}-enter-to`,appearFromClass:C=w,appearActiveClass:M=E,appearToClass:B=P,leaveFromClass:z=`${f}-leave-from`,leaveActiveClass:Y=`${f}-leave-active`,leaveToClass:J=`${f}-leave-to`}=e,X=normalizeDuration(x),en=X&&X[0],dn=X&&X[1],{onBeforeEnter:pn,onEnter:an,onEnterCancelled:un,onLeave:fn,onLeaveCancelled:mn,onBeforeAppear:Rn=pn,onAppear:An=an,onAppearCancelled:sn=un}=a,wn=(cn,On,En,Ln)=>{cn._enterCancelled=Ln,removeTransitionClass(cn,On?B:P),removeTransitionClass(cn,On?M:E),En&&En()},Tn=(cn,On)=>{cn._isLeaving=!1,removeTransitionClass(cn,z),removeTransitionClass(cn,J),removeTransitionClass(cn,Y),On&&On()},_n=cn=>(On,En)=>{const Ln=cn?An:an,qn=()=>wn(On,cn,En);callHook(Ln,[On,qn]),nextFrame(()=>{removeTransitionClass(On,cn?C:w),addTransitionClass(On,cn?B:P),hasExplicitCallback(Ln)||whenTransitionEnds(On,_,en,qn)})};return extend$3(a,{onBeforeEnter(cn){callHook(pn,[cn]),addTransitionClass(cn,w),addTransitionClass(cn,E)},onBeforeAppear(cn){callHook(Rn,[cn]),addTransitionClass(cn,C),addTransitionClass(cn,M)},onEnter:_n(!1),onAppear:_n(!0),onLeave(cn,On){cn._isLeaving=!0;const En=()=>Tn(cn,On);addTransitionClass(cn,z),cn._enterCancelled?(addTransitionClass(cn,Y),forceReflow(cn)):(forceReflow(cn),addTransitionClass(cn,Y)),nextFrame(()=>{cn._isLeaving&&(removeTransitionClass(cn,z),addTransitionClass(cn,J),hasExplicitCallback(fn)||whenTransitionEnds(cn,_,dn,En))}),callHook(fn,[cn,En])},onEnterCancelled(cn){wn(cn,!1,void 0,!0),callHook(un,[cn])},onAppearCancelled(cn){wn(cn,!0,void 0,!0),callHook(sn,[cn])},onLeaveCancelled(cn){Tn(cn),callHook(mn,[cn])}})}function normalizeDuration(e){if(e==null)return null;if(isObject$3(e))return[NumberOf(e.enter),NumberOf(e.leave)];{const a=NumberOf(e);return[a,a]}}function NumberOf(e){return toNumber(e)}function addTransitionClass(e,a){a.split(/\s+/).forEach(f=>f&&e.classList.add(f)),(e[vtcKey]||(e[vtcKey]=new Set)).add(a)}function removeTransitionClass(e,a){a.split(/\s+/).forEach(_=>_&&e.classList.remove(_));const f=e[vtcKey];f&&(f.delete(a),f.size||(e[vtcKey]=void 0))}function nextFrame(e){requestAnimationFrame(()=>{requestAnimationFrame(e)})}let endId=0;function whenTransitionEnds(e,a,f,_){const x=e._endId=++endId,w=()=>{x===e._endId&&_()};if(f!=null)return setTimeout(w,f);const{type:E,timeout:P,propCount:C}=getTransitionInfo(e,a);if(!E)return _();const M=E+"end";let B=0;const z=()=>{e.removeEventListener(M,Y),w()},Y=J=>{J.target===e&&++B>=C&&z()};setTimeout(()=>{B<C&&z()},P+1),e.addEventListener(M,Y)}function getTransitionInfo(e,a){const f=window.getComputedStyle(e),_=X=>(f[X]||"").split(", "),x=_(`${TRANSITION}Delay`),w=_(`${TRANSITION}Duration`),E=getTimeout(x,w),P=_(`${ANIMATION}Delay`),C=_(`${ANIMATION}Duration`),M=getTimeout(P,C);let B=null,z=0,Y=0;a===TRANSITION?E>0&&(B=TRANSITION,z=E,Y=w.length):a===ANIMATION?M>0&&(B=ANIMATION,z=M,Y=C.length):(z=Math.max(E,M),B=z>0?E>M?TRANSITION:ANIMATION:null,Y=B?B===TRANSITION?w.length:C.length:0);const J=B===TRANSITION&&/\b(?:transform|all)(?:,|$)/.test(_(`${TRANSITION}Property`).toString());return{type:B,timeout:z,propCount:Y,hasTransform:J}}function getTimeout(e,a){for(;e.length<a.length;)e=e.concat(e);return Math.max(...a.map((f,_)=>toMs(f)+toMs(e[_])))}function toMs(e){return e==="auto"?0:Number(e.slice(0,-1).replace(",","."))*1e3}function forceReflow(e){return(e?e.ownerDocument:document).body.offsetHeight}function patchClass(e,a,f){const _=e[vtcKey];_&&(a=(a?[a,..._]:[..._]).join(" ")),a==null?e.removeAttribute("class"):f?e.setAttribute("class",a):e.className=a}const vShowOriginalDisplay=Symbol("_vod"),vShowHidden=Symbol("_vsh"),vShow={name:"show",beforeMount(e,{value:a},{transition:f}){e[vShowOriginalDisplay]=e.style.display==="none"?"":e.style.display,f&&a?f.beforeEnter(e):setDisplay(e,a)},mounted(e,{value:a},{transition:f}){f&&a&&f.enter(e)},updated(e,{value:a,oldValue:f},{transition:_}){!a!=!f&&(_?a?(_.beforeEnter(e),setDisplay(e,!0),_.enter(e)):_.leave(e,()=>{setDisplay(e,!1)}):setDisplay(e,a))},beforeUnmount(e,{value:a}){setDisplay(e,a)}};function setDisplay(e,a){e.style.display=a?e[vShowOriginalDisplay]:"none",e[vShowHidden]=!a}const CSS_VAR_TEXT=Symbol(""),displayRE=/(?:^|;)\s*display\s*:/;function patchStyle(e,a,f){const _=e.style,x=isString(f);let w=!1;if(f&&!x){if(a)if(isString(a))for(const E of a.split(";")){const P=E.slice(0,E.indexOf(":")).trim();f[P]==null&&setStyle(_,P,"")}else for(const E in a)f[E]==null&&setStyle(_,E,"");for(const E in f)E==="display"&&(w=!0),setStyle(_,E,f[E])}else if(x){if(a!==f){const E=_[CSS_VAR_TEXT];E&&(f+=";"+E),_.cssText=f,w=displayRE.test(f)}}else a&&e.removeAttribute("style");vShowOriginalDisplay in e&&(e[vShowOriginalDisplay]=w?_.display:"",e[vShowHidden]&&(_.display="none"))}const importantRE=/\s*!important$/;function setStyle(e,a,f){if(isArray$1(f))f.forEach(_=>setStyle(e,a,_));else if(f==null&&(f=""),a.startsWith("--"))e.setProperty(a,f);else{const _=autoPrefix(e,a);importantRE.test(f)?e.setProperty(hyphenate(_),f.replace(importantRE,""),"important"):e[_]=f}}const prefixes=["Webkit","Moz","ms"],prefixCache={};function autoPrefix(e,a){const f=prefixCache[a];if(f)return f;let _=camelize(a);if(_!=="filter"&&_ in e)return prefixCache[a]=_;_=capitalize(_);for(let x=0;x<prefixes.length;x++){const w=prefixes[x]+_;if(w in e)return prefixCache[a]=w}return a}const xlinkNS="http://www.w3.org/1999/xlink";function patchAttr(e,a,f,_,x,w=isSpecialBooleanAttr(a)){_&&a.startsWith("xlink:")?f==null?e.removeAttributeNS(xlinkNS,a.slice(6,a.length)):e.setAttributeNS(xlinkNS,a,f):f==null||w&&!includeBooleanAttr(f)?e.removeAttribute(a):e.setAttribute(a,w?"":isSymbol(f)?String(f):f)}function patchDOMProp(e,a,f,_,x){if(a==="innerHTML"||a==="textContent"){f!=null&&(e[a]=a==="innerHTML"?unsafeToTrustedHTML(f):f);return}const w=e.tagName;if(a==="value"&&w!=="PROGRESS"&&!w.includes("-")){const P=w==="OPTION"?e.getAttribute("value")||"":e.value,C=f==null?e.type==="checkbox"?"on":"":String(f);(P!==C||!("_value"in e))&&(e.value=C),f==null&&e.removeAttribute(a),e._value=f;return}let E=!1;if(f===""||f==null){const P=typeof e[a];P==="boolean"?f=includeBooleanAttr(f):f==null&&P==="string"?(f="",E=!0):P==="number"&&(f=0,E=!0)}try{e[a]=f}catch{}E&&e.removeAttribute(x||a)}function addEventListener(e,a,f,_){e.addEventListener(a,f,_)}function removeEventListener(e,a,f,_){e.removeEventListener(a,f,_)}const veiKey=Symbol("_vei");function patchEvent(e,a,f,_,x=null){const w=e[veiKey]||(e[veiKey]={}),E=w[a];if(_&&E)E.value=_;else{const[P,C]=parseName(a);if(_){const M=w[a]=createInvoker(_,x);addEventListener(e,P,M,C)}else E&&(removeEventListener(e,P,E,C),w[a]=void 0)}}const optionsModifierRE=/(?:Once|Passive|Capture)$/;function parseName(e){let a;if(optionsModifierRE.test(e)){a={};let _;for(;_=e.match(optionsModifierRE);)e=e.slice(0,e.length-_[0].length),a[_[0].toLowerCase()]=!0}return[e[2]===":"?e.slice(3):hyphenate(e.slice(2)),a]}let cachedNow=0;const p=Promise.resolve(),getNow=()=>cachedNow||(p.then(()=>cachedNow=0),cachedNow=Date.now());function createInvoker(e,a){const f=_=>{if(!_._vts)_._vts=Date.now();else if(_._vts<=f.attached)return;callWithAsyncErrorHandling(patchStopImmediatePropagation(_,f.value),a,5,[_])};return f.value=e,f.attached=getNow(),f}function patchStopImmediatePropagation(e,a){if(isArray$1(a)){const f=e.stopImmediatePropagation;return e.stopImmediatePropagation=()=>{f.call(e),e._stopped=!0},a.map(_=>x=>!x._stopped&&_&&_(x))}else return a}const isNativeOn=e=>e.charCodeAt(0)===111&&e.charCodeAt(1)===110&&e.charCodeAt(2)>96&&e.charCodeAt(2)<123,patchProp=(e,a,f,_,x,w)=>{const E=x==="svg";a==="class"?patchClass(e,_,E):a==="style"?patchStyle(e,f,_):isOn(a)?isModelListener(a)||patchEvent(e,a,f,_,w):(a[0]==="."?(a=a.slice(1),!0):a[0]==="^"?(a=a.slice(1),!1):shouldSetAsProp(e,a,_,E))?(patchDOMProp(e,a,_),!e.tagName.includes("-")&&(a==="value"||a==="checked"||a==="selected")&&patchAttr(e,a,_,E,w,a!=="value")):e._isVueCE&&(/[A-Z]/.test(a)||!isString(_))?patchDOMProp(e,camelize(a),_,w,a):(a==="true-value"?e._trueValue=_:a==="false-value"&&(e._falseValue=_),patchAttr(e,a,_,E))};function shouldSetAsProp(e,a,f,_){if(_)return!!(a==="innerHTML"||a==="textContent"||a in e&&isNativeOn(a)&&isFunction(f));if(a==="spellcheck"||a==="draggable"||a==="translate"||a==="autocorrect"||a==="sandbox"&&e.tagName==="IFRAME"||a==="form"||a==="list"&&e.tagName==="INPUT"||a==="type"&&e.tagName==="TEXTAREA")return!1;if(a==="width"||a==="height"){const x=e.tagName;if(x==="IMG"||x==="VIDEO"||x==="CANVAS"||x==="SOURCE")return!1}return isNativeOn(a)&&isString(f)?!1:a in e}const getModelAssigner=e=>{const a=e.props["onUpdate:modelValue"]||!1;return isArray$1(a)?f=>invokeArrayFns(a,f):a};function onCompositionStart(e){e.target.composing=!0}function onCompositionEnd(e){const a=e.target;a.composing&&(a.composing=!1,a.dispatchEvent(new Event("input")))}const assignKey=Symbol("_assign");function castValue(e,a,f){return a&&(e=e.trim()),f&&(e=looseToNumber(e)),e}const vModelText={created(e,{modifiers:{lazy:a,trim:f,number:_}},x){e[assignKey]=getModelAssigner(x);const w=_||x.props&&x.props.type==="number";addEventListener(e,a?"change":"input",E=>{E.target.composing||e[assignKey](castValue(e.value,f,w))}),(f||w)&&addEventListener(e,"change",()=>{e.value=castValue(e.value,f,w)}),a||(addEventListener(e,"compositionstart",onCompositionStart),addEventListener(e,"compositionend",onCompositionEnd),addEventListener(e,"change",onCompositionEnd))},mounted(e,{value:a}){e.value=a??""},beforeUpdate(e,{value:a,oldValue:f,modifiers:{lazy:_,trim:x,number:w}},E){if(e[assignKey]=getModelAssigner(E),e.composing)return;const P=(w||e.type==="number")&&!/^0\d/.test(e.value)?looseToNumber(e.value):e.value,C=a??"";P!==C&&(document.activeElement===e&&e.type!=="range"&&(_&&a===f||x&&e.value.trim()===C)||(e.value=C))}},systemModifiers=["ctrl","shift","alt","meta"],modifierGuards={stop:e=>e.stopPropagation(),prevent:e=>e.preventDefault(),self:e=>e.target!==e.currentTarget,ctrl:e=>!e.ctrlKey,shift:e=>!e.shiftKey,alt:e=>!e.altKey,meta:e=>!e.metaKey,left:e=>"button"in e&&e.button!==0,middle:e=>"button"in e&&e.button!==1,right:e=>"button"in e&&e.button!==2,exact:(e,a)=>systemModifiers.some(f=>e[`${f}Key`]&&!a.includes(f))},withModifiers=(e,a)=>{const f=e._withMods||(e._withMods={}),_=a.join(".");return f[_]||(f[_]=((x,...w)=>{for(let E=0;E<a.length;E++){const P=modifierGuards[a[E]];if(P&&P(x,a))return}return e(x,...w)}))},rendererOptions=extend$3({patchProp},nodeOps);let renderer;function ensureRenderer(){return renderer||(renderer=createRenderer(rendererOptions))}const createApp=((...e)=>{const a=ensureRenderer().createApp(...e),{mount:f}=a;return a.mount=_=>{const x=normalizeContainer(_);if(!x)return;const w=a._component;!isFunction(w)&&!w.render&&!w.template&&(w.template=x.innerHTML),x.nodeType===1&&(x.textContent="");const E=f(x,!1,resolveRootNamespace(x));return x instanceof Element&&(x.removeAttribute("v-cloak"),x.setAttribute("data-v-app","")),E},a});function resolveRootNamespace(e){if(e instanceof SVGElement)return"svg";if(typeof MathMLElement=="function"&&e instanceof MathMLElement)return"mathml"}function normalizeContainer(e){return isString(e)?document.querySelector(e):e}let activePinia;const setActivePinia=e=>activePinia=e,piniaSymbol=Symbol();function isPlainObject(e){return e&&typeof e=="object"&&Object.prototype.toString.call(e)==="[object Object]"&&typeof e.toJSON!="function"}var MutationType;(function(e){e.direct="direct",e.patchObject="patch object",e.patchFunction="patch function"})(MutationType||(MutationType={}));function createPinia(){const e=effectScope(!0),a=e.run(()=>ref({}));let f=[],_=[];const x=markRaw({install(w){setActivePinia(x),x._a=w,w.provide(piniaSymbol,x),w.config.globalProperties.$pinia=x,_.forEach(E=>f.push(E)),_=[]},use(w){return this._a?f.push(w):_.push(w),this},_p:f,_a:null,_e:e,_s:new Map,state:a});return x}const noop$1=()=>{};function addSubscription(e,a,f,_=noop$1){e.add(a);const x=()=>{e.delete(a)&&_()};return!f&&getCurrentScope()&&onScopeDispose(x),x}function triggerSubscriptions(e,...a){e.forEach(f=>{f(...a)})}const fallbackRunWithContext=e=>e(),ACTION_MARKER=Symbol(),ACTION_NAME=Symbol();function mergeReactiveObjects(e,a){e instanceof Map&&a instanceof Map?a.forEach((f,_)=>e.set(_,f)):e instanceof Set&&a instanceof Set&&a.forEach(e.add,e);for(const f in a){if(!a.hasOwnProperty(f))continue;const _=a[f],x=e[f];isPlainObject(x)&&isPlainObject(_)&&e.hasOwnProperty(f)&&!isRef(_)&&!isReactive(_)?e[f]=mergeReactiveObjects(x,_):e[f]=_}return e}const skipHydrateSymbol=Symbol();function shouldHydrate(e){return!isPlainObject(e)||!Object.prototype.hasOwnProperty.call(e,skipHydrateSymbol)}const{assign:assign$1}=Object;function isComputed(e){return!!(isRef(e)&&e.effect)}function createOptionsStore(e,a,f,_){const{state:x,actions:w,getters:E}=a,P=f.state.value[e];let C;function M(){P||(f.state.value[e]=x?x():{});const B=toRefs(f.state.value[e]);return assign$1(B,w,Object.keys(E||{}).reduce((z,Y)=>(z[Y]=markRaw(computed(()=>{setActivePinia(f);const J=f._s.get(e);return E[Y].call(J,J)})),z),{}))}return C=createSetupStore(e,M,a,f,_,!0),C}function createSetupStore(e,a,f={},_,x,w){let E;const P=assign$1({actions:{}},f),C={deep:!0};let M,B,z=new Set,Y=new Set,J;const X=_.state.value[e];!w&&!X&&(_.state.value[e]={}),ref({});let en;function dn(sn){let wn;M=B=!1,typeof sn=="function"?(sn(_.state.value[e]),wn={type:MutationType.patchFunction,storeId:e,events:J}):(mergeReactiveObjects(_.state.value[e],sn),wn={type:MutationType.patchObject,payload:sn,storeId:e,events:J});const Tn=en=Symbol();nextTick$1().then(()=>{en===Tn&&(M=!0)}),B=!0,triggerSubscriptions(z,wn,_.state.value[e])}const pn=w?function(){const{state:wn}=f,Tn=wn?wn():{};this.$patch(_n=>{assign$1(_n,Tn)})}:noop$1;function an(){E.stop(),z.clear(),Y.clear(),_._s.delete(e)}const un=(sn,wn="")=>{if(ACTION_MARKER in sn)return sn[ACTION_NAME]=wn,sn;const Tn=function(){setActivePinia(_);const _n=Array.from(arguments),cn=new Set,On=new Set;function En(Mn){cn.add(Mn)}function Ln(Mn){On.add(Mn)}triggerSubscriptions(Y,{args:_n,name:Tn[ACTION_NAME],store:mn,after:En,onError:Ln});let qn;try{qn=sn.apply(this&&this.$id===e?this:mn,_n)}catch(Mn){throw triggerSubscriptions(On,Mn),Mn}return qn instanceof Promise?qn.then(Mn=>(triggerSubscriptions(cn,Mn),Mn)).catch(Mn=>(triggerSubscriptions(On,Mn),Promise.reject(Mn))):(triggerSubscriptions(cn,qn),qn)};return Tn[ACTION_MARKER]=!0,Tn[ACTION_NAME]=wn,Tn},fn={_p:_,$id:e,$onAction:addSubscription.bind(null,Y),$patch:dn,$reset:pn,$subscribe(sn,wn={}){const Tn=addSubscription(z,sn,wn.detached,()=>_n()),_n=E.run(()=>watch(()=>_.state.value[e],cn=>{(wn.flush==="sync"?B:M)&&sn({storeId:e,type:MutationType.direct,events:J},cn)},assign$1({},C,wn)));return Tn},$dispose:an},mn=reactive(fn);_._s.set(e,mn);const An=(_._a&&_._a.runWithContext||fallbackRunWithContext)(()=>_._e.run(()=>(E=effectScope()).run(()=>a({action:un}))));for(const sn in An){const wn=An[sn];if(isRef(wn)&&!isComputed(wn)||isReactive(wn))w||(X&&shouldHydrate(wn)&&(isRef(wn)?wn.value=X[sn]:mergeReactiveObjects(wn,X[sn])),_.state.value[e][sn]=wn);else if(typeof wn=="function"){const Tn=un(wn,sn);An[sn]=Tn,P.actions[sn]=wn}}return assign$1(mn,An),assign$1(toRaw(mn),An),Object.defineProperty(mn,"$state",{get:()=>_.state.value[e],set:sn=>{dn(wn=>{assign$1(wn,sn)})}}),_._p.forEach(sn=>{assign$1(mn,E.run(()=>sn({store:mn,app:_._a,pinia:_,options:P})))}),X&&w&&f.hydrate&&f.hydrate(mn.$state,X),M=!0,B=!0,mn}function defineStore(e,a,f){let _;const x=typeof a=="function";_=x?f:a;function w(E,P){const C=hasInjectionContext();return E=E||(C?inject(piniaSymbol,null):null),E&&setActivePinia(E),E=activePinia,E._s.has(e)||(x?createSetupStore(e,a,_,E):createOptionsStore(e,_,E)),E._s.get(e)}return w.$id=e,w}function getDefaultExportFromCjs(e){return e&&e.__esModule&&Object.prototype.hasOwnProperty.call(e,"default")?e.default:e}function getAugmentedNamespace(e){if(Object.prototype.hasOwnProperty.call(e,"__esModule"))return e;var a=e.default;if(typeof a=="function"){var f=function _(){var x=!1;try{x=this instanceof _}catch{}return x?Reflect.construct(a,arguments,this.constructor):a.apply(this,arguments)};f.prototype=a.prototype}else f={};return Object.defineProperty(f,"__esModule",{value:!0}),Object.keys(e).forEach(function(_){var x=Object.getOwnPropertyDescriptor(e,_);Object.defineProperty(f,_,x.get?x:{enumerable:!0,get:function(){return e[_]}})}),f}var buffer={},base64Js={},hasRequiredBase64Js;function requireBase64Js(){if(hasRequiredBase64Js)return base64Js;hasRequiredBase64Js=1,base64Js.byteLength=P,base64Js.toByteArray=M,base64Js.fromByteArray=Y;for(var e=[],a=[],f=typeof Uint8Array<"u"?Uint8Array:Array,_="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/",x=0,w=_.length;x<w;++x)e[x]=_[x],a[_.charCodeAt(x)]=x;a[45]=62,a[95]=63;function E(J){var X=J.length;if(X%4>0)throw new Error("Invalid string. Length must be a multiple of 4");var en=J.indexOf("=");en===-1&&(en=X);var dn=en===X?0:4-en%4;return[en,dn]}function P(J){var X=E(J),en=X[0],dn=X[1];return(en+dn)*3/4-dn}function C(J,X,en){return(X+en)*3/4-en}function M(J){var X,en=E(J),dn=en[0],pn=en[1],an=new f(C(J,dn,pn)),un=0,fn=pn>0?dn-4:dn,mn;for(mn=0;mn<fn;mn+=4)X=a[J.charCodeAt(mn)]<<18|a[J.charCodeAt(mn+1)]<<12|a[J.charCodeAt(mn+2)]<<6|a[J.charCodeAt(mn+3)],an[un++]=X>>16&255,an[un++]=X>>8&255,an[un++]=X&255;return pn===2&&(X=a[J.charCodeAt(mn)]<<2|a[J.charCodeAt(mn+1)]>>4,an[un++]=X&255),pn===1&&(X=a[J.charCodeAt(mn)]<<10|a[J.charCodeAt(mn+1)]<<4|a[J.charCodeAt(mn+2)]>>2,an[un++]=X>>8&255,an[un++]=X&255),an}function B(J){return e[J>>18&63]+e[J>>12&63]+e[J>>6&63]+e[J&63]}function z(J,X,en){for(var dn,pn=[],an=X;an<en;an+=3)dn=(J[an]<<16&16711680)+(J[an+1]<<8&65280)+(J[an+2]&255),pn.push(B(dn));return pn.join("")}function Y(J){for(var X,en=J.length,dn=en%3,pn=[],an=16383,un=0,fn=en-dn;un<fn;un+=an)pn.push(z(J,un,un+an>fn?fn:un+an));return dn===1?(X=J[en-1],pn.push(e[X>>2]+e[X<<4&63]+"==")):dn===2&&(X=(J[en-2]<<8)+J[en-1],pn.push(e[X>>10]+e[X>>4&63]+e[X<<2&63]+"=")),pn.join("")}return base64Js}var ieee754={};var hasRequiredIeee754;function requireIeee754(){return hasRequiredIeee754||(hasRequiredIeee754=1,ieee754.read=function(e,a,f,_,x){var w,E,P=x*8-_-1,C=(1<<P)-1,M=C>>1,B=-7,z=f?x-1:0,Y=f?-1:1,J=e[a+z];for(z+=Y,w=J&(1<<-B)-1,J>>=-B,B+=P;B>0;w=w*256+e[a+z],z+=Y,B-=8);for(E=w&(1<<-B)-1,w>>=-B,B+=_;B>0;E=E*256+e[a+z],z+=Y,B-=8);if(w===0)w=1-M;else{if(w===C)return E?NaN:(J?-1:1)*(1/0);E=E+Math.pow(2,_),w=w-M}return(J?-1:1)*E*Math.pow(2,w-_)},ieee754.write=function(e,a,f,_,x,w){var E,P,C,M=w*8-x-1,B=(1<<M)-1,z=B>>1,Y=x===23?Math.pow(2,-24)-Math.pow(2,-77):0,J=_?0:w-1,X=_?1:-1,en=a<0||a===0&&1/a<0?1:0;for(a=Math.abs(a),isNaN(a)||a===1/0?(P=isNaN(a)?1:0,E=B):(E=Math.floor(Math.log(a)/Math.LN2),a*(C=Math.pow(2,-E))<1&&(E--,C*=2),E+z>=1?a+=Y/C:a+=Y*Math.pow(2,1-z),a*C>=2&&(E++,C/=2),E+z>=B?(P=0,E=B):E+z>=1?(P=(a*C-1)*Math.pow(2,x),E=E+z):(P=a*Math.pow(2,z-1)*Math.pow(2,x),E=0));x>=8;e[f+J]=P&255,J+=X,P/=256,x-=8);for(E=E<<x|P,M+=x;M>0;e[f+J]=E&255,J+=X,E/=256,M-=8);e[f+J-X]|=en*128}),ieee754}var hasRequiredBuffer;function requireBuffer(){return hasRequiredBuffer||(hasRequiredBuffer=1,(function(e){const a=requireBase64Js(),f=requireIeee754(),_=typeof Symbol=="function"&&typeof Symbol.for=="function"?Symbol.for("nodejs.util.inspect.custom"):null;e.Buffer=P,e.SlowBuffer=an,e.INSPECT_MAX_BYTES=50;const x=2147483647;e.kMaxLength=x,P.TYPED_ARRAY_SUPPORT=w(),!P.TYPED_ARRAY_SUPPORT&&typeof console<"u"&&typeof console.error=="function"&&console.error("This browser lacks typed array (Uint8Array) support which is required by `buffer` v5.x. Use `buffer` v4.x if you require old browser support.");function w(){try{const G=new Uint8Array(1),I={foo:function(){return 42}};return Object.setPrototypeOf(I,Uint8Array.prototype),Object.setPrototypeOf(G,I),G.foo()===42}catch{return!1}}Object.defineProperty(P.prototype,"parent",{enumerable:!0,get:function(){if(P.isBuffer(this))return this.buffer}}),Object.defineProperty(P.prototype,"offset",{enumerable:!0,get:function(){if(P.isBuffer(this))return this.byteOffset}});function E(G){if(G>x)throw new RangeError('The value "'+G+'" is invalid for option "size"');const I=new Uint8Array(G);return Object.setPrototypeOf(I,P.prototype),I}function P(G,I,H){if(typeof G=="number"){if(typeof I=="string")throw new TypeError('The "string" argument must be of type string. Received type number');return z(G)}return C(G,I,H)}P.poolSize=8192;function C(G,I,H){if(typeof G=="string")return Y(G,I);if(ArrayBuffer.isView(G))return X(G);if(G==null)throw new TypeError("The first argument must be one of type string, Buffer, ArrayBuffer, Array, or Array-like Object. Received type "+typeof G);if(Fn(G,ArrayBuffer)||G&&Fn(G.buffer,ArrayBuffer)||typeof SharedArrayBuffer<"u"&&(Fn(G,SharedArrayBuffer)||G&&Fn(G.buffer,SharedArrayBuffer)))return en(G,I,H);if(typeof G=="number")throw new TypeError('The "value" argument must not be of type number. Received type number');const q=G.valueOf&&G.valueOf();if(q!=null&&q!==G)return P.from(q,I,H);const K=dn(G);if(K)return K;if(typeof Symbol<"u"&&Symbol.toPrimitive!=null&&typeof G[Symbol.toPrimitive]=="function")return P.from(G[Symbol.toPrimitive]("string"),I,H);throw new TypeError("The first argument must be one of type string, Buffer, ArrayBuffer, Array, or Array-like Object. Received type "+typeof G)}P.from=function(G,I,H){return C(G,I,H)},Object.setPrototypeOf(P.prototype,Uint8Array.prototype),Object.setPrototypeOf(P,Uint8Array);function M(G){if(typeof G!="number")throw new TypeError('"size" argument must be of type number');if(G<0)throw new RangeError('The value "'+G+'" is invalid for option "size"')}function B(G,I,H){return M(G),G<=0?E(G):I!==void 0?typeof H=="string"?E(G).fill(I,H):E(G).fill(I):E(G)}P.alloc=function(G,I,H){return B(G,I,H)};function z(G){return M(G),E(G<0?0:pn(G)|0)}P.allocUnsafe=function(G){return z(G)},P.allocUnsafeSlow=function(G){return z(G)};function Y(G,I){if((typeof I!="string"||I==="")&&(I="utf8"),!P.isEncoding(I))throw new TypeError("Unknown encoding: "+I);const H=un(G,I)|0;let q=E(H);const K=q.write(G,I);return K!==H&&(q=q.slice(0,K)),q}function J(G){const I=G.length<0?0:pn(G.length)|0,H=E(I);for(let q=0;q<I;q+=1)H[q]=G[q]&255;return H}function X(G){if(Fn(G,Uint8Array)){const I=new Uint8Array(G);return en(I.buffer,I.byteOffset,I.byteLength)}return J(G)}function en(G,I,H){if(I<0||G.byteLength<I)throw new RangeError('"offset" is outside of buffer bounds');if(G.byteLength<I+(H||0))throw new RangeError('"length" is outside of buffer bounds');let q;return I===void 0&&H===void 0?q=new Uint8Array(G):H===void 0?q=new Uint8Array(G,I):q=new Uint8Array(G,I,H),Object.setPrototypeOf(q,P.prototype),q}function dn(G){if(P.isBuffer(G)){const I=pn(G.length)|0,H=E(I);return H.length===0||G.copy(H,0,0,I),H}if(G.length!==void 0)return typeof G.length!="number"||$n(G.length)?E(0):J(G);if(G.type==="Buffer"&&Array.isArray(G.data))return J(G.data)}function pn(G){if(G>=x)throw new RangeError("Attempt to allocate Buffer larger than maximum size: 0x"+x.toString(16)+" bytes");return G|0}function an(G){return+G!=G&&(G=0),P.alloc(+G)}P.isBuffer=function(I){return I!=null&&I._isBuffer===!0&&I!==P.prototype},P.compare=function(I,H){if(Fn(I,Uint8Array)&&(I=P.from(I,I.offset,I.byteLength)),Fn(H,Uint8Array)&&(H=P.from(H,H.offset,H.byteLength)),!P.isBuffer(I)||!P.isBuffer(H))throw new TypeError('The "buf1", "buf2" arguments must be one of type Buffer or Uint8Array');if(I===H)return 0;let q=I.length,K=H.length;for(let Z=0,on=Math.min(q,K);Z<on;++Z)if(I[Z]!==H[Z]){q=I[Z],K=H[Z];break}return q<K?-1:K<q?1:0},P.isEncoding=function(I){switch(String(I).toLowerCase()){case"hex":case"utf8":case"utf-8":case"ascii":case"latin1":case"binary":case"base64":case"ucs2":case"ucs-2":case"utf16le":case"utf-16le":return!0;default:return!1}},P.concat=function(I,H){if(!Array.isArray(I))throw new TypeError('"list" argument must be an Array of Buffers');if(I.length===0)return P.alloc(0);let q;if(H===void 0)for(H=0,q=0;q<I.length;++q)H+=I[q].length;const K=P.allocUnsafe(H);let Z=0;for(q=0;q<I.length;++q){let on=I[q];if(Fn(on,Uint8Array))Z+on.length>K.length?(P.isBuffer(on)||(on=P.from(on)),on.copy(K,Z)):Uint8Array.prototype.set.call(K,on,Z);else if(P.isBuffer(on))on.copy(K,Z);else throw new TypeError('"list" argument must be an Array of Buffers');Z+=on.length}return K};function un(G,I){if(P.isBuffer(G))return G.length;if(ArrayBuffer.isView(G)||Fn(G,ArrayBuffer))return G.byteLength;if(typeof G!="string")throw new TypeError('The "string" argument must be one of type string, Buffer, or ArrayBuffer. Received type '+typeof G);const H=G.length,q=arguments.length>2&&arguments[2]===!0;if(!q&&H===0)return 0;let K=!1;for(;;)switch(I){case"ascii":case"latin1":case"binary":return H;case"utf8":case"utf-8":return Sn(G).length;case"ucs2":case"ucs-2":case"utf16le":case"utf-16le":return H*2;case"hex":return H>>>1;case"base64":return In(G).length;default:if(K)return q?-1:Sn(G).length;I=(""+I).toLowerCase(),K=!0}}P.byteLength=un;function fn(G,I,H){let q=!1;if((I===void 0||I<0)&&(I=0),I>this.length||((H===void 0||H>this.length)&&(H=this.length),H<=0)||(H>>>=0,I>>>=0,H<=I))return"";for(G||(G="utf8");;)switch(G){case"hex":return Gn(this,I,H);case"utf8":case"utf-8":return En(this,I,H);case"ascii":return Mn(this,I,H);case"latin1":case"binary":return gn(this,I,H);case"base64":return On(this,I,H);case"ucs2":case"ucs-2":case"utf16le":case"utf-16le":return Xn(this,I,H);default:if(q)throw new TypeError("Unknown encoding: "+G);G=(G+"").toLowerCase(),q=!0}}P.prototype._isBuffer=!0;function mn(G,I,H){const q=G[I];G[I]=G[H],G[H]=q}P.prototype.swap16=function(){const I=this.length;if(I%2!==0)throw new RangeError("Buffer size must be a multiple of 16-bits");for(let H=0;H<I;H+=2)mn(this,H,H+1);return this},P.prototype.swap32=function(){const I=this.length;if(I%4!==0)throw new RangeError("Buffer size must be a multiple of 32-bits");for(let H=0;H<I;H+=4)mn(this,H,H+3),mn(this,H+1,H+2);return this},P.prototype.swap64=function(){const I=this.length;if(I%8!==0)throw new RangeError("Buffer size must be a multiple of 64-bits");for(let H=0;H<I;H+=8)mn(this,H,H+7),mn(this,H+1,H+6),mn(this,H+2,H+5),mn(this,H+3,H+4);return this},P.prototype.toString=function(){const I=this.length;return I===0?"":arguments.length===0?En(this,0,I):fn.apply(this,arguments)},P.prototype.toLocaleString=P.prototype.toString,P.prototype.equals=function(I){if(!P.isBuffer(I))throw new TypeError("Argument must be a Buffer");return this===I?!0:P.compare(this,I)===0},P.prototype.inspect=function(){let I="";const H=e.INSPECT_MAX_BYTES;return I=this.toString("hex",0,H).replace(/(.{2})/g,"$1 ").trim(),this.length>H&&(I+=" ... "),"<Buffer "+I+">"},_&&(P.prototype[_]=P.prototype.inspect),P.prototype.compare=function(I,H,q,K,Z){if(Fn(I,Uint8Array)&&(I=P.from(I,I.offset,I.byteLength)),!P.isBuffer(I))throw new TypeError('The "target" argument must be one of type Buffer or Uint8Array. Received type '+typeof I);if(H===void 0&&(H=0),q===void 0&&(q=I?I.length:0),K===void 0&&(K=0),Z===void 0&&(Z=this.length),H<0||q>I.length||K<0||Z>this.length)throw new RangeError("out of range index");if(K>=Z&&H>=q)return 0;if(K>=Z)return-1;if(H>=q)return 1;if(H>>>=0,q>>>=0,K>>>=0,Z>>>=0,this===I)return 0;let on=Z-K,bn=q-H;const xn=Math.min(on,bn),hn=this.slice(K,Z),Pn=I.slice(H,q);for(let jn=0;jn<xn;++jn)if(hn[jn]!==Pn[jn]){on=hn[jn],bn=Pn[jn];break}return on<bn?-1:bn<on?1:0};function Rn(G,I,H,q,K){if(G.length===0)return-1;if(typeof H=="string"?(q=H,H=0):H>2147483647?H=2147483647:H<-2147483648&&(H=-2147483648),H=+H,$n(H)&&(H=K?0:G.length-1),H<0&&(H=G.length+H),H>=G.length){if(K)return-1;H=G.length-1}else if(H<0)if(K)H=0;else return-1;if(typeof I=="string"&&(I=P.from(I,q)),P.isBuffer(I))return I.length===0?-1:An(G,I,H,q,K);if(typeof I=="number")return I=I&255,typeof Uint8Array.prototype.indexOf=="function"?K?Uint8Array.prototype.indexOf.call(G,I,H):Uint8Array.prototype.lastIndexOf.call(G,I,H):An(G,[I],H,q,K);throw new TypeError("val must be string, number or Buffer")}function An(G,I,H,q,K){let Z=1,on=G.length,bn=I.length;if(q!==void 0&&(q=String(q).toLowerCase(),q==="ucs2"||q==="ucs-2"||q==="utf16le"||q==="utf-16le")){if(G.length<2||I.length<2)return-1;Z=2,on/=2,bn/=2,H/=2}function xn(Pn,jn){return Z===1?Pn[jn]:Pn.readUInt16BE(jn*Z)}let hn;if(K){let Pn=-1;for(hn=H;hn<on;hn++)if(xn(G,hn)===xn(I,Pn===-1?0:hn-Pn)){if(Pn===-1&&(Pn=hn),hn-Pn+1===bn)return Pn*Z}else Pn!==-1&&(hn-=hn-Pn),Pn=-1}else for(H+bn>on&&(H=on-bn),hn=H;hn>=0;hn--){let Pn=!0;for(let jn=0;jn<bn;jn++)if(xn(G,hn+jn)!==xn(I,jn)){Pn=!1;break}if(Pn)return hn}return-1}P.prototype.includes=function(I,H,q){return this.indexOf(I,H,q)!==-1},P.prototype.indexOf=function(I,H,q){return Rn(this,I,H,q,!0)},P.prototype.lastIndexOf=function(I,H,q){return Rn(this,I,H,q,!1)};function sn(G,I,H,q){H=Number(H)||0;const K=G.length-H;q?(q=Number(q),q>K&&(q=K)):q=K;const Z=I.length;q>Z/2&&(q=Z/2);let on;for(on=0;on<q;++on){const bn=parseInt(I.substr(on*2,2),16);if($n(bn))return on;G[H+on]=bn}return on}function wn(G,I,H,q){return Cn(Sn(I,G.length-H),G,H,q)}function Tn(G,I,H,q){return Cn(Bn(I),G,H,q)}function _n(G,I,H,q){return Cn(In(I),G,H,q)}function cn(G,I,H,q){return Cn(Vn(I,G.length-H),G,H,q)}P.prototype.write=function(I,H,q,K){if(H===void 0)K="utf8",q=this.length,H=0;else if(q===void 0&&typeof H=="string")K=H,q=this.length,H=0;else if(isFinite(H))H=H>>>0,isFinite(q)?(q=q>>>0,K===void 0&&(K="utf8")):(K=q,q=void 0);else throw new Error("Buffer.write(string, encoding, offset[, length]) is no longer supported");const Z=this.length-H;if((q===void 0||q>Z)&&(q=Z),I.length>0&&(q<0||H<0)||H>this.length)throw new RangeError("Attempt to write outside buffer bounds");K||(K="utf8");let on=!1;for(;;)switch(K){case"hex":return sn(this,I,H,q);case"utf8":case"utf-8":return wn(this,I,H,q);case"ascii":case"latin1":case"binary":return Tn(this,I,H,q);case"base64":return _n(this,I,H,q);case"ucs2":case"ucs-2":case"utf16le":case"utf-16le":return cn(this,I,H,q);default:if(on)throw new TypeError("Unknown encoding: "+K);K=(""+K).toLowerCase(),on=!0}},P.prototype.toJSON=function(){return{type:"Buffer",data:Array.prototype.slice.call(this._arr||this,0)}};function On(G,I,H){return I===0&&H===G.length?a.fromByteArray(G):a.fromByteArray(G.slice(I,H))}function En(G,I,H){H=Math.min(G.length,H);const q=[];let K=I;for(;K<H;){const Z=G[K];let on=null,bn=Z>239?4:Z>223?3:Z>191?2:1;if(K+bn<=H){let xn,hn,Pn,jn;switch(bn){case 1:Z<128&&(on=Z);break;case 2:xn=G[K+1],(xn&192)===128&&(jn=(Z&31)<<6|xn&63,jn>127&&(on=jn));break;case 3:xn=G[K+1],hn=G[K+2],(xn&192)===128&&(hn&192)===128&&(jn=(Z&15)<<12|(xn&63)<<6|hn&63,jn>2047&&(jn<55296||jn>57343)&&(on=jn));break;case 4:xn=G[K+1],hn=G[K+2],Pn=G[K+3],(xn&192)===128&&(hn&192)===128&&(Pn&192)===128&&(jn=(Z&15)<<18|(xn&63)<<12|(hn&63)<<6|Pn&63,jn>65535&&jn<1114112&&(on=jn))}}on===null?(on=65533,bn=1):on>65535&&(on-=65536,q.push(on>>>10&1023|55296),on=56320|on&1023),q.push(on),K+=bn}return qn(q)}const Ln=4096;function qn(G){const I=G.length;if(I<=Ln)return String.fromCharCode.apply(String,G);let H="",q=0;for(;q<I;)H+=String.fromCharCode.apply(String,G.slice(q,q+=Ln));return H}function Mn(G,I,H){let q="";H=Math.min(G.length,H);for(let K=I;K<H;++K)q+=String.fromCharCode(G[K]&127);return q}function gn(G,I,H){let q="";H=Math.min(G.length,H);for(let K=I;K<H;++K)q+=String.fromCharCode(G[K]);return q}function Gn(G,I,H){const q=G.length;(!I||I<0)&&(I=0),(!H||H<0||H>q)&&(H=q);let K="";for(let Z=I;Z<H;++Z)K+=zn[G[Z]];return K}function Xn(G,I,H){const q=G.slice(I,H);let K="";for(let Z=0;Z<q.length-1;Z+=2)K+=String.fromCharCode(q[Z]+q[Z+1]*256);return K}P.prototype.slice=function(I,H){const q=this.length;I=~~I,H=H===void 0?q:~~H,I<0?(I+=q,I<0&&(I=0)):I>q&&(I=q),H<0?(H+=q,H<0&&(H=0)):H>q&&(H=q),H<I&&(H=I);const K=this.subarray(I,H);return Object.setPrototypeOf(K,P.prototype),K};function Un(G,I,H){if(G%1!==0||G<0)throw new RangeError("offset is not uint");if(G+I>H)throw new RangeError("Trying to access beyond buffer length")}P.prototype.readUintLE=P.prototype.readUIntLE=function(I,H,q){I=I>>>0,H=H>>>0,q||Un(I,H,this.length);let K=this[I],Z=1,on=0;for(;++on<H&&(Z*=256);)K+=this[I+on]*Z;return K},P.prototype.readUintBE=P.prototype.readUIntBE=function(I,H,q){I=I>>>0,H=H>>>0,q||Un(I,H,this.length);let K=this[I+--H],Z=1;for(;H>0&&(Z*=256);)K+=this[I+--H]*Z;return K},P.prototype.readUint8=P.prototype.readUInt8=function(I,H){return I=I>>>0,H||Un(I,1,this.length),this[I]},P.prototype.readUint16LE=P.prototype.readUInt16LE=function(I,H){return I=I>>>0,H||Un(I,2,this.length),this[I]|this[I+1]<<8},P.prototype.readUint16BE=P.prototype.readUInt16BE=function(I,H){return I=I>>>0,H||Un(I,2,this.length),this[I]<<8|this[I+1]},P.prototype.readUint32LE=P.prototype.readUInt32LE=function(I,H){return I=I>>>0,H||Un(I,4,this.length),(this[I]|this[I+1]<<8|this[I+2]<<16)+this[I+3]*16777216},P.prototype.readUint32BE=P.prototype.readUInt32BE=function(I,H){return I=I>>>0,H||Un(I,4,this.length),this[I]*16777216+(this[I+1]<<16|this[I+2]<<8|this[I+3])},P.prototype.readBigUInt64LE=D(function(I){I=I>>>0,tn(I,"offset");const H=this[I],q=this[I+7];(H===void 0||q===void 0)&&rn(I,this.length-8);const K=H+this[++I]*2**8+this[++I]*2**16+this[++I]*2**24,Z=this[++I]+this[++I]*2**8+this[++I]*2**16+q*2**24;return BigInt(K)+(BigInt(Z)<<BigInt(32))}),P.prototype.readBigUInt64BE=D(function(I){I=I>>>0,tn(I,"offset");const H=this[I],q=this[I+7];(H===void 0||q===void 0)&&rn(I,this.length-8);const K=H*2**24+this[++I]*2**16+this[++I]*2**8+this[++I],Z=this[++I]*2**24+this[++I]*2**16+this[++I]*2**8+q;return(BigInt(K)<<BigInt(32))+BigInt(Z)}),P.prototype.readIntLE=function(I,H,q){I=I>>>0,H=H>>>0,q||Un(I,H,this.length);let K=this[I],Z=1,on=0;for(;++on<H&&(Z*=256);)K+=this[I+on]*Z;return Z*=128,K>=Z&&(K-=Math.pow(2,8*H)),K},P.prototype.readIntBE=function(I,H,q){I=I>>>0,H=H>>>0,q||Un(I,H,this.length);let K=H,Z=1,on=this[I+--K];for(;K>0&&(Z*=256);)on+=this[I+--K]*Z;return Z*=128,on>=Z&&(on-=Math.pow(2,8*H)),on},P.prototype.readInt8=function(I,H){return I=I>>>0,H||Un(I,1,this.length),this[I]&128?(255-this[I]+1)*-1:this[I]},P.prototype.readInt16LE=function(I,H){I=I>>>0,H||Un(I,2,this.length);const q=this[I]|this[I+1]<<8;return q&32768?q|4294901760:q},P.prototype.readInt16BE=function(I,H){I=I>>>0,H||Un(I,2,this.length);const q=this[I+1]|this[I]<<8;return q&32768?q|4294901760:q},P.prototype.readInt32LE=function(I,H){return I=I>>>0,H||Un(I,4,this.length),this[I]|this[I+1]<<8|this[I+2]<<16|this[I+3]<<24},P.prototype.readInt32BE=function(I,H){return I=I>>>0,H||Un(I,4,this.length),this[I]<<24|this[I+1]<<16|this[I+2]<<8|this[I+3]},P.prototype.readBigInt64LE=D(function(I){I=I>>>0,tn(I,"offset");const H=this[I],q=this[I+7];(H===void 0||q===void 0)&&rn(I,this.length-8);const K=this[I+4]+this[I+5]*2**8+this[I+6]*2**16+(q<<24);return(BigInt(K)<<BigInt(32))+BigInt(H+this[++I]*2**8+this[++I]*2**16+this[++I]*2**24)}),P.prototype.readBigInt64BE=D(function(I){I=I>>>0,tn(I,"offset");const H=this[I],q=this[I+7];(H===void 0||q===void 0)&&rn(I,this.length-8);const K=(H<<24)+this[++I]*2**16+this[++I]*2**8+this[++I];return(BigInt(K)<<BigInt(32))+BigInt(this[++I]*2**24+this[++I]*2**16+this[++I]*2**8+q)}),P.prototype.readFloatLE=function(I,H){return I=I>>>0,H||Un(I,4,this.length),f.read(this,I,!0,23,4)},P.prototype.readFloatBE=function(I,H){return I=I>>>0,H||Un(I,4,this.length),f.read(this,I,!1,23,4)},P.prototype.readDoubleLE=function(I,H){return I=I>>>0,H||Un(I,8,this.length),f.read(this,I,!0,52,8)},P.prototype.readDoubleBE=function(I,H){return I=I>>>0,H||Un(I,8,this.length),f.read(this,I,!1,52,8)};function Yn(G,I,H,q,K,Z){if(!P.isBuffer(G))throw new TypeError('"buffer" argument must be a Buffer instance');if(I>K||I<Z)throw new RangeError('"value" argument is out of bounds');if(H+q>G.length)throw new RangeError("Index out of range")}P.prototype.writeUintLE=P.prototype.writeUIntLE=function(I,H,q,K){if(I=+I,H=H>>>0,q=q>>>0,!K){const bn=Math.pow(2,8*q)-1;Yn(this,I,H,q,bn,0)}let Z=1,on=0;for(this[H]=I&255;++on<q&&(Z*=256);)this[H+on]=I/Z&255;return H+q},P.prototype.writeUintBE=P.prototype.writeUIntBE=function(I,H,q,K){if(I=+I,H=H>>>0,q=q>>>0,!K){const bn=Math.pow(2,8*q)-1;Yn(this,I,H,q,bn,0)}let Z=q-1,on=1;for(this[H+Z]=I&255;--Z>=0&&(on*=256);)this[H+Z]=I/on&255;return H+q},P.prototype.writeUint8=P.prototype.writeUInt8=function(I,H,q){return I=+I,H=H>>>0,q||Yn(this,I,H,1,255,0),this[H]=I&255,H+1},P.prototype.writeUint16LE=P.prototype.writeUInt16LE=function(I,H,q){return I=+I,H=H>>>0,q||Yn(this,I,H,2,65535,0),this[H]=I&255,this[H+1]=I>>>8,H+2},P.prototype.writeUint16BE=P.prototype.writeUInt16BE=function(I,H,q){return I=+I,H=H>>>0,q||Yn(this,I,H,2,65535,0),this[H]=I>>>8,this[H+1]=I&255,H+2},P.prototype.writeUint32LE=P.prototype.writeUInt32LE=function(I,H,q){return I=+I,H=H>>>0,q||Yn(this,I,H,4,4294967295,0),this[H+3]=I>>>24,this[H+2]=I>>>16,this[H+1]=I>>>8,this[H]=I&255,H+4},P.prototype.writeUint32BE=P.prototype.writeUInt32BE=function(I,H,q){return I=+I,H=H>>>0,q||Yn(this,I,H,4,4294967295,0),this[H]=I>>>24,this[H+1]=I>>>16,this[H+2]=I>>>8,this[H+3]=I&255,H+4};function Zn(G,I,H,q,K){nn(I,q,K,G,H,7);let Z=Number(I&BigInt(4294967295));G[H++]=Z,Z=Z>>8,G[H++]=Z,Z=Z>>8,G[H++]=Z,Z=Z>>8,G[H++]=Z;let on=Number(I>>BigInt(32)&BigInt(4294967295));return G[H++]=on,on=on>>8,G[H++]=on,on=on>>8,G[H++]=on,on=on>>8,G[H++]=on,H}function te(G,I,H,q,K){nn(I,q,K,G,H,7);let Z=Number(I&BigInt(4294967295));G[H+7]=Z,Z=Z>>8,G[H+6]=Z,Z=Z>>8,G[H+5]=Z,Z=Z>>8,G[H+4]=Z;let on=Number(I>>BigInt(32)&BigInt(4294967295));return G[H+3]=on,on=on>>8,G[H+2]=on,on=on>>8,G[H+1]=on,on=on>>8,G[H]=on,H+8}P.prototype.writeBigUInt64LE=D(function(I,H=0){return Zn(this,I,H,BigInt(0),BigInt("0xffffffffffffffff"))}),P.prototype.writeBigUInt64BE=D(function(I,H=0){return te(this,I,H,BigInt(0),BigInt("0xffffffffffffffff"))}),P.prototype.writeIntLE=function(I,H,q,K){if(I=+I,H=H>>>0,!K){const xn=Math.pow(2,8*q-1);Yn(this,I,H,q,xn-1,-xn)}let Z=0,on=1,bn=0;for(this[H]=I&255;++Z<q&&(on*=256);)I<0&&bn===0&&this[H+Z-1]!==0&&(bn=1),this[H+Z]=(I/on>>0)-bn&255;return H+q},P.prototype.writeIntBE=function(I,H,q,K){if(I=+I,H=H>>>0,!K){const xn=Math.pow(2,8*q-1);Yn(this,I,H,q,xn-1,-xn)}let Z=q-1,on=1,bn=0;for(this[H+Z]=I&255;--Z>=0&&(on*=256);)I<0&&bn===0&&this[H+Z+1]!==0&&(bn=1),this[H+Z]=(I/on>>0)-bn&255;return H+q},P.prototype.writeInt8=function(I,H,q){return I=+I,H=H>>>0,q||Yn(this,I,H,1,127,-128),I<0&&(I=255+I+1),this[H]=I&255,H+1},P.prototype.writeInt16LE=function(I,H,q){return I=+I,H=H>>>0,q||Yn(this,I,H,2,32767,-32768),this[H]=I&255,this[H+1]=I>>>8,H+2},P.prototype.writeInt16BE=function(I,H,q){return I=+I,H=H>>>0,q||Yn(this,I,H,2,32767,-32768),this[H]=I>>>8,this[H+1]=I&255,H+2},P.prototype.writeInt32LE=function(I,H,q){return I=+I,H=H>>>0,q||Yn(this,I,H,4,2147483647,-2147483648),this[H]=I&255,this[H+1]=I>>>8,this[H+2]=I>>>16,this[H+3]=I>>>24,H+4},P.prototype.writeInt32BE=function(I,H,q){return I=+I,H=H>>>0,q||Yn(this,I,H,4,2147483647,-2147483648),I<0&&(I=4294967295+I+1),this[H]=I>>>24,this[H+1]=I>>>16,this[H+2]=I>>>8,this[H+3]=I&255,H+4},P.prototype.writeBigInt64LE=D(function(I,H=0){return Zn(this,I,H,-BigInt("0x8000000000000000"),BigInt("0x7fffffffffffffff"))}),P.prototype.writeBigInt64BE=D(function(I,H=0){return te(this,I,H,-BigInt("0x8000000000000000"),BigInt("0x7fffffffffffffff"))});function Kn(G,I,H,q,K,Z){if(H+q>G.length)throw new RangeError("Index out of range");if(H<0)throw new RangeError("Index out of range")}function ne(G,I,H,q,K){return I=+I,H=H>>>0,K||Kn(G,I,H,4),f.write(G,I,H,q,23,4),H+4}P.prototype.writeFloatLE=function(I,H,q){return ne(this,I,H,!0,q)},P.prototype.writeFloatBE=function(I,H,q){return ne(this,I,H,!1,q)};function vn(G,I,H,q,K){return I=+I,H=H>>>0,K||Kn(G,I,H,8),f.write(G,I,H,q,52,8),H+8}P.prototype.writeDoubleLE=function(I,H,q){return vn(this,I,H,!0,q)},P.prototype.writeDoubleBE=function(I,H,q){return vn(this,I,H,!1,q)},P.prototype.copy=function(I,H,q,K){if(!P.isBuffer(I))throw new TypeError("argument should be a Buffer");if(q||(q=0),!K&&K!==0&&(K=this.length),H>=I.length&&(H=I.length),H||(H=0),K>0&&K<q&&(K=q),K===q||I.length===0||this.length===0)return 0;if(H<0)throw new RangeError("targetStart out of bounds");if(q<0||q>=this.length)throw new RangeError("Index out of range");if(K<0)throw new RangeError("sourceEnd out of bounds");K>this.length&&(K=this.length),I.length-H<K-q&&(K=I.length-H+q);const Z=K-q;return this===I&&typeof Uint8Array.prototype.copyWithin=="function"?this.copyWithin(H,q,K):Uint8Array.prototype.set.call(I,this.subarray(q,K),H),Z},P.prototype.fill=function(I,H,q,K){if(typeof I=="string"){if(typeof H=="string"?(K=H,H=0,q=this.length):typeof q=="string"&&(K=q,q=this.length),K!==void 0&&typeof K!="string")throw new TypeError("encoding must be a string");if(typeof K=="string"&&!P.isEncoding(K))throw new TypeError("Unknown encoding: "+K);if(I.length===1){const on=I.charCodeAt(0);(K==="utf8"&&on<128||K==="latin1")&&(I=on)}}else typeof I=="number"?I=I&255:typeof I=="boolean"&&(I=Number(I));if(H<0||this.length<H||this.length<q)throw new RangeError("Out of range index");if(q<=H)return this;H=H>>>0,q=q===void 0?this.length:q>>>0,I||(I=0);let Z;if(typeof I=="number")for(Z=H;Z<q;++Z)this[Z]=I;else{const on=P.isBuffer(I)?I:P.from(I,K),bn=on.length;if(bn===0)throw new TypeError('The value "'+I+'" is invalid for argument "value"');for(Z=0;Z<q-H;++Z)this[Z+H]=on[Z%bn]}return this};const Nn={};function Dn(G,I,H){Nn[G]=class extends H{constructor(){super(),Object.defineProperty(this,"message",{value:I.apply(this,arguments),writable:!0,configurable:!0}),this.name=`${this.name} [${G}]`,this.stack,delete this.name}get code(){return G}set code(K){Object.defineProperty(this,"code",{configurable:!0,enumerable:!0,value:K,writable:!0})}toString(){return`${this.name} [${G}]: ${this.message}`}}}Dn("ERR_BUFFER_OUT_OF_BOUNDS",function(G){return G?`${G} is outside of buffer bounds`:"Attempt to access memory outside buffer bounds"},RangeError),Dn("ERR_INVALID_ARG_TYPE",function(G,I){return`The "${G}" argument must be of type number. Received type ${typeof I}`},TypeError),Dn("ERR_OUT_OF_RANGE",function(G,I,H){let q=`The value of "${G}" is out of range.`,K=H;return Number.isInteger(H)&&Math.abs(H)>2**32?K=Hn(String(H)):typeof H=="bigint"&&(K=String(H),(H>BigInt(2)**BigInt(32)||H<-(BigInt(2)**BigInt(32)))&&(K=Hn(K)),K+="n"),q+=` It must be ${I}. Received ${K}`,q},RangeError);function Hn(G){let I="",H=G.length;const q=G[0]==="-"?1:0;for(;H>=q+4;H-=3)I=`_${G.slice(H-3,H)}${I}`;return`${G.slice(0,H)}${I}`}function Wn(G,I,H){tn(I,"offset"),(G[I]===void 0||G[I+H]===void 0)&&rn(I,G.length-(H+1))}function nn(G,I,H,q,K,Z){if(G>H||G<I){const on=typeof I=="bigint"?"n":"";let bn;throw I===0||I===BigInt(0)?bn=`>= 0${on} and < 2${on} ** ${(Z+1)*8}${on}`:bn=`>= -(2${on} ** ${(Z+1)*8-1}${on}) and < 2 ** ${(Z+1)*8-1}${on}`,new Nn.ERR_OUT_OF_RANGE("value",bn,G)}Wn(q,K,Z)}function tn(G,I){if(typeof G!="number")throw new Nn.ERR_INVALID_ARG_TYPE(I,"number",G)}function rn(G,I,H){throw Math.floor(G)!==G?(tn(G,H),new Nn.ERR_OUT_OF_RANGE("offset","an integer",G)):I<0?new Nn.ERR_BUFFER_OUT_OF_BOUNDS:new Nn.ERR_OUT_OF_RANGE("offset",`>= 0 and <= ${I}`,G)}const yn=/[^+/0-9A-Za-z-_]/g;function kn(G){if(G=G.split("=")[0],G=G.trim().replace(yn,""),G.length<2)return"";for(;G.length%4!==0;)G=G+"=";return G}function Sn(G,I){I=I||1/0;let H;const q=G.length;let K=null;const Z=[];for(let on=0;on<q;++on){if(H=G.charCodeAt(on),H>55295&&H<57344){if(!K){if(H>56319){(I-=3)>-1&&Z.push(239,191,189);continue}else if(on+1===q){(I-=3)>-1&&Z.push(239,191,189);continue}K=H;continue}if(H<56320){(I-=3)>-1&&Z.push(239,191,189),K=H;continue}H=(K-55296<<10|H-56320)+65536}else K&&(I-=3)>-1&&Z.push(239,191,189);if(K=null,H<128){if((I-=1)<0)break;Z.push(H)}else if(H<2048){if((I-=2)<0)break;Z.push(H>>6|192,H&63|128)}else if(H<65536){if((I-=3)<0)break;Z.push(H>>12|224,H>>6&63|128,H&63|128)}else if(H<1114112){if((I-=4)<0)break;Z.push(H>>18|240,H>>12&63|128,H>>6&63|128,H&63|128)}else throw new Error("Invalid code point")}return Z}function Bn(G){const I=[];for(let H=0;H<G.length;++H)I.push(G.charCodeAt(H)&255);return I}function Vn(G,I){let H,q,K;const Z=[];for(let on=0;on<G.length&&!((I-=2)<0);++on)H=G.charCodeAt(on),q=H>>8,K=H%256,Z.push(K),Z.push(q);return Z}function In(G){return a.toByteArray(kn(G))}function Cn(G,I,H,q){let K;for(K=0;K<q&&!(K+H>=I.length||K>=G.length);++K)I[K+H]=G[K];return K}function Fn(G,I){return G instanceof I||G!=null&&G.constructor!=null&&G.constructor.name!=null&&G.constructor.name===I.name}function $n(G){return G!==G}const zn=(function(){const G="0123456789abcdef",I=new Array(256);for(let H=0;H<16;++H){const q=H*16;for(let K=0;K<16;++K)I[q+K]=G[H]+G[K]}return I})();function D(G){return typeof BigInt>"u"?ln:G}function ln(){throw new Error("BigInt not supported")}})(buffer)),buffer}var bufferExports=requireBuffer();function render$1(e,a){return openBlock(),createElementBlock("svg",{xmlns:"http://www.w3.org/2000/svg",viewBox:"0 0 20 20",fill:"currentColor","aria-hidden":"true","data-slot":"icon"},[createBaseVNode("path",{"fill-rule":"evenodd",d:"M4.72 9.47a.75.75 0 0 0 0 1.06l4.25 4.25a.75.75 0 1 0 1.06-1.06L6.31 10l3.72-3.72a.75.75 0 1 0-1.06-1.06L4.72 9.47Zm9.25-4.25L9.72 9.47a.75.75 0 0 0 0 1.06l4.25 4.25a.75.75 0 1 0 1.06-1.06L11.31 10l3.72-3.72a.75.75 0 0 0-1.06-1.06Z","clip-rule":"evenodd"})])}function render(e,a){return openBlock(),createElementBlock("svg",{xmlns:"http://www.w3.org/2000/svg",viewBox:"0 0 20 20",fill:"currentColor","aria-hidden":"true","data-slot":"icon"},[createBaseVNode("path",{"fill-rule":"evenodd",d:"M15.28 9.47a.75.75 0 0 1 0 1.06l-4.25 4.25a.75.75 0 1 1-1.06-1.06L13.69 10 9.97 6.28a.75.75 0 0 1 1.06-1.06l4.25 4.25ZM6.03 5.22l4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.75.75 0 0 1-1.06-1.06L8.69 10 4.97 6.28a.75.75 0 0 1 1.06-1.06Z","clip-rule":"evenodd"})])}const isBrowser=typeof document<"u";function isRouteComponent(e){return typeof e=="object"||"displayName"in e||"props"in e||"__vccOpts"in e}function isESModule(e){return e.__esModule||e[Symbol.toStringTag]==="Module"||e.default&&isRouteComponent(e.default)}const assign=Object.assign;function applyToParams(e,a){const f={};for(const _ in a){const x=a[_];f[_]=isArray(x)?x.map(e):e(x)}return f}const noop=()=>{},isArray=Array.isArray;function mergeOptions(e,a){const f={};for(const _ in e)f[_]=_ in a?a[_]:e[_];return f}const HASH_RE=/#/g,AMPERSAND_RE=/&/g,SLASH_RE=/\//g,EQUAL_RE=/=/g,IM_RE=/\?/g,PLUS_RE=/\+/g,ENC_BRACKET_OPEN_RE=/%5B/g,ENC_BRACKET_CLOSE_RE=/%5D/g,ENC_CARET_RE=/%5E/g,ENC_BACKTICK_RE=/%60/g,ENC_CURLY_OPEN_RE=/%7B/g,ENC_PIPE_RE=/%7C/g,ENC_CURLY_CLOSE_RE=/%7D/g,ENC_SPACE_RE=/%20/g;function commonEncode(e){return e==null?"":encodeURI(""+e).replace(ENC_PIPE_RE,"|").replace(ENC_BRACKET_OPEN_RE,"[").replace(ENC_BRACKET_CLOSE_RE,"]")}function encodeHash(e){return commonEncode(e).replace(ENC_CURLY_OPEN_RE,"{").replace(ENC_CURLY_CLOSE_RE,"}").replace(ENC_CARET_RE,"^")}function encodeQueryValue(e){return commonEncode(e).replace(PLUS_RE,"%2B").replace(ENC_SPACE_RE,"+").replace(HASH_RE,"%23").replace(AMPERSAND_RE,"%26").replace(ENC_BACKTICK_RE,"`").replace(ENC_CURLY_OPEN_RE,"{").replace(ENC_CURLY_CLOSE_RE,"}").replace(ENC_CARET_RE,"^")}function encodeQueryKey(e){return encodeQueryValue(e).replace(EQUAL_RE,"%3D")}function encodePath(e){return commonEncode(e).replace(HASH_RE,"%23").replace(IM_RE,"%3F")}function encodeParam(e){return encodePath(e).replace(SLASH_RE,"%2F")}function decode(e){if(e==null)return null;try{return decodeURIComponent(""+e)}catch{}return""+e}const TRAILING_SLASH_RE=/\/$/,removeTrailingSlash=e=>e.replace(TRAILING_SLASH_RE,"");function parseURL(e,a,f="/"){let _,x={},w="",E="";const P=a.indexOf("#");let C=a.indexOf("?");return C=P>=0&&C>P?-1:C,C>=0&&(_=a.slice(0,C),w=a.slice(C,P>0?P:a.length),x=e(w.slice(1))),P>=0&&(_=_||a.slice(0,P),E=a.slice(P,a.length)),_=resolveRelativePath(_??a,f),{fullPath:_+w+E,path:_,query:x,hash:decode(E)}}function stringifyURL(e,a){const f=a.query?e(a.query):"";return a.path+(f&&"?")+f+(a.hash||"")}function stripBase(e,a){return!a||!e.toLowerCase().startsWith(a.toLowerCase())?e:e.slice(a.length)||"/"}function isSameRouteLocation(e,a,f){const _=a.matched.length-1,x=f.matched.length-1;return _>-1&&_===x&&isSameRouteRecord(a.matched[_],f.matched[x])&&isSameRouteLocationParams(a.params,f.params)&&e(a.query)===e(f.query)&&a.hash===f.hash}function isSameRouteRecord(e,a){return(e.aliasOf||e)===(a.aliasOf||a)}function isSameRouteLocationParams(e,a){if(Object.keys(e).length!==Object.keys(a).length)return!1;for(var f in e)if(!isSameRouteLocationParamsValue(e[f],a[f]))return!1;return!0}function isSameRouteLocationParamsValue(e,a){return isArray(e)?isEquivalentArray(e,a):isArray(a)?isEquivalentArray(a,e):e?.valueOf()===a?.valueOf()}function isEquivalentArray(e,a){return isArray(a)?e.length===a.length&&e.every((f,_)=>f===a[_]):e.length===1&&e[0]===a}function resolveRelativePath(e,a){if(e.startsWith("/"))return e;if(!e)return a;const f=a.split("/"),_=e.split("/"),x=_[_.length-1];(x===".."||x===".")&&_.push("");let w=f.length-1,E,P;for(E=0;E<_.length;E++)if(P=_[E],P!==".")if(P==="..")w>1&&w--;else break;return f.slice(0,w).join("/")+"/"+_.slice(E).join("/")}const START_LOCATION_NORMALIZED={path:"/",name:void 0,params:{},query:{},hash:"",fullPath:"/",matched:[],meta:{},redirectedFrom:void 0};let NavigationType=(function(e){return e.pop="pop",e.push="push",e})({}),NavigationDirection=(function(e){return e.back="back",e.forward="forward",e.unknown="",e})({});function normalizeBase(e){if(!e)if(isBrowser){const a=document.querySelector("base");e=a&&a.getAttribute("href")||"/",e=e.replace(/^\w+:\/\/[^\/]+/,"")}else e="/";return e[0]!=="/"&&e[0]!=="#"&&(e="/"+e),removeTrailingSlash(e)}const BEFORE_HASH_RE=/^[^#]+#/;function createHref(e,a){return e.replace(BEFORE_HASH_RE,"#")+a}function getElementPosition(e,a){const f=document.documentElement.getBoundingClientRect(),_=e.getBoundingClientRect();return{behavior:a.behavior,left:_.left-f.left-(a.left||0),top:_.top-f.top-(a.top||0)}}const computeScrollPosition=()=>({left:window.scrollX,top:window.scrollY});function scrollToPosition(e){let a;if("el"in e){const f=e.el,_=typeof f=="string"&&f.startsWith("#"),x=typeof f=="string"?_?document.getElementById(f.slice(1)):document.querySelector(f):f;if(!x)return;a=getElementPosition(x,e)}else a=e;"scrollBehavior"in document.documentElement.style?window.scrollTo(a):window.scrollTo(a.left!=null?a.left:window.scrollX,a.top!=null?a.top:window.scrollY)}function getScrollKey(e,a){return(history.state?history.state.position-a:-1)+e}const scrollPositions=new Map;function saveScrollPosition(e,a){scrollPositions.set(e,a)}function getSavedScrollPosition(e){const a=scrollPositions.get(e);return scrollPositions.delete(e),a}function isRouteLocation(e){return typeof e=="string"||e&&typeof e=="object"}function isRouteName(e){return typeof e=="string"||typeof e=="symbol"}let ErrorTypes=(function(e){return e[e.MATCHER_NOT_FOUND=1]="MATCHER_NOT_FOUND",e[e.NAVIGATION_GUARD_REDIRECT=2]="NAVIGATION_GUARD_REDIRECT",e[e.NAVIGATION_ABORTED=4]="NAVIGATION_ABORTED",e[e.NAVIGATION_CANCELLED=8]="NAVIGATION_CANCELLED",e[e.NAVIGATION_DUPLICATED=16]="NAVIGATION_DUPLICATED",e})({});const NavigationFailureSymbol=Symbol("");ErrorTypes.MATCHER_NOT_FOUND+"",ErrorTypes.NAVIGATION_GUARD_REDIRECT+"",ErrorTypes.NAVIGATION_ABORTED+"",ErrorTypes.NAVIGATION_CANCELLED+"",ErrorTypes.NAVIGATION_DUPLICATED+"";function createRouterError(e,a){return assign(new Error,{type:e,[NavigationFailureSymbol]:!0},a)}function isNavigationFailure(e,a){return e instanceof Error&&NavigationFailureSymbol in e&&(a==null||!!(e.type&a))}const propertiesToLog=["params","query","hash"];function stringifyRoute(e){if(typeof e=="string")return e;if(e.path!=null)return e.path;const a={};for(const f of propertiesToLog)f in e&&(a[f]=e[f]);return JSON.stringify(a,null,2)}function parseQuery(e){const a={};if(e===""||e==="?")return a;const f=(e[0]==="?"?e.slice(1):e).split("&");for(let _=0;_<f.length;++_){const x=f[_].replace(PLUS_RE," "),w=x.indexOf("="),E=decode(w<0?x:x.slice(0,w)),P=w<0?null:decode(x.slice(w+1));if(E in a){let C=a[E];isArray(C)||(C=a[E]=[C]),C.push(P)}else a[E]=P}return a}function stringifyQuery(e){let a="";for(let f in e){const _=e[f];if(f=encodeQueryKey(f),_==null){_!==void 0&&(a+=(a.length?"&":"")+f);continue}(isArray(_)?_.map(x=>x&&encodeQueryValue(x)):[_&&encodeQueryValue(_)]).forEach(x=>{x!==void 0&&(a+=(a.length?"&":"")+f,x!=null&&(a+="="+x))})}return a}function normalizeQuery(e){const a={};for(const f in e){const _=e[f];_!==void 0&&(a[f]=isArray(_)?_.map(x=>x==null?null:""+x):_==null?_:""+_)}return a}const matchedRouteKey=Symbol(""),viewDepthKey=Symbol(""),routerKey=Symbol(""),routeLocationKey=Symbol(""),routerViewLocationKey=Symbol("");function useCallbacks(){let e=[];function a(_){return e.push(_),()=>{const x=e.indexOf(_);x>-1&&e.splice(x,1)}}function f(){e=[]}return{add:a,list:()=>e.slice(),reset:f}}function guardToPromiseFn(e,a,f,_,x,w=E=>E()){const E=_&&(_.enterCallbacks[x]=_.enterCallbacks[x]||[]);return()=>new Promise((P,C)=>{const M=Y=>{Y===!1?C(createRouterError(ErrorTypes.NAVIGATION_ABORTED,{from:f,to:a})):Y instanceof Error?C(Y):isRouteLocation(Y)?C(createRouterError(ErrorTypes.NAVIGATION_GUARD_REDIRECT,{from:a,to:Y})):(E&&_.enterCallbacks[x]===E&&typeof Y=="function"&&E.push(Y),P())},B=w(()=>e.call(_&&_.instances[x],a,f,M));let z=Promise.resolve(B);e.length<3&&(z=z.then(M)),z.catch(Y=>C(Y))})}function extractComponentsGuards(e,a,f,_,x=w=>w()){const w=[];for(const E of e)for(const P in E.components){let C=E.components[P];if(!(a!=="beforeRouteEnter"&&!E.instances[P]))if(isRouteComponent(C)){const M=(C.__vccOpts||C)[a];M&&w.push(guardToPromiseFn(M,f,_,E,P,x))}else{let M=C();w.push(()=>M.then(B=>{if(!B)throw new Error(`Couldn't resolve component "${P}" at "${E.path}"`);const z=isESModule(B)?B.default:B;E.mods[P]=B,E.components[P]=z;const Y=(z.__vccOpts||z)[a];return Y&&guardToPromiseFn(Y,f,_,E,P,x)()}))}}return w}function extractChangingRecords(e,a){const f=[],_=[],x=[],w=Math.max(a.matched.length,e.matched.length);for(let E=0;E<w;E++){const P=a.matched[E];P&&(e.matched.find(M=>isSameRouteRecord(M,P))?_.push(P):f.push(P));const C=e.matched[E];C&&(a.matched.find(M=>isSameRouteRecord(M,C))||x.push(C))}return[f,_,x]}let createBaseLocation=()=>location.protocol+"//"+location.host;function createCurrentLocation(e,a){const{pathname:f,search:_,hash:x}=a,w=e.indexOf("#");if(w>-1){let E=x.includes(e.slice(w))?e.slice(w).length:1,P=x.slice(E);return P[0]!=="/"&&(P="/"+P),stripBase(P,"")}return stripBase(f,e)+_+x}function useHistoryListeners(e,a,f,_){let x=[],w=[],E=null;const P=({state:Y})=>{const J=createCurrentLocation(e,location),X=f.value,en=a.value;let dn=0;if(Y){if(f.value=J,a.value=Y,E&&E===X){E=null;return}dn=en?Y.position-en.position:0}else _(J);x.forEach(pn=>{pn(f.value,X,{delta:dn,type:NavigationType.pop,direction:dn?dn>0?NavigationDirection.forward:NavigationDirection.back:NavigationDirection.unknown})})};function C(){E=f.value}function M(Y){x.push(Y);const J=()=>{const X=x.indexOf(Y);X>-1&&x.splice(X,1)};return w.push(J),J}function B(){if(document.visibilityState==="hidden"){const{history:Y}=window;if(!Y.state)return;Y.replaceState(assign({},Y.state,{scroll:computeScrollPosition()}),"")}}function z(){for(const Y of w)Y();w=[],window.removeEventListener("popstate",P),window.removeEventListener("pagehide",B),document.removeEventListener("visibilitychange",B)}return window.addEventListener("popstate",P),window.addEventListener("pagehide",B),document.addEventListener("visibilitychange",B),{pauseListeners:C,listen:M,destroy:z}}function buildState(e,a,f,_=!1,x=!1){return{back:e,current:a,forward:f,replaced:_,position:window.history.length,scroll:x?computeScrollPosition():null}}function useHistoryStateNavigation(e){const{history:a,location:f}=window,_={value:createCurrentLocation(e,f)},x={value:a.state};x.value||w(_.value,{back:null,current:_.value,forward:null,position:a.length-1,replaced:!0,scroll:null},!0);function w(C,M,B){const z=e.indexOf("#"),Y=z>-1?(f.host&&document.querySelector("base")?e:e.slice(z))+C:createBaseLocation()+e+C;try{a[B?"replaceState":"pushState"](M,"",Y),x.value=M}catch(J){console.error(J),f[B?"replace":"assign"](Y)}}function E(C,M){w(C,assign({},a.state,buildState(x.value.back,C,x.value.forward,!0),M,{position:x.value.position}),!0),_.value=C}function P(C,M){const B=assign({},x.value,a.state,{forward:C,scroll:computeScrollPosition()});w(B.current,B,!0),w(C,assign({},buildState(_.value,C,null),{position:B.position+1},M),!1),_.value=C}return{location:_,state:x,push:P,replace:E}}function createWebHistory(e){e=normalizeBase(e);const a=useHistoryStateNavigation(e),f=useHistoryListeners(e,a.state,a.location,a.replace);function _(w,E=!0){E||f.pauseListeners(),history.go(w)}const x=assign({location:"",base:e,go:_,createHref:createHref.bind(null,e)},a,f);return Object.defineProperty(x,"location",{enumerable:!0,get:()=>a.location.value}),Object.defineProperty(x,"state",{enumerable:!0,get:()=>a.state.value}),x}function createWebHashHistory(e){return e=location.host?e||location.pathname+location.search:"",e.includes("#")||(e+="#"),createWebHistory(e)}let TokenType=(function(e){return e[e.Static=0]="Static",e[e.Param=1]="Param",e[e.Group=2]="Group",e})({});var TokenizerState=(function(e){return e[e.Static=0]="Static",e[e.Param=1]="Param",e[e.ParamRegExp=2]="ParamRegExp",e[e.ParamRegExpEnd=3]="ParamRegExpEnd",e[e.EscapeNext=4]="EscapeNext",e})(TokenizerState||{});const ROOT_TOKEN={type:TokenType.Static,value:""},VALID_PARAM_RE=/[a-zA-Z0-9_]/;function tokenizePath(e){if(!e)return[[]];if(e==="/")return[[ROOT_TOKEN]];if(!e.startsWith("/"))throw new Error(`Invalid path "${e}"`);function a(J){throw new Error(`ERR (${f})/"${M}": ${J}`)}let f=TokenizerState.Static,_=f;const x=[];let w;function E(){w&&x.push(w),w=[]}let P=0,C,M="",B="";function z(){M&&(f===TokenizerState.Static?w.push({type:TokenType.Static,value:M}):f===TokenizerState.Param||f===TokenizerState.ParamRegExp||f===TokenizerState.ParamRegExpEnd?(w.length>1&&(C==="*"||C==="+")&&a(`A repeatable param (${M}) must be alone in its segment. eg: '/:ids+.`),w.push({type:TokenType.Param,value:M,regexp:B,repeatable:C==="*"||C==="+",optional:C==="*"||C==="?"})):a("Invalid state to consume buffer"),M="")}function Y(){M+=C}for(;P<e.length;){if(C=e[P++],C==="\\"&&f!==TokenizerState.ParamRegExp){_=f,f=TokenizerState.EscapeNext;continue}switch(f){case TokenizerState.Static:C==="/"?(M&&z(),E()):C===":"?(z(),f=TokenizerState.Param):Y();break;case TokenizerState.EscapeNext:Y(),f=_;break;case TokenizerState.Param:C==="("?f=TokenizerState.ParamRegExp:VALID_PARAM_RE.test(C)?Y():(z(),f=TokenizerState.Static,C!=="*"&&C!=="?"&&C!=="+"&&P--);break;case TokenizerState.ParamRegExp:C===")"?B[B.length-1]=="\\"?B=B.slice(0,-1)+C:f=TokenizerState.ParamRegExpEnd:B+=C;break;case TokenizerState.ParamRegExpEnd:z(),f=TokenizerState.Static,C!=="*"&&C!=="?"&&C!=="+"&&P--,B="";break;default:a("Unknown state");break}}return f===TokenizerState.ParamRegExp&&a(`Unfinished custom RegExp for param "${M}"`),z(),E(),x}const BASE_PARAM_PATTERN="[^/]+?",BASE_PATH_PARSER_OPTIONS={sensitive:!1,strict:!1,start:!0,end:!0};var PathScore=(function(e){return e[e._multiplier=10]="_multiplier",e[e.Root=90]="Root",e[e.Segment=40]="Segment",e[e.SubSegment=30]="SubSegment",e[e.Static=40]="Static",e[e.Dynamic=20]="Dynamic",e[e.BonusCustomRegExp=10]="BonusCustomRegExp",e[e.BonusWildcard=-50]="BonusWildcard",e[e.BonusRepeatable=-20]="BonusRepeatable",e[e.BonusOptional=-8]="BonusOptional",e[e.BonusStrict=.7000000000000001]="BonusStrict",e[e.BonusCaseSensitive=.25]="BonusCaseSensitive",e})(PathScore||{});const REGEX_CHARS_RE=/[.+*?^${}()[\]/\\]/g;function tokensToParser(e,a){const f=assign({},BASE_PATH_PARSER_OPTIONS,a),_=[];let x=f.start?"^":"";const w=[];for(const M of e){const B=M.length?[]:[PathScore.Root];f.strict&&!M.length&&(x+="/");for(let z=0;z<M.length;z++){const Y=M[z];let J=PathScore.Segment+(f.sensitive?PathScore.BonusCaseSensitive:0);if(Y.type===TokenType.Static)z||(x+="/"),x+=Y.value.replace(REGEX_CHARS_RE,"\\$&"),J+=PathScore.Static;else if(Y.type===TokenType.Param){const{value:X,repeatable:en,optional:dn,regexp:pn}=Y;w.push({name:X,repeatable:en,optional:dn});const an=pn||BASE_PARAM_PATTERN;if(an!==BASE_PARAM_PATTERN){J+=PathScore.BonusCustomRegExp;try{`${an}`}catch(fn){throw new Error(`Invalid custom RegExp for param "${X}" (${an}): `+fn.message)}}let un=en?`((?:${an})(?:/(?:${an}))*)`:`(${an})`;z||(un=dn&&M.length<2?`(?:/${un})`:"/"+un),dn&&(un+="?"),x+=un,J+=PathScore.Dynamic,dn&&(J+=PathScore.BonusOptional),en&&(J+=PathScore.BonusRepeatable),an===".*"&&(J+=PathScore.BonusWildcard)}B.push(J)}_.push(B)}if(f.strict&&f.end){const M=_.length-1;_[M][_[M].length-1]+=PathScore.BonusStrict}f.strict||(x+="/?"),f.end?x+="$":f.strict&&!x.endsWith("/")&&(x+="(?:/|$)");const E=new RegExp(x,f.sensitive?"":"i");function P(M){const B=M.match(E),z={};if(!B)return null;for(let Y=1;Y<B.length;Y++){const J=B[Y]||"",X=w[Y-1];z[X.name]=J&&X.repeatable?J.split("/"):J}return z}function C(M){let B="",z=!1;for(const Y of e){(!z||!B.endsWith("/"))&&(B+="/"),z=!1;for(const J of Y)if(J.type===TokenType.Static)B+=J.value;else if(J.type===TokenType.Param){const{value:X,repeatable:en,optional:dn}=J,pn=X in M?M[X]:"";if(isArray(pn)&&!en)throw new Error(`Provided param "${X}" is an array but it is not repeatable (* or + modifiers)`);const an=isArray(pn)?pn.join("/"):pn;if(!an)if(dn)Y.length<2&&(B.endsWith("/")?B=B.slice(0,-1):z=!0);else throw new Error(`Missing required param "${X}"`);B+=an}}return B||"/"}return{re:E,score:_,keys:w,parse:P,stringify:C}}function compareScoreArray(e,a){let f=0;for(;f<e.length&&f<a.length;){const _=a[f]-e[f];if(_)return _;f++}return e.length<a.length?e.length===1&&e[0]===PathScore.Static+PathScore.Segment?-1:1:e.length>a.length?a.length===1&&a[0]===PathScore.Static+PathScore.Segment?1:-1:0}function comparePathParserScore(e,a){let f=0;const _=e.score,x=a.score;for(;f<_.length&&f<x.length;){const w=compareScoreArray(_[f],x[f]);if(w)return w;f++}if(Math.abs(x.length-_.length)===1){if(isLastScoreNegative(_))return 1;if(isLastScoreNegative(x))return-1}return x.length-_.length}function isLastScoreNegative(e){const a=e[e.length-1];return e.length>0&&a[a.length-1]<0}const PATH_PARSER_OPTIONS_DEFAULTS={strict:!1,end:!0,sensitive:!1};function createRouteRecordMatcher(e,a,f){const _=tokensToParser(tokenizePath(e.path),f),x=assign(_,{record:e,parent:a,children:[],alias:[]});return a&&!x.record.aliasOf==!a.record.aliasOf&&a.children.push(x),x}function createRouterMatcher(e,a){const f=[],_=new Map;a=mergeOptions(PATH_PARSER_OPTIONS_DEFAULTS,a);function x(z){return _.get(z)}function w(z,Y,J){const X=!J,en=normalizeRouteRecord(z);en.aliasOf=J&&J.record;const dn=mergeOptions(a,z),pn=[en];if("alias"in z){const fn=typeof z.alias=="string"?[z.alias]:z.alias;for(const mn of fn)pn.push(normalizeRouteRecord(assign({},en,{components:J?J.record.components:en.components,path:mn,aliasOf:J?J.record:en})))}let an,un;for(const fn of pn){const{path:mn}=fn;if(Y&&mn[0]!=="/"){const Rn=Y.record.path,An=Rn[Rn.length-1]==="/"?"":"/";fn.path=Y.record.path+(mn&&An+mn)}if(an=createRouteRecordMatcher(fn,Y,dn),J?J.alias.push(an):(un=un||an,un!==an&&un.alias.push(an),X&&z.name&&!isAliasRecord(an)&&E(z.name)),isMatchable(an)&&C(an),en.children){const Rn=en.children;for(let An=0;An<Rn.length;An++)w(Rn[An],an,J&&J.children[An])}J=J||an}return un?()=>{E(un)}:noop}function E(z){if(isRouteName(z)){const Y=_.get(z);Y&&(_.delete(z),f.splice(f.indexOf(Y),1),Y.children.forEach(E),Y.alias.forEach(E))}else{const Y=f.indexOf(z);Y>-1&&(f.splice(Y,1),z.record.name&&_.delete(z.record.name),z.children.forEach(E),z.alias.forEach(E))}}function P(){return f}function C(z){const Y=findInsertionIndex(z,f);f.splice(Y,0,z),z.record.name&&!isAliasRecord(z)&&_.set(z.record.name,z)}function M(z,Y){let J,X={},en,dn;if("name"in z&&z.name){if(J=_.get(z.name),!J)throw createRouterError(ErrorTypes.MATCHER_NOT_FOUND,{location:z});dn=J.record.name,X=assign(pickParams(Y.params,J.keys.filter(un=>!un.optional).concat(J.parent?J.parent.keys.filter(un=>un.optional):[]).map(un=>un.name)),z.params&&pickParams(z.params,J.keys.map(un=>un.name))),en=J.stringify(X)}else if(z.path!=null)en=z.path,J=f.find(un=>un.re.test(en)),J&&(X=J.parse(en),dn=J.record.name);else{if(J=Y.name?_.get(Y.name):f.find(un=>un.re.test(Y.path)),!J)throw createRouterError(ErrorTypes.MATCHER_NOT_FOUND,{location:z,currentLocation:Y});dn=J.record.name,X=assign({},Y.params,z.params),en=J.stringify(X)}const pn=[];let an=J;for(;an;)pn.unshift(an.record),an=an.parent;return{name:dn,path:en,params:X,matched:pn,meta:mergeMetaFields(pn)}}e.forEach(z=>w(z));function B(){f.length=0,_.clear()}return{addRoute:w,resolve:M,removeRoute:E,clearRoutes:B,getRoutes:P,getRecordMatcher:x}}function pickParams(e,a){const f={};for(const _ of a)_ in e&&(f[_]=e[_]);return f}function normalizeRouteRecord(e){const a={path:e.path,redirect:e.redirect,name:e.name,meta:e.meta||{},aliasOf:e.aliasOf,beforeEnter:e.beforeEnter,props:normalizeRecordProps(e),children:e.children||[],instances:{},leaveGuards:new Set,updateGuards:new Set,enterCallbacks:{},components:"components"in e?e.components||null:e.component&&{default:e.component}};return Object.defineProperty(a,"mods",{value:{}}),a}function normalizeRecordProps(e){const a={},f=e.props||!1;if("component"in e)a.default=f;else for(const _ in e.components)a[_]=typeof f=="object"?f[_]:f;return a}function isAliasRecord(e){for(;e;){if(e.record.aliasOf)return!0;e=e.parent}return!1}function mergeMetaFields(e){return e.reduce((a,f)=>assign(a,f.meta),{})}function findInsertionIndex(e,a){let f=0,_=a.length;for(;f!==_;){const w=f+_>>1;comparePathParserScore(e,a[w])<0?_=w:f=w+1}const x=getInsertionAncestor(e);return x&&(_=a.lastIndexOf(x,_-1)),_}function getInsertionAncestor(e){let a=e;for(;a=a.parent;)if(isMatchable(a)&&comparePathParserScore(e,a)===0)return a}function isMatchable({record:e}){return!!(e.name||e.components&&Object.keys(e.components).length||e.redirect)}function useLink(e){const a=inject(routerKey),f=inject(routeLocationKey),_=computed(()=>{const C=unref(e.to);return a.resolve(C)}),x=computed(()=>{const{matched:C}=_.value,{length:M}=C,B=C[M-1],z=f.matched;if(!B||!z.length)return-1;const Y=z.findIndex(isSameRouteRecord.bind(null,B));if(Y>-1)return Y;const J=getOriginalPath(C[M-2]);return M>1&&getOriginalPath(B)===J&&z[z.length-1].path!==J?z.findIndex(isSameRouteRecord.bind(null,C[M-2])):Y}),w=computed(()=>x.value>-1&&includesParams(f.params,_.value.params)),E=computed(()=>x.value>-1&&x.value===f.matched.length-1&&isSameRouteLocationParams(f.params,_.value.params));function P(C={}){if(guardEvent(C)){const M=a[unref(e.replace)?"replace":"push"](unref(e.to)).catch(noop);return e.viewTransition&&typeof document<"u"&&"startViewTransition"in document&&document.startViewTransition(()=>M),M}return Promise.resolve()}return{route:_,href:computed(()=>_.value.href),isActive:w,isExactActive:E,navigate:P}}function preferSingleVNode(e){return e.length===1?e[0]:e}const RouterLinkImpl=defineComponent({name:"RouterLink",compatConfig:{MODE:3},props:{to:{type:[String,Object],required:!0},replace:Boolean,activeClass:String,exactActiveClass:String,custom:Boolean,ariaCurrentValue:{type:String,default:"page"},viewTransition:Boolean},useLink,setup(e,{slots:a}){const f=reactive(useLink(e)),{options:_}=inject(routerKey),x=computed(()=>({[getLinkClass(e.activeClass,_.linkActiveClass,"router-link-active")]:f.isActive,[getLinkClass(e.exactActiveClass,_.linkExactActiveClass,"router-link-exact-active")]:f.isExactActive}));return()=>{const w=a.default&&preferSingleVNode(a.default(f));return e.custom?w:h("a",{"aria-current":f.isExactActive?e.ariaCurrentValue:null,href:f.href,onClick:f.navigate,class:x.value},w)}}}),RouterLink=RouterLinkImpl;function guardEvent(e){if(!(e.metaKey||e.altKey||e.ctrlKey||e.shiftKey)&&!e.defaultPrevented&&!(e.button!==void 0&&e.button!==0)){if(e.currentTarget&&e.currentTarget.getAttribute){const a=e.currentTarget.getAttribute("target");if(/\b_blank\b/i.test(a))return}return e.preventDefault&&e.preventDefault(),!0}}function includesParams(e,a){for(const f in a){const _=a[f],x=e[f];if(typeof _=="string"){if(_!==x)return!1}else if(!isArray(x)||x.length!==_.length||_.some((w,E)=>w.valueOf()!==x[E].valueOf()))return!1}return!0}function getOriginalPath(e){return e?e.aliasOf?e.aliasOf.path:e.path:""}const getLinkClass=(e,a,f)=>e??a??f,RouterViewImpl=defineComponent({name:"RouterView",inheritAttrs:!1,props:{name:{type:String,default:"default"},route:Object},compatConfig:{MODE:3},setup(e,{attrs:a,slots:f}){const _=inject(routerViewLocationKey),x=computed(()=>e.route||_.value),w=inject(viewDepthKey,0),E=computed(()=>{let M=unref(w);const{matched:B}=x.value;let z;for(;(z=B[M])&&!z.components;)M++;return M}),P=computed(()=>x.value.matched[E.value]);provide(viewDepthKey,computed(()=>E.value+1)),provide(matchedRouteKey,P),provide(routerViewLocationKey,x);const C=ref();return watch(()=>[C.value,P.value,e.name],([M,B,z],[Y,J,X])=>{B&&(B.instances[z]=M,J&&J!==B&&M&&M===Y&&(B.leaveGuards.size||(B.leaveGuards=J.leaveGuards),B.updateGuards.size||(B.updateGuards=J.updateGuards))),M&&B&&(!J||!isSameRouteRecord(B,J)||!Y)&&(B.enterCallbacks[z]||[]).forEach(en=>en(M))},{flush:"post"}),()=>{const M=x.value,B=e.name,z=P.value,Y=z&&z.components[B];if(!Y)return normalizeSlot(f.default,{Component:Y,route:M});const J=z.props[B],X=J?J===!0?M.params:typeof J=="function"?J(M):J:null,dn=h(Y,assign({},X,a,{onVnodeUnmounted:pn=>{pn.component.isUnmounted&&(z.instances[B]=null)},ref:C}));return normalizeSlot(f.default,{Component:dn,route:M})||dn}}});function normalizeSlot(e,a){if(!e)return null;const f=e(a);return f.length===1?f[0]:f}const RouterView=RouterViewImpl;function createRouter(e){const a=createRouterMatcher(e.routes,e),f=e.parseQuery||parseQuery,_=e.stringifyQuery||stringifyQuery,x=e.history,w=useCallbacks(),E=useCallbacks(),P=useCallbacks(),C=shallowRef(START_LOCATION_NORMALIZED);let M=START_LOCATION_NORMALIZED;isBrowser&&e.scrollBehavior&&"scrollRestoration"in history&&(history.scrollRestoration="manual");const B=applyToParams.bind(null,vn=>""+vn),z=applyToParams.bind(null,encodeParam),Y=applyToParams.bind(null,decode);function J(vn,Nn){let Dn,Hn;return isRouteName(vn)?(Dn=a.getRecordMatcher(vn),Hn=Nn):Hn=vn,a.addRoute(Hn,Dn)}function X(vn){const Nn=a.getRecordMatcher(vn);Nn&&a.removeRoute(Nn)}function en(){return a.getRoutes().map(vn=>vn.record)}function dn(vn){return!!a.getRecordMatcher(vn)}function pn(vn,Nn){if(Nn=assign({},Nn||C.value),typeof vn=="string"){const rn=parseURL(f,vn,Nn.path),yn=a.resolve({path:rn.path},Nn),kn=x.createHref(rn.fullPath);return assign(rn,yn,{params:Y(yn.params),hash:decode(rn.hash),redirectedFrom:void 0,href:kn})}let Dn;if(vn.path!=null)Dn=assign({},vn,{path:parseURL(f,vn.path,Nn.path).path});else{const rn=assign({},vn.params);for(const yn in rn)rn[yn]==null&&delete rn[yn];Dn=assign({},vn,{params:z(rn)}),Nn.params=z(Nn.params)}const Hn=a.resolve(Dn,Nn),Wn=vn.hash||"";Hn.params=B(Y(Hn.params));const nn=stringifyURL(_,assign({},vn,{hash:encodeHash(Wn),path:Hn.path})),tn=x.createHref(nn);return assign({fullPath:nn,hash:Wn,query:_===stringifyQuery?normalizeQuery(vn.query):vn.query||{}},Hn,{redirectedFrom:void 0,href:tn})}function an(vn){return typeof vn=="string"?parseURL(f,vn,C.value.path):assign({},vn)}function un(vn,Nn){if(M!==vn)return createRouterError(ErrorTypes.NAVIGATION_CANCELLED,{from:Nn,to:vn})}function fn(vn){return An(vn)}function mn(vn){return fn(assign(an(vn),{replace:!0}))}function Rn(vn,Nn){const Dn=vn.matched[vn.matched.length-1];if(Dn&&Dn.redirect){const{redirect:Hn}=Dn;let Wn=typeof Hn=="function"?Hn(vn,Nn):Hn;return typeof Wn=="string"&&(Wn=Wn.includes("?")||Wn.includes("#")?Wn=an(Wn):{path:Wn},Wn.params={}),assign({query:vn.query,hash:vn.hash,params:Wn.path!=null?{}:vn.params},Wn)}}function An(vn,Nn){const Dn=M=pn(vn),Hn=C.value,Wn=vn.state,nn=vn.force,tn=vn.replace===!0,rn=Rn(Dn,Hn);if(rn)return An(assign(an(rn),{state:typeof rn=="object"?assign({},Wn,rn.state):Wn,force:nn,replace:tn}),Nn||Dn);const yn=Dn;yn.redirectedFrom=Nn;let kn;return!nn&&isSameRouteLocation(_,Hn,Dn)&&(kn=createRouterError(ErrorTypes.NAVIGATION_DUPLICATED,{to:yn,from:Hn}),Un(Hn,Hn,!0,!1)),(kn?Promise.resolve(kn):Tn(yn,Hn)).catch(Sn=>isNavigationFailure(Sn)?isNavigationFailure(Sn,ErrorTypes.NAVIGATION_GUARD_REDIRECT)?Sn:Xn(Sn):gn(Sn,yn,Hn)).then(Sn=>{if(Sn){if(isNavigationFailure(Sn,ErrorTypes.NAVIGATION_GUARD_REDIRECT))return An(assign({replace:tn},an(Sn.to),{state:typeof Sn.to=="object"?assign({},Wn,Sn.to.state):Wn,force:nn}),Nn||yn)}else Sn=cn(yn,Hn,!0,tn,Wn);return _n(yn,Hn,Sn),Sn})}function sn(vn,Nn){const Dn=un(vn,Nn);return Dn?Promise.reject(Dn):Promise.resolve()}function wn(vn){const Nn=te.values().next().value;return Nn&&typeof Nn.runWithContext=="function"?Nn.runWithContext(vn):vn()}function Tn(vn,Nn){let Dn;const[Hn,Wn,nn]=extractChangingRecords(vn,Nn);Dn=extractComponentsGuards(Hn.reverse(),"beforeRouteLeave",vn,Nn);for(const rn of Hn)rn.leaveGuards.forEach(yn=>{Dn.push(guardToPromiseFn(yn,vn,Nn))});const tn=sn.bind(null,vn,Nn);return Dn.push(tn),ne(Dn).then(()=>{Dn=[];for(const rn of w.list())Dn.push(guardToPromiseFn(rn,vn,Nn));return Dn.push(tn),ne(Dn)}).then(()=>{Dn=extractComponentsGuards(Wn,"beforeRouteUpdate",vn,Nn);for(const rn of Wn)rn.updateGuards.forEach(yn=>{Dn.push(guardToPromiseFn(yn,vn,Nn))});return Dn.push(tn),ne(Dn)}).then(()=>{Dn=[];for(const rn of nn)if(rn.beforeEnter)if(isArray(rn.beforeEnter))for(const yn of rn.beforeEnter)Dn.push(guardToPromiseFn(yn,vn,Nn));else Dn.push(guardToPromiseFn(rn.beforeEnter,vn,Nn));return Dn.push(tn),ne(Dn)}).then(()=>(vn.matched.forEach(rn=>rn.enterCallbacks={}),Dn=extractComponentsGuards(nn,"beforeRouteEnter",vn,Nn,wn),Dn.push(tn),ne(Dn))).then(()=>{Dn=[];for(const rn of E.list())Dn.push(guardToPromiseFn(rn,vn,Nn));return Dn.push(tn),ne(Dn)}).catch(rn=>isNavigationFailure(rn,ErrorTypes.NAVIGATION_CANCELLED)?rn:Promise.reject(rn))}function _n(vn,Nn,Dn){P.list().forEach(Hn=>wn(()=>Hn(vn,Nn,Dn)))}function cn(vn,Nn,Dn,Hn,Wn){const nn=un(vn,Nn);if(nn)return nn;const tn=Nn===START_LOCATION_NORMALIZED,rn=isBrowser?history.state:{};Dn&&(Hn||tn?x.replace(vn.fullPath,assign({scroll:tn&&rn&&rn.scroll},Wn)):x.push(vn.fullPath,Wn)),C.value=vn,Un(vn,Nn,Dn,tn),Xn()}let On;function En(){On||(On=x.listen((vn,Nn,Dn)=>{if(!Kn.listening)return;const Hn=pn(vn),Wn=Rn(Hn,Kn.currentRoute.value);if(Wn){An(assign(Wn,{replace:!0,force:!0}),Hn).catch(noop);return}M=Hn;const nn=C.value;isBrowser&&saveScrollPosition(getScrollKey(nn.fullPath,Dn.delta),computeScrollPosition()),Tn(Hn,nn).catch(tn=>isNavigationFailure(tn,ErrorTypes.NAVIGATION_ABORTED|ErrorTypes.NAVIGATION_CANCELLED)?tn:isNavigationFailure(tn,ErrorTypes.NAVIGATION_GUARD_REDIRECT)?(An(assign(an(tn.to),{force:!0}),Hn).then(rn=>{isNavigationFailure(rn,ErrorTypes.NAVIGATION_ABORTED|ErrorTypes.NAVIGATION_DUPLICATED)&&!Dn.delta&&Dn.type===NavigationType.pop&&x.go(-1,!1)}).catch(noop),Promise.reject()):(Dn.delta&&x.go(-Dn.delta,!1),gn(tn,Hn,nn))).then(tn=>{tn=tn||cn(Hn,nn,!1),tn&&(Dn.delta&&!isNavigationFailure(tn,ErrorTypes.NAVIGATION_CANCELLED)?x.go(-Dn.delta,!1):Dn.type===NavigationType.pop&&isNavigationFailure(tn,ErrorTypes.NAVIGATION_ABORTED|ErrorTypes.NAVIGATION_DUPLICATED)&&x.go(-1,!1)),_n(Hn,nn,tn)}).catch(noop)}))}let Ln=useCallbacks(),qn=useCallbacks(),Mn;function gn(vn,Nn,Dn){Xn(vn);const Hn=qn.list();return Hn.length?Hn.forEach(Wn=>Wn(vn,Nn,Dn)):console.error(vn),Promise.reject(vn)}function Gn(){return Mn&&C.value!==START_LOCATION_NORMALIZED?Promise.resolve():new Promise((vn,Nn)=>{Ln.add([vn,Nn])})}function Xn(vn){return Mn||(Mn=!vn,En(),Ln.list().forEach(([Nn,Dn])=>vn?Dn(vn):Nn()),Ln.reset()),vn}function Un(vn,Nn,Dn,Hn){const{scrollBehavior:Wn}=e;if(!isBrowser||!Wn)return Promise.resolve();const nn=!Dn&&getSavedScrollPosition(getScrollKey(vn.fullPath,0))||(Hn||!Dn)&&history.state&&history.state.scroll||null;return nextTick$1().then(()=>Wn(vn,Nn,nn)).then(tn=>tn&&scrollToPosition(tn)).catch(tn=>gn(tn,vn,Nn))}const Yn=vn=>x.go(vn);let Zn;const te=new Set,Kn={currentRoute:C,listening:!0,addRoute:J,removeRoute:X,clearRoutes:a.clearRoutes,hasRoute:dn,getRoutes:en,resolve:pn,options:e,push:fn,replace:mn,go:Yn,back:()=>Yn(-1),forward:()=>Yn(1),beforeEach:w.add,beforeResolve:E.add,afterEach:P.add,onError:qn.add,isReady:Gn,install(vn){vn.component("RouterLink",RouterLink),vn.component("RouterView",RouterView),vn.config.globalProperties.$router=Kn,Object.defineProperty(vn.config.globalProperties,"$route",{enumerable:!0,get:()=>unref(C)}),isBrowser&&!Zn&&C.value===START_LOCATION_NORMALIZED&&(Zn=!0,fn(x.location).catch(Hn=>{}));const Nn={};for(const Hn in START_LOCATION_NORMALIZED)Object.defineProperty(Nn,Hn,{get:()=>C.value[Hn],enumerable:!0});vn.provide(routerKey,Kn),vn.provide(routeLocationKey,shallowReactive(Nn)),vn.provide(routerViewLocationKey,C);const Dn=vn.unmount;te.add(vn),vn.unmount=function(){te.delete(vn),te.size<1&&(M=START_LOCATION_NORMALIZED,On&&On(),On=null,C.value=START_LOCATION_NORMALIZED,Zn=!1,Mn=!1),Dn()}}};function ne(vn){return vn.reduce((Nn,Dn)=>Nn.then(()=>wn(Dn)),Promise.resolve())}return Kn}function useRouter(){return inject(routerKey)}function useRoute(e){return inject(routeLocationKey)}const _imports_0="/images/img-headshot.jpg",_imports_1="/images/icon-line.svg",_imports_2="/images/icon-github.svg",_imports_3="/images/icon-codepen.svg",_imports_4="/images/icon-instagram.svg";function t$1(e){typeof queueMicrotask=="function"?queueMicrotask(e):Promise.resolve().then(e).catch(a=>setTimeout(()=>{throw a}))}function o$3(){let e=[],a={addEventListener(f,_,x,w){return f.addEventListener(_,x,w),a.add(()=>f.removeEventListener(_,x,w))},requestAnimationFrame(...f){let _=requestAnimationFrame(...f);a.add(()=>cancelAnimationFrame(_))},nextFrame(...f){a.requestAnimationFrame(()=>{a.requestAnimationFrame(...f)})},setTimeout(...f){let _=setTimeout(...f);a.add(()=>clearTimeout(_))},microTask(...f){let _={current:!0};return t$1(()=>{_.current&&f[0]()}),a.add(()=>{_.current=!1})},style(f,_,x){let w=f.style.getPropertyValue(_);return Object.assign(f.style,{[_]:x}),this.add(()=>{Object.assign(f.style,{[_]:w})})},group(f){let _=o$3();return f(_),this.add(()=>_.dispose())},add(f){return e.push(f),()=>{let _=e.indexOf(f);if(_>=0)for(let x of e.splice(_,1))x()}},dispose(){for(let f of e.splice(0))f()}};return a}var r$1;let n$2=Symbol("headlessui.useid"),o$2=0;const i$2=(r$1=useId)!=null?r$1:function(){return inject(n$2,()=>`${++o$2}`)()};function o$1(e){var a;if(e==null||e.value==null)return null;let f=(a=e.value.$el)!=null?a:e.value;return f instanceof Node?f:null}function u(e,a,...f){if(e in a){let x=a[e];return typeof x=="function"?x(...f):x}let _=new Error(`Tried to handle "${e}" but there is no handler defined. Only defined handlers are: ${Object.keys(a).map(x=>`"${x}"`).join(", ")}.`);throw Error.captureStackTrace&&Error.captureStackTrace(_,u),_}var i$1=Object.defineProperty,d$1=(e,a,f)=>a in e?i$1(e,a,{enumerable:!0,configurable:!0,writable:!0,value:f}):e[a]=f,n$1=(e,a,f)=>(d$1(e,typeof a!="symbol"?a+"":a,f),f);let s$2=class{constructor(){n$1(this,"current",this.detect()),n$1(this,"currentId",0)}set(a){this.current!==a&&(this.currentId=0,this.current=a)}reset(){this.set(this.detect())}nextId(){return++this.currentId}get isServer(){return this.current==="server"}get isClient(){return this.current==="client"}detect(){return typeof window>"u"||typeof document>"u"?"server":"client"}},c=new s$2;function r(e,a){if(e)return e;let f=a??"button";if(typeof f=="string"&&f.toLowerCase()==="button")return"button"}function s$1(e,a){let f=ref(r(e.value.type,e.value.as));return onMounted(()=>{f.value=r(e.value.type,e.value.as)}),watchEffect(()=>{var _;f.value||o$1(a)&&o$1(a)instanceof HTMLButtonElement&&!((_=o$1(a))!=null&&_.hasAttribute("type"))&&(f.value="button")}),f}var N$2=(e=>(e[e.None=0]="None",e[e.RenderStrategy=1]="RenderStrategy",e[e.Static=2]="Static",e))(N$2||{}),S=(e=>(e[e.Unmount=0]="Unmount",e[e.Hidden=1]="Hidden",e))(S||{});function A({visible:e=!0,features:a=0,ourProps:f,theirProps:_,...x}){var w;let E=j(_,f),P=Object.assign(x,{props:E});if(e||a&2&&E.static)return y(P);if(a&1){let C=(w=E.unmount)==null||w?0:1;return u(C,{0(){return null},1(){return y({...x,props:{...E,hidden:!0,style:{display:"none"}}})}})}return y(P)}function y({props:e,attrs:a,slots:f,slot:_,name:x}){var w,E;let{as:P,...C}=T$1(e,["unmount","static"]),M=(w=f.default)==null?void 0:w.call(f,_),B={};if(_){let z=!1,Y=[];for(let[J,X]of Object.entries(_))typeof X=="boolean"&&(z=!0),X===!0&&Y.push(J);z&&(B["data-headlessui-state"]=Y.join(" "))}if(P==="template"){if(M=b(M??[]),Object.keys(C).length>0||Object.keys(a).length>0){let[z,...Y]=M??[];if(!v(z)||Y.length>0)throw new Error(['Passing props on "template"!',"",`The current component <${x} /> is rendering a "template".`,"However we need to passthrough the following props:",Object.keys(C).concat(Object.keys(a)).map(en=>en.trim()).filter((en,dn,pn)=>pn.indexOf(en)===dn).sort((en,dn)=>en.localeCompare(dn)).map(en=>`  - ${en}`).join(`
 `),"","You can apply a few solutions:",['Add an `as="..."` prop, to ensure that we render an actual element instead of a "template".',"Render a single element as the child so that we can forward the props onto that element."].map(en=>`  - ${en}`).join(`
 `)].join(`
-`));let J=j((E=z.props)!=null?E:{},C,B),X=cloneVNode(z,J,!0);for(let en in J)en.startsWith("on")&&(X.props||(X.props={}),X.props[en]=J[en]);return X}return Array.isArray(M)&&M.length===1?M[0]:M}return h(P,Object.assign({},C,B),{default:()=>M})}function b(e){return e.flatMap(a=>a.type===Fragment?b(a.children):[a])}function j(...e){if(e.length===0)return{};if(e.length===1)return e[0];let a={},f={};for(let _ of e)for(let x in _)x.startsWith("on")&&typeof _[x]=="function"?(f[x]!=null||(f[x]=[]),f[x].push(_[x])):a[x]=_[x];if(a.disabled||a["aria-disabled"])return Object.assign(a,Object.fromEntries(Object.keys(f).map(_=>[_,void 0])));for(let _ in f)Object.assign(a,{[_](x,...w){let E=f[_];for(let P of E){if(x instanceof Event&&x.defaultPrevented)return;P(x,...w)}}});return a}function T$1(e,a=[]){let f=Object.assign({},e);for(let _ of a)_ in f&&delete f[_];return f}function v(e){return e==null?!1:typeof e.type=="string"||typeof e.type=="object"||typeof e.type=="function"}let n=Symbol("Context");var i=(e=>(e[e.Open=1]="Open",e[e.Closed=2]="Closed",e[e.Closing=4]="Closing",e[e.Opening=8]="Opening",e))(i||{});function s(){return l$1()!==null}function l$1(){return inject(n,null)}function t(e){provide(n,e)}var o=(e=>(e.Space=" ",e.Enter="Enter",e.Escape="Escape",e.Backspace="Backspace",e.Delete="Delete",e.ArrowLeft="ArrowLeft",e.ArrowUp="ArrowUp",e.ArrowRight="ArrowRight",e.ArrowDown="ArrowDown",e.Home="Home",e.End="End",e.PageUp="PageUp",e.PageDown="PageDown",e.Tab="Tab",e))(o||{}),$=(e=>(e[e.Open=0]="Open",e[e.Closed=1]="Closed",e))($||{});let T=Symbol("DisclosureContext");function O(e){let a=inject(T,null);if(a===null){let f=new Error(`<${e} /> is missing a parent <Disclosure /> component.`);throw Error.captureStackTrace&&Error.captureStackTrace(f,O),f}return a}let k=Symbol("DisclosurePanelContext");function U(){return inject(k,null)}let N$1=defineComponent({name:"Disclosure",props:{as:{type:[Object,String],default:"template"},defaultOpen:{type:[Boolean],default:!1}},setup(e,{slots:a,attrs:f}){let _=ref(e.defaultOpen?0:1),x=ref(null),w=ref(null),E={buttonId:ref(`headlessui-disclosure-button-${i$2()}`),panelId:ref(`headlessui-disclosure-panel-${i$2()}`),disclosureState:_,panel:x,button:w,toggleDisclosure(){_.value=u(_.value,{0:1,1:0})},closeDisclosure(){_.value!==1&&(_.value=1)},close(P){E.closeDisclosure();let C=P?P instanceof HTMLElement?P:P.value instanceof HTMLElement?o$1(P):o$1(E.button):o$1(E.button);C?.focus()}};return provide(T,E),t(computed(()=>u(_.value,{0:i.Open,1:i.Closed}))),()=>{let{defaultOpen:P,...C}=e,M={open:_.value===0,close:E.close};return A({theirProps:C,ourProps:{},slot:M,slots:a,attrs:f,name:"Disclosure"})}}}),Q$1=defineComponent({name:"DisclosureButton",props:{as:{type:[Object,String],default:"button"},disabled:{type:[Boolean],default:!1},id:{type:String,default:null}},setup(e,{attrs:a,slots:f,expose:_}){let x=O("DisclosureButton"),w=U(),E=computed(()=>w===null?!1:w.value===x.panelId.value);onMounted(()=>{E.value||e.id!==null&&(x.buttonId.value=e.id)}),onUnmounted(()=>{E.value||(x.buttonId.value=null)});let P=ref(null);_({el:P,$el:P}),E.value||watchEffect(()=>{x.button.value=P.value});let C=s$1(computed(()=>({as:e.as,type:a.type})),P);function M(){var Y;e.disabled||(E.value?(x.toggleDisclosure(),(Y=o$1(x.button))==null||Y.focus()):x.toggleDisclosure())}function B(Y){var J;if(!e.disabled)if(E.value)switch(Y.key){case o.Space:case o.Enter:Y.preventDefault(),Y.stopPropagation(),x.toggleDisclosure(),(J=o$1(x.button))==null||J.focus();break}else switch(Y.key){case o.Space:case o.Enter:Y.preventDefault(),Y.stopPropagation(),x.toggleDisclosure();break}}function z(Y){Y.key===o.Space&&Y.preventDefault()}return()=>{var Y;let J={open:x.disclosureState.value===0},{id:X,...en}=e,dn=E.value?{ref:P,type:C.value,onClick:M,onKeydown:B}:{id:(Y=x.buttonId.value)!=null?Y:X,ref:P,type:C.value,"aria-expanded":x.disclosureState.value===0,"aria-controls":x.disclosureState.value===0||o$1(x.panel)?x.panelId.value:void 0,disabled:e.disabled?!0:void 0,onClick:M,onKeydown:B,onKeyup:z};return A({ourProps:dn,theirProps:en,slot:J,attrs:a,slots:f,name:"DisclosureButton"})}}}),V=defineComponent({name:"DisclosurePanel",props:{as:{type:[Object,String],default:"div"},static:{type:Boolean,default:!1},unmount:{type:Boolean,default:!0},id:{type:String,default:null}},setup(e,{attrs:a,slots:f,expose:_}){let x=O("DisclosurePanel");onMounted(()=>{e.id!==null&&(x.panelId.value=e.id)}),onUnmounted(()=>{x.panelId.value=null}),_({el:x.panel,$el:x.panel}),provide(k,x.panelId);let w=l$1(),E=computed(()=>w!==null?(w.value&i.Open)===i.Open:x.disclosureState.value===0);return()=>{var P;let C={open:x.disclosureState.value===0,close:x.close},{id:M,...B}=e,z={id:(P=x.panelId.value)!=null?P:M,ref:x.panel};return A({ourProps:z,theirProps:B,slot:C,attrs:a,slots:f,features:N$2.RenderStrategy|N$2.Static,visible:E.value,name:"DisclosurePanel"})}}});function l(e){let a={called:!1};return(...f)=>{if(!a.called)return a.called=!0,e(...f)}}function m(e,...a){e&&a.length>0&&e.classList.add(...a)}function d(e,...a){e&&a.length>0&&e.classList.remove(...a)}var g$1=(e=>(e.Finished="finished",e.Cancelled="cancelled",e))(g$1||{});function F(e,a){let f=o$3();if(!e)return f.dispose;let{transitionDuration:_,transitionDelay:x}=getComputedStyle(e),[w,E]=[_,x].map(P=>{let[C=0]=P.split(",").filter(Boolean).map(M=>M.includes("ms")?parseFloat(M):parseFloat(M)*1e3).sort((M,B)=>B-M);return C});return w!==0?f.setTimeout(()=>a("finished"),w+E):a("finished"),f.add(()=>a("cancelled")),f.dispose}function L$1(e,a,f,_,x,w){let E=o$3(),P=w!==void 0?l(w):()=>{};return d(e,...x),m(e,...a,...f),E.nextFrame(()=>{d(e,...f),m(e,..._),E.add(F(e,C=>(d(e,..._,...a),m(e,...x),P(C))))}),E.add(()=>d(e,...a,...f,..._,...x)),E.add(()=>P("cancelled")),E.dispose}function g(e=""){return e.split(/\s+/).filter(a=>a.length>1)}let R=Symbol("TransitionContext");var pe=(e=>(e.Visible="visible",e.Hidden="hidden",e))(pe||{});function me(){return inject(R,null)!==null}function Te(){let e=inject(R,null);if(e===null)throw new Error("A <TransitionChild /> is used but it is missing a parent <TransitionRoot />.");return e}function ge(){let e=inject(N,null);if(e===null)throw new Error("A <TransitionChild /> is used but it is missing a parent <TransitionRoot />.");return e}let N=Symbol("NestingContext");function L(e){return"children"in e?L(e.children):e.value.filter(({state:a})=>a==="visible").length>0}function Q(e){let a=ref([]),f=ref(!1);onMounted(()=>f.value=!0),onUnmounted(()=>f.value=!1);function _(w,E=S.Hidden){let P=a.value.findIndex(({id:C})=>C===w);P!==-1&&(u(E,{[S.Unmount](){a.value.splice(P,1)},[S.Hidden](){a.value[P].state="hidden"}}),!L(a)&&f.value&&e?.())}function x(w){let E=a.value.find(({id:P})=>P===w);return E?E.state!=="visible"&&(E.state="visible"):a.value.push({id:w,state:"visible"}),()=>_(w,S.Unmount)}return{children:a,register:x,unregister:_}}let W=N$2.RenderStrategy,he=defineComponent({props:{as:{type:[Object,String],default:"div"},show:{type:[Boolean],default:null},unmount:{type:[Boolean],default:!0},appear:{type:[Boolean],default:!1},enter:{type:[String],default:""},enterFrom:{type:[String],default:""},enterTo:{type:[String],default:""},entered:{type:[String],default:""},leave:{type:[String],default:""},leaveFrom:{type:[String],default:""},leaveTo:{type:[String],default:""}},emits:{beforeEnter:()=>!0,afterEnter:()=>!0,beforeLeave:()=>!0,afterLeave:()=>!0},setup(e,{emit:a,attrs:f,slots:_,expose:x}){let w=ref(0);function E(){w.value|=i.Opening,a("beforeEnter")}function P(){w.value&=~i.Opening,a("afterEnter")}function C(){w.value|=i.Closing,a("beforeLeave")}function M(){w.value&=~i.Closing,a("afterLeave")}if(!me()&&s())return()=>h(Se,{...e,onBeforeEnter:E,onAfterEnter:P,onBeforeLeave:C,onAfterLeave:M},_);let B=ref(null),z=computed(()=>e.unmount?S.Unmount:S.Hidden);x({el:B,$el:B});let{show:Y,appear:J}=Te(),{register:X,unregister:en}=ge(),dn=ref(Y.value?"visible":"hidden"),pn={value:!0},an=i$2(),un={value:!1},fn=Q(()=>{!un.value&&dn.value!=="hidden"&&(dn.value="hidden",en(an),M())});onMounted(()=>{let On=X(an);onUnmounted(On)}),watchEffect(()=>{if(z.value===S.Hidden&&an){if(Y.value&&dn.value!=="visible"){dn.value="visible";return}u(dn.value,{hidden:()=>en(an),visible:()=>X(an)})}});let mn=g(e.enter),Rn=g(e.enterFrom),An=g(e.enterTo),sn=g(e.entered),wn=g(e.leave),Tn=g(e.leaveFrom),gn=g(e.leaveTo);onMounted(()=>{watchEffect(()=>{if(dn.value==="visible"){let On=o$1(B);if(On instanceof Comment&&On.data==="")throw new Error("Did you forget to passthrough the `ref` to the actual DOM node?")}})});function cn(On){let En=pn.value&&!J.value,Ln=o$1(B);!Ln||!(Ln instanceof HTMLElement)||En||(un.value=!0,Y.value&&E(),Y.value||C(),On(Y.value?L$1(Ln,mn,Rn,An,sn,qn=>{un.value=!1,qn===g$1.Finished&&P()}):L$1(Ln,wn,Tn,gn,sn,qn=>{un.value=!1,qn===g$1.Finished&&(L(fn)||(dn.value="hidden",en(an),M()))})))}return onMounted(()=>{watch([Y],(On,En,Ln)=>{cn(Ln),pn.value=!1},{immediate:!0})}),provide(N,fn),t(computed(()=>u(dn.value,{visible:i.Open,hidden:i.Closed})|w.value)),()=>{let{appear:On,show:En,enter:Ln,enterFrom:qn,enterTo:Mn,entered:_n,leave:Gn,leaveFrom:Xn,leaveTo:Un,...Yn}=e,Zn={ref:B},te={...Yn,...J.value&&Y.value&&c.isServer?{class:normalizeClass([f.class,Yn.class,...mn,...Rn])}:{}};return A({theirProps:te,ourProps:Zn,slot:{},slots:_,attrs:f,features:W,visible:dn.value==="visible",name:"TransitionChild"})}}}),ce=he,Se=defineComponent({inheritAttrs:!1,props:{as:{type:[Object,String],default:"div"},show:{type:[Boolean],default:null},unmount:{type:[Boolean],default:!0},appear:{type:[Boolean],default:!1},enter:{type:[String],default:""},enterFrom:{type:[String],default:""},enterTo:{type:[String],default:""},entered:{type:[String],default:""},leave:{type:[String],default:""},leaveFrom:{type:[String],default:""},leaveTo:{type:[String],default:""}},emits:{beforeEnter:()=>!0,afterEnter:()=>!0,beforeLeave:()=>!0,afterLeave:()=>!0},setup(e,{emit:a,attrs:f,slots:_}){let x=l$1(),w=computed(()=>e.show===null&&x!==null?(x.value&i.Open)===i.Open:e.show);watchEffect(()=>{if(![!0,!1].includes(w.value))throw new Error('A <Transition /> is used but it is missing a `:show="true | false"` prop.')});let E=ref(w.value?"visible":"hidden"),P=Q(()=>{E.value="hidden"}),C=ref(!0),M={show:w,appear:computed(()=>e.appear||!C.value)};return onMounted(()=>{watchEffect(()=>{C.value=!1,w.value?E.value="visible":L(P)||(E.value="hidden")})}),provide(N,P),provide(R,M),()=>{let B=T$1(e,["show","appear","unmount","onBeforeEnter","onBeforeLeave","onAfterEnter","onAfterLeave"]),z={unmount:e.unmount};return A({ourProps:{...z,as:"template"},theirProps:{},slot:{},slots:{..._,default:()=>[h(ce,{onBeforeEnter:()=>a("beforeEnter"),onAfterEnter:()=>a("afterEnter"),onBeforeLeave:()=>a("beforeLeave"),onAfterLeave:()=>a("afterLeave"),...f,...z,...B},_.default)]},attrs:{},features:W,visible:E.value==="visible",name:"Transition"})}}});const useUIStore=defineStore("ui",()=>{const e=ref(!1);return{menuShow:e,openMenu:()=>{e.value||(e.value=!0)},closeMenu:()=>{e.value&&(e.value=!1)},toggleMenu:()=>{e.value=!e.value}}}),_hoisted_1$2={class:"fixed left-0 right-0 z-3"},_hoisted_2$2={class:"@container flex justify-end"},_hoisted_3$2={class:"border-b pb-4 mb-4"},_sfc_main$3={__name:"BlogNavbar",setup(e){const a=useUIStore(),f=useRoute(),_=ref(!1),x=()=>{_.value=window.scrollY>100};watch(()=>f.fullPath,()=>{a.closeMenu()});const w=ref(null),E=ref(null),P=C=>{a.menuShow&&(w.value&&w.value.contains(C.target)||E.value&&E.value.contains(C.target)||a.closeMenu())};return onMounted(()=>{document.addEventListener("click",P),window.addEventListener("scroll",x,{passive:!0})}),onUnmounted(()=>{document.removeEventListener("click",P),window.removeEventListener("scroll",x)}),(C,M)=>{const B=resolveComponent("router-link");return openBlock(),createElementBlock("div",_hoisted_1$2,[createBaseVNode("div",_hoisted_2$2,[createBaseVNode("button",{type:"button",class:normalizeClass(["group navbar-toggler p-3 m-2",[_.value?"scrolled":"",unref(a).menuShow?"active ":""]]),onClick:M[0]||(M[0]=z=>unref(a).toggleMenu()),ref_key:"toggleButtonRef",ref:E},[...M[1]||(M[1]=[createBaseVNode("span",{class:"navbar-toggler-line"},null,-1),createBaseVNode("span",{class:"navbar-toggler-line group-hover:w-5 group-hover:bg-emerald-700"},null,-1),createBaseVNode("span",{class:"navbar-toggler-line group-hover:w-6"},null,-1)])],2),createVNode(unref(Se),{show:unref(a).menuShow,enter:"transition-transform duration-500",enterFrom:"translate-x-full",enterTo:"translate-x-0",leave:"transition-transform duration-500",leaveFrom:"translate-x-0",leaveTo:"translate-x-full",class:"fixed top-0 bottom-0 right-0 w-full md:w-64 transition-all"},{default:withCtx(()=>[createBaseVNode("nav",{class:"h-full bg-neutral-800/95 py-30 flex items-center flex-col",ref_key:"menuRef",ref:w},[M[5]||(M[5]=createBaseVNode("div",{class:"lg:hidden flex flex-col items-center border-b pb-4 mb-4"},[createBaseVNode("div",{class:"relative block w-20 h-20 rounded-full overflow-hidden border-3 border-white mb-3"},[createBaseVNode("img",{class:"scale-800 -translate-y-8",src:_imports_0,alt:"黃俊傑的個人大頭照"})]),createBaseVNode("h3",{class:"text-white text-xl text-shadow-lg text-nowrap"},[createTextVNode(" 黃俊傑 "),createBaseVNode("span",{class:"text-white text-xs text-shadow-lg text-nowrap"},"Jack Huang")])],-1)),createBaseVNode("ul",_hoisted_3$2,[createBaseVNode("li",null,[createVNode(B,{to:"/",class:"block text-neutral-200 group hover:text-emerald-700 py-4 px-4"},{default:withCtx(()=>[...M[2]||(M[2]=[createTextVNode(" 部落格 / ",-1),createBaseVNode("span",{class:"text-neutral-300 text-xs group-hover:text-emerald-700"},"Articles",-1)])]),_:1})]),createBaseVNode("li",null,[createVNode(B,{to:"/project",class:"block text-neutral-200 group hover:text-emerald-700 py-4 px-4"},{default:withCtx(()=>[...M[3]||(M[3]=[createTextVNode(" 作品集 / ",-1),createBaseVNode("span",{class:"text-neutral-300 text-xs group-hover:text-emerald-700"},"Portfolio",-1)])]),_:1})]),createBaseVNode("li",null,[createVNode(B,{to:"/about",class:"block text-neutral-200 group hover:text-emerald-700 py-4 px-4"},{default:withCtx(()=>[...M[4]||(M[4]=[createTextVNode(" 關於我 / ",-1),createBaseVNode("span",{class:"text-neutral-300 text-xs group-hover:text-emerald-700"},"About",-1)])]),_:1})])]),M[6]||(M[6]=createBaseVNode("ul",{class:"lg:hidden mt-auto w-40 flex justify-between"},[createBaseVNode("li",{class:"mt-1"},[createBaseVNode("a",{class:"group relative overflow-hidden block text-sm text-center w-7 hover:bg-emerald-700 rounded-full z-10",href:"https://line.me/ti/p/yTrfJgiVIC",target:"_blank"},[createBaseVNode("img",{class:"invert",src:_imports_1,alt:"黃俊傑的個人Line頁面"})])]),createBaseVNode("li",{class:"mt-1"},[createBaseVNode("a",{class:"group relative overflow-hidden block text-sm text-center w-7 hover:bg-emerald-700 rounded-full z-10",href:"https://github.com/jack842248?tab=repositories",target:"_blank"},[createBaseVNode("img",{class:"invert",src:_imports_2,alt:"黃俊傑的個人Github頁面"})])]),createBaseVNode("li",{class:"mt-1"},[createBaseVNode("a",{class:"group relative overflow-hidden block text-sm text-center w-7 hover:bg-emerald-700 rounded-full z-10",href:"https://codepen.io/jack842248/pens/popular",target:"_blank"},[createBaseVNode("img",{class:"invert",src:_imports_3,alt:"黃俊傑的個人Codepen頁面"})])]),createBaseVNode("li",{class:"mt-1"},[createBaseVNode("a",{class:"group relative overflow-hidden block text-sm text-center w-7 hover:bg-emerald-700 rounded-full z-10",href:"https://www.instagram.com/jack842248/",target:"_blank"},[createBaseVNode("img",{class:"invert",src:_imports_4,alt:"黃俊傑的個人Instagram頁面"})])])],-1))],512)]),_:1},8,["show"])])])}}},Axios_API_Token_cookie__=`---
-title: Axios打API後Token存cookie範例
+`));let J=j((E=z.props)!=null?E:{},C,B),X=cloneVNode(z,J,!0);for(let en in J)en.startsWith("on")&&(X.props||(X.props={}),X.props[en]=J[en]);return X}return Array.isArray(M)&&M.length===1?M[0]:M}return h(P,Object.assign({},C,B),{default:()=>M})}function b(e){return e.flatMap(a=>a.type===Fragment?b(a.children):[a])}function j(...e){if(e.length===0)return{};if(e.length===1)return e[0];let a={},f={};for(let _ of e)for(let x in _)x.startsWith("on")&&typeof _[x]=="function"?(f[x]!=null||(f[x]=[]),f[x].push(_[x])):a[x]=_[x];if(a.disabled||a["aria-disabled"])return Object.assign(a,Object.fromEntries(Object.keys(f).map(_=>[_,void 0])));for(let _ in f)Object.assign(a,{[_](x,...w){let E=f[_];for(let P of E){if(x instanceof Event&&x.defaultPrevented)return;P(x,...w)}}});return a}function T$1(e,a=[]){let f=Object.assign({},e);for(let _ of a)_ in f&&delete f[_];return f}function v(e){return e==null?!1:typeof e.type=="string"||typeof e.type=="object"||typeof e.type=="function"}let n=Symbol("Context");var i=(e=>(e[e.Open=1]="Open",e[e.Closed=2]="Closed",e[e.Closing=4]="Closing",e[e.Opening=8]="Opening",e))(i||{});function s(){return l$1()!==null}function l$1(){return inject(n,null)}function t(e){provide(n,e)}var o=(e=>(e.Space=" ",e.Enter="Enter",e.Escape="Escape",e.Backspace="Backspace",e.Delete="Delete",e.ArrowLeft="ArrowLeft",e.ArrowUp="ArrowUp",e.ArrowRight="ArrowRight",e.ArrowDown="ArrowDown",e.Home="Home",e.End="End",e.PageUp="PageUp",e.PageDown="PageDown",e.Tab="Tab",e))(o||{}),$=(e=>(e[e.Open=0]="Open",e[e.Closed=1]="Closed",e))($||{});let T=Symbol("DisclosureContext");function O(e){let a=inject(T,null);if(a===null){let f=new Error(`<${e} /> is missing a parent <Disclosure /> component.`);throw Error.captureStackTrace&&Error.captureStackTrace(f,O),f}return a}let k=Symbol("DisclosurePanelContext");function U(){return inject(k,null)}let N$1=defineComponent({name:"Disclosure",props:{as:{type:[Object,String],default:"template"},defaultOpen:{type:[Boolean],default:!1}},setup(e,{slots:a,attrs:f}){let _=ref(e.defaultOpen?0:1),x=ref(null),w=ref(null),E={buttonId:ref(`headlessui-disclosure-button-${i$2()}`),panelId:ref(`headlessui-disclosure-panel-${i$2()}`),disclosureState:_,panel:x,button:w,toggleDisclosure(){_.value=u(_.value,{0:1,1:0})},closeDisclosure(){_.value!==1&&(_.value=1)},close(P){E.closeDisclosure();let C=P?P instanceof HTMLElement?P:P.value instanceof HTMLElement?o$1(P):o$1(E.button):o$1(E.button);C?.focus()}};return provide(T,E),t(computed(()=>u(_.value,{0:i.Open,1:i.Closed}))),()=>{let{defaultOpen:P,...C}=e,M={open:_.value===0,close:E.close};return A({theirProps:C,ourProps:{},slot:M,slots:a,attrs:f,name:"Disclosure"})}}}),Q$1=defineComponent({name:"DisclosureButton",props:{as:{type:[Object,String],default:"button"},disabled:{type:[Boolean],default:!1},id:{type:String,default:null}},setup(e,{attrs:a,slots:f,expose:_}){let x=O("DisclosureButton"),w=U(),E=computed(()=>w===null?!1:w.value===x.panelId.value);onMounted(()=>{E.value||e.id!==null&&(x.buttonId.value=e.id)}),onUnmounted(()=>{E.value||(x.buttonId.value=null)});let P=ref(null);_({el:P,$el:P}),E.value||watchEffect(()=>{x.button.value=P.value});let C=s$1(computed(()=>({as:e.as,type:a.type})),P);function M(){var Y;e.disabled||(E.value?(x.toggleDisclosure(),(Y=o$1(x.button))==null||Y.focus()):x.toggleDisclosure())}function B(Y){var J;if(!e.disabled)if(E.value)switch(Y.key){case o.Space:case o.Enter:Y.preventDefault(),Y.stopPropagation(),x.toggleDisclosure(),(J=o$1(x.button))==null||J.focus();break}else switch(Y.key){case o.Space:case o.Enter:Y.preventDefault(),Y.stopPropagation(),x.toggleDisclosure();break}}function z(Y){Y.key===o.Space&&Y.preventDefault()}return()=>{var Y;let J={open:x.disclosureState.value===0},{id:X,...en}=e,dn=E.value?{ref:P,type:C.value,onClick:M,onKeydown:B}:{id:(Y=x.buttonId.value)!=null?Y:X,ref:P,type:C.value,"aria-expanded":x.disclosureState.value===0,"aria-controls":x.disclosureState.value===0||o$1(x.panel)?x.panelId.value:void 0,disabled:e.disabled?!0:void 0,onClick:M,onKeydown:B,onKeyup:z};return A({ourProps:dn,theirProps:en,slot:J,attrs:a,slots:f,name:"DisclosureButton"})}}}),V=defineComponent({name:"DisclosurePanel",props:{as:{type:[Object,String],default:"div"},static:{type:Boolean,default:!1},unmount:{type:Boolean,default:!0},id:{type:String,default:null}},setup(e,{attrs:a,slots:f,expose:_}){let x=O("DisclosurePanel");onMounted(()=>{e.id!==null&&(x.panelId.value=e.id)}),onUnmounted(()=>{x.panelId.value=null}),_({el:x.panel,$el:x.panel}),provide(k,x.panelId);let w=l$1(),E=computed(()=>w!==null?(w.value&i.Open)===i.Open:x.disclosureState.value===0);return()=>{var P;let C={open:x.disclosureState.value===0,close:x.close},{id:M,...B}=e,z={id:(P=x.panelId.value)!=null?P:M,ref:x.panel};return A({ourProps:z,theirProps:B,slot:C,attrs:a,slots:f,features:N$2.RenderStrategy|N$2.Static,visible:E.value,name:"DisclosurePanel"})}}});function l(e){let a={called:!1};return(...f)=>{if(!a.called)return a.called=!0,e(...f)}}function m(e,...a){e&&a.length>0&&e.classList.add(...a)}function d(e,...a){e&&a.length>0&&e.classList.remove(...a)}var g$1=(e=>(e.Finished="finished",e.Cancelled="cancelled",e))(g$1||{});function F(e,a){let f=o$3();if(!e)return f.dispose;let{transitionDuration:_,transitionDelay:x}=getComputedStyle(e),[w,E]=[_,x].map(P=>{let[C=0]=P.split(",").filter(Boolean).map(M=>M.includes("ms")?parseFloat(M):parseFloat(M)*1e3).sort((M,B)=>B-M);return C});return w!==0?f.setTimeout(()=>a("finished"),w+E):a("finished"),f.add(()=>a("cancelled")),f.dispose}function L$1(e,a,f,_,x,w){let E=o$3(),P=w!==void 0?l(w):()=>{};return d(e,...x),m(e,...a,...f),E.nextFrame(()=>{d(e,...f),m(e,..._),E.add(F(e,C=>(d(e,..._,...a),m(e,...x),P(C))))}),E.add(()=>d(e,...a,...f,..._,...x)),E.add(()=>P("cancelled")),E.dispose}function g(e=""){return e.split(/\s+/).filter(a=>a.length>1)}let R=Symbol("TransitionContext");var pe=(e=>(e.Visible="visible",e.Hidden="hidden",e))(pe||{});function me(){return inject(R,null)!==null}function Te(){let e=inject(R,null);if(e===null)throw new Error("A <TransitionChild /> is used but it is missing a parent <TransitionRoot />.");return e}function ge(){let e=inject(N,null);if(e===null)throw new Error("A <TransitionChild /> is used but it is missing a parent <TransitionRoot />.");return e}let N=Symbol("NestingContext");function L(e){return"children"in e?L(e.children):e.value.filter(({state:a})=>a==="visible").length>0}function Q(e){let a=ref([]),f=ref(!1);onMounted(()=>f.value=!0),onUnmounted(()=>f.value=!1);function _(w,E=S.Hidden){let P=a.value.findIndex(({id:C})=>C===w);P!==-1&&(u(E,{[S.Unmount](){a.value.splice(P,1)},[S.Hidden](){a.value[P].state="hidden"}}),!L(a)&&f.value&&e?.())}function x(w){let E=a.value.find(({id:P})=>P===w);return E?E.state!=="visible"&&(E.state="visible"):a.value.push({id:w,state:"visible"}),()=>_(w,S.Unmount)}return{children:a,register:x,unregister:_}}let W=N$2.RenderStrategy,he=defineComponent({props:{as:{type:[Object,String],default:"div"},show:{type:[Boolean],default:null},unmount:{type:[Boolean],default:!0},appear:{type:[Boolean],default:!1},enter:{type:[String],default:""},enterFrom:{type:[String],default:""},enterTo:{type:[String],default:""},entered:{type:[String],default:""},leave:{type:[String],default:""},leaveFrom:{type:[String],default:""},leaveTo:{type:[String],default:""}},emits:{beforeEnter:()=>!0,afterEnter:()=>!0,beforeLeave:()=>!0,afterLeave:()=>!0},setup(e,{emit:a,attrs:f,slots:_,expose:x}){let w=ref(0);function E(){w.value|=i.Opening,a("beforeEnter")}function P(){w.value&=~i.Opening,a("afterEnter")}function C(){w.value|=i.Closing,a("beforeLeave")}function M(){w.value&=~i.Closing,a("afterLeave")}if(!me()&&s())return()=>h(Se,{...e,onBeforeEnter:E,onAfterEnter:P,onBeforeLeave:C,onAfterLeave:M},_);let B=ref(null),z=computed(()=>e.unmount?S.Unmount:S.Hidden);x({el:B,$el:B});let{show:Y,appear:J}=Te(),{register:X,unregister:en}=ge(),dn=ref(Y.value?"visible":"hidden"),pn={value:!0},an=i$2(),un={value:!1},fn=Q(()=>{!un.value&&dn.value!=="hidden"&&(dn.value="hidden",en(an),M())});onMounted(()=>{let On=X(an);onUnmounted(On)}),watchEffect(()=>{if(z.value===S.Hidden&&an){if(Y.value&&dn.value!=="visible"){dn.value="visible";return}u(dn.value,{hidden:()=>en(an),visible:()=>X(an)})}});let mn=g(e.enter),Rn=g(e.enterFrom),An=g(e.enterTo),sn=g(e.entered),wn=g(e.leave),Tn=g(e.leaveFrom),_n=g(e.leaveTo);onMounted(()=>{watchEffect(()=>{if(dn.value==="visible"){let On=o$1(B);if(On instanceof Comment&&On.data==="")throw new Error("Did you forget to passthrough the `ref` to the actual DOM node?")}})});function cn(On){let En=pn.value&&!J.value,Ln=o$1(B);!Ln||!(Ln instanceof HTMLElement)||En||(un.value=!0,Y.value&&E(),Y.value||C(),On(Y.value?L$1(Ln,mn,Rn,An,sn,qn=>{un.value=!1,qn===g$1.Finished&&P()}):L$1(Ln,wn,Tn,_n,sn,qn=>{un.value=!1,qn===g$1.Finished&&(L(fn)||(dn.value="hidden",en(an),M()))})))}return onMounted(()=>{watch([Y],(On,En,Ln)=>{cn(Ln),pn.value=!1},{immediate:!0})}),provide(N,fn),t(computed(()=>u(dn.value,{visible:i.Open,hidden:i.Closed})|w.value)),()=>{let{appear:On,show:En,enter:Ln,enterFrom:qn,enterTo:Mn,entered:gn,leave:Gn,leaveFrom:Xn,leaveTo:Un,...Yn}=e,Zn={ref:B},te={...Yn,...J.value&&Y.value&&c.isServer?{class:normalizeClass([f.class,Yn.class,...mn,...Rn])}:{}};return A({theirProps:te,ourProps:Zn,slot:{},slots:_,attrs:f,features:W,visible:dn.value==="visible",name:"TransitionChild"})}}}),ce=he,Se=defineComponent({inheritAttrs:!1,props:{as:{type:[Object,String],default:"div"},show:{type:[Boolean],default:null},unmount:{type:[Boolean],default:!0},appear:{type:[Boolean],default:!1},enter:{type:[String],default:""},enterFrom:{type:[String],default:""},enterTo:{type:[String],default:""},entered:{type:[String],default:""},leave:{type:[String],default:""},leaveFrom:{type:[String],default:""},leaveTo:{type:[String],default:""}},emits:{beforeEnter:()=>!0,afterEnter:()=>!0,beforeLeave:()=>!0,afterLeave:()=>!0},setup(e,{emit:a,attrs:f,slots:_}){let x=l$1(),w=computed(()=>e.show===null&&x!==null?(x.value&i.Open)===i.Open:e.show);watchEffect(()=>{if(![!0,!1].includes(w.value))throw new Error('A <Transition /> is used but it is missing a `:show="true | false"` prop.')});let E=ref(w.value?"visible":"hidden"),P=Q(()=>{E.value="hidden"}),C=ref(!0),M={show:w,appear:computed(()=>e.appear||!C.value)};return onMounted(()=>{watchEffect(()=>{C.value=!1,w.value?E.value="visible":L(P)||(E.value="hidden")})}),provide(N,P),provide(R,M),()=>{let B=T$1(e,["show","appear","unmount","onBeforeEnter","onBeforeLeave","onAfterEnter","onAfterLeave"]),z={unmount:e.unmount};return A({ourProps:{...z,as:"template"},theirProps:{},slot:{},slots:{..._,default:()=>[h(ce,{onBeforeEnter:()=>a("beforeEnter"),onAfterEnter:()=>a("afterEnter"),onBeforeLeave:()=>a("beforeLeave"),onAfterLeave:()=>a("afterLeave"),...f,...z,...B},_.default)]},attrs:{},features:W,visible:E.value==="visible",name:"Transition"})}}});const useUIStore=defineStore("ui",()=>{const e=ref(!1);return{menuShow:e,openMenu:()=>{e.value||(e.value=!0)},closeMenu:()=>{e.value&&(e.value=!1)},toggleMenu:()=>{e.value=!e.value}}}),_hoisted_1$2={class:"fixed left-0 right-0 z-3"},_hoisted_2$2={class:"@container flex justify-end"},_hoisted_3$2={class:"border-b pb-4 mb-4"},_sfc_main$3={__name:"BlogNavbar",setup(e){const a=useUIStore(),f=useRoute(),_=ref(!1),x=()=>{_.value=window.scrollY>100};watch(()=>f.fullPath,()=>{a.closeMenu()});const w=ref(null),E=ref(null),P=C=>{a.menuShow&&(w.value&&w.value.contains(C.target)||E.value&&E.value.contains(C.target)||a.closeMenu())};return onMounted(()=>{document.addEventListener("click",P),window.addEventListener("scroll",x,{passive:!0})}),onUnmounted(()=>{document.removeEventListener("click",P),window.removeEventListener("scroll",x)}),(C,M)=>{const B=resolveComponent("router-link");return openBlock(),createElementBlock("div",_hoisted_1$2,[createBaseVNode("div",_hoisted_2$2,[createBaseVNode("button",{type:"button",class:normalizeClass(["group navbar-toggler p-3 m-2",[_.value?"scrolled":"",unref(a).menuShow?"active ":""]]),onClick:M[0]||(M[0]=z=>unref(a).toggleMenu()),ref_key:"toggleButtonRef",ref:E},[...M[1]||(M[1]=[createBaseVNode("span",{class:"navbar-toggler-line"},null,-1),createBaseVNode("span",{class:"navbar-toggler-line group-hover:w-5 group-hover:bg-emerald-700"},null,-1),createBaseVNode("span",{class:"navbar-toggler-line group-hover:w-6"},null,-1)])],2),createVNode(unref(Se),{show:unref(a).menuShow,enter:"transition-transform duration-500",enterFrom:"translate-x-full",enterTo:"translate-x-0",leave:"transition-transform duration-500",leaveFrom:"translate-x-0",leaveTo:"translate-x-full",class:"fixed top-0 bottom-0 right-0 w-full md:w-64 transition-all"},{default:withCtx(()=>[createBaseVNode("nav",{class:"h-full bg-neutral-800/95 py-30 flex items-center flex-col",ref_key:"menuRef",ref:w},[M[5]||(M[5]=createBaseVNode("div",{class:"lg:hidden flex flex-col items-center border-b pb-4 mb-4"},[createBaseVNode("div",{class:"relative block w-20 h-20 rounded-full overflow-hidden border-3 border-white mb-3"},[createBaseVNode("img",{class:"scale-800 -translate-y-8",src:_imports_0,alt:"黃俊傑的個人大頭照"})]),createBaseVNode("h3",{class:"text-white text-xl text-shadow-lg text-nowrap"},[createTextVNode(" 黃俊傑 "),createBaseVNode("span",{class:"text-white text-xs text-shadow-lg text-nowrap"},"Jack Huang")])],-1)),createBaseVNode("ul",_hoisted_3$2,[createBaseVNode("li",null,[createVNode(B,{to:"/",class:"block text-neutral-200 group hover:text-emerald-700 py-4 px-4"},{default:withCtx(()=>[...M[2]||(M[2]=[createTextVNode(" 部落格 / ",-1),createBaseVNode("span",{class:"text-neutral-300 text-xs group-hover:text-emerald-700"},"Articles",-1)])]),_:1})]),createBaseVNode("li",null,[createVNode(B,{to:"/project",class:"block text-neutral-200 group hover:text-emerald-700 py-4 px-4"},{default:withCtx(()=>[...M[3]||(M[3]=[createTextVNode(" 作品集 / ",-1),createBaseVNode("span",{class:"text-neutral-300 text-xs group-hover:text-emerald-700"},"Portfolio",-1)])]),_:1})]),createBaseVNode("li",null,[createVNode(B,{to:"/about",class:"block text-neutral-200 group hover:text-emerald-700 py-4 px-4"},{default:withCtx(()=>[...M[4]||(M[4]=[createTextVNode(" 關於我 / ",-1),createBaseVNode("span",{class:"text-neutral-300 text-xs group-hover:text-emerald-700"},"About",-1)])]),_:1})])]),M[6]||(M[6]=createBaseVNode("ul",{class:"lg:hidden mt-auto w-40 flex justify-between"},[createBaseVNode("li",{class:"mt-1"},[createBaseVNode("a",{class:"group relative overflow-hidden block text-sm text-center w-7 hover:bg-emerald-700 rounded-full z-10",href:"https://line.me/ti/p/yTrfJgiVIC",target:"_blank"},[createBaseVNode("img",{class:"invert",src:_imports_1,alt:"黃俊傑的個人Line頁面"})])]),createBaseVNode("li",{class:"mt-1"},[createBaseVNode("a",{class:"group relative overflow-hidden block text-sm text-center w-7 hover:bg-emerald-700 rounded-full z-10",href:"https://github.com/jack842248?tab=repositories",target:"_blank"},[createBaseVNode("img",{class:"invert",src:_imports_2,alt:"黃俊傑的個人Github頁面"})])]),createBaseVNode("li",{class:"mt-1"},[createBaseVNode("a",{class:"group relative overflow-hidden block text-sm text-center w-7 hover:bg-emerald-700 rounded-full z-10",href:"https://codepen.io/jack842248/pens/popular",target:"_blank"},[createBaseVNode("img",{class:"invert",src:_imports_3,alt:"黃俊傑的個人Codepen頁面"})])]),createBaseVNode("li",{class:"mt-1"},[createBaseVNode("a",{class:"group relative overflow-hidden block text-sm text-center w-7 hover:bg-emerald-700 rounded-full z-10",href:"https://www.instagram.com/jack842248/",target:"_blank"},[createBaseVNode("img",{class:"invert",src:_imports_4,alt:"黃俊傑的個人Instagram頁面"})])])],-1))],512)]),_:1},8,["show"])])])}}},Axios___API___Token___cookie___=`---
+title: Axios 打 API 後 Token 存 cookie 範例
 date: 2026-03-29
 tags: ["Vue3"]
 cover: "img-cover-vue3.png"
@@ -99,108 +99,8 @@ onMounted( async()=> {
 <\/script>
 \`\`\`
 
-`,__vite_glob_0_0=Object.freeze(Object.defineProperty({__proto__:null,default:Axios_API_Token_cookie__},Symbol.toStringTag,{value:"Module"})),BOM_____=`---
-title: 操作BOM瀏覽器物件
-date: 2021-02-08
-tags: ["JavaScript"]
-cover: "img-cover-javascript.png"
----
-## BOM(Browser Object Model)
-* 瀏覽器(window)提供的物件原型。
-
-|名稱|中文|
-|---|---|
-|history|瀏覽歷史紀錄|
-|frames|框架|
-|location|路徑位置|
-|document|DOM元素|
-|screen|使用裝置資訊|
-|navigator|版本資訊|
-
------------------------------------------------
-## 回到上一頁、下一頁
-\`\`\`html
-<button class="back" type="button">回上一頁</button>
-<button class="next" type="button">往下一頁</button>
-\`\`\`
-\`\`\`js
-let back = document.querySelector(".back");
-let next = document.querySelector(".next");
-
-//點擊"回上一頁"按鈕時
-back.addEventListener("click",function(){
-  window.history.back();
-})
-
-//點擊"往下一頁"按鈕時
-next.addEventListener("click",function(){
-  window.history.forward();
-})
-\`\`\`
-
------------------------------------------------
-## 列印
-\`\`\`html
-<button class="print" type="button">列印</button>
-\`\`\`
-\`\`\`js
-let print = document.querySelector(".print");
-
-print.addEventListener("click",function(){
-  window.print();
-})
-\`\`\`
-\`跟對網頁按右鍵"列印"一樣\`
-
------------------------------------------------
-## 前往網址
-\`\`\`html
-<button class="toLink" type="button">網址</button>
-\`\`\`
-\`\`\`js
-//範例一
-let toLink1 = document.querySelector(".toLink");
-toLink1.addEventListener("click",function(){
-  window.open("https://www.google.com.tw/");
-})
-
-//範例二
-let toLink2 = document.querySelector(".toLink");
-toLink2.addEventListener("click",function(){
-  location.href = "https://www.google.com.tw/";
-})
-\`\`\`
-
------------------------------------------------
-## 讓banner佔滿整個視窗高度
-|方法|說明|
-|---|---|
-|window.innerHeight|可以取得瀏覽器可視高度|
-|window.outerHeight|可以取得整個瀏覽器高度|
-|window.onresize|當拖動瀏覽器時觸發|
-
-\`\`\`html
-<div class="banner"></div>
-\`\`\`
-\`\`\`css
-.banner{
-  width: 100%;
-  height: auto;
-  background-size: cover;
-  background-repeat: no-repeat;
-  background-image: url("https://images.unsplash.com/photo-1731466450638-959a6f0d1514?q=80&w=2675&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
-}
-\`\`\`
-\`\`\`js
-let banner = document.querySelector(".banner");
-
-banner.style.height = window.innerHeight+"px";
-
-window.onresize = function(){
-  banner.style.height = window.innerHeight+"px";
-}
-\`\`\``,__vite_glob_0_1=Object.freeze(Object.defineProperty({__proto__:null,default:BOM_____},Symbol.toStringTag,{value:"Module"})),Bootstrap4____=`---
-title: Bootstrap4實作元件
+`,__vite_glob_0_0=Object.freeze(Object.defineProperty({__proto__:null,default:Axios___API___Token___cookie___},Symbol.toStringTag,{value:"Module"})),Bootstrap4_____=`---
+title: Bootstrap4 實作元件
 date: 2022-04-07
 tags: ["CSS"]
 cover: "img-cover-css.png"
@@ -944,7 +844,7 @@ $(document).ready(function(){
     </tfoot>
 </table>
 \`\`\`
-\`在<table>加入.table-responsive-{size}可出現x軸，.table-hover有:hover效果\``,__vite_glob_0_2=Object.freeze(Object.defineProperty({__proto__:null,default:Bootstrap4____},Symbol.toStringTag,{value:"Module"})),CSS_Media_Screen=`---
+\`在<table>加入.table-responsive-{size}可出現x軸，.table-hover有:hover效果\``,__vite_glob_0_1=Object.freeze(Object.defineProperty({__proto__:null,default:Bootstrap4_____},Symbol.toStringTag,{value:"Module"})),CSS_Media_Screen=`---
 title: CSS Media Screen
 date: 2022-04-08
 tags: ["CSS"]
@@ -1102,8 +1002,8 @@ img{
   margin: 1.5%; /*左右共佔3%*/
   background-color: red;
 }
-\`\`\``,__vite_glob_0_3=Object.freeze(Object.defineProperty({__proto__:null,default:CSS_Media_Screen},Symbol.toStringTag,{value:"Module"})),CSS____$1=`---
-title: CSS元件樣式
+\`\`\``,__vite_glob_0_2=Object.freeze(Object.defineProperty({__proto__:null,default:CSS_Media_Screen},Symbol.toStringTag,{value:"Module"})),CSS_____$1=`---
+title: CSS 元件樣式
 date: 2022-04-04
 tags: ['CSS']
 cover: 'img-cover-css.png'
@@ -1585,8 +1485,8 @@ ul li {
     }
 }
 \`\`\`
-`,__vite_glob_0_4=Object.freeze(Object.defineProperty({__proto__:null,default:CSS____$1},Symbol.toStringTag,{value:"Module"})),CSS____=`---
-title: CSS基本樣式
+`,__vite_glob_0_3=Object.freeze(Object.defineProperty({__proto__:null,default:CSS_____$1},Symbol.toStringTag,{value:"Module"})),CSS_____=`---
+title: CSS 基本樣式
 date: 2022-04-03
 tags: ["CSS"]
 cover: "img-cover-css.png"
@@ -2166,8 +2066,8 @@ ul li{
     z-index: -30; /*順序排列在下層30*/
 }
 \`\`\`
-\`該元素必須是position:relative/absolute\``,__vite_glob_0_5=Object.freeze(Object.defineProperty({__proto__:null,default:CSS____},Symbol.toStringTag,{value:"Module"})),Chrome__________=`---
-title: Chrome瀏覽器的內建截圖方法
+\`該元素必須是position:relative/absolute\``,__vite_glob_0_4=Object.freeze(Object.defineProperty({__proto__:null,default:CSS_____},Symbol.toStringTag,{value:"Module"})),Chrome___________=`---
+title: Chrome 瀏覽器的內建截圖方法
 date: 2024-01-04
 tags: ["Web"]
 cover: "img-cover-web.png"
@@ -2182,8 +2082,8 @@ cover: "img-cover-web.png"
 
 -----------------------------------------------
 3. 中文輸入“截圖”，英文輸入“capture full size screenshot”
-![圖片](./images/Chrome的截圖方法/Chrome的截圖方法-3.png)`,__vite_glob_0_6=Object.freeze(Object.defineProperty({__proto__:null,default:Chrome__________},Symbol.toStringTag,{value:"Module"})),Component__=`---
-title: Component元件
+![圖片](./images/Chrome的截圖方法/Chrome的截圖方法-3.png)`,__vite_glob_0_5=Object.freeze(Object.defineProperty({__proto__:null,default:Chrome___________},Symbol.toStringTag,{value:"Module"})),Component___=`---
+title: Component 元件
 date: 2024-12-24
 tags: ["Vue3"]
 cover: "img-cover-vue3.png"
@@ -2305,8 +2205,8 @@ const app = Vue.createApp({
   }
 })
 app.mount("#app");
-\`\`\``,__vite_glob_0_7=Object.freeze(Object.defineProperty({__proto__:null,default:Component__},Symbol.toStringTag,{value:"Module"})),Figma____=`---
-title: Figma使用教學
+\`\`\``,__vite_glob_0_6=Object.freeze(Object.defineProperty({__proto__:null,default:Component___},Symbol.toStringTag,{value:"Module"})),Figma_____=`---
+title: Figma 使用教學
 date: 2023-04-25
 tags: ["Design"]
 cover: 'img-cover-design.png'
@@ -2432,8 +2332,8 @@ cover: 'img-cover-design.png'
     * 階層不同、深淺度可調整
     * 行高1.4%~1.6%，大於24px建議1.25%
 3. 間距(8 point grids)
-* input 文字跟輸入框上下12px 左右16px `,__vite_glob_0_8=Object.freeze(Object.defineProperty({__proto__:null,default:Figma____},Symbol.toStringTag,{value:"Module"})),Flexbox____=`---
-title: Flexbox彈性盒子
+* input 文字跟輸入框上下12px 左右16px `,__vite_glob_0_7=Object.freeze(Object.defineProperty({__proto__:null,default:Figma_____},Symbol.toStringTag,{value:"Module"})),Flexbox_____=`---
+title: Flexbox 彈性盒子
 date: 2022-04-06
 tags: ["CSS"]
 cover: "img-cover-css.png"
@@ -2837,7 +2737,7 @@ ul > li{
 .fixed-top /*將選單固定在上方*/
 .fixed-bottom /*將選單固定在下方*/
 .sticky-top /*將選單在滾動時固定position:sticky，top:0，z-index: 1020
-\`\`\``,__vite_glob_0_9=Object.freeze(Object.defineProperty({__proto__:null,default:Flexbox____},Symbol.toStringTag,{value:"Module"})),Fontawesome=`---
+\`\`\``,__vite_glob_0_8=Object.freeze(Object.defineProperty({__proto__:null,default:Flexbox_____},Symbol.toStringTag,{value:"Module"})),Fontawesome=`---
 title: Fontawesome
 date: 2022-04-09
 tags: ["CSS"]
@@ -2904,7 +2804,7 @@ cover: "img-cover-css.png"
 $("a[href$='.jpg']").addClass("fa fa-file-photo-o");//在a標籤的href裡如果找到.jpg關鍵字就執行
 $("a[href$='.doc']").addClass("fa fa-file-word-o");//在a標籤的href裡如果找到.doc關鍵字就執行
 \`\`\`
-\`先到html引入fontawesome cdn\``,__vite_glob_0_10=Object.freeze(Object.defineProperty({__proto__:null,default:Fontawesome},Symbol.toStringTag,{value:"Module"})),Google_Maps_API=`---
+\`先到html引入fontawesome cdn\``,__vite_glob_0_9=Object.freeze(Object.defineProperty({__proto__:null,default:Fontawesome},Symbol.toStringTag,{value:"Module"})),Google_Maps_API=`---
 title: Google Maps API
 date: 2021-02-21
 tags: ["JavaScript"]
@@ -3146,8 +3046,8 @@ function initMap(){
     ]
   });
 };
-\`\`\``,__vite_glob_0_11=Object.freeze(Object.defineProperty({__proto__:null,default:Google_Maps_API},Symbol.toStringTag,{value:"Module"})),Gulp_______=`---
-title: Gulp壓縮圖片並優化
+\`\`\``,__vite_glob_0_10=Object.freeze(Object.defineProperty({__proto__:null,default:Google_Maps_API},Symbol.toStringTag,{value:"Module"})),Gulp________=`---
+title: Gulp 壓縮圖片並優化
 date: 2023-08-19
 tags: ["Gulp"]
 cover: "img-cover-gulp.png"
@@ -3181,22 +3081,18 @@ $ gulp imagemin
 
 -----------------------------------------------
 4. 執行後會自動壓縮img裡的圖片，到dist裡的img資料夾裡
-\`\`\`html
-you project
-├─── node_modules/    
-├─── dist/
-│     └─── img/
-│           │
-│           └─── logo.svg     # 壓縮過的
-│ 
-├─── src/
-│     └─── img/
-│           │
-│           └─── logo.svg     # 未壓縮過的
-│
-├─── gulpfile.js          
-├─── package-lock.json    
-└─── package.json   
+\`\`\`text
+project/
+├── node_modules/
+├── dist/
+│   └── img/
+│       └── logo.svg  # 壓縮過的
+├── src/
+│   └── img/
+│       └── logo.svg  # 未壓縮過的
+├── gulpfile.js
+├── package-lock.json
+└── package.json
 \`\`\`
 
 -----------------------------------------------
@@ -3292,8 +3188,8 @@ gulp.task('default', gulp.series('imagemin'));
 8. 最後，在終端機執行\`gulp\`即可完成任務
 \`\`\`bash
 $ gulp
-\`\`\``,__vite_glob_0_12=Object.freeze(Object.defineProperty({__proto__:null,default:Gulp_______},Symbol.toStringTag,{value:"Module"})),Gulp_____bootstrap____=`---
-title: Gulp安裝並建立bootstrap開發環境
+\`\`\``,__vite_glob_0_11=Object.freeze(Object.defineProperty({__proto__:null,default:Gulp________},Symbol.toStringTag,{value:"Module"})),Gulp_______bootstrap_____=`---
+title: Gulp 安裝並建立 bootstrap 開發環境
 date: 2023-08-11
 tags: ["Gulp"]
 cover: "img-cover-gulp.png"
@@ -3356,9 +3252,9 @@ $ npm init
 $ npm init -y
 \`\`\`
 \`專案資料夾會自動生成package.json檔\`
-\`\`\`markdown
-you project
-└─── package.json  #記錄各種套件的版本，可以自行指定專案的名稱、版本等資訊
+\`\`\`text
+project/
+└── package.json  # 記錄各種套件的版本，可以自行指定專案的名稱、版本等資訊
 \`\`\`
 
 -----------------------------------------------
@@ -3372,24 +3268,22 @@ $ npm install gulp
 $ gulp -v
 \`\`\`
 \`專案資料夾會自動生成node_modules/、package-lock.json\`
-\`\`\`markdown
-you project
-├─── node_modules/  #gulp零件包
-├─── package-lock.json  #詳細記錄了每個依賴套件的版本，防止不同開發者發生版本變更的意外
-└─── package.json         
+\`\`\`text
+project/
+├── node_modules/      # gulp零件包
+├── package-lock.json  # 詳細記錄了每個依賴套件的版本，防止不同開發者發生版本變更的意外
+└── package.json
 \`\`\`
 
 -----------------------------------------------
 6.將index.html檔新增在src資料夾裡
-\`\`\`markdown
-you project
-├─── node_modules/        
-├─── src/
-│     │
-│     └─── index.html    
-│ 
-├─── package-lock.json    
-└─── package.json        
+\`\`\`text
+project/
+├── node_modules/
+├── src/
+│   └── index.html
+├── package-lock.json
+└── package.json
 \`\`\`
 
 -----------------------------------------------
@@ -3409,16 +3303,14 @@ gulp.task('copyHTML', function(){ //創建'copyHTML'任務
     .pipe(gulp.dest('dist')) //編譯到'dist'資料夾
 });
 \`\`\`
-\`\`\`markdown
-you project
-├─── node_modules/        
-├─── src/
-│     │
-│     └─── index.html     
-│
-├─── gulpfile.js          # gulp配置檔案
-├─── package-lock.json    
-└─── package.json         
+\`\`\`text
+project/
+├── node_modules/
+├── src/
+│   └── index.html
+├── gulpfile.js  # gulp配置檔案
+├── package-lock.json
+└── package.json
 \`\`\`
 
 -----------------------------------------------
@@ -3427,20 +3319,16 @@ you project
 $ gulp copyHTML
 \`\`\`
 \`執行後dist資料夾內會自動複製出一個index.html\`
-\`\`\`markdown
-you project
-├─── node_modules/        
-├─── dist/
-│     │
-│     └─── index.html    # HTML檔案(複製出來的)
-│ 
-├─── src/
-│     │
-│     └─── index.html    
-│
-├─── gulpfile.js          
-├─── package-lock.json    
-└─── package.json       
+\`\`\`text
+project/
+├── node_modules/
+├── dist/
+│   └── index.html  # HTML檔案(複製出來的)
+├── src/
+│   └── index.html
+├── gulpfile.js
+├── package-lock.json
+└── package.json
 \`\`\`
 
 -----------------------------------------------
@@ -3482,51 +3370,38 @@ $ npm install bootstrap@4.6.2
 -----------------------------------------------
 11.建立all.scss
 * 在src資料夾裡新增css資料夾，然後建立all.scss
-\`\`\`markdown
-you project
-├─── node_modules/        
-├─── dist/
-│     │
-│     └─── index.html    
-│ 
-├─── src/
-│     ├─── scss/
-│     │     │
-│     │     └─── all.scss
-│     │
-│     └─── index.html    
-│
-├─── gulpfile.js          
-├─── package-lock.json    
-└─── package.json         
+\`\`\`text
+project/
+├── node_modules/
+├── dist/
+│   └── index.html
+├── src/
+│   ├── scss/
+│   │   └── all.scss
+│   └── index.html
+├── gulpfile.js
+├── package-lock.json
+└── package.json
 \`\`\`
 
 -----------------------------------------------
 12.將bootstrap的變數檔複製到本地
 * 將node_modules/bootstrap/scss/_variables.scss複製到src/scss/helpers
-\`\`\`markdown
-you project
-├─── node_modules/        
-├─── dist/
-│     │
-│     └─── index.html    
-│ 
-├─── src/
-│     ├─── scss/
-│     │     │
-│     │     ├─── helpers
-│     │     │     │
-│     │     │     └───_variable.scss  #從node_modules複製過來的
-│     │     │
-│     │     ├─── _custom.scss  #自定義樣式
-│     │     │
-│     │     └─── all.scss
-│     │
-│     └─── index.html    
-│
-├─── gulpfile.js          
-├─── package-lock.json    
-└─── package.json         
+\`\`\`text
+project/
+├── node_modules/
+├── dist/
+│   └── index.html
+├── src/
+│   ├── scss/
+│   │   ├── helpers/
+│   │   │   └── _variable.scss  # 從node_modules複製過來的
+│   │   ├── _custom.scss        # 自定義樣式
+│   │   └── all.scss
+│   └── index.html
+├── gulpfile.js
+├── package-lock.json
+└── package.json
 \`\`\`
 \`_variable.scss有底線的檔案不會被編譯，但可以被合併\`
 
@@ -3571,8 +3446,8 @@ $ npm cache clean --force
 2. 在根目錄下運行安裝nan模組
 \`\`\`bash
 $ npm install nan --save
-\`\`\``,__vite_glob_0_13=Object.freeze(Object.defineProperty({__proto__:null,default:Gulp_____bootstrap____},Symbol.toStringTag,{value:"Module"})),Gulp_css______________=`---
-title: Gulp將css樣式加上前綴增加瀏覽器兼容性
+\`\`\``,__vite_glob_0_12=Object.freeze(Object.defineProperty({__proto__:null,default:Gulp_______bootstrap_____},Symbol.toStringTag,{value:"Module"})),Gulp___css_______________=`---
+title: Gulp 將 css 樣式加上前綴增加瀏覽器兼容性
 date: 2023-08-14
 tags: ["Gulp"]
 cover: "img-cover-gulp.png"
@@ -3615,23 +3490,18 @@ $ gulp sass
 
 -----------------------------------------------
 4. 執行結果會將css樣式加上前綴詞\`-webkit-\`讓瀏覽器兼容性更好
-\`\`\`markdown
-you project
-├─── node_modules/        
-├─── dist/
-│     │
-│     └─── css/
-│           │
-│           └─── all.css    #加上前綴詞的css檔
-│   
-├─── src/
-│     └─── scss/
-│           │
-│           └─── all.scss   #未加上前綴詞的檔
-│     
-├─── gulpfile.js          
-├─── package-lock.json    
-└─── package.json  
+\`\`\`text
+project/
+├── node_modules/
+├── dist/
+│   └── css/
+│       └── all.css   # 加上前綴詞的css檔
+├── src/
+│   └── scss/
+│       └── all.scss  # 未加上前綴詞的檔
+├── gulpfile.js
+├── package-lock.json
+└── package.json
 \`\`\`
 
 -----------------------------------------------
@@ -3744,8 +3614,8 @@ gulp.task('default', gulp.series('sass'));
 9. 最後，在終端機執行\`gulp\`即可完成任務
 \`\`\`bash
 $ gulp
-\`\`\``,__vite_glob_0_14=Object.freeze(Object.defineProperty({__proto__:null,default:Gulp_css______________},Symbol.toStringTag,{value:"Module"})),Gulp_javascript_______=`---
-title: Gulp將javascript整合成穩定版本
+\`\`\``,__vite_glob_0_13=Object.freeze(Object.defineProperty({__proto__:null,default:Gulp___css_______________},Symbol.toStringTag,{value:"Module"})),Gulp___javascript________=`---
+title: Gulp 將 javascript 整合成穩定版本
 date: 2023-08-13
 tags: ["Gulp"]
 cover: "img-cover-gulp.png"
@@ -3783,23 +3653,18 @@ $ gulp babel
 
 -----------------------------------------------
 4. 執行結果會將src裡的所有js檔(ES5、ES6、ES7)編譯，生成到dist裡變成穩定的all.js
-\`\`\`markdown
-you project
-├─── node_modules/        
-├─── dist/
-│     │
-│     └─── js/
-│           │
-│           └─── all.js   #編譯完成的js檔
-│   
-├─── src/
-│     └─── js/
-│           │
-│           └─── all.js   #開發時編輯用的js檔
-│     
-├─── gulpfile.js          
-├─── package-lock.json    
-└─── package.json  
+\`\`\`text
+project/
+├── node_modules/
+├── dist/
+│   └── js/
+│       └── all.js  # 編譯完成的js檔
+├── src/
+│   └── js/
+│       └── all.js  # 開發時編輯用的js檔
+├── gulpfile.js
+├── package-lock.json
+└── package.json
 \`\`\`
 
 -----------------------------------------------
@@ -3834,7 +3699,7 @@ gulp.task('default', gulp.series('babel'));
 
 -----------------------------------------------
 7. 【補充】安裝\`gulp-plumber\`編譯發生錯誤時，將訊息傳到控制台
-\`\`\`html
+\`\`\`bash
 $ npm install gulp-plumber
 \`\`\`
 \`\`\`js
@@ -3861,8 +3726,8 @@ gulp.task('default', gulp.series('babel'));
 8. 最後，在終端機執行\`gulp\`即可完成任務
 \`\`\`bash
 $ gulp
-\`\`\``,__vite_glob_0_15=Object.freeze(Object.defineProperty({__proto__:null,default:Gulp_javascript_______},Symbol.toStringTag,{value:"Module"})),Gulp_scss_____css=`---
-title: Gulp將scss自動編譯成css
+\`\`\``,__vite_glob_0_14=Object.freeze(Object.defineProperty({__proto__:null,default:Gulp___javascript________},Symbol.toStringTag,{value:"Module"})),Gulp___scss_______css=`---
+title: Gulp 將 scss 自動編譯成 css
 date: 2023-08-12
 tags: ["Gulp"]
 cover: "img-cover-gulp.png"
@@ -3897,23 +3762,18 @@ $ gulp sass
 
 -----------------------------------------------
 4. 執行結果會將src裡的scss編譯，生成到dist裡變成css
-\`\`\`markdown
-you project
-├─── node_modules/        
-├─── dist/
-│     │
-│     └─── css/
-│           │
-│           └─── all.css    #編譯完成的css檔
-│   
-├─── src/
-│     └─── scss/
-│           │
-│           └─── all.scss   #開發時編輯用的scss檔
-│     
-├─── gulpfile.js          
-├─── package-lock.json    
-└─── package.json  
+\`\`\`text
+project/
+├── node_modules/
+├── dist/
+│   └── css/
+│       └── all.css   # 編譯完成的css檔
+├── src/
+│   └── scss/
+│       └── all.scss  # 開發時編輯用的scss檔
+├── gulpfile.js
+├── package-lock.json
+└── package.json
 \`\`\`
 
 -----------------------------------------------
@@ -3952,8 +3812,8 @@ gulp.task('default', gulp.series('sass'));
 7. 最後，在終端機執行\`gulp\`即可完成任務
 \`\`\`bash
 $ gulp
-\`\`\``,__vite_glob_0_16=Object.freeze(Object.defineProperty({__proto__:null,default:Gulp_scss_____css},Symbol.toStringTag,{value:"Module"})),Gulp____js_________=`---
-title: Gulp將引入的js套件合併成一個檔案
+\`\`\``,__vite_glob_0_15=Object.freeze(Object.defineProperty({__proto__:null,default:Gulp___scss_______css},Symbol.toStringTag,{value:"Module"})),Gulp______js__________=`---
+title: Gulp 將引入的 js 套件合併成一個檔案
 date: 2023-08-16
 tags: ["Gulp"]
 cover: "img-cover-gulp.png"
@@ -3990,23 +3850,18 @@ $ gulp concat
 
 -----------------------------------------------
 4. 執行結果會在src裡新增一個\`all.js\`檔
-\`\`\`markdown
-you project
-├─── node_modules/        
-├─── dist/
-│     │
-│     └─── js/
-│           │
-│           └─── all.js  #合併的js檔
-│  
-├─── src/
-│     └─── js/
-│           │
-│           └─── all.js     
-│
-├─── gulpfile.js          
-├─── package-lock.json    
-└─── package.json  
+\`\`\`text
+project/
+├── node_modules/
+├── dist/
+│   └── js/
+│       └── all.js  # 合併的js檔
+├── src/
+│   └── js/
+│       └── all.js
+├── gulpfile.js
+├── package-lock.json
+└── package.json
 \`\`\`
 
 -----------------------------------------------
@@ -4019,8 +3874,8 @@ gulp.task('default', gulp.series('concat'));
 6. 最後，在終端機執行\`gulp\`即可完成任務
 \`\`\`bash
 $ gulp
-\`\`\``,__vite_glob_0_17=Object.freeze(Object.defineProperty({__proto__:null,default:Gulp____js_________},Symbol.toStringTag,{value:"Module"})),Gulp_____map______=`---
-title: Gulp生成程式碼map以利除錯編譯
+\`\`\``,__vite_glob_0_16=Object.freeze(Object.defineProperty({__proto__:null,default:Gulp______js__________},Symbol.toStringTag,{value:"Module"})),Gulp_______map_______=`---
+title: Gulp 生成程式碼 map 以利除錯編譯
 date: 2023-08-15
 tags: ["Gulp"]
 cover: "img-cover-gulp.png"
@@ -4058,29 +3913,21 @@ $ gulp sass
 
 -----------------------------------------------
 4. 執行結果會在all.css旁自動新加入一個.map檔
-\`\`\`markdown
-you project
-├─── node_modules/        
-├─── dist/
-│     │
-│     └─── css/
-│           │
-│           ├─── all.css  
-│           │   
-│           └─── all.css.map  #自動生成的map檔
-│  
-├─── src/
-│     └─── scss/
-│           │
-│           ├─── all.scss   
-│           │
-│           └─── helpers
-│                 │
-│                 └─── _variables.scss
-│
-├─── gulpfile.js          
-├─── package-lock.json    
-└─── package.json  
+\`\`\`text
+project/
+├── node_modules/
+├── dist/
+│   └── css/
+│       ├── all.css
+│       └── all.css.map  # 自動生成的map檔
+├── src/
+│   └── scss/
+│       ├── all.scss
+│       └── helpers/
+│           └── _variables.scss
+├── gulpfile.js
+├── package-lock.json
+└── package.json
 \`\`\`
 
 -----------------------------------------------
@@ -4093,8 +3940,8 @@ gulp.task('default', gulp.series('sass'));
 6. 最後，在終端機執行\`gulp\`即可完成任務
 \`\`\`bash
 $ gulp
-\`\`\``,__vite_glob_0_18=Object.freeze(Object.defineProperty({__proto__:null,default:Gulp_____map______},Symbol.toStringTag,{value:"Module"})),Gulp____Nunjucks=`---
-title: Gulp網頁模版Nunjucks
+\`\`\``,__vite_glob_0_17=Object.freeze(Object.defineProperty({__proto__:null,default:Gulp_______map_______},Symbol.toStringTag,{value:"Module"})),Gulp______Nunjucks=`---
+title: Gulp 網頁模版 Nunjucks
 date: 2023-08-20
 tags: ["Gulp"]
 cover: "img-cover-gulp.png"
@@ -4130,22 +3977,18 @@ $ gulp layout
 
 -----------------------------------------------
 4. 執行後會自動壓縮img裡的圖片，到dist裡的img資料夾裡
-\`\`\`html
-you project
-├─── node_modules/    
-├─── dist/
-│     └─── index.html        # 模板＋內容
-│ 
-├─── src/
-│     ├─── templates/
-│     │     │
-│     │     └─── layout.njk  # 模板<head>、<body>
-│     │
-│     └─── index.html        # 內容<main>、<main>
-│
-├─── gulpfile.js
-├─── package-lock.json
-└─── package.json
+\`\`\`text
+project/
+├── node_modules/
+├── dist/
+│   └── index.html      # 模板＋內容
+├── src/
+│   ├── templates/
+│   │   └── layout.njk  # 模板<head>、<body>
+│   └── index.html      # 內容<main>、<main>
+├── gulpfile.js
+├── package-lock.json
+└── package.json
 \`\`\`
 
 -----------------------------------------------
@@ -4258,8 +4101,8 @@ you project
 {% block content %}
 撰寫的內容
 {% endblock %}
-\`\`\``,__vite_glob_0_19=Object.freeze(Object.defineProperty({__proto__:null,default:Gulp____Nunjucks},Symbol.toStringTag,{value:"Module"})),Gulp____________$1=`---
-title: Gulp自動刪除上一次的編譯結果
+\`\`\``,__vite_glob_0_18=Object.freeze(Object.defineProperty({__proto__:null,default:Gulp______Nunjucks},Symbol.toStringTag,{value:"Module"})),Gulp_____________$1=`---
+title: Gulp 自動刪除上一次的編譯結果
 date: 2023-08-18
 tags: ["Gulp"]
 cover: "img-cover-gulp.png"
@@ -4295,20 +4138,16 @@ $ gulp clean
 
 -----------------------------------------------
 4. 執行後會先執行刪除動作後，再重新生成新的index.html
-\`\`\`markdown
-you project
-├─── node_modules/         
-├─── dist/
-│     │
-│     └─── index.html   #刪除後再重新成的index.html
-│ 
-├─── src/
-│     │
-│     └─── index.html    
-│
-├─── gulpfile.js          
-├─── package-lock.json    
-└─── package.json   
+\`\`\`text
+project/
+├── node_modules/
+├── dist/
+│   └── index.html  # 刪除後再重新成的index.html
+├── src/
+│   └── index.html
+├── gulpfile.js
+├── package-lock.json
+└── package.json
 \`\`\`
 
 -----------------------------------------------
@@ -4341,8 +4180,8 @@ gulp.task('default', gulp.series('copyHTML','clean'));
 6. 最後，在終端機執行\`gulp\`即可完成任務
 \`\`\`bash
 $ gulp
-\`\`\``,__vite_glob_0_20=Object.freeze(Object.defineProperty({__proto__:null,default:Gulp____________$1},Symbol.toStringTag,{value:"Module"})),Gulp____________=`---
-title: Gulp開啟本地端伺服器瀏覽網站
+\`\`\``,__vite_glob_0_19=Object.freeze(Object.defineProperty({__proto__:null,default:Gulp_____________$1},Symbol.toStringTag,{value:"Module"})),Gulp_____________=`---
+title: Gulp 開啟本地端伺服器瀏覽網站
 date: 2023-08-17
 tags: ["Gulp"]
 cover: "img-cover-gulp.png"
@@ -4396,26 +4235,20 @@ $ gulp watch
 
 -----------------------------------------------
 4. 執行結果會在dist複製出一個\`index.html\`，dist/css會生成\`all.css\`檔
-\`\`\`markdown
-you project
-├─── node_modules/        
-├─── dist/
-│     ├─── css/
-│     │     │
-│     │     └─── all.css
-│     │
-│     └─── index.html    
-│ 
-├─── src/
-│     ├─── scss/
-│     │     │
-│     │     └─── all.scss
-│     │
-│     └─── index.html    
-│
-├─── gulpfile.js          
-├─── package-lock.json    
-└─── package.json   
+\`\`\`text
+project/
+├── node_modules/
+├── dist/
+│   ├── css/
+│   │   └── all.css
+│   └── index.html
+├── src/
+│   ├── scss/
+│   │   └── all.scss
+│   └── index.html
+├── gulpfile.js
+├── package-lock.json
+└── package.json
 \`\`\`
 
 -----------------------------------------------
@@ -4467,8 +4300,8 @@ gulp.task('default', gulp.series('copyHTML','sass','watch'));
 6. 最後，在終端機執行\`gulp\`即可完成任務
 \`\`\`bash
 $ gulp
-\`\`\``,__vite_glob_0_21=Object.freeze(Object.defineProperty({__proto__:null,default:Gulp____________},Symbol.toStringTag,{value:"Module"})),HTML____=`---
-title: HTML標籤大全
+\`\`\``,__vite_glob_0_20=Object.freeze(Object.defineProperty({__proto__:null,default:Gulp_____________},Symbol.toStringTag,{value:"Module"})),HTML_____=`---
+title: HTML 標籤大全
 date: 2022-04-02
 tags: ['HTML']
 cover: 'img-cover-html.png'
@@ -5362,8 +5195,8 @@ async
 feter
 <!--以非同步的方式加載資源，加載成功後會在ready前執行資源內容-->
 \`\`\`
-`,__vite_glob_0_22=Object.freeze(Object.defineProperty({__proto__:null,default:HTML____},Symbol.toStringTag,{value:"Module"})),Hugo_Blog____=`---
-title: Hugo Blog建立成功
+`,__vite_glob_0_21=Object.freeze(Object.defineProperty({__proto__:null,default:HTML_____},Symbol.toStringTag,{value:"Module"})),Hugo_Blog_____=`---
+title: Hugo Blog 建立成功
 date: 2021-01-22
 tags: ["Hugo"]
 cover: "img-cover-hugo.png"
@@ -5485,71 +5318,8 @@ mainSections = ["post","posts"]
 |abap、abap、algol、algol_nu、api、arduino、autumn、borland、bw、colorful、dracula、emacs、friendly、fruity、github、igor、lovelace、manni、monokai、monokailight、murphy、native、paraiso-dark、paraiso-light、pastie、perldoc、pygments、rainbow_dash、rrt、solarized-dark、solarized-dark256、solarized-light、swapoff、tango、trac、vim、vs、xcode|
 
 * Google追蹤分析網址[https://analytics.google.com/](https://analytics.google.com/)
-* DISQUS評論功能網址[https://blog.disqus.com/](https://blog.disqus.com/)`,__vite_glob_0_23=Object.freeze(Object.defineProperty({__proto__:null,default:Hugo_Blog____},Symbol.toStringTag,{value:"Module"})),JSON_Server____API=`---
-title: JSON Server模擬串接API
-date: 2026-02-05
-tags: ["Web"]
-cover: "img-cover-web.png"
----
-
-#### 1.創建資料夾
-
-#### 2.在資料夾啟動終端機安裝：
-\`\`\`bash
-npm install -g json-server
-\`\`\`
-\`npm版本必須要=>20\`
-
-#### 3.在資料夾內創建db.json檔
-\`\`\`json
-{
-  "todo2_16": [
-    {
-      "id": "b6c2e3f0-d7d0-4823-8e8f-52e1ad21cd52",
-      "Editing": false,
-      "Thing": "玩遊戲",
-      "Status": false,
-      "CreateTime": "2024-12-19T02:09:37.123"
-    },
-    {
-      "Editing": false,
-      "id": "cf9fb6a5-e869-4e07-9c12-04ae64031fa8",
-      "Thing": "寫作業",
-      "Status": false,
-      "CreateTime": "2024-12-19T02:14:19.049"
-    }
-  ]
-}
-\`\`\`
-
-#### 4.執行指令啟動伺服器
-\`\`\`bash
-json-server --watch db.json
-\`\`\`
-
-#### 5.開啟網址
-\`\`\`bash
-http://localhost:3000/todo2_16
-\`\`\`
-
-#### 6.取得特定資料
-網址/+id
-\`\`\`bash
-http://localhost:3000/todo2_16/cf9fb6a5-e869-4e07-9c12-04ae64031fa8
-\`\`\`
-
-#### 7.篩選特定資料
-網址/?篩選的屬性=值是多少
-\`\`\`bash
-http://localhost:3000/todo2_16?Status=true
-\`\`\`
-
-#### 8.進階篩選特定資料
-網址/?篩選的屬性=值是多少&篩選的屬性=值是多少
-\`\`\`bash
-http://localhost:3000/todo2_16?Status=true
-\`\`\``,__vite_glob_0_24=Object.freeze(Object.defineProperty({__proto__:null,default:JSON_Server____API},Symbol.toStringTag,{value:"Module"})),JS____1____JavaScript=`---
-title: JS核心篇(1)：認識JavaScript
+* DISQUS評論功能網址[https://blog.disqus.com/](https://blog.disqus.com/)`,__vite_glob_0_22=Object.freeze(Object.defineProperty({__proto__:null,default:Hugo_Blog_____},Symbol.toStringTag,{value:"Module"})),JS_____1_____JavaScript=`---
+title: JS 核心篇(1)：認識 JavaScript
 date: 2021-03-01
 tags: ['JavaScript']
 cover: 'img-cover-javascript.png'
@@ -5875,8 +5645,8 @@ function sayApple2(){
 sayApple1();
 //在console.log('蘋果');前...
 //因沒有任何物件參考sayApple1()，所以記憶體它的也釋放掉了。
-\`\`\``,__vite_glob_0_25=Object.freeze(Object.defineProperty({__proto__:null,default:JS____1____JavaScript},Symbol.toStringTag,{value:"Module"})),JS____10____=`---
-title: JS核心篇(10)：物件
+\`\`\``,__vite_glob_0_23=Object.freeze(Object.defineProperty({__proto__:null,default:JS_____1_____JavaScript},Symbol.toStringTag,{value:"Module"})),JS_____10____=`---
+title: JS 核心篇(10)：物件
 date: 2021-03-10
 tags: ["JavaScript"]
 cover: 'img-cover-javascript.png'
@@ -5987,8 +5757,8 @@ function sayApple(){
 sayApple.price = 20;
 
 console.dir(sayApple.price); //20
-\`\`\``,__vite_glob_0_26=Object.freeze(Object.defineProperty({__proto__:null,default:JS____10____},Symbol.toStringTag,{value:"Module"})),JS____11___________=`---
-title: JS核心篇(11)：傳純值與傳參考特性
+\`\`\``,__vite_glob_0_24=Object.freeze(Object.defineProperty({__proto__:null,default:JS_____10____},Symbol.toStringTag,{value:"Module"})),JS_____11___________=`---
+title: JS 核心篇(11)：傳純值與傳參考特性
 date: 2021-03-11
 tags: ["JavaScript"]
 cover: 'img-cover-javascript.png'
@@ -6058,8 +5828,8 @@ apple.realName = apple = { name: '香蕉'};
 //右邊:a = { name: '蘋果' }是a指向新的物件實字，所以無關原本a物件
 console.log(apple.realName);  //undefined
 console.log(banana.realName);  //{ name: '香蕉' }
-\`\`\``,__vite_glob_0_27=Object.freeze(Object.defineProperty({__proto__:null,default:JS____11___________},Symbol.toStringTag,{value:"Module"})),JS____12___________=`---
-title: JS核心篇(12)：淺層拷貝與深層拷貝
+\`\`\``,__vite_glob_0_25=Object.freeze(Object.defineProperty({__proto__:null,default:JS_____11___________},Symbol.toStringTag,{value:"Module"})),JS_____12___________=`---
+title: JS 核心篇(12)：淺層拷貝與深層拷貝
 date: 2021-03-12
 tags: ["JavaScript"]
 cover: 'img-cover-javascript.png'
@@ -6160,8 +5930,8 @@ newFamily.members.father = '爹地';
 
 console.log(family.members.father) // 老爸
 console.log(newFamily.members.father) // 爹地
-\`\`\``,__vite_glob_0_28=Object.freeze(Object.defineProperty({__proto__:null,default:JS____12___________},Symbol.toStringTag,{value:"Module"})),JS____13____=`---
-title: JS核心篇(13)：陣列
+\`\`\``,__vite_glob_0_26=Object.freeze(Object.defineProperty({__proto__:null,default:JS_____12___________},Symbol.toStringTag,{value:"Module"})),JS_____13____=`---
+title: JS 核心篇(13)：陣列
 date: 2021-03-13
 tags: ["JavaScript"]
 cover: 'img-cover-javascript.png'
@@ -6211,8 +5981,8 @@ newFruits.push('芭樂');
 
 console.log(fruits); //['蘋果','香蕉','鳳梨']
 console.log(newFruits); //['蘋果','香蕉','鳳梨','芭樂']
-\`\`\``,__vite_glob_0_29=Object.freeze(Object.defineProperty({__proto__:null,default:JS____13____},Symbol.toStringTag,{value:"Module"})),JS____14__JSON=`---
-title: JS核心篇(14)：JSON
+\`\`\``,__vite_glob_0_27=Object.freeze(Object.defineProperty({__proto__:null,default:JS_____13____},Symbol.toStringTag,{value:"Module"})),JS_____14__JSON=`---
+title: JS 核心篇(14)：JSON
 date: 2021-03-14
 tags: ["JavaScript"]
 cover: 'img-cover-javascript.png'
@@ -6234,12 +6004,10 @@ cover: 'img-cover-javascript.png'
 
 -----------------------------------------------
 * 使用 **new XMLHttpRequest()** 。
-\`\`\`markdown
-you project
-│ 
-├─── family.json
-│     
-└─── index.html
+\`\`\`text
+project/
+├── family.json
+└── index.html
 \`\`\`
 \`\`\`js
 let xhr = new XMLHttpRequest();
@@ -6263,8 +6031,8 @@ $.ajax({
 }).done(function(data){
   console.log(data);
 };)
-\`\`\``,__vite_glob_0_30=Object.freeze(Object.defineProperty({__proto__:null,default:JS____14__JSON},Symbol.toStringTag,{value:"Module"})),JS____15____=`---
-title: JS核心篇(15)：函式
+\`\`\``,__vite_glob_0_28=Object.freeze(Object.defineProperty({__proto__:null,default:JS_____14__JSON},Symbol.toStringTag,{value:"Module"})),JS_____15____=`---
+title: JS 核心篇(15)：函式
 date: 2021-03-15
 tags: ["JavaScript"]
 cover: 'img-cover-javascript.png'
@@ -6365,8 +6133,8 @@ console.log(apple);
 (function(){
   console.log(apple); //蘋果
 })();
-\`\`\``,__vite_glob_0_31=Object.freeze(Object.defineProperty({__proto__:null,default:JS____15____},Symbol.toStringTag,{value:"Module"})),JS____16____=`---
-title: JS核心篇(16)：參數
+\`\`\``,__vite_glob_0_29=Object.freeze(Object.defineProperty({__proto__:null,default:JS_____15____},Symbol.toStringTag,{value:"Module"})),JS_____16____=`---
+title: JS 核心篇(16)：參數
 date: 2021-03-16
 tags: ["JavaScript"]
 cover: 'img-cover-javascript.png'
@@ -6447,8 +6215,8 @@ function sayApple() {
 }
 
 sayApple("蘋果", "香蕉", "鳳梨");
-\`\`\``,__vite_glob_0_32=Object.freeze(Object.defineProperty({__proto__:null,default:JS____16____},Symbol.toStringTag,{value:"Module"})),JS____17____=`---
-title: JS核心篇(17)：閉包
+\`\`\``,__vite_glob_0_30=Object.freeze(Object.defineProperty({__proto__:null,default:JS_____16____},Symbol.toStringTag,{value:"Module"})),JS_____17____=`---
+title: JS 核心篇(17)：閉包
 date: 2021-03-17
 tags: ["JavaScript"]
 cover: 'img-cover-javascript.png'
@@ -6496,8 +6264,8 @@ let mingMoney = storeMoney(); //讓mingMoney賦予function(price){...}這段函�
 mingMoney.save(500);
 mingMoney.spend(200);
 console.log(mingMoney.check()); //1300
-\`\`\``,__vite_glob_0_33=Object.freeze(Object.defineProperty({__proto__:null,default:JS____17____},Symbol.toStringTag,{value:"Module"})),JS____18__this_____=`---
-title: JS核心篇(18)：this的呼叫方式
+\`\`\``,__vite_glob_0_31=Object.freeze(Object.defineProperty({__proto__:null,default:JS_____17____},Symbol.toStringTag,{value:"Module"})),JS_____18__this______=`---
+title: JS 核心篇(18)：this 的呼叫方式
 date: 2021-03-18
 tags: ["JavaScript"]
 cover: 'img-cover-javascript.png'
@@ -6666,8 +6434,8 @@ for (let i = 0; i < list.length; i++) {
     console.log(this.textContent);
   });
 }
-\`\`\``,__vite_glob_0_34=Object.freeze(Object.defineProperty({__proto__:null,default:JS____18__this_____},Symbol.toStringTag,{value:"Module"})),JS____19______=`---
-title: JS核心篇(19)：嚴格模式
+\`\`\``,__vite_glob_0_32=Object.freeze(Object.defineProperty({__proto__:null,default:JS_____18__this______},Symbol.toStringTag,{value:"Module"})),JS_____19______=`---
+title: JS 核心篇(19)：嚴格模式
 date: 2021-03-19
 tags: ["JavaScript"]
 cover: 'img-cover-javascript.png'
@@ -6785,8 +6553,8 @@ sayApple('蘋果','香蕉');
 
 
 
-`,__vite_glob_0_35=Object.freeze(Object.defineProperty({__proto__:null,default:JS____19______},Symbol.toStringTag,{value:"Module"})),JS____2_________=`---
-title: JS核心篇(2)：陳述式與表達式
+`,__vite_glob_0_33=Object.freeze(Object.defineProperty({__proto__:null,default:JS_____19______},Symbol.toStringTag,{value:"Module"})),JS_____2_________=`---
+title: JS 核心篇(2)：陳述式與表達式
 date: 2021-03-02
 tags: ["JavaScript"]
 cover: 'img-cover-javascript.png'
@@ -6860,8 +6628,8 @@ const apple = {
   name: '蘋果'
 }
 \`\`\`
-`,__vite_glob_0_36=Object.freeze(Object.defineProperty({__proto__:null,default:JS____2_________},Symbol.toStringTag,{value:"Module"})),JS____20____=`---
-title: JS核心篇(20)：原型
+`,__vite_glob_0_34=Object.freeze(Object.defineProperty({__proto__:null,default:JS_____2_________},Symbol.toStringTag,{value:"Module"})),JS_____20____=`---
+title: JS 核心篇(20)：原型
 date: 2021-03-20
 tags: ["JavaScript"]
 cover: 'img-cover-javascript.png'
@@ -6908,8 +6676,8 @@ a.__proto__.getLast = function() {
     return this[this.length - 1];
 }
 console.log(b.getLast()); //6
-\`\`\``,__vite_glob_0_37=Object.freeze(Object.defineProperty({__proto__:null,default:JS____20____},Symbol.toStringTag,{value:"Module"})),JS____21_______=`---
-title: JS核心篇(21)：自定義原型
+\`\`\``,__vite_glob_0_35=Object.freeze(Object.defineProperty({__proto__:null,default:JS_____20____},Symbol.toStringTag,{value:"Module"})),JS_____21_______=`---
+title: JS 核心篇(21)：自定義原型
 date: 2021-03-21
 tags: ["JavaScript"]
 cover: 'img-cover-javascript.png'
@@ -7042,8 +6810,8 @@ console.log(Bibi.kingdom); //動物界
 |---|---|---|\\_\\_proto\\_\\_ → null|---|
 
 -----------------------------------------------
-* 物件在存取屬性時，如果自己沒有，會沿著 **原型鏈** 往上找。`,__vite_glob_0_38=Object.freeze(Object.defineProperty({__proto__:null,default:JS____21_______},Symbol.toStringTag,{value:"Module"})),JS____22______=`---
-title: JS核心篇(22)：物件屬性
+* 物件在存取屬性時，如果自己沒有，會沿著 **原型鏈** 往上找。`,__vite_glob_0_36=Object.freeze(Object.defineProperty({__proto__:null,default:JS_____21_______},Symbol.toStringTag,{value:"Module"})),JS_____22______=`---
+title: JS 核心篇(22)：物件屬性
 date: 2021-03-22
 tags: ["JavaScript"]
 cover: 'img-cover-javascript.png'
@@ -7188,8 +6956,8 @@ console.log(Object.getOwnPropertyDescriptor(apple, 'name'));
 //configurable: true
 //enumerable: true
 //}
-\`\`\``,__vite_glob_0_39=Object.freeze(Object.defineProperty({__proto__:null,default:JS____22______},Symbol.toStringTag,{value:"Module"})),JS____23________=`---
-title: JS核心篇(23)：物件鎖定機制
+\`\`\``,__vite_glob_0_37=Object.freeze(Object.defineProperty({__proto__:null,default:JS_____22______},Symbol.toStringTag,{value:"Module"})),JS_____23________=`---
+title: JS 核心篇(23)：物件鎖定機制
 date: 2021-03-23
 tags: ["JavaScript"]
 cover: 'img-cover-javascript.png'
@@ -7288,8 +7056,8 @@ console.log(Object.isSealed(apple)); //有沒有被封裝，true
 console.log(Object.isFrozen(apple)); //有沒有被凍結，true
 
 apple.name = '青森蘋果'; //Cannot assign to read only property 'name' of object '#<Object>'
-\`\`\``,__vite_glob_0_40=Object.freeze(Object.defineProperty({__proto__:null,default:JS____23________},Symbol.toStringTag,{value:"Module"})),JS____24_____=`---
-title: JS核心篇(24)：存取器
+\`\`\``,__vite_glob_0_38=Object.freeze(Object.defineProperty({__proto__:null,default:JS_____23________},Symbol.toStringTag,{value:"Module"})),JS_____24_____=`---
+title: JS 核心篇(24)：存取器
 date: 2021-03-24
 tags: ["JavaScript"]
 cover: 'img-cover-javascript.png'
@@ -7350,8 +7118,8 @@ Object.defineProperty(apple,'getTotal',{
   },
 })
 console.log(apple.getTotal); //10
-\`\`\``,__vite_glob_0_41=Object.freeze(Object.defineProperty({__proto__:null,default:JS____24_____},Symbol.toStringTag,{value:"Module"})),JS____25_________=`---
-title: JS核心篇(25)：宣告變數三劍客
+\`\`\``,__vite_glob_0_39=Object.freeze(Object.defineProperty({__proto__:null,default:JS_____24_____},Symbol.toStringTag,{value:"Module"})),JS_____25_________=`---
+title: JS 核心篇(25)：宣告變數三劍客
 date: 2021-03-25
 tags: ["JavaScript"]
 cover: 'img-cover-javascript.png'
@@ -7530,8 +7298,8 @@ console.log(apple); //apple
 \`\`\`js
 const apple-name = '蘋果';
 console.log(apple-name); //Missing initializer in const declaration
-\`\`\``,__vite_glob_0_42=Object.freeze(Object.defineProperty({__proto__:null,default:JS____25_________},Symbol.toStringTag,{value:"Module"})),JS____26______=`---
-title: JS核心篇(26)：箭頭函式
+\`\`\``,__vite_glob_0_40=Object.freeze(Object.defineProperty({__proto__:null,default:JS_____25_________},Symbol.toStringTag,{value:"Module"})),JS_____26______=`---
+title: JS 核心篇(26)：箭頭函式
 date: 2021-03-26
 tags: ["JavaScript"]
 cover: 'img-cover-javascript.png'
@@ -7698,8 +7466,8 @@ console.log(banana()); //1
 const apple = '蘋果';
 const banana = 0 || (() => { return 1 });
 console.log(banana()); //1
-\`\`\``,__vite_glob_0_43=Object.freeze(Object.defineProperty({__proto__:null,default:JS____26______},Symbol.toStringTag,{value:"Module"})),JS____27___________=`---
-title: JS核心篇(27)：箭頭函式的實戰運用
+\`\`\``,__vite_glob_0_41=Object.freeze(Object.defineProperty({__proto__:null,default:JS_____26______},Symbol.toStringTag,{value:"Module"})),JS_____27___________=`---
+title: JS 核心篇(27)：箭頭函式的實戰運用
 date: 2021-03-27
 tags: ["JavaScript"]
 cover: 'img-cover-javascript.png'
@@ -7763,8 +7531,8 @@ const person = {
   }
 }
 person.getData();
-\`\`\``,__vite_glob_0_44=Object.freeze(Object.defineProperty({__proto__:null,default:JS____27___________},Symbol.toStringTag,{value:"Module"})),JS____28_______=`---
-title: JS核心篇(28)：樣板字面值
+\`\`\``,__vite_glob_0_42=Object.freeze(Object.defineProperty({__proto__:null,default:JS_____27___________},Symbol.toStringTag,{value:"Module"})),JS_____28_______=`---
+title: JS 核心篇(28)：樣板字面值
 date: 2021-03-28
 tags: ["JavaScript"]
 cover: 'img-cover-javascript.png'
@@ -7931,8 +7699,8 @@ function convertHTML(strings, ...keys) {
   ).join('');
 }
 \`\`\`
-`,__vite_glob_0_45=Object.freeze(Object.defineProperty({__proto__:null,default:JS____28_______},Symbol.toStringTag,{value:"Module"})),JS____29__Promise=`---
-title: JS核心篇(29)：Promise
+`,__vite_glob_0_43=Object.freeze(Object.defineProperty({__proto__:null,default:JS_____28_______},Symbol.toStringTag,{value:"Module"})),JS_____29__Promise=`---
+title: JS 核心篇(29)：Promise
 date: 2021-03-29
 tags: ["JavaScript"]
 cover: 'img-cover-javascript.png'
@@ -8117,8 +7885,8 @@ getData(apiUrl)
     console.log(rej);
   })
 \`\`\`
-`,__vite_glob_0_46=Object.freeze(Object.defineProperty({__proto__:null,default:JS____29__Promise},Symbol.toStringTag,{value:"Module"})),JS____3__ASI______=`---
-title: JS核心篇(3)：ASI自動插入分號
+`,__vite_glob_0_44=Object.freeze(Object.defineProperty({__proto__:null,default:JS_____29__Promise},Symbol.toStringTag,{value:"Module"})),JS_____3__ASI_______=`---
+title: JS 核心篇(3)：ASI 自動插入分號
 date: 2021-03-03
 tags: ["JavaScript"]
 cover: 'img-cover-javascript.png'
@@ -8206,8 +7974,8 @@ const b = a;
 const a = 1;
 ,b = 2
 \`\`\`
-`,__vite_glob_0_47=Object.freeze(Object.defineProperty({__proto__:null,default:JS____3__ASI______},Symbol.toStringTag,{value:"Module"})),JS____30__Async=`---
-title: JS核心篇(30)：Async
+`,__vite_glob_0_45=Object.freeze(Object.defineProperty({__proto__:null,default:JS_____3__ASI_______},Symbol.toStringTag,{value:"Module"})),JS_____30__Async=`---
+title: JS 核心篇(30)：Async
 date: 2021-03-30
 tags: ["JavaScript"]
 cover: 'img-cover-javascript.png'
@@ -8323,8 +8091,8 @@ getTodo(1);
 getTodo(2);
 getUser();
 \`\`\`
-`,__vite_glob_0_48=Object.freeze(Object.defineProperty({__proto__:null,default:JS____30__Async},Symbol.toStringTag,{value:"Module"})),JS____31__Class=`---
-title: JS核心篇(31)：Class
+`,__vite_glob_0_46=Object.freeze(Object.defineProperty({__proto__:null,default:JS_____30__Async},Symbol.toStringTag,{value:"Module"})),JS_____31__Class=`---
+title: JS 核心篇(31)：Class
 date: 2021-03-31
 tags: ["JavaScript"]
 cover: 'img-cover-javascript.png'
@@ -8469,8 +8237,8 @@ console.log(newData);
 //  {name: 'Wang', age: 24},
 //  {name: 'Ray', age: 28}
 //]
-\`\`\``,__vite_glob_0_49=Object.freeze(Object.defineProperty({__proto__:null,default:JS____31__Class},Symbol.toStringTag,{value:"Module"})),JS____4___________=`---
-title: JS核心篇(4)：原始型別與物件型別
+\`\`\``,__vite_glob_0_47=Object.freeze(Object.defineProperty({__proto__:null,default:JS_____31__Class},Symbol.toStringTag,{value:"Module"})),JS_____4___________=`---
+title: JS 核心篇(4)：原始型別與物件型別
 date: 2021-03-04
 tags: ["JavaScript"]
 cover: 'img-cover-javascript.png'
@@ -8614,8 +8382,8 @@ console.log(apple.length);  //4
 const apple = "  青森 蘋果    ";
 apple.trim();
 console.log(apple);  //青森 蘋果
-\`\`\``,__vite_glob_0_50=Object.freeze(Object.defineProperty({__proto__:null,default:JS____4___________},Symbol.toStringTag,{value:"Module"})),JS____5_____=`---
-title: JS核心篇(5)：運算子
+\`\`\``,__vite_glob_0_48=Object.freeze(Object.defineProperty({__proto__:null,default:JS_____4___________},Symbol.toStringTag,{value:"Module"})),JS_____5_____=`---
+title: JS 核心篇(5)：運算子
 date: 2021-03-05
 tags: ["JavaScript"]
 cover: 'img-cover-javascript.png'
@@ -8649,8 +8417,8 @@ function sayFruit() {
 sayFruit(); //蘋果
 //判斷式 ? 表達式1 : 表達式2 ;
 //(判斷式)成立/不成立，執行{表達式1}/{表達式2}。
-\`\`\``,__vite_glob_0_51=Object.freeze(Object.defineProperty({__proto__:null,default:JS____5_____},Symbol.toStringTag,{value:"Module"})),JS____6_________=`---
-title: JS核心篇(6)：運算子的優先序
+\`\`\``,__vite_glob_0_49=Object.freeze(Object.defineProperty({__proto__:null,default:JS_____5_____},Symbol.toStringTag,{value:"Module"})),JS_____6_________=`---
+title: JS 核心篇(6)：運算子的優先序
 date: 2021-03-06
 tags: ["JavaScript"]
 cover: 'img-cover-javascript.png'
@@ -8719,8 +8487,8 @@ console.log(a,b); // 3,3
 //3賦予到b的“回傳結果”; 
 //b = 3; 
 //a = b;
-\`\`\``,__vite_glob_0_52=Object.freeze(Object.defineProperty({__proto__:null,default:JS____6_________},Symbol.toStringTag,{value:"Module"})),JS____7_________=`---
-title: JS核心篇(7)：運算子的相等性
+\`\`\``,__vite_glob_0_50=Object.freeze(Object.defineProperty({__proto__:null,default:JS_____6_________},Symbol.toStringTag,{value:"Module"})),JS_____7_________=`---
+title: JS 核心篇(7)：運算子的相等性
 date: 2021-03-07
 tags: ["JavaScript"]
 cover: 'img-cover-javascript.png'
@@ -8803,8 +8571,8 @@ console.log({} == {});  //false
 const a = {};
 const b = a;
 console.log(a === b); //true
-\`\`\``,__vite_glob_0_53=Object.freeze(Object.defineProperty({__proto__:null,default:JS____7_________},Symbol.toStringTag,{value:"Module"})),JS____8_______=`---
-title: JS核心篇(8)：邏輯運算子
+\`\`\``,__vite_glob_0_51=Object.freeze(Object.defineProperty({__proto__:null,default:JS_____7_________},Symbol.toStringTag,{value:"Module"})),JS_____8_______=`---
+title: JS 核心篇(8)：邏輯運算子
 date: 2021-03-08
 tags: ["JavaScript"]
 cover: 'img-cover-javascript.png'
@@ -8914,8 +8682,8 @@ console.log(++a);// 11
 console.log(--a);// 9
 console.log(++a * a);// 121
 console.log(--a * a);// 81
-\`\`\``,__vite_glob_0_54=Object.freeze(Object.defineProperty({__proto__:null,default:JS____8_______},Symbol.toStringTag,{value:"Module"})),JS____9_______=`---
-title: JS核心篇(9)：真值與假值
+\`\`\``,__vite_glob_0_52=Object.freeze(Object.defineProperty({__proto__:null,default:JS_____8_______},Symbol.toStringTag,{value:"Module"})),JS_____9_______=`---
+title: JS 核心篇(9)：真值與假值
 date: 2021-03-09
 tags: ["JavaScript"]
 cover: 'img-cover-javascript.png'
@@ -8954,8 +8722,71 @@ if(''){
 }else{
   console.log('香蕉');  //香蕉，因為''是假值
 }
-\`\`\``,__vite_glob_0_55=Object.freeze(Object.defineProperty({__proto__:null,default:JS____9_______},Symbol.toStringTag,{value:"Module"})),JavaScript__=`---
-title: JavaScript縮寫
+\`\`\``,__vite_glob_0_53=Object.freeze(Object.defineProperty({__proto__:null,default:JS_____9_______},Symbol.toStringTag,{value:"Module"})),JSON_Server______API=`---
+title: JSON Server 模擬串接 API
+date: 2026-02-05
+tags: ["Web"]
+cover: "img-cover-web.png"
+---
+
+#### 1.創建資料夾
+
+#### 2.在資料夾啟動終端機安裝：
+\`\`\`bash
+npm install -g json-server
+\`\`\`
+\`npm版本必須要=>20\`
+
+#### 3.在資料夾內創建db.json檔
+\`\`\`json
+{
+  "todo2_16": [
+    {
+      "id": "b6c2e3f0-d7d0-4823-8e8f-52e1ad21cd52",
+      "Editing": false,
+      "Thing": "玩遊戲",
+      "Status": false,
+      "CreateTime": "2024-12-19T02:09:37.123"
+    },
+    {
+      "Editing": false,
+      "id": "cf9fb6a5-e869-4e07-9c12-04ae64031fa8",
+      "Thing": "寫作業",
+      "Status": false,
+      "CreateTime": "2024-12-19T02:14:19.049"
+    }
+  ]
+}
+\`\`\`
+
+#### 4.執行指令啟動伺服器
+\`\`\`bash
+json-server --watch db.json
+\`\`\`
+
+#### 5.開啟網址
+\`\`\`bash
+http://localhost:3000/todo2_16
+\`\`\`
+
+#### 6.取得特定資料
+網址/+id
+\`\`\`bash
+http://localhost:3000/todo2_16/cf9fb6a5-e869-4e07-9c12-04ae64031fa8
+\`\`\`
+
+#### 7.篩選特定資料
+網址/?篩選的屬性=值是多少
+\`\`\`bash
+http://localhost:3000/todo2_16?Status=true
+\`\`\`
+
+#### 8.進階篩選特定資料
+網址/?篩選的屬性=值是多少&篩選的屬性=值是多少
+\`\`\`bash
+http://localhost:3000/todo2_16?Status=true
+\`\`\``,__vite_glob_0_54=Object.freeze(Object.defineProperty({__proto__:null,default:JSON_Server______API},Symbol.toStringTag,{value:"Module"})),JavaScript___=`---
+title: JavaScript 縮寫
 date: 2024-12-01
 tags: ["JavaScript"]
 cover: 'img-cover-javascript.png'
@@ -9091,8 +8922,8 @@ function sum(a, b = 3) {
     return a + b;
 }
 console.log(sum(1,5)); //6
-\`\`\``,__vite_glob_0_56=Object.freeze(Object.defineProperty({__proto__:null,default:JavaScript__},Symbol.toStringTag,{value:"Module"})),Javascript_______=`---
-title: Javascript監聽事件總整理
+\`\`\``,__vite_glob_0_55=Object.freeze(Object.defineProperty({__proto__:null,default:JavaScript___},Symbol.toStringTag,{value:"Module"})),Javascript________=`---
+title: Javascript 監聽事件總整理
 date: 2021-02-06
 tags: ["JavaScript"]
 cover: "img-cover-javascript.png"
@@ -9290,8 +9121,8 @@ function showDataName(event){
   }
 }
 select.addEventListener("change",showDataName);
-\`\`\``,__vite_glob_0_57=Object.freeze(Object.defineProperty({__proto__:null,default:Javascript_______},Symbol.toStringTag,{value:"Module"})),Lightbox2____=`---
-title: Lightbox2燈箱效果
+\`\`\``,__vite_glob_0_56=Object.freeze(Object.defineProperty({__proto__:null,default:Javascript________},Symbol.toStringTag,{value:"Module"})),Lightbox2_____=`---
+title: Lightbox2 燈箱效果
 date: 2023-04-22
 tags: ["JavaScript"]
 cover: "img-cover-javascript.png"
@@ -9349,8 +9180,8 @@ lightbox.option({
     'resizeDuration': 700,//圖片出現速度
     'wrapAround': true//圖片到最後一張時會在從第一張開始
 });
-\`\`\``,__vite_glob_0_58=Object.freeze(Object.defineProperty({__proto__:null,default:Lightbox2____},Symbol.toStringTag,{value:"Module"})),Mac______=`---
-title: Mac檔案加密方法
+\`\`\``,__vite_glob_0_57=Object.freeze(Object.defineProperty({__proto__:null,default:Lightbox2_____},Symbol.toStringTag,{value:"Module"})),Mac_______=`---
+title: Mac 檔案加密方法
 date: 2024-01-03
 tags: ["Mac"]
 cover: 'img-cover-mac.png'
@@ -9368,8 +9199,8 @@ $ zip -er dist.zip dist
 \`\`\`
 4. 接著會出現”Enter password:“，設定密碼
 5. enter 後出現“Verify password:”，再次輸入密碼
-6. 完成後，該資料夾就會出現加密 zip 檔`,__vite_glob_0_59=Object.freeze(Object.defineProperty({__proto__:null,default:Mac______},Symbol.toStringTag,{value:"Module"})),Mac________=`---
-title: Mac網頁動態效果消失
+6. 完成後，該資料夾就會出現加密 zip 檔`,__vite_glob_0_58=Object.freeze(Object.defineProperty({__proto__:null,default:Mac_______},Symbol.toStringTag,{value:"Module"})),Mac_________=`---
+title: Mac 網頁動態效果消失
 date: 2023-08-10
 tags: ["Mac"]
 cover: 'img-cover-mac.png'
@@ -9388,8 +9219,8 @@ cover: 'img-cover-mac.png'
 
 -----------------------------------------------
 4. 將“減少動態效果”取消勾選，即完成
-![圖片](./images/Mac網頁動態效果消失/Mac網頁動態效果消失-4.png)`,__vite_glob_0_60=Object.freeze(Object.defineProperty({__proto__:null,default:Mac________},Symbol.toStringTag,{value:"Module"})),Markdown___HTML___=`---
-title: Markdown語法與HTML的對照
+![圖片](./images/Mac網頁動態效果消失/Mac網頁動態效果消失-4.png)`,__vite_glob_0_59=Object.freeze(Object.defineProperty({__proto__:null,default:Mac_________},Symbol.toStringTag,{value:"Module"})),Markdown_____HTML____=`---
+title: Markdown 語法與 HTML 的對照
 date: 2021-01-23
 tags: ['Markdown', 'HTML']
 cover: 'img-cover-html.png'
@@ -9652,8 +9483,8 @@ $$
 \\* 不是斜體
 \\# 不是標題
 \`\`\`
-`,__vite_glob_0_61=Object.freeze(Object.defineProperty({__proto__:null,default:Markdown___HTML___},Symbol.toStringTag,{value:"Module"})),Object____=`---
-title: Object處理方法
+`,__vite_glob_0_60=Object.freeze(Object.defineProperty({__proto__:null,default:Markdown_____HTML____},Symbol.toStringTag,{value:"Module"})),Object_____=`---
+title: Object 處理方法
 date: 2026-01-23
 tags: ["JavaScript"]
 cover: 'img-cover-javascript.png'
@@ -9742,8 +9573,8 @@ console.log(tagData)
     { name: 'vue', count: 4 },
     { name: 'git', count: 2 },
 ]
-\`\`\``,__vite_glob_0_62=Object.freeze(Object.defineProperty({__proto__:null,default:Object____},Symbol.toStringTag,{value:"Module"})),Photoshop_____='---\ntitle: 常用快捷鍵\ndate: 2021-05-01\ntags: ["Photoshop"]\ncover: "img-cover-photoshop.png"\n---\n## 常用快捷鍵\n### `Ctrl` + `W` 關閉視窗\n### `Ctrl` + `Z` 還原\n### `Ctrl` + `X` 剪下圖層\n### `Ctrl` + `C` 複製\n### `Ctrl` + `V` 貼上\n### `Ctrl` + `S` 存檔\n### `Ctrl` + `J` 拷貝圖層\n### `Ctrl` + `shift` + `S` 另存新檔\n### `Ctrl` + `shift` + `I` 反轉選取\n### `Z` 放大鏡\n### `X` 前景色/背景色\n### `C` 裁切工具\n### `V` 移動工具\n### `B` 筆刷工具\n### `A` 路徑選取工具\n### `S` 仿製印章\n### `D` 滴管工具\n### `F` 快速選取工具\n### `Q` 鋼筆工具\n\n-----------------------------------------------\n## 注意小細節\n1. 使用濾鏡效果時，要將圖層先轉為智慧型物件。\n2. 裁切工具→刪除裁切的像素(若沒勾選)→拖拉出新範圍，底層是透明格。\n3. 使用橡皮擦工具，等於使用背景色上色。\n4. 使用仿製印章，可以新增圖層，樣本選取"目前及底下的圖層"。\n5. 選擇圖層，點選底下[fx]可以套用陰影、內外框等樣式。\n6. 編輯→透視彎曲，可以設圖釘點彎曲物件，按住Alt點擊刪除圖釘。\n7. 調整面板→色相/飽和度→點選手指再對圖片Ctrl+左鍵拖拉調整色相，左鍵拖拉調整飽和度。\n\n-----------------------------------------------\n## 刪除照片中不要的內容\n1. 汙點修復工具(快速處理細小部分)\n2. 填滿內容感知(快速處理大範圍)\n3. 仿製印章(處理較複雜的部份)\n\n-----------------------------------------------\n## 其他選取方法\n1. 使用顏色選去使用顏色選去',__vite_glob_0_63=Object.freeze(Object.defineProperty({__proto__:null,default:Photoshop_____},Symbol.toStringTag,{value:"Module"})),Pinia______=`---
-title: Pinia狀態管理工具
+\`\`\``,__vite_glob_0_61=Object.freeze(Object.defineProperty({__proto__:null,default:Object_____},Symbol.toStringTag,{value:"Module"})),Photoshop______='---\ntitle: Photoshop 常用快捷鍵\ndate: 2021-05-01\ntags: ["Photoshop"]\ncover: "img-cover-photoshop.png"\n---\n## 常用快捷鍵\n### `Ctrl` + `W` 關閉視窗\n### `Ctrl` + `Z` 還原\n### `Ctrl` + `X` 剪下圖層\n### `Ctrl` + `C` 複製\n### `Ctrl` + `V` 貼上\n### `Ctrl` + `S` 存檔\n### `Ctrl` + `J` 拷貝圖層\n### `Ctrl` + `shift` + `S` 另存新檔\n### `Ctrl` + `shift` + `I` 反轉選取\n### `Z` 放大鏡\n### `X` 前景色/背景色\n### `C` 裁切工具\n### `V` 移動工具\n### `B` 筆刷工具\n### `A` 路徑選取工具\n### `S` 仿製印章\n### `D` 滴管工具\n### `F` 快速選取工具\n### `Q` 鋼筆工具\n\n-----------------------------------------------\n## 注意小細節\n1. 使用濾鏡效果時，要將圖層先轉為智慧型物件。\n2. 裁切工具→刪除裁切的像素(若沒勾選)→拖拉出新範圍，底層是透明格。\n3. 使用橡皮擦工具，等於使用背景色上色。\n4. 使用仿製印章，可以新增圖層，樣本選取"目前及底下的圖層"。\n5. 選擇圖層，點選底下[fx]可以套用陰影、內外框等樣式。\n6. 編輯→透視彎曲，可以設圖釘點彎曲物件，按住Alt點擊刪除圖釘。\n7. 調整面板→色相/飽和度→點選手指再對圖片Ctrl+左鍵拖拉調整色相，左鍵拖拉調整飽和度。\n\n-----------------------------------------------\n## 刪除照片中不要的內容\n1. 汙點修復工具(快速處理細小部分)\n2. 填滿內容感知(快速處理大範圍)\n3. 仿製印章(處理較複雜的部份)\n\n-----------------------------------------------\n## 其他選取方法\n1. 使用顏色選去使用顏色選去',__vite_glob_0_62=Object.freeze(Object.defineProperty({__proto__:null,default:Photoshop______},Symbol.toStringTag,{value:"Module"})),Pinia_______=`---
+title: Pinia 狀態管理工具
 date: 2026-03-31
 tags: ["Vue3"]
 cover: "img-cover-vue3.png"
@@ -9842,8 +9673,8 @@ const { count, doubleCount } = storeToRefs(countStore)
 //方法
 const { increment } = countStore
 <\/script >
-\`\`\``,__vite_glob_0_64=Object.freeze(Object.defineProperty({__proto__:null,default:Pinia______},Symbol.toStringTag,{value:"Module"})),React___1______React=`---
-title: React課程(1)：開始使用React
+\`\`\``,__vite_glob_0_63=Object.freeze(Object.defineProperty({__proto__:null,default:Pinia_______},Symbol.toStringTag,{value:"Module"})),React____1_______React=`---
+title: React 課程(1)：開始使用 React
 date: 2026-06-01
 tags: ["React"]
 cover: "img-cover-react.png"
@@ -9979,8 +9810,8 @@ ReactDOM
 	.createRoot(document.getElementById('root'))
 	.render(<App/>);
 <\/script>
-\`\`\``,__vite_glob_0_65=Object.freeze(Object.defineProperty({__proto__:null,default:React___1______React},Symbol.toStringTag,{value:"Module"})),React___10______=`---
-title: React課程(10)：巢狀元件
+\`\`\``,__vite_glob_0_64=Object.freeze(Object.defineProperty({__proto__:null,default:React____1_______React},Symbol.toStringTag,{value:"Module"})),React____10______=`---
+title: React 課程(10)：巢狀元件
 date: 2026-06-10
 tags: ["React"]
 cover: "img-cover-react.png"
@@ -10138,8 +9969,8 @@ const PrimaryButton = ({className, children}) => {
         </button>
 	)
 }
-\`\`\``,__vite_glob_0_66=Object.freeze(Object.defineProperty({__proto__:null,default:React___10______},Symbol.toStringTag,{value:"Module"})),React___11______=`---
-title: React課程(11)：拆分元件
+\`\`\``,__vite_glob_0_65=Object.freeze(Object.defineProperty({__proto__:null,default:React____10______},Symbol.toStringTag,{value:"Module"})),React____11______=`---
+title: React 課程(11)：拆分元件
 date: 2026-06-11
 tags: ["React"]
 cover: "img-cover-react.png"
@@ -10216,8 +10047,8 @@ const Time = ({time})=> {
         </>
     )
 }
-\`\`\``,__vite_glob_0_67=Object.freeze(Object.defineProperty({__proto__:null,default:React___11______},Symbol.toStringTag,{value:"Module"})),React___12________=`---
-title: React課程(12)：拆分版型元件
+\`\`\``,__vite_glob_0_66=Object.freeze(Object.defineProperty({__proto__:null,default:React____11______},Symbol.toStringTag,{value:"Module"})),React____12________=`---
+title: React 課程(12)：拆分版型元件
 date: 2026-06-12
 tags: ["React"]
 cover: "img-cover-react.png"
@@ -10323,8 +10154,8 @@ const ChartJs = ({data, title='這是一張圖表', type='bar'}) => {
     }, []);
     return <canvas id={id}></canvas>;
 };
-\`\`\``,__vite_glob_0_68=Object.freeze(Object.defineProperty({__proto__:null,default:React___12________},Symbol.toStringTag,{value:"Module"})),React___13____useState____=`---
-title: React課程(13)：useState資料狀態
+\`\`\``,__vite_glob_0_67=Object.freeze(Object.defineProperty({__proto__:null,default:React____12________},Symbol.toStringTag,{value:"Module"})),React____13_____useState_____=`---
+title: React 課程(13)：更新 useState 資料狀態
 date: 2026-06-13
 tags: ["React"]
 cover: "img-cover-react.png"
@@ -10486,8 +10317,8 @@ const App = () => {
 				</>
 		)
 }
-\`\`\``,__vite_glob_0_69=Object.freeze(Object.defineProperty({__proto__:null,default:React___13____useState____},Symbol.toStringTag,{value:"Module"})),React___14___useState__props___=`---
-title: React課程(14)：將useState資料props給元件
+\`\`\``,__vite_glob_0_68=Object.freeze(Object.defineProperty({__proto__:null,default:React____13_____useState_____},Symbol.toStringTag,{value:"Module"})),React____14____useState____props____=`---
+title: React 課程(14)：將 useState 資料 props 給元件
 date: 2026-06-14
 tags: ["React"]
 cover: "img-cover-react.png"
@@ -10557,8 +10388,8 @@ const SearchBar = (onSearchHandler) => {
 		</div>
 	)
 }
-\`\`\``,__vite_glob_0_70=Object.freeze(Object.defineProperty({__proto__:null,default:React___14___useState__props___},Symbol.toStringTag,{value:"Module"})),React___15___useEffect_______=`---
-title: React課程(15)：用useEffect控制非同步事件
+\`\`\``,__vite_glob_0_69=Object.freeze(Object.defineProperty({__proto__:null,default:React____14____useState____props____},Symbol.toStringTag,{value:"Module"})),React____15____useEffect________=`---
+title: React 課程(15)：用 useEffect 控制非同步事件
 date: 2026-06-15
 tags: ["React"]
 cover: "img-cover-react.png"
@@ -10734,8 +10565,8 @@ const Card = ({item}) => {
 		</div>
 	)
 }
-\`\`\``,__vite_glob_0_71=Object.freeze(Object.defineProperty({__proto__:null,default:React___15___useEffect_______},Symbol.toStringTag,{value:"Module"})),React___16__setState____=`---
-title: React課程(16)：setState更新舊值
+\`\`\``,__vite_glob_0_70=Object.freeze(Object.defineProperty({__proto__:null,default:React____15____useEffect________},Symbol.toStringTag,{value:"Module"})),React____16__setState_____=`---
+title: React 課程(16)：setState 更新舊值
 date: 2026-06-16
 tags: ["React"]
 cover: "img-cover-react.png"
@@ -10817,8 +10648,8 @@ const App = () => {
 	)
 }
 \`\`\`
-`,__vite_glob_0_72=Object.freeze(Object.defineProperty({__proto__:null,default:React___16__setState____},Symbol.toStringTag,{value:"Module"})),React___17____unsplash____=`---
-title: React課程(17)：製作unsplash圖片搜尋
+`,__vite_glob_0_71=Object.freeze(Object.defineProperty({__proto__:null,default:React____16__setState_____},Symbol.toStringTag,{value:"Module"})),React____17_____unsplash_____=`---
+title: React 課程(17)：製作 unsplash 圖片搜尋
 date: 2026-06-17
 tags: ["React"]
 cover: "img-cover-react.png"
@@ -10984,8 +10815,8 @@ const Card = ({item}) => {
 		</div>
 	)
 }
-\`\`\``,__vite_glob_0_73=Object.freeze(Object.defineProperty({__proto__:null,default:React___17____unsplash____},Symbol.toStringTag,{value:"Module"})),React___18___React__BoostrapModal=`---
-title: React課程(18)：在React使用BoostrapModal
+\`\`\``,__vite_glob_0_72=Object.freeze(Object.defineProperty({__proto__:null,default:React____17_____unsplash_____},Symbol.toStringTag,{value:"Module"})),React____18____React____BoostrapModal=`---
+title: React 課程(18)：在 React 使用 BoostrapModal
 date: 2026-06-18
 tags: ["React"]
 cover: "img-cover-react.png"
@@ -11091,8 +10922,8 @@ const App = () => {
         </>
     )
 }
-\`\`\``,__vite_glob_0_74=Object.freeze(Object.defineProperty({__proto__:null,default:React___18___React__BoostrapModal},Symbol.toStringTag,{value:"Module"})),React___19______unsplash____=`---
-title: React課程(19)：完整製作unsplash圖片搜尋
+\`\`\``,__vite_glob_0_73=Object.freeze(Object.defineProperty({__proto__:null,default:React____18____React____BoostrapModal},Symbol.toStringTag,{value:"Module"})),React____19_______unsplash_____=`---
+title: React 課程(19)：完整製作 unsplash 圖片搜尋
 date: 2026-06-19
 tags: ["React"]
 cover: "img-cover-react.png"
@@ -11339,8 +11170,8 @@ const Card = ({item, getSinglePhoto}) => {
     justify-content: center;
     align-items: center;
 }
-\`\`\``,__vite_glob_0_75=Object.freeze(Object.defineProperty({__proto__:null,default:React___19______unsplash____},Symbol.toStringTag,{value:"Module"})),React___2__JSX_____=`---
-title: React課程(2)：JSX大括弧規則
+\`\`\``,__vite_glob_0_74=Object.freeze(Object.defineProperty({__proto__:null,default:React____19_______unsplash_____},Symbol.toStringTag,{value:"Module"})),React____2__JSX______=`---
+title: React 課程(2)：JSX 大括弧規則
 date: 2026-06-02
 tags: ["React"]
 cover: "img-cover-react.png"
@@ -11427,8 +11258,8 @@ const App = () => {
         [1,2,3]
     )
 }
-\`\`\``,__vite_glob_0_76=Object.freeze(Object.defineProperty({__proto__:null,default:React___2__JSX_____},Symbol.toStringTag,{value:"Module"})),React___20______=`---
-title: React課程(20)：綁定表單
+\`\`\``,__vite_glob_0_75=Object.freeze(Object.defineProperty({__proto__:null,default:React____2__JSX______},Symbol.toStringTag,{value:"Module"})),React____20______=`---
+title: React 課程(20)：綁定表單
 date: 2026-06-20
 tags: ["React"]
 cover: "img-cover-react.png"
@@ -11693,8 +11524,8 @@ const App = () => {
 		</form>
 	)
 }
-\`\`\``,__vite_glob_0_77=Object.freeze(Object.defineProperty({__proto__:null,default:React___20______},Symbol.toStringTag,{value:"Module"})),React___21________=`---
-title: React課程(21)：監聽表單事件
+\`\`\``,__vite_glob_0_76=Object.freeze(Object.defineProperty({__proto__:null,default:React____20______},Symbol.toStringTag,{value:"Module"})),React____21________=`---
+title: React 課程(21)：監聽表單事件
 date: 2026-06-21
 tags: ["React"]
 cover: "img-cover-react.png"
@@ -11759,8 +11590,8 @@ function App() {
 		</>
 	)
 }
-\`\`\``,__vite_glob_0_78=Object.freeze(Object.defineProperty({__proto__:null,default:React___21________},Symbol.toStringTag,{value:"Module"})),React___22__ReactHookForm____=`---
-title: React課程(22)：ReactHookForm綁定表單
+\`\`\``,__vite_glob_0_77=Object.freeze(Object.defineProperty({__proto__:null,default:React____21________},Symbol.toStringTag,{value:"Module"})),React____22__ReactHookForm_____=`---
+title: React 課程(22)：ReactHookForm 綁定表單
 date: 2026-06-22
 tags: ["React"]
 cover: "img-cover-react.png"
@@ -12013,8 +11844,8 @@ const App = () => {
 		</form>
     );
 };
-\`\`\``,__vite_glob_0_79=Object.freeze(Object.defineProperty({__proto__:null,default:React___22__ReactHookForm____},Symbol.toStringTag,{value:"Module"})),React___23__ReactHookForm____=`---
-title: React課程(23)：ReactHookForm驗證回饋
+\`\`\``,__vite_glob_0_78=Object.freeze(Object.defineProperty({__proto__:null,default:React____22__ReactHookForm_____},Symbol.toStringTag,{value:"Module"})),React____23__ReactHookForm_____=`---
+title: React 課程(23)：ReactHookForm 驗證回饋
 date: 2026-06-23
 tags: ["React"]
 cover: "img-cover-react.png"
@@ -12182,8 +12013,8 @@ const App = () => {
 		</form>
     );
 };
-\`\`\``,__vite_glob_0_80=Object.freeze(Object.defineProperty({__proto__:null,default:React___23__ReactHookForm____},Symbol.toStringTag,{value:"Module"})),React___24__ReactHookForm___=`---
-title: React課程(24)：ReactHookForm元件化
+\`\`\``,__vite_glob_0_79=Object.freeze(Object.defineProperty({__proto__:null,default:React____23__ReactHookForm_____},Symbol.toStringTag,{value:"Module"})),React____24__ReactHookForm____=`---
+title: React 課程(24)：ReactHookForm 元件化
 date: 2026-06-24
 tags: ["React"]
 cover: "img-cover-react.png"
@@ -12304,8 +12135,8 @@ const App = () => {
 		</>
 	)
 }
-\`\`\``,__vite_glob_0_81=Object.freeze(Object.defineProperty({__proto__:null,default:React___24__ReactHookForm___},Symbol.toStringTag,{value:"Module"})),React___25__useMemo=`---
-title: React課程(25)：useMemo
+\`\`\``,__vite_glob_0_80=Object.freeze(Object.defineProperty({__proto__:null,default:React____24__ReactHookForm____},Symbol.toStringTag,{value:"Module"})),React____25__useMemo=`---
+title: React 課程(25)：useMemo
 date: 2026-06-25
 tags: ["React"]
 cover: "img-cover-react.png"
@@ -12461,8 +12292,8 @@ const App = () => {
 		</>
     );
   };
-\`\`\``,__vite_glob_0_82=Object.freeze(Object.defineProperty({__proto__:null,default:React___25__useMemo},Symbol.toStringTag,{value:"Module"})),React___26____memo_useCallback_____=`---
-title: React課程(26)：使用memo和useCallback保護子元件
+\`\`\``,__vite_glob_0_81=Object.freeze(Object.defineProperty({__proto__:null,default:React____25__useMemo},Symbol.toStringTag,{value:"Module"})),React____26_____memo___useCallback______=`---
+title: React 課程(26)：使用 memo 和 useCallback 保護子元件
 date: 2026-06-26
 tags: ["React"]
 cover: "img-cover-react.png"
@@ -12690,8 +12521,8 @@ const App = () => {
 		</>
     );
 };
-\`\`\``,__vite_glob_0_83=Object.freeze(Object.defineProperty({__proto__:null,default:React___26____memo_useCallback_____},Symbol.toStringTag,{value:"Module"})),React___27__useLayoutEffect=`---
-title: React課程(27)：useLayoutEffect
+\`\`\``,__vite_glob_0_82=Object.freeze(Object.defineProperty({__proto__:null,default:React____26_____memo___useCallback______},Symbol.toStringTag,{value:"Module"})),React____27__useLayoutEffect=`---
+title: React 課程(27)：useLayoutEffect
 date: 2026-06-27
 tags: ["React"]
 cover: "img-cover-react.png"
@@ -12717,8 +12548,8 @@ const App = () => {
 		<p>這只是一段文字</p>
 	);
 };
-\`\`\``,__vite_glob_0_84=Object.freeze(Object.defineProperty({__proto__:null,default:React___27__useLayoutEffect},Symbol.toStringTag,{value:"Module"})),React___28_____Hook=`---
-title: React課程(28)：自定義Hook
+\`\`\``,__vite_glob_0_83=Object.freeze(Object.defineProperty({__proto__:null,default:React____27__useLayoutEffect},Symbol.toStringTag,{value:"Module"})),React____28______Hook=`---
+title: React 課程(28)：自定義 Hook
 date: 2026-06-28
 tags: ["React"]
 cover: "img-cover-react.png"
@@ -12861,8 +12692,8 @@ const App = () => {
 		</>
     );
 };
-\`\`\``,__vite_glob_0_85=Object.freeze(Object.defineProperty({__proto__:null,default:React___28_____Hook},Symbol.toStringTag,{value:"Module"})),React___29__useDebounce____=`---
-title: React課程(29)：useDebounce延遲作用
+\`\`\``,__vite_glob_0_84=Object.freeze(Object.defineProperty({__proto__:null,default:React____28______Hook},Symbol.toStringTag,{value:"Module"})),React____29__useDebounce_____=`---
+title: React 課程(29)：useDebounce 延遲作用
 date: 2026-06-29
 tags: ["React"]
 cover: "img-cover-react.png"
@@ -12911,8 +12742,8 @@ const App = () => {
 	)
 }
 \`\`\`
-`,__vite_glob_0_86=Object.freeze(Object.defineProperty({__proto__:null,default:React___29__useDebounce____},Symbol.toStringTag,{value:"Module"})),React___3__JSX______=`---
-title: React課程(3)：JSX標籤屬性規則
+`,__vite_glob_0_85=Object.freeze(Object.defineProperty({__proto__:null,default:React____29__useDebounce_____},Symbol.toStringTag,{value:"Module"})),React____3__JSX_______=`---
+title: React 課程(3)：JSX 標籤屬性規則
 date: 2026-06-03
 tags: ["React"]
 cover: "img-cover-react.png"
@@ -13132,8 +12963,8 @@ const App = () => {
 		}}/>
 	) 
 }
-\`\`\``,__vite_glob_0_87=Object.freeze(Object.defineProperty({__proto__:null,default:React___3__JSX______},Symbol.toStringTag,{value:"Module"})),React___30__useContext_____=`---
-title: React課程(30)：useContext跨元件資料
+\`\`\``,__vite_glob_0_86=Object.freeze(Object.defineProperty({__proto__:null,default:React____3__JSX_______},Symbol.toStringTag,{value:"Module"})),React____30__useContext______=`---
+title: React 課程(30)：useContext 跨元件資料
 date: 2026-06-30
 tags: ["React"]
 cover: "img-cover-react.png"
@@ -13272,12 +13103,12 @@ const App = () => {
 
 -----------------------------------------------
 ## 跨元件資料結構
-\`\`\`bash
-src
- └─ contexts
-	  ├─ UserContext.jsx
-	  ├─ AuthContext.jsx
-	  └─ CartContext.jsx
+\`\`\`text
+src/
+└── contexts/
+    ├── UserContext.jsx
+    ├── AuthContext.jsx
+    └── CartContext.jsx
 \`\`\`
 \`\`\`js
 <UserProvider>
@@ -13298,8 +13129,8 @@ export const UserProvider = ({children}) => {
     )
 
 }
-\`\`\``,__vite_glob_0_88=Object.freeze(Object.defineProperty({__proto__:null,default:React___30__useContext_____},Symbol.toStringTag,{value:"Module"})),React___31__useReducer______=`---
-title: React課程(31)：useReducer進行狀態管理
+\`\`\``,__vite_glob_0_87=Object.freeze(Object.defineProperty({__proto__:null,default:React____30__useContext______},Symbol.toStringTag,{value:"Module"})),React____31__useReducer_______=`---
+title: React 課程(31)：useReducer 進行狀態管理
 date: 2026-07-01
 tags: ["React"]
 cover: "img-cover-react.png"
@@ -13598,8 +13429,8 @@ const App = () => {
 		</>
     );
 };
-\`\`\``,__vite_glob_0_89=Object.freeze(Object.defineProperty({__proto__:null,default:React___31__useReducer______},Symbol.toStringTag,{value:"Module"})),React___32___state______=`---
-title: React課程(32)：用state管理所有狀態
+\`\`\``,__vite_glob_0_88=Object.freeze(Object.defineProperty({__proto__:null,default:React____31__useReducer_______},Symbol.toStringTag,{value:"Module"})),React____32____state_______=`---
+title: React 課程(32)：用 state 管理所有狀態
 date: 2026-07-02
 tags: ["React"]
 cover: "img-cover-react.png"
@@ -13765,8 +13596,8 @@ const App = () => {
         </>
     );
 };
-\`\`\``,__vite_glob_0_90=Object.freeze(Object.defineProperty({__proto__:null,default:React___32___state______},Symbol.toStringTag,{value:"Module"})),React___33____React__=`---
-title: React課程(33)：建立React專案
+\`\`\``,__vite_glob_0_89=Object.freeze(Object.defineProperty({__proto__:null,default:React____32____state_______},Symbol.toStringTag,{value:"Module"})),React____33_____React___=`---
+title: React 課程(33)：建立 React 專案
 date: 2026-07-03
 tags: ["React"]
 cover: "img-cover-react.png"
@@ -13802,34 +13633,32 @@ npm start
 
 -----------------------------------------------
 * 初始專案結構
-\`\`\`markdown
-my-app
-├─── node_modules/       //node工具包
-├─── public/             //不會被編譯的靜態檔
-├─── src/                //核心程式碼
-├─── package-lock.json   
-├─── package.json    
-└─── README.md           //使用說明檔
+\`\`\`text
+my-app/
+├── node_modules/  # node工具包
+├── public/        # 不會被編譯的靜態檔
+├── src/           # 核心程式碼
+├── package-lock.json
+├── package.json
+└── README.md      # 使用說明檔
 \`\`\`
 
 -----------------------------------------------
 * 改變專案結構
-\`\`\`markdown
-my-app
-├─── node_modules/        
-├─── public
-├─── src/
-│     ├─── assets/
-│     │     │
-│     │     ├──── App.css
-│     │     ├──── index.css
-│     │     └──── logo.svg
-│     ├─── components/
-│     │     │
-│     │     └──── Input.js
-├─── package-lock.json   
-├─── package.json    
-└─── README.md           
+\`\`\`text
+my-app/
+├── node_modules/
+├── public/
+├── src/
+│   ├── assets/
+│   │   ├── App.css
+│   │   ├── index.css
+│   │   └── logo.svg
+│   └── components/
+│       └── Input.js
+├── package-lock.json
+├── package.json
+└── README.md
 \`\`\`
 
 -----------------------------------------------
@@ -13874,8 +13703,8 @@ const Input = ({value, onChangeHandler}) => {
 
 export default Input; 
 \`\`\`
-`,__vite_glob_0_91=Object.freeze(Object.defineProperty({__proto__:null,default:React___33____React__},Symbol.toStringTag,{value:"Module"})),React___34____axios__=`---
-title: React課程(34)：載入axios套件
+`,__vite_glob_0_90=Object.freeze(Object.defineProperty({__proto__:null,default:React____33_____React___},Symbol.toStringTag,{value:"Module"})),React____34_____axios___=`---
+title: React 課程(34)：載入 axios 套件
 date: 2026-07-04
 tags: ["React"]
 cover: "img-cover-react.png"
@@ -13940,8 +13769,8 @@ root.render(
         <App />
     </React.StrictMode>
 );
-\`\`\``,__vite_glob_0_92=Object.freeze(Object.defineProperty({__proto__:null,default:React___34____axios__},Symbol.toStringTag,{value:"Module"})),React___35____bootstrap=`---
-title: React課程(35)：導入bootstrap
+\`\`\``,__vite_glob_0_91=Object.freeze(Object.defineProperty({__proto__:null,default:React____34_____axios___},Symbol.toStringTag,{value:"Module"})),React____35_____bootstrap=`---
+title: React 課程(35)：導入 bootstrap
 date: 2026-07-05
 tags: ["React"]
 cover: "img-cover-react.png"
@@ -13953,45 +13782,41 @@ npm i sass bootstrap
 
 -----------------------------------------------
 * 在assets新增all.sass檔案
-\`\`\`markdown
-my-app
-├─── node_modules/        
-├─── public
-├─── src/
-│     ├─── assets/
-│     │     │
-│     │     ├──── all.scss
-│     │     ├──── App.css
-│     │     ├──── index.css
-│     │     └──── logo.svg
-│     ├─── components/
-│     │     │
-│     │     └──── Input.js
-├─── package-lock.json   
-├─── package.json    
-└─── README.md           
+\`\`\`text
+my-app/
+├── node_modules/
+├── public/
+├── src/
+│   ├── assets/
+│   │   ├── all.scss
+│   │   ├── App.css
+│   │   ├── index.css
+│   │   └── logo.svg
+│   └── components/
+│       └── Input.js
+├── package-lock.json
+├── package.json
+└── README.md
 \`\`\`
 
 -----------------------------------------------
 * 將node_modules/bootstrap/scss/variables.scss複製一份到assets
-\`\`\`markdown
-my-app
-├─── node_modules/        
-├─── public
-├─── src/
-│     ├─── assets/
-│     │     │
-│     │     ├──── all.scss
-│     │     ├──── _variables.scss
-│     │     ├──── App.css
-│     │     ├──── index.css
-│     │     └──── logo.svg
-│     ├─── components/
-│     │     │
-│     │     └──── Input.js
-├─── package-lock.json   
-├─── package.json    
-└─── README.md           
+\`\`\`text
+my-app/
+├── node_modules/
+├── public/
+├── src/
+│   ├── assets/
+│   │   ├── all.scss
+│   │   ├── _variables.scss
+│   │   ├── App.css
+│   │   ├── index.css
+│   │   └── logo.svg
+│   └── components/
+│       └── Input.js
+├── package-lock.json
+├── package.json
+└── README.md
 \`\`\`
 
 -----------------------------------------------
@@ -14002,8 +13827,8 @@ my-app
 @import "./variables";
 
 @import "bootstrap/scss/bootstrap";
-\`\`\``,__vite_glob_0_93=Object.freeze(Object.defineProperty({__proto__:null,default:React___35____bootstrap},Symbol.toStringTag,{value:"Module"})),React___36________=`---
-title: React課程(36)：設置環境變數
+\`\`\``,__vite_glob_0_92=Object.freeze(Object.defineProperty({__proto__:null,default:React____35_____bootstrap},Symbol.toStringTag,{value:"Module"})),React____36________=`---
+title: React 課程(36)：設置環境變數
 date: 2026-07-06
 tags: ["React"]
 cover: "img-cover-react.png"
@@ -14092,8 +13917,8 @@ git push -u origin main
 
 6. 執行 npm run deploy 
 
-7. 回到 github 進入 "setting" 的 "pages" 查看部署網址`,__vite_glob_0_94=Object.freeze(Object.defineProperty({__proto__:null,default:React___36________},Symbol.toStringTag,{value:"Module"})),React___37___________=`---
-title: React課程(37)：實作跨元件傳遞資料
+7. 回到 github 進入 "setting" 的 "pages" 查看部署網址`,__vite_glob_0_93=Object.freeze(Object.defineProperty({__proto__:null,default:React____36________},Symbol.toStringTag,{value:"Module"})),React____37___________=`---
+title: React 課程(37)：實作跨元件傳遞資料
 date: 2026-07-07
 tags: ["React"]
 cover: "img-cover-react.png"
@@ -14199,8 +14024,8 @@ const Products = () => {
 }
 
 export default Products;
-\`\`\``,__vite_glob_0_95=Object.freeze(Object.defineProperty({__proto__:null,default:React___37___________},Symbol.toStringTag,{value:"Module"})),React___38____Router=`---
-title: React課程(38)：加入Router
+\`\`\``,__vite_glob_0_94=Object.freeze(Object.defineProperty({__proto__:null,default:React____37___________},Symbol.toStringTag,{value:"Module"})),React____38_____Router=`---
+title: React 課程(38)：加入 Router
 date: 2026-07-08
 tags: ['React']
 cover: 'img-cover-react.png'
@@ -14321,8 +14146,8 @@ const Navbar = () => {
 
 export default Navbar;
 \`\`\`
-`,__vite_glob_0_96=Object.freeze(Object.defineProperty({__proto__:null,default:React___38____Router},Symbol.toStringTag,{value:"Module"})),React___39_________=`---
-title: React課程(39)：巢狀路由的建立
+`,__vite_glob_0_95=Object.freeze(Object.defineProperty({__proto__:null,default:React____38_____Router},Symbol.toStringTag,{value:"Module"})),React____39_________=`---
+title: React 課程(39)：巢狀路由的建立
 date: 2026-07-09
 tags: ['React']
 cover: 'img-cover-react.png'
@@ -14442,8 +14267,8 @@ function App() {
 
 export default App;
 \`\`\`
-`,__vite_glob_0_97=Object.freeze(Object.defineProperty({__proto__:null,default:React___39_________},Symbol.toStringTag,{value:"Module"})),React___4____JSX__=`---
-title: React課程(4)：理解JSX運作
+`,__vite_glob_0_96=Object.freeze(Object.defineProperty({__proto__:null,default:React____39_________},Symbol.toStringTag,{value:"Module"})),React____4_____JSX___=`---
+title: React 課程(4)：理解 JSX 運作
 date: 2026-06-04
 tags: ["React"]
 cover: "img-cover-react.png"
@@ -14468,8 +14293,8 @@ const App = () => {
         React.createElement('small',{className:'text-danger'},new Date().toLocaleDateString()))
     )
 }
-\`\`\``,__vite_glob_0_98=Object.freeze(Object.defineProperty({__proto__:null,default:React___4____JSX__},Symbol.toStringTag,{value:"Module"})),React___40____Outlet______=`---
-title: React課程(40)：傳送Outlet內容給子頁面
+\`\`\``,__vite_glob_0_97=Object.freeze(Object.defineProperty({__proto__:null,default:React____4_____JSX___},Symbol.toStringTag,{value:"Module"})),React____40_____Outlet_______=`---
+title: React 課程(40)：傳送 Outlet 內容給子頁面
 date: 2026-07-10
 tags: ['React']
 cover: 'img-cover-react.png'
@@ -14588,8 +14413,8 @@ const Photo = () => {
 
 export default Photo;
 \`\`\`
-`,__vite_glob_0_99=Object.freeze(Object.defineProperty({__proto__:null,default:React___40____Outlet______},Symbol.toStringTag,{value:"Module"})),React___5____=`---
-title: React課程(5)：解構
+`,__vite_glob_0_98=Object.freeze(Object.defineProperty({__proto__:null,default:React____40_____Outlet_______},Symbol.toStringTag,{value:"Module"})),React____5____=`---
+title: React 課程(5)：解構
 date: 2026-06-05
 tags: ["React"]
 cover: "img-cover-react.png"
@@ -14722,8 +14547,8 @@ function sayApple({ name }){
 sayApple(apple); 
 \`\`\`
 
-`,__vite_glob_0_100=Object.freeze(Object.defineProperty({__proto__:null,default:React___5____},Symbol.toStringTag,{value:"Module"})),React___6___map_____JSX=`---
-title: React課程(6)：用map列印資料在JSX
+`,__vite_glob_0_99=Object.freeze(Object.defineProperty({__proto__:null,default:React____5____},Symbol.toStringTag,{value:"Module"})),React____6____map_______JSX=`---
+title: React 課程(6)：用 map 列印資料在 JSX
 date: 2026-06-06
 tags: ["React"]
 cover: "img-cover-react.png"
@@ -14774,8 +14599,8 @@ const App = () => {
 		</div>
 	)
 }
-\`\`\``,__vite_glob_0_101=Object.freeze(Object.defineProperty({__proto__:null,default:React___6___map_____JSX},Symbol.toStringTag,{value:"Module"})),React___7___axios_API=`---
-title: React課程(7)：用axios寫API
+\`\`\``,__vite_glob_0_100=Object.freeze(Object.defineProperty({__proto__:null,default:React____6____map_______JSX},Symbol.toStringTag,{value:"Module"})),React____7____axios___API=`---
+title: React 課程(7)：用 axios 寫 API
 date: 2026-06-07
 tags: ["React"]
 cover: "img-cover-react.png"
@@ -14834,8 +14659,8 @@ getUserData()
 	})
 \`\`\`
 
-`,__vite_glob_0_102=Object.freeze(Object.defineProperty({__proto__:null,default:React___7___axios_API},Symbol.toStringTag,{value:"Module"})),React___8__ES__=`---
-title: React課程(8)：ES模組
+`,__vite_glob_0_101=Object.freeze(Object.defineProperty({__proto__:null,default:React____7____axios___API},Symbol.toStringTag,{value:"Module"})),React____8__ES___=`---
+title: React 課程(8)：ES 模組
 date: 2026-06-08
 tags: ["React"]
 cover: "img-cover-react.png"
@@ -14907,8 +14732,8 @@ export function sayApple() {
 	import './jquery.js'
 	console.log($); //jQuery
 <\/script>
-\`\`\``,__vite_glob_0_103=Object.freeze(Object.defineProperty({__proto__:null,default:React___8__ES__},Symbol.toStringTag,{value:"Module"})),React___9__props___=`---
-title: React課程(9)：props給元件
+\`\`\``,__vite_glob_0_102=Object.freeze(Object.defineProperty({__proto__:null,default:React____8__ES___},Symbol.toStringTag,{value:"Module"})),React____9__props____=`---
+title: React 課程(9)：props 給元件
 date: 2026-06-09
 tags: ["React"]
 cover: "img-cover-react.png"
@@ -15092,8 +14917,8 @@ const Card = ({title, price, content, callToAction}) => {
 		</div>
 	)
 }
-\`\`\``,__vite_glob_0_104=Object.freeze(Object.defineProperty({__proto__:null,default:React___9__props___},Symbol.toStringTag,{value:"Module"})),Sass___________=`---
-title: Sass快速編譯+變數使用
+\`\`\``,__vite_glob_0_103=Object.freeze(Object.defineProperty({__proto__:null,default:React____9__props____},Symbol.toStringTag,{value:"Module"})),Sass____________=`---
+title: Sass 快速編譯 + 變數使用
 date: 2023-04-26
 tags: ["CSS"]
 cover: "img-cover-css.png"
@@ -15250,15 +15075,12 @@ $color_green: #28DF99;
 @import "資料夾名稱/檔案名稱";
 \`\`\`
 ### 檔名前面加上底線\`_\`可以被編譯，但不會被輸出
-\`\`\`markdown
+\`\`\`text
 src/
-├─── scss/
-│     │ 
-│     ├─── _custom.scss  #sass編譯時不會被輸出
-│     │     
-│     └─── all.scss
-│
-└─── index.html          
+├── scss/
+│   ├── _custom.scss  # sass編譯時不會被輸出
+│   └── all.scss
+└── index.html
 \`\`\`
 ### @import的scss在編譯時會將變數連同帶走
 \`\`\`scss
@@ -15276,8 +15098,8 @@ $primary-color: blue;
 .button {
   background-color: blue;
 }
-\`\`\``,__vite_glob_0_105=Object.freeze(Object.defineProperty({__proto__:null,default:Sass___________},Symbol.toStringTag,{value:"Module"})),Skrollr______=`---
-title: Skrollr頁面滾動效果
+\`\`\``,__vite_glob_0_104=Object.freeze(Object.defineProperty({__proto__:null,default:Sass____________},Symbol.toStringTag,{value:"Module"})),Skrollr_______=`---
+title: Skrollr 頁面滾動效果
 date: 2024-01-10
 tags: ["JavaScript"]
 cover: "img-cover-javascript.png"
@@ -15302,8 +15124,8 @@ let s = skrollr.init();
 ![圖片](./images/Skrollr頁面滾動效果/Skrollr頁面滾動效果-2.png)
 
 -----------------------------------------------
-5. [更多用法可參考API](https://github.com/Prinzhorn/skrollr?tab=readme-ov-file)`,__vite_glob_0_106=Object.freeze(Object.defineProperty({__proto__:null,default:Skrollr______},Symbol.toStringTag,{value:"Module"})),Swiper____=`---
-title: Swiper輪播效果
+5. [更多用法可參考API](https://github.com/Prinzhorn/skrollr?tab=readme-ov-file)`,__vite_glob_0_105=Object.freeze(Object.defineProperty({__proto__:null,default:Skrollr_______},Symbol.toStringTag,{value:"Module"})),Swiper_____=`---
+title: Swiper 輪播效果
 date: 2023-04-23
 tags: ["JavaScript"]
 cover: "img-cover-javascript.png"
@@ -15389,8 +15211,169 @@ const swiper = new Swiper('.swiper', {
     el: '.swiper-scrollbar',
   },
 });
-\`\`\``,__vite_glob_0_107=Object.freeze(Object.defineProperty({__proto__:null,default:Swiper____},Symbol.toStringTag,{value:"Module"})),UIUX____=`---
-title: UIUX核心觀念
+\`\`\``,__vite_glob_0_106=Object.freeze(Object.defineProperty({__proto__:null,default:Swiper_____},Symbol.toStringTag,{value:"Module"})),Template___=`---
+title: Template 模板
+date: 2024-12-25
+tags: ["Vue3"]
+cover: "img-cover-vue3.png"
+---
+## 元件模板建立
+\`\`\`html
+<div id="app">
+  <alert></alert>
+</div>
+\`\`\`
+\`\`\`js
+const app = Vue.createApp({})
+
+app.component('alert',{
+  template:\`<div class="alert alert-primary">元件模板</div>\`
+})
+
+app.mount("#app");
+\`\`\`
+-----------------------------------------------
+## 元件模板＋v-for
+\`\`\`html
+<div id="app">
+  <alert v-for="item in ArrayData"></alert>
+</div>
+\`\`\`
+\`\`\`js
+const app = Vue.createApp({
+  data(){
+    return{
+      ArrayData:[1,2,3]
+    }
+  }
+})
+
+app.component('alert',{
+  template:\`<div class="alert alert-primary">元件模板</div>\`
+})
+
+app.mount("#app");
+\`\`\`
+\`因為沒有任何傳值動作，此v-for僅會複製三次\`
+
+-----------------------------------------------
+## x-template 以腳本方式引入模板
+\`\`\`html
+<script type="text/x-template" id="alert-template">
+  <div class="alert alert-primary">x-template所建立的模板</div>
+<\/script>
+
+<div id="app">
+  <alert></alert>
+</div>
+\`\`\`
+\`\`\`js
+const app = Vue.createApp({})
+
+app.component('alert',{
+  template: "#alert-template"
+})
+
+app.mount("#app");
+\`\`\`
+-----------------------------------------------
+## v-is載入模板
+\`\`\`html
+<div id="app">
+  <div v-is="'alert1'"></div>
+</div>
+\`\`\`
+\`\`\`js
+const app = Vue.createApp({})
+
+app.component('alert1',{
+  template:\`<div class="alert alert-primary">元件模板1</div>\`
+})
+
+app.component('alert2',{
+  template:\`<div class="alert alert-warning">元件模板2</div>\`
+})
+
+app.mount("#app");
+\`\`\`
+-----------------------------------------------
+## v-is載入模板＋動態切換
+\`\`\`html
+<div id="app">
+  <input type="text" v-model="componentName">
+  <div v-is="componentName"></div>
+</div>
+\`\`\`
+\`\`\`js
+const app = Vue.createApp({
+  data(){
+    return{
+      componentName: "alert1"
+    }
+  }
+})
+
+app.component('alert1',{
+  template:\`<div class="alert alert-primary">元件模板1</div>\`
+})
+
+app.component('alert2',{
+  template:\`<div class="alert alert-warning">元件模板2</div>\`
+})
+
+app.mount("#app");
+\`\`\`
+\`v-is裡面讀的是字串\`
+
+-----------------------------------------------
+## v-is＋table
+### 使用情境：在html結構下<tbody>裡只接受<tr>，因此<table-row>會跑版
+\`\`\`html
+<div id="app">
+  <table>
+    <thead>
+      <tr>
+        <td>標題</td>
+        <td>內容</td>
+      </tr>
+    </thead>
+    <tbody>
+      <table-row></table-row>
+    </tbody>
+  </table>
+</div>
+\`\`\`
+### 解決辦法：
+\`\`\`html
+<div id="app">
+  <table>
+    <thead>
+      <tr>
+        <td>標題</td>
+        <td>內容</td>
+      </tr>
+    </thead>
+    <tbody>
+      <tr v-is="'table-row'"></tr>
+    </tbody>
+  </table>
+</div>
+\`\`\`
+\`\`\`js
+const app = Vue.createApp({})
+
+app.component('table-row',{
+  template: \`
+    <tr>
+      <td>$</td>
+      <td>這是一段文字</td>
+    </tr>
+  \`
+})
+
+app.mount("#app");
+\`\`\``,__vite_glob_0_107=Object.freeze(Object.defineProperty({__proto__:null,default:Template___},Symbol.toStringTag,{value:"Module"})),UIUX_____=`---
+title: UIUX 核心觀念
 date: 2023-04-24
 tags: ["Design"]
 cover: 'img-cover-design.png'
@@ -15514,8 +15497,8 @@ cover: 'img-cover-design.png'
   * 誰是使用者
   * 他們的目標是什麼
   * 怎樣到達目標
-* 使用者旅程地圖`,__vite_glob_0_108=Object.freeze(Object.defineProperty({__proto__:null,default:UIUX____},Symbol.toStringTag,{value:"Module"})),VSCode_________=`---
-title: VSCode技巧+實用套件
+* 使用者旅程地圖`,__vite_glob_0_108=Object.freeze(Object.defineProperty({__proto__:null,default:UIUX_____},Symbol.toStringTag,{value:"Module"})),VSCode__________=`---
+title: VSCode 技巧 + 實用套件
 date: 2024-01-02
 tags: ["CSS"]
 cover: "img-cover-css.png"
@@ -15600,8 +15583,8 @@ cover: "img-cover-css.png"
 * 用法：安裝後，在編寫錯誤的英文單字底下，會自動顯示藍色波浪
 
 ### indent-rainbow
-* 說明：讓code縮排呈現彩虹`,__vite_glob_0_109=Object.freeze(Object.defineProperty({__proto__:null,default:VSCode_________},Symbol.toStringTag,{value:"Module"})),Vite___Vue3___Tailwind4_1__=`---
-title: Vite + Vue3 + Tailwind4.1環境
+* 說明：讓code縮排呈現彩虹`,__vite_glob_0_109=Object.freeze(Object.defineProperty({__proto__:null,default:VSCode__________},Symbol.toStringTag,{value:"Module"})),Vite___Vue3___Tailwind4_1___=`---
+title: Vite + Vue3 + Tailwind4.1 環境
 date: 2026-03-25
 tags: ["Vue3"]
 cover: "img-cover-vue3.png"
@@ -15694,1637 +15677,8 @@ $ npm run build
 ### 觀看專案：
 \`\`\`bash
 $ npm run preview
-\`\`\``,__vite_glob_0_110=Object.freeze(Object.defineProperty({__proto__:null,default:Vite___Vue3___Tailwind4_1__},Symbol.toStringTag,{value:"Module"})),Vue2___1____Vue=`---
-title: Vue2課程(1)：認識Vue
-date: 2021-06-01
-tags: ["Vue2"]
-cover: "img-cover-vue2.png"
----
-## 認識Vue
-* Vue.js是以資料狀態操作畫面，偏向MVVM軟體設計模式。
-
------------------------------------------------
-* MVVM(Model View ViewModel)
-* [視圖]→發送請求→[控制器]→[模型]→[資料庫]→回傳資料→[模型]→[控制器]→渲染→[視圖]
-
-|英文|Model|View|Controller|Database|
-|---|---|---|---|---|
-|中文|模型|視圖|控制器|資料庫|
-
------------------------------------------------
-* MVC(Model View Controller)
-* [視圖]←綁定→[資料聯繫器]→←[模型]
-
-|英文|Model|View|ViewModel|
-|---|---|---|---|
-|中文|模型|視圖|資料聯繫器|
-
------------------------------------------------
-## 生命週期
-|英文|中文|說明|
-|---|---|---|
-||開始創建|
-|beforeCreate|準備載入資料|
-||數據觀測建立|
-|created|載入資料|要載入AJAX要在這階段之後|
-||編譯模板|
-|beforeMount|準備繪製元件|
-||模板建立完成|
-|mounted|繪製元件|要操作DOM元素要在這階段之後|
-||資料變動|
-|updated|更新資料時觸發|
-|activated||有\\<keep-alive>時才會觸發|
-|deactivated||有\\<keep-alive>時才會觸發|
-|beforeDestroy|準備移除資料|
-||移除觀測、子元件、監聽事件|
-|destroyed|移除資料|`,__vite_glob_0_111=Object.freeze(Object.defineProperty({__proto__:null,default:Vue2___1____Vue},Symbol.toStringTag,{value:"Module"})),Vue2___10________=`---
-title: Vue2課程(9)：修飾符總整理
-date: 2021-06-09
-tags: ["Vue2"]
-cover: "img-cover-vue2.png"
----
-## 表單修飾符
-|修飾符|說明|
-|---|---|
-|.lazy|離開輸入框時，才會顯示綁定的文字|
-|.number|能讓輸入框的數字轉換成Number型別|
-|.trim|能讓輸入的文字與預設文字中間無空白|
-
------------------------------------------------
-* 使用事件修飾符lazy，在輸入當下不會即時顯示變化，除非離開焦點時。
-\`\`\`html
-<div id="app">
-  <input type="text" v-model.lazy="apple">
-  {{apple}}
-</div>
-\`\`\`
-\`\`\`js
-const app = new Vue({
-  el: '#app',
-  data:{
-    apple: '蘋果'
-  }
-});
-\`\`\`
-
------------------------------------------------
-* 使用事件修飾符number，可以讓原本輸入框的值變成number型別。
-\`\`\`html
-<div id="app">
-  <input type="text" v-model.number="price">
-  {{ typeof(price) }}{{ price }}
-</div>
-\`\`\`
-\`\`\`js
-const app = new Vue({
-  el: '#app',
-  data:{
-    price: 20
-  }
-});
-\`\`\`
-
------------------------------------------------
-* 使用事件修飾符trim，可以自動去除頭尾空白字元
-\`\`\`html
-<div id="app">
-  <input type="text" v-model.trim="price">
-  {{ apple }}
-</div>
-\`\`\`
-\`\`\`js
-const app = new Vue({
-  el: '#app',
-  data:{
-    apple: ' 青森蘋果  '
-  }
-});
-\`\`\`
-
------------------------------------------------
-## 事件修飾符
-
-|修飾符|說明|如同|
-|---|---|---|
-|無使用|先觸發自己，再觸發外層|
-|.capture|先觸發外層，再觸發自己|
-|.stop|只觸發自己|event.stopPropagation()|
-|.self|只觸發自己|
-|.once|只觸發一次|
-|.prevent|取消預設事件|event.preventDefault()|
-
------------------------------------------------
-* 正常情況：點擊蘋果時先觸發自己在觸發外層。
-\`\`\`html
-<div id="app">
-  <ul @click="showAlert('外層')">
-    <li @click="showAlert('蘋果')">蘋果</li>
-  </ul>
-</div>
-\`\`\`
-\`\`\`js
-const app = new Vue({
-  el: '#app',
-  methods: {
-    showAlert: function(name){
-      alert("你成功觸發了"+name);
-    }
-  }
-});
-\`\`\`
-
------------------------------------------------
-* 當外層使用capture時：點擊蘋果時先觸發外層在觸發自己。
-\`\`\`html
-<div id="app">
-  <ul @click.capture="showAlert('外層')">
-    <li @click.capture="showAlert('蘋果')">蘋果</li>
-  </ul>
-</div>
-\`\`\`
-\`\`\`js
-const app = new Vue({
-  el: '#app',
-  methods: {
-    showAlert: function(name){
-      alert("你成功觸發了"+name);
-    }
-  }
-});
-\`\`\`
-
------------------------------------------------
-* 當使用stop時：點擊蘋果可以阻止事件冒泡。
-\`\`\`html
-<div id="app">
-  <ul @click.stop="showAlert('外層')">
-    <li @click.stop="showAlert('蘋果')">蘋果</li>
-  </ul>
-</div>
-\`\`\`
-\`\`\`js
-const app = new Vue({
-  el: '#app',
-  methods: {
-    showAlert: function(name){
-      alert("你成功觸發了"+name);
-    }
-  }
-});
-\`\`\`
-
------------------------------------------------
-* 當使用self時：可個別獨立事件。
-\`\`\`html
-<div id="app">
-  <ul @click.self="showAlert('外層')">
-    <li @click.self="showAlert('蘋果')">蘋果</li>
-  </ul>
-</div>
-\`\`\`
-\`\`\`js
-const app = new Vue({
-  el: '#app',
-  methods: {
-    showAlert: function(name){
-      alert("你成功觸發了"+name);
-    }
-  }
-});
-\`\`\`
-
------------------------------------------------
-* 當使用once時：事件只能觸發一次。
-\`\`\`html
-<div id="app">
-  <ul @click.once="showAlert('外層')">
-    <li @click.once="showAlert('蘋果')">蘋果</li>
-  </ul>
-</div>
-\`\`\`
-\`\`\`js
-const app = new Vue({
-  el: '#app',
-  methods: {
-    showAlert: function(name){
-      alert("你成功觸發了"+name);
-    }
-  }
-});
-\`\`\`
-
------------------------------------------------
-## 按鍵修飾符
-
-|keycode|.13|.9|.8/.46|.27|.32|.38|.40|.37|.39|
-|---|---|---|---|---|---|---|---|---|---|
-|按鍵碼|.enter|.tab|.delete|.esc|.space|.up|.down|.left|.right|
-
-|keycode|||||
-|---|---|---|---|---|
-|系統鍵|.ctrl|.alt|.shift|.meta(window是:Win鍵(⊞)、Mac是command鍵(⌘))|
-
-\`\`\`html
-<div id="app">
-  <input type="text" placeholder="按下enter觸發" @keyup.13="showAlert">
-  <input type="text" placeholder="按下空白鍵觸發" @keyup.space="showAlert">
-  <input type="text" placeholder="按下shift+enter觸發" @keyup.shift.enter="showAlert">
-</div>
-\`\`\`
-\`\`\`js
-const app = new Vue({
-  el: '#app',
-  methods: {
-    showAlert: function(){
-      alert("你成功觸發了");
-    }
-  }
-});
-\`\`\`
-
------------------------------------------------
-## 滑鼠修飾符
-|修飾符|說明|
-|---|---|
-|.left|點擊滑鼠左鍵觸發|
-|.right|點擊滑鼠右鍵觸發|
-|.middle|點擊滑鼠中鍵(滾輪)觸發|
-
-\`\`\`html
-<div id="app">
-  <a href="#" @click.left="showAlert">用滑鼠左鍵點我</a>
-  <a href="#" @click.right="showAlert">用滑鼠右鍵點我</a>
-  <a href="#" @click.middle="showAlert">用滑鼠中鍵點我</a>
-</div>
-\`\`\`
-\`\`\`js
-const app = new Vue({
-  el: '#app',
-  methods: {
-    showAlert: function(){
-      alert("你成功觸發了");
-    }
-  }
-});
-\`\`\``,__vite_glob_0_112=Object.freeze(Object.defineProperty({__proto__:null,default:Vue2___10________},Symbol.toStringTag,{value:"Module"})),Vue2___2__Vue____=`---
-title: Vue2課程(2)：vue模板語法
-date: 2021-06-02
-tags: ["Vue2"]
-cover: "img-cover-vue2.png"
----
-## v-text
-* 使用\`v-text\`可將資料裡的"文字"帶入<標籤>，簡化寫法 **{{}}**。
-\`\`\`html
-<div id="app">
-  <p v-text="apple"></p>
-  <p>{{banana[0]}}</p>
-  <p>{{pineapple.name}}</p>
-</div>
-\`\`\`
-\`\`\`js
-const app = new Vue({
-  el: '#app',
-  data:{
-    apple: '蘋果',
-    banana: ['香蕉'],
-    pineapple:{
-      name:'鳳梨'
-    }
-  }
-});
-\`\`\`
-輸出結果：
-\`\`\`html
-<div id="app">
-  <p>蘋果</p>
-  <p>香蕉</p>
-  <p>鳳梨</p>
-</div>
-\`\`\`
-
------------------------------------------------
-* v-text + substring()截取過長自串
-\`\`\`html
-<div id="app">
-  <!-- 從第幾個開始擷取自串,截取到從前面數過來第幾個 -->
-  {{apple.substring(1,3)}}
-</div>
-\`\`\`
-\`\`\`js
-const app = new Vue({
-  el: '#app',
-  data:{
-    apple: '青森蘋果',
-  }
-});
-\`\`\`
-輸出結果：
-\`\`\`html
-<div id="app">
-  <p>森蘋</p>
-</div>
-\`\`\`
-
------------------------------------------------
-* 可以直接在{{}}內進行計算。
-\`\`\`html
-<div id="app">
-  <p>優惠價：<span>{{discount*100}}折</span>{{parseInt(price*discount)}}元</p>
-</div>
-\`\`\`
-\`\`\`js
-const app = new Vue({
-  el: '#app',
-  data:{
-    price: 360,
-    discount: 0.79,
-  }
-});
-\`\`\`
-輸出結果：
-\`\`\`html
-<div id="app">
-  <p>優惠價：<span>79折</span>284元</p>
-</div>
-\`\`\`
-
------------------------------------------------
-## v-html
-* 使用\`v-html\`可將資料裡的HTML帶入<標籤>。
-* 注意：不建議在網頁上任意使用v-html，因為會容易遭受XSS攻擊，例如:輸入框。
-\`\`\`html
-<p v-html="apple"></p>
-\`\`\`
-\`\`\`js
-const app = new Vue({
-  el: '#app',
-  data:{
-    apple:'<span class='apple'>蘋果</span>'
-  }
-});
-\`\`\`
-輸出結果：
-\`\`\`html
-<div id="app">
-  <p><span class="apple">蘋果</span></p>
-</div>
-\`\`\`
-
------------------------------------------------
-## v-if和v-show差異
-* v-show是用display:none去做切換，而v-if是直接讓DOM元素消失只留下註解。
-\`\`\`html
-<div id="app">
-  <p v-if="false">這段字要出現還是不出現？</p>
-  <p v-show="false">這段字要出現還是不出現？</p>
-</div>
-\`\`\`
-
------------------------------------------------
-* v-if、v-else適合用在只有兩種結果時
-\`\`\`html
-<div id="app">
-  <p v-if="showApple">蘋果</p>
-  <p v-else>香蕉</p>
-</div>
-\`\`\`
-\`\`\`js
-const app = new Vue({
-  el: '#app',
-  data:{
-    showApple: true
-  }
-});
-\`\`\`
-輸出結果：
-\`\`\`html
-<div id="app">
-  <p>蘋果</p>
-</div>
-\`\`\`
-
------------------------------------------------
-* v-if、v-else-if適合用在三種結果時
-\`\`\`html
-<div id="app">
-  <p v-if="showName == 'apple'">蘋果</p>
-  <p v-else-if="showName == 'banana'">香蕉</p>
-  <p v-else-if="showName == 'pineapple'">鳳梨</p>
-</div>
-\`\`\`
-\`\`\`js
-const app = new Vue({
-  el: '#app',
-  data:{
-    showName: 'pineapple'
-  }
-});
-\`\`\`
-輸出結果：
-\`\`\`html
-<div id="app">
-  <p>鳳梨</p>
-</div>
-\`\`\`
-
-`,__vite_glob_0_113=Object.freeze(Object.defineProperty({__proto__:null,default:Vue2___2__Vue____},Symbol.toStringTag,{value:"Module"})),Vue2___3__vFor____=`---
-title: Vue2課程(3)：v-for列印資料
-date: 2021-06-03
-tags: ["Vue2"]
-cover: "img-cover-vue2.png"
----
-## v-for
-* 使用 **v-for** 可用來迴圈渲染陣列或物件。
-* 常搭配 **index** 與 **:key** 使用，確保DOM更新效率。
-
------------------------------------------------
-* v-for陣列，第一個參數是item **每一筆資料**，第二個參數是index **索引位置** 。
-\`\`\`html
-<div id="app">
-  <ul>
-    <li v-for="(item, index) in fruits">{{ index }}{{ item.name }}</li>
-  </ul>
-</div>
-\`\`\`
-\`\`\`js
-const app = new Vue({
-  el:'#app',
-  data:{
-    fruits:[
-      {
-        name: '蘋果',
-        price: 20
-      },
-      {
-        name: '香蕉',
-        price: 15
-      },
-      {
-        name: '鳳梨',
-        price: 35
-      },
-    ]
-  }
-});
-\`\`\`
-輸出結果：
-\`\`\`html
-<div id="app">
-  <ul>
-    <li>0蘋果</li>
-    <li>1香蕉</li>
-    <li>2鳳梨</li>
-  </ul>
-</div>
-\`\`\`
-
------------------------------------------------
-* v-for列印陣列，並加上v-if條件判斷。
-\`\`\`html
-<div id="app">
-  <ul>
-    <li
-      v-for="(item, index) in fruits"
-      v-if="item.price <= 20">{{ item.name }}
-    </li>
-  </ul>
-</div>
-\`\`\`
-\`\`\`js
-const app = new Vue({
-  el:'#app',
-  data:{
-    fruits:[
-      {
-        name: '蘋果',
-        price: 20
-      },
-      {
-        name: '香蕉',
-        price: 15
-      },
-      {
-        name: '鳳梨',
-        price: 35
-      },
-    ]
-  }
-});
-\`\`\`
-輸出結果：
-\`\`\`html
-<div id="app">
-  <ul>
-    <li>蘋果</li>
-    <li>香蕉</li>
-  </ul>
-</div>
-\`\`\`
-
------------------------------------------------
-* v-for列印陣列，在input輸入資料進行查詢。
-\`\`\`html
-<div id="app">
-  <input type="text" v-model="filterText" @keyup.enter="filterData">
-  <p v-for="(item, index) in filterArray">{{ item.price }}元</p>
-</div>
-\`\`\`
-\`\`\`js
-const app = new Vue({
-  el:'#app',
-  data:{
-    filterText: '',
-    filterArray: [],
-    fruits:[
-      {
-        name: '蘋果',
-        price: 20
-      },
-      {
-        name: '香蕉',
-        price: 15
-      },
-      {
-        name: '鳳梨',
-        price: 35
-      },
-    ]
-  },
-  methods:{
-    filterData: function(){
-      this.filterArray = this.fruits.filter((item)=>{
-        return item.name == this.filterText
-      })
-    }
-  }
-});
-\`\`\`
-
------------------------------------------------
-* 使用Vue.set(target,key,value)強制修改v-for資料。
-\`\`\`html
-<div id="app">
-  <button type="button" @click="changeData">按鈕</button>
-  <ul>
-    <li v-for="(item, index) in fruits">{{ item.name }}{{ item.price }}元</li>
-  </ul>
-</div>
-\`\`\`
-\`\`\`js
-const app = new Vue({
-  el:'#app',
-  data:{
-    fruits:[
-    {
-      name: '蘋果',
-      price: 20
-    },
-    {
-      name: '香蕉',
-      price: 15
-    },
-    {
-      name: '鳳梨',
-      price: 35
-    },
-    ]
-  },
-  methods:{
-    changeData: function(){
-      //這段方法會無效
-      // this.fruits[0] = {
-      //   name: '青森蘋果',
-      //   price: 40
-      // }
-      Vue.set(this.fruits,0,{
-        name: '青森蘋果',
-        price: 40
-      })
-    }
-  }
-});
-\`\`\`
-輸出結果：
-\`\`\`html
-<div id="app">
-  <ul>
-    <li>青森蘋果40元</li>
-    <li>香蕉15元</li>
-    <li>鳳梨35元</li>
-  </ul>
-</div>
-\`\`\`
-
------------------------------------------------
-* v-for物件，第一個參數是value值， 第二個參數是key屬性名稱，第三個參數是index索引位置。
-\`\`\`html
-<div id="app">
-  <ul>
-    <li v-for="(value, key, index) in apple">{{value}}{{key}}{{index}}</li>
-  </ul>
-</div>
-\`\`\`
-\`\`\`js
-const app = new Vue({
-  el:'#app',
-  data:{
-    apple:{
-      name:'蘋果',
-      color: '紅色',
-      price: 20
-    }
-  }
-});
-\`\`\`
-輸出結果：
-\`\`\`html
-<div id="app">
-  <ul>
-    <li>蘋果name0</li>
-    <li>紅色color1</li>
-    <li>20price2</li>
-  </ul>
-</div>
-\`\`\`
-
------------------------------------------------
-* v-for純數字
-\`\`\`html
-<div id="app">
-  <ul>
-    <li v-for="item in 6">{{ item }}</li>
-  </ul>
-</div>
-\`\`\`
-輸出結果：
-\`\`\`html
-<div id="app">
-  <ul>
-    <li>1</li>
-    <li>2</li>
-    <li>3</li>
-    <li>4</li>
-    <li>5</li>
-    <li>6</li>
-  </ul>
-</div>
-\`\`\``,__vite_glob_0_114=Object.freeze(Object.defineProperty({__proto__:null,default:Vue2___3__vFor____},Symbol.toStringTag,{value:"Module"})),Vue2___4__vOn____=`---
-title: Vue2課程(4)：v-on綁定事件
-date: 2021-06-04
-tags: ["Vue2"]
-cover: "img-cover-vue2.png"
----
-## v-on
-* 使用\`v-on\`可增加使用者事件，例如滑鼠點擊、按下鍵盤等，簡化寫法\`@\`。
-\`\`\`html
-<div id="app">
-  <button type="button" v-on:click="addCount">按鈕</button>
-  {{ count }}
-</div>
-\`\`\`
-\`\`\`js
-const app = new Vue({
-  el:'#app',
-  data:{
-    count: 25
-  },
-  methods:{
-    addCount:function(){
-        this.count = this.count + 5;
-    }
-  }
-});
-\`\`\`
-
------------------------------------------------
-* 點擊按鈕並反轉文字。
-\`\`\`html
-<div id="app">
-  <button type="button" @click="reverseText">按鈕</button>
-  {{ apple }}
-</div>
-\`\`\`
-\`\`\`js
-const app = new Vue({
-  el: '#app',
-  data: {
-    apple: '青森蘋果',
-  },
-  methods:{
-    reverseText: function(){
-      //split讓'青森蘋果' ->> ['青', '森', '蘋', '果']
-      //reverse讓['青', '森', '蘋', '果'] ->> ['果', '蘋', '森', '青']
-      //join讓['果', '蘋', '森', '青'] ->> '果蘋森青'
-      this.apple = this.apple.split('').reverse().join('')
-    }
-  }
-});
-\`\`\`
-
------------------------------------------------
-* 使用事件修飾符，阻止a連結預設轉跳。
-\`\`\`html
-<div id="app">
-  <a href="http://yahoo.com/" @click.prevent="">前往Yahoo雅虎</a>
-</div>
-\`\`\`
-\`\`\`js
-const app = new Vue({
-  el: '#app',
-});
-\`\`\`
-
------------------------------------------------
-* 點擊刪除該筆資料
-\`\`\`html
-<div id="app">
-  <ul>
-    <li v-for="(item,index) in fruits">{{item}}
-      <button type="button" @click="removeData(index)">X</button>
-    </li>
-  </ul>
-</div>
-\`\`\`
-\`\`\`js
-const app = new Vue({
-  el: "#app",
-  data:{
-    fruits:["蘋果","香蕉","鳳梨","蓮霧"]
-  },
-  methods:{
-      removeData: function (index){
-        this.fruits.splice(index,1); //從第幾個開始刪除,刪除幾項
-      }
-  }
-});
-\`\`\``,__vite_glob_0_115=Object.freeze(Object.defineProperty({__proto__:null,default:Vue2___4__vOn____},Symbol.toStringTag,{value:"Module"})),Vue2___5__vModel____=`---
-title: Vue2課程(5)：v-model綁定表單
-date: 2021-06-05
-tags: ["Vue2"]
-cover: "img-cover-vue2.png"
----
-## v-model
-* 使用 **v-model** 可將表單與資料進行雙向綁定。
-
------------------------------------------------
-* input輸入框
-\`\`\`html
-<div id="app">
-  <input type="text" v-model="apple">
-  {{apple}}
-</div>
-\`\`\`
-\`\`\`js
-const app = new Vue({
-  el: '#app',
-  data:{
-    apple: '蘋果'
-  }
-});
-\`\`\`
-輸出結果：
-\`\`\`html
-<div id="app">
-  <input type="text" v-model="apple">
-  "蘋果"
-</div>
-\`\`\`
-
------------------------------------------------
-* 如果在輸出標籤上加上 **v-onec** 只綁定初次綁定v-model的值。
-\`\`\`html
-<div id="app">
-  <input type="text" v-model="apple">
-  <div v-once>{{ apple }}</div>
-</div>
-\`\`\`
-\`\`\`js
-const app = new Vue({
-  el: '#app',
-  data:{
-    apple: '蘋果'
-  }
-});
-\`\`\`
-
------------------------------------------------
-* 綁定textarea多行文字
-\`\`\`html
-<div id="app">
-  <textarea v-model="textAreaValue"></textarea>
-</div>
-\`\`\`
-\`\`\`js
-const app = new Vue({
-  el: '#app',
-  data:{
-    textAreaValue: '蘋果'
-  }
-});
-\`\`\`
-
------------------------------------------------
-* 綁定checkbox單選
-\`\`\`html
-<div id="app">
-  <input type="checkbox" v-model="isSubscription">是否訂閱電子報
-  {{ isSubscription }}
-</div>
-\`\`\`
-\`\`\`js
-const app = new Vue({
-  el: '#app',
-  data:{
-    isSubscription: false
-  }
-});
-\`\`\`
-
------------------------------------------------
-* 綁定checkbox單選，並改變原有true和false結果。
-\`\`\`html
-<div id="app">
-  <input type="checkbox" v-model="isSubscription" true-value="同意" false-value="取消">
-  {{ isSubscription }}訂閱電子報
-</div>
-\`\`\`
-\`\`\`js
-const app = new Vue({
-  el: '#app',
-  data:{
-    isSubscription: "同意"
-  }
-});
-\`\`\`
-
------------------------------------------------
-* 綁定checkbox多選
-* 一定要預先給在data定義好，並且給陣列，勾選的會加入到陣列裡。
-\`\`\`html
-<div id="app">
-  <input type="checkbox" name="favoriteFruit" v-model="checkboxValue" value="蘋果">蘋果
-  <input type="checkbox" name="favoriteFruit" v-model="checkboxValue" value="香蕉">香蕉
-  <input type="checkbox" name="favoriteFruit" v-model="checkboxValue" value="鳳梨">鳳梨
-  <br>
-  你選擇的是：{{ checkboxValue }}
-</div>  
-\`\`\`
-\`\`\`js
-const app = new Vue({
-  el: '#app',
-  data: {
-    checkboxValue: []
-  }
-})
-\`\`\`
-
------------------------------------------------
-* 綁定radio單選
-\`\`\`html
-<div id="app">
-  <input type="radio" name="favoriteFruit" v-model="radioValue" value="蘋果">蘋果
-  <input type="radio" name="favoriteFruit" v-model="radioValue" value="香蕉">香蕉
-  <input type="radio" name="favoriteFruit" v-model="radioValue" value="鳳梨">鳳梨
-  <br>
-  你選擇的是：{{ radioValue }}
-</div>  
-\`\`\`
-\`\`\`js
-const app = new Vue({
-  el: '#app',
-  data: {
-    radioValue: ''
-  }
-})
-\`\`\`
-
------------------------------------------------
-* 綁定select下拉選單
-\`\`\`html
-<div id="app">
-  <select v-model="selectValue">
-    <option value="" disabled >-- 請選擇 --</option>
-    <option value="蘋果">蘋果</option>
-    <option value="香蕉">香蕉</option>
-    <option value="鳳梨">鳳梨</option>
-  </select>
-  <br>
-  你選擇的是：{{ selectValue }}
-</div>  
-\`\`\`
-\`\`\`js
-const app = new Vue({
-  el: '#app',
-  data: {
-    selectValue: ''
-  }
-})
-\`\`\``,__vite_glob_0_116=Object.freeze(Object.defineProperty({__proto__:null,default:Vue2___5__vModel____},Symbol.toStringTag,{value:"Module"})),Vue2___6__vBind______=`---
-title: Vue2課程(6)：v-bind動態切換屬性
-date: 2021-06-06
-tags: ["Vue2"]
-cover: "img-cover-vue2.png"
----
-## v-bind
-* 使用\`v-bind\`可以動態載入屬性資料，縮寫：\`:\`。
-
------------------------------------------------
-* 將圖片路徑綁定動態資料
-\`\`\`html
-<div id="app">
-  <img :src="imgSrc" :style="imgFluid" alt="">
-</div>
-\`\`\`
-\`\`\`js
-const app = new Vue({
-  el:'#app',
-  data:{
-    imgUrl: 'https://images.unsplash.com/photo-1479568933336-ea01829af8de?ixlib=rb-0.3.5&ixid=eyJhcHBfaWQiOjEyMDd9&s=d9926ef56492b20aea8508ed32ec6030&auto=format&fit=crop&w=2250&q=80',
-    imgFluid: 'max-width:100%;height:auto'
-  }
-});
-\`\`\`
-輸出結果：
-\`\`\`html
-<div id="app">
-  <img src="https://images.unsplash.com/photo-1479568933336-ea01829af8de?ixlib=rb-0.3.5&ixid=eyJhcHBfaWQiOjEyMDd9&s=d9926ef56492b20aea8508ed32ec6030&auto=format&fit=crop&w=2250&q=80" alt="" style="max-width: 100%; height: auto;">
-</div>
-\`\`\`
------------------------------------------------
-* 動態綁定樣式，並用三元判斷式切換。
-\`\`\`html
-<div id="app">
-  <button
-    type="button"
-    :class="{ 'active': isClick }"
-    @click="isClick=!isClick">按鈕
-  </button>
-</div>
-\`\`\`
-\`\`\`js
-const app = new Vue({
-  el: '#app',
-  data:{
-    isClick: false
-  }
-});
-\`\`\`
-\`\`\`css
-.active{
-  background-color: red;
-}
-\`\`\`
-
------------------------------------------------
-* 選擇radio，切換style樣式(必須用小駝峯方式撰寫)。
-\`\`\`html
-<div id="app">
-  <input type="radio" v-model="color" value="red">紅色
-  <input type="radio" v-model="color" value="blue">藍色
-  <p :style="{'backgroundColor':color}">控制我的背景顏色</p>
-</div>
-\`\`\`
-\`\`\`js
-const app = new Vue({
-  el: '#app',
-  data:{
-    color: 'blue'
-  }
-});
-\`\`\`
-
------------------------------------------------
-* 勾選checkbox，切換style樣式。
-\`\`\`html
-<div id="app">
-  <input type="checkbox" v-model="isActive">
-  <p :style="{ backgroundColor:isActive? 'red':'' }">勾選後文字背景變紅色</p>
-</div>
-\`\`\`
-\`\`\`js
-const app = new Vue({
-  el: '#app',
-  data:{
-    isActive: false
-  }
-});
-\`\`\``,__vite_glob_0_117=Object.freeze(Object.defineProperty({__proto__:null,default:Vue2___6__vBind______},Symbol.toStringTag,{value:"Module"})),Vue2___7__Computed____=`---
-title: Vue2課程(7)：Computed自動計算
-date: 2021-06-07
-tags: ["Vue2"]
-cover: "img-cover-vue2.png"
----
-## computed
-* 使用 **computed** 可建立計算後的資料，有快取機制。
-* **computed** 是在監控資料更動後，重新運算結果呈現於畫面上。
-
------------------------------------------------
-* 直接計算出總價
-\`\`\`html
-<div id="app">
-  總計：{{ totalPrice }} <!-- 70 -->
-</div>
-\`\`\`
-\`\`\`js
-const app = new Vue({
-  el: '#app',
-  data:{
-    fruits:[
-      {
-        name: '蘋果',
-        price: 20
-      },
-      {
-        name: '香蕉',
-        price: 15
-      },
-      {
-        name: '鳳梨',
-        price: 35
-      },
-    ]
-  },
-  computed: {
-    totalPrice: function(){
-      return this.fruits.reduce((acc,val)=>{
-        return acc + val.price
-      },0)
-    }
-  }
-});
-\`\`\`
-
------------------------------------------------
-* 搜尋資料名稱，自動顯示對應價錢。
-\`\`\`html
-<div id="app">
-  <input type="text" v-model="filterText">
-  <p v-for="item in filterArray">{{ item.price }}元</p>
-</div>
-\`\`\`
-\`\`\`js
-const app = new Vue({
-  el:'#app',
-  data:{
-    filterText: '',
-    fruits:[
-      {
-        name: '蘋果',
-        price: 20
-      },
-      {
-        name: '香蕉',
-        price: 15
-      },
-      {
-        name: '鳳梨',
-        price: 35
-      },
-    ]
-  },
-  computed:{
-    filterArray: function(){
-      return this.fruits.filter((item)=>{
-        return item.name == this.filterText
-      })
-    }
-  }
-});
-\`\`\`
-
------------------------------------------------
-* 時間格式化。
-\`\`\`html
-<div id="app">
-  {{ formatDate }}
-</div>
-\`\`\`
-\`\`\`js
-const app = new Vue({
-  el:'#app',
-  computed:{
-    formatDate: function(){
-      let nowDate = new Date();
-      let yyyy = nowDate.getFullYear();
-      let mm = String(nowDate.getMonth() + 1).padStart(2, '0');
-      let dd = String(nowDate.getDate()).padStart(2, '0');
-      return \`今天是，\${yyyy}年\${mm}月\${dd}日\`
-    }
-  }
-});
-\`\`\``,__vite_glob_0_118=Object.freeze(Object.defineProperty({__proto__:null,default:Vue2___7__Computed____},Symbol.toStringTag,{value:"Module"})),Vue2___8__Watch____=`---
-title: Vue2課程(8)：Watch監控資料
-date: 2021-06-08
-tags: ["Vue2"]
-cover: "img-cover-vue2.png"
----
-## watch
-* 使用 **watch** 可監聽資料變化並執行動作。
-* 適合用在非同步操作或副作用處理（例如 API 呼叫）。
-
------------------------------------------------
-* 監控資料變化，並在三秒後進行修改。
-\`\`\`html
-<div id="app">
-  <button type="button" @click="apple = '香蕉'">按鈕</button>
-  {{ apple }}
-</div>
-\`\`\`
-\`\`\`js
-const app = new Vue({
-  el:'#app',
-  data:{
-    apple: '蘋果'
-  },
-  watch:{
-    apple: function(){
-      setTimeout(()=>{
-        this.apple = '蘋果'
-      },3000)
-    }
-  }
-});
-\`\`\``,__vite_glob_0_119=Object.freeze(Object.defineProperty({__proto__:null,default:Vue2___8__Watch____},Symbol.toStringTag,{value:"Module"})),Vue2___9_____=`---
-title: Vue2課程(9)：元件化
-date: 2021-06-09
-tags: ["Vue2"]
-cover: 'img-cover-vue2.png'
----
-## 元件化
-* 若沒有元件化時，點擊按鈕改變同一個資料。
-\`\`\`html
-<div id="app">
-  <button type="button" @click="counter++">{{ counter }}按鈕</button>
-  <button type="button" @click="counter++">{{ counter }}按鈕</button>
-</div>
-\`\`\`
-\`\`\`js
-const app = new Vue({
-  el: '#app',
-  data:{
-    counter: 0
-  }
-});
-\`\`\`
-
------------------------------------------------
-* 元件化可以讓資料都個別獨立。
-\`\`\`html
-<div id="app">
-  <counter-button></counter-button>
-  <counter-button></counter-button>
-</div>
-\`\`\`
-\`\`\`js
-Vue.component('counterButton',{
-  data: function(){
-    return{
-      counter: 0
-    }
-  },
-  template:\`<button type="button" @click="counter++">{{ counter }}按鈕</button>\`
-})
-
-const app = new Vue({
-  el: '#app'
-});
-\`\`\`
-
-
-
-
-
-
-
-
-
-
------------------------------------------------
-## vue + ajax 載入api資料(一串純文字)
-\`\`\`html
-<div id="app">
-  <p>{{text}}</p>
-</div>
-\`\`\`
-\`\`\`js
-const app = new Vue({
-  el: "#app",
-  data:{
-    text: "這是預載入之前的文字"
-  },
-  ready: function(){
-    $.ajax({
-      url: "https://awiclass.monoame.com/api/command.php?type=get&name=notifydata",
-      success: function(item){
-        app.text = item;
-      }
-    })
-  }
-});
-\`\`\`
-### 輸出結果：
-\`\`\`html
-<div id="app">
-  <p>哈囉!! 這邊是你用AJAX載入的純文字公告!!</p>
-</div>
-\`\`\`
-
------------------------------------------------
-## vue + ajax 載入api資料(JSON)
-\`\`\`html
-<div id="app">
-  <h5 v-if="items.length==0">資料載入中...</h5>
-  <ul>
-    <li v-for="item in items">{{item.name}}\${{item.price}}</li>
-  </ul>
-</div>
-\`\`\`
-\`\`\`js
-const app = new Vue({
-  el: "#app",
-  data:{
-    items: []
-  },
-  ready: function(){
-    $.ajax({
-      url: "https://awiclass.monoame.com/api/command.php?type=get&name=itemdata",
-      success: function(item){
-        app.items = JSON.parse(item);
-      }
-    })
-  }
-});
-\`\`\`
-\`JSON.parse()是將JSON格式的字串解析為JavaScript物件或陣列\`
-
------------------------------------------------
-## vue + ajax + new Date()日期格式計算
-* 若要計算出「倒數剩餘天數」，利用開始時間-結束時間
-\`\`\`html
-<div id="app">
-  <div v-for="item in classDate">
-    <div>剩{{ remainingDays }}天</div>
-  </div>
-</div>
-\`\`\`
-\`\`\`js
-const app = new Vue({
-    el: '#app',
-    data:{
-        classDate: [],
-    },
-    ready: function(){
-        $.ajax({
-            url: "https://awiclass.monoame.com/api/command.php?type=get&name=hahowdata",
-            success: function(item){
-                app.classDate = JSON.parse(item);
-            }
-        })
-    },
-    computed: {
-        remainingDays: function(){
-            for (let i=0;i<this.classDate.length;i++){
-                return parseInt((new Date(this.classDate[i].proposalDueTime) - new Date(this.classDate[i].incubateTime)) / (1000 * 60 * 60 * 24));
-            }
-        }
-    }
-});
-\`\`\`
-\`將物件的日期格式使用new Date()即可相減做計算，將得到的值/毫秒(1000)/分鐘(60)/小時(60)/天(24)，最後再用parseInt()取得正整數\``,__vite_glob_0_120=Object.freeze(Object.defineProperty({__proto__:null,default:Vue2___9_____},Symbol.toStringTag,{value:"Module"})),Vue3___Font_Awesome_7____=`---
-title: Vue3 + Font Awesome 7 使用方法
-date: 2026-02-05
-tags: ['Vue3']
-cover: 'img-cover-vue3.png'
----
-
-#### 1.新增Vue組件
-
-\`\`\`bash
-npm install @fortawesome/vue-fontawesome@latest-3
-\`\`\`
-
-#### 2.加入SVG核心
-
-\`\`\`bash
-npm install @fortawesome/fontawesome-svg-core
-\`\`\`
-
-#### 3.使用SVG圖示包(免費)
-
-\`\`\`bash
-npm install @fortawesome/free-solid-svg-icons
-npm install @fortawesome/free-regular-svg-icons
-npm install @fortawesome/free-brands-svg-icons
-\`\`\`
-
-#### 4.在main.js使用SVG圖標包新增圖標
-
-\`\`\`js
-import { createApp } from 'vue';
-import App from './App.vue';
-
-/* 全域引用Font Awesome核心 */
-import { library } from '@fortawesome/fontawesome-svg-core';
-
-/* 全域引用Font Awesome元件 */
-import { FontAwesomeIcon } from '@fortawesome/vue-fontawesome';
-
-/* 自訂需要引入的icon(編輯) */
-/* 範例：fa-pencil，要寫成faPencil後面要引入的是solid還是... */
-import { faPencil } from '@fortawesome/free-solid-svg-icons';
-
-/* 加入到資料庫裡(不建議...all會很大) */
-library.add(faPencil);
-
-createApp(App).component('font-awesome-icon', FontAwesomeIcon).mount('#app');
-\`\`\`
-
-#### 5.開始使用元件
-
-\`\`\`vue
-<template>
-    <font-awesome-icon icon="fa-solid fa-pencil" />
-</template>
-\`\`\`
-
-#### 6.調整大小
-
-\`\`\`vue
-<template>
-    <font-awesome-icon
-        icon="fa-solid fa-pencil"
-        size="xs" />
-
-    /* 尺寸2xs~2xl */ /* 尺寸1x~10x */ /* 自動寬度widthAuto */
-</template>
-\`\`\`
-
-#### 7.旋轉或翻轉
-
-\`\`\`vue
-<template>
-    <font-awesome-icon
-        icon="fa-solid fa-coffee"
-        rotation="90" />
-    <font-awesome-icon
-        icon="fa-solid fa-coffee"
-        flip="horizontal" />
-    <font-awesome-icon
-        icon="fa-solid fa-coffee"
-        flip="vertical" />
-    <font-awesome-icon
-        icon="fa-solid fa-coffee"
-        flip="both" />
-</template>
-\`\`\`
-
-#### 8.自訂旋轉
-
-\`\`\`vue
-<template>
-    <font-awesome-icon
-        icon="fa-solid fa-coffee"
-        rotateBy
-        style="--fa-rotate-angle: 329deg" />
-</template>
-\`\`\`
-
-#### 9.動畫
-
-\`\`\`vue
-<template>
-    <font-awesome-icon
-        icon="fa-solid fa-heart"
-        beat />
-    <font-awesome-icon
-        icon="fa-solid fa-circle-info"
-        beat-fade />
-    <font-awesome-icon
-        icon="fa-solid fa-basketball"
-        bounce />
-    <font-awesome-icon
-        icon="fa-solid fa-exclamation-triangle"
-        fade />
-    <font-awesome-icon
-        icon="fa-solid fa-compact-disc"
-        flip />
-    <font-awesome-icon
-        icon="fa-solid fa-bell"
-        shake />
-    <font-awesome-icon
-        icon="fa-solid fa-cog"
-        spin />
-    <font-awesome-icon
-        icon="fa-solid fa-compass"
-        spin
-        spin-reverse />
-    <font-awesome-icon
-        icon="fa-solid fa-spinner"
-        spin-pulse />
-</template>
-\`\`\`
-
-資料來源：https://docs.fontawesome.com/web/use-with/vue/style
-`,__vite_glob_0_121=Object.freeze(Object.defineProperty({__proto__:null,default:Vue3___Font_Awesome_7____},Symbol.toStringTag,{value:"Module"})),Vue3_________GitHub_Pages=`---
-title: Vue3 + 將網站部署到GitHub Pages
-date: 2026-01-19
-tags: ['Vue3', 'GitHub']
-cover: 'img-cover-vue3.png'
----
-
-## 在Github建立新的Repository
-
-1. 建立\`repository\`時，網址為\`帳號\`/\`專案名稱\`
-2. 若已經在\`VSCode\`，建立了\`git\`檔，可以選擇推送儲存庫
-
-### 推送儲存庫指令：
-
-\`\`\`bash
-git remote add origin https://github.com/帳號/vuetest.git
-git branch -M main
-git push -u origin main
-\`\`\`
-
-3. 在專案中的終端機輸入以上指令，並且授權github允許存取vscode
-4. 回到github重整頁面，可以看到資料已上傳
-
----
-
-## 將dist部署到GitHub Pages上
-
-1. 安裝\`gh-pages\`套件
-
-\`\`\`bash
-$ npm i gh-pages
-\`\`\`
-
-2. 新增\`部署\`指令，到\`package.json\`
-
-\`\`\`js
-"scripts": {
-  "dev": "vite",
-  "build": "vite build",
-  "preview": "vite preview",
-  "deploy": "vite build && gh-pages -d dist"
-},
-\`\`\`
-
-\`gh-pages -d dist\`指令表示將dist部署
-
-3. 此時若直接部署到\`github\`上，會因為網址不對而無法正常顯示，所以我們必須要再設定基本路徑：
-   新增\`base\`讓名稱跟\`帳號\`/\`vuetest\`相同
-
-\`\`\`js
-//vite.config.js
-
-export default defineConfig({
-    base: '/vuetest/',
-});
-\`\`\`
-`,__vite_glob_0_122=Object.freeze(Object.defineProperty({__proto__:null,default:Vue3_________GitHub_Pages},Symbol.toStringTag,{value:"Module"})),Vue3_emit______=`---
-title: Vue3 emit資料由內傳外
-date: 2026-03-30
-tags: ["Vue3"]
-cover: "img-cover-vue3.png"
----
-## 內層按鈕改變外層標題
-
-* 口訣：前內後外
-
-\`\`\`vue
-//Button.vue
-
-<template>
-  <button type="button" @click="emitTitle()">按鈕</button>
-</template>
-
-
-<script setup>
-import { ref } from 'vue';
-
-const emit = defineEmits(['editTitle']) // 定義事件名稱
-
-const title = ref("這是要傳的標題");
-
-const emitTitle = ()=> {
-  emit('emitTitle',title.value); // 傳遞事件名稱, 參數
-}
-<\/script>
-\`\`\`
-外層接收：
-\`\`\`vue
-//ProductsView.vue
-
-<template>
-  <h2>{{ pageTitle }}</h2>
-  <Button @emitTitle="editTitle()"></Button>
-</template>
-
-
-<script setup>
-import { ref } from 'vue';
-import Button from '@/component/Button.vue'
-
-const pageTitle = ref("關於我們");
-
-const editTitle = (newTitle)=> {
-  pageTitle.value = newTitle
-}
-<\/script>
-\`\`\``,__vite_glob_0_123=Object.freeze(Object.defineProperty({__proto__:null,default:Vue3_emit______},Symbol.toStringTag,{value:"Module"})),Vue3_props______=`---
-title: Vue3 props資料由外傳內
-date: 2026-03-30
-tags: ["Vue3"]
-cover: "img-cover-vue3.png"
----
-## 把卡片資料由外傳入內
-
-* 口訣：前內後外
-  * content 是內層接收名稱
-  * cardData 是外層傳遞名稱
-* html屬性命名都是小駝峰
-\`\`\`vue
-//ProductsView.vue
-
-<template>
-  <Card :content="cardData"></Card>
-</template>
-
-<script setup>
-import { ref } from 'vue';
-import Card from '@/component/Card.vue';
-
-const cardData = ref({
-  imgUrl: 'https://plus.unsplash.com/premium_photo-1668367779826-afc94d000060?q=80&w=2634&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
-  title: '卡片標題',
-  content: '卡片內容',
-  link: 'https://www.youtube.com/' 
-})
-<\/script>
-\`\`\`
-內層接收：
-\`\`\`vue
-//Card.vue
-
-<template>
-  <div class="card" style="width: 18rem;">
-    <img :src="content.imgUrl" class="card-img-top">
-    <div class="card-body">
-      <h5 class="card-title">{{ content.title }}</h5>
-      <p class="card-text">{{ content.content }}</p>
-      <a href="content.link" class="btn btn-primary">Go somewhere</a>
-    </div>
-  </div>
-</template>
-
-<script setup>
-import Card from '@/component/Card.vue';
-
-defineProps(['content'])
-
-//也可寫成
-// const props = defineProps(['content']);
-<\/script>
-\`\`\``,__vite_glob_0_124=Object.freeze(Object.defineProperty({__proto__:null,default:Vue3_props______},Symbol.toStringTag,{value:"Module"})),Vue3_Swiper__=`---
-title: Vue3+Swiper輪播
-date: 2026-02-03
-tags: ["Vue3"]
-cover: "img-cover-vue3.png"
----
-
-1.安裝swiper
-\`\`\`bash
-npm i swiper
-\`\`\`
-
-2.建立元件
-\`\`\`vue
-<template>
-    <Swiper
-        :modules="modules"
-        :autoplay="{ delay: 1000, disableOnInteraction: false }">
-        <SwiperSlide>
-            <img src="/images/hexagon.jpg" alt="" />
-        </SwiperSlide>
-        <SwiperSlide>
-            <img src="/images/sphere.jpg" alt="" />
-        </SwiperSlide>
-        <SwiperSlide>
-            <img src="/images/triangle.jpg" alt="" />
-        </SwiperSlide>
-    </Swiper>
-</template>
-
-<script setup>
-import { Autoplay } from 'swiper/modules'
-import { Swiper, SwiperSlide } from 'swiper/vue';
-
-import 'swiper/css';
-
-const modules = [ Autoplay ]
-<\/script>
-\`\`\``,__vite_glob_0_125=Object.freeze(Object.defineProperty({__proto__:null,default:Vue3_Swiper__},Symbol.toStringTag,{value:"Module"})),Vue________$1=`---
-title: 元件的切換與插槽
+\`\`\``,__vite_glob_0_110=Object.freeze(Object.defineProperty({__proto__:null,default:Vite___Vue3___Tailwind4_1___},Symbol.toStringTag,{value:"Module"})),Vue_________$1=`---
+title: Vue 元件的切換與插槽
 date: 2021-06-09
 tags: ["Vue2"]
 cover: 'img-cover-vue2.png'
@@ -17491,8 +15845,8 @@ let app =new Vue({
 //．芭樂
 //．鳳梨
 \`\`\`
-\`若不想讓元件的標籤被取代，可以使用\\<template>\``,__vite_glob_0_126=Object.freeze(Object.defineProperty({__proto__:null,default:Vue________$1},Symbol.toStringTag,{value:"Module"})),Vue________=`---
-title: 元件的建立與傳值
+\`若不想讓元件的標籤被取代，可以使用\\<template>\``,__vite_glob_0_111=Object.freeze(Object.defineProperty({__proto__:null,default:Vue_________$1},Symbol.toStringTag,{value:"Module"})),Vue_________=`---
+title: Vue 元件的建立與傳值
 date: 2021-06-08
 tags: ["Vue2"]
 cover: 'img-cover-vue2.png'
@@ -17863,8 +16217,8 @@ let app =new Vue({
     }
   }
 });
-\`\`\``,__vite_glob_0_127=Object.freeze(Object.defineProperty({__proto__:null,default:Vue________},Symbol.toStringTag,{value:"Module"})),Vue______$1=`---
-title: Vue切換應用方法
+\`\`\``,__vite_glob_0_112=Object.freeze(Object.defineProperty({__proto__:null,default:Vue_________},Symbol.toStringTag,{value:"Module"})),Vue_______$1=`---
+title: Vue 切換應用方法
 date: 2021-06-05
 tags: ["Vue2"]
 cover: 'img-cover-vue2.png'
@@ -18095,8 +16449,8 @@ let app = new Vue({
     ]
   }
 });
-\`\`\``,__vite_glob_0_128=Object.freeze(Object.defineProperty({__proto__:null,default:Vue______$1},Symbol.toStringTag,{value:"Module"})),Vue_Devtools__=`---
-title: Vue的Devtools安裝
+\`\`\``,__vite_glob_0_113=Object.freeze(Object.defineProperty({__proto__:null,default:Vue_______$1},Symbol.toStringTag,{value:"Module"})),Vue___Devtools___=`---
+title: Vue 的 Devtools 安裝
 date: 2021-06-10
 tags: ["Vue2"]
 cover: "img-cover-vue2.png"
@@ -18119,8 +16473,8 @@ cover: "img-cover-vue2.png"
 
 -----------------------------------------------
 5. 在Chrome右上角Vue小圖示有亮起顏色的時候，右鍵→檢查，就可以看到開發者工具最後面出現"Vue"。
-![圖片](./images/VueDevtools安裝/VueDevtools安裝-5.png)`,__vite_glob_0_129=Object.freeze(Object.defineProperty({__proto__:null,default:Vue_Devtools__},Symbol.toStringTag,{value:"Module"})),Vue_Table___Bootstrap__=`---
-title: Vue的Table排序(Bootstrap版)
+![圖片](./images/VueDevtools安裝/VueDevtools安裝-5.png)`,__vite_glob_0_114=Object.freeze(Object.defineProperty({__proto__:null,default:Vue___Devtools___},Symbol.toStringTag,{value:"Module"})),Vue___Table____Bootstrap___=`---
+title: Vue 的 Table 排序(Bootstrap 版)
 date: 2021-06-07
 tags: ["Vue2","Bootstrap"]
 cover: 'img-cover-vue2.png'
@@ -18354,8 +16708,8 @@ let app = new Vue({
     }
   }
 });
-\`\`\``,__vite_glob_0_130=Object.freeze(Object.defineProperty({__proto__:null,default:Vue_Table___Bootstrap__},Symbol.toStringTag,{value:"Module"})),Vue_Todolist_Bootstrap__=`---
-title: Vue的Todolist(Bootstrap版)
+\`\`\``,__vite_glob_0_115=Object.freeze(Object.defineProperty({__proto__:null,default:Vue___Table____Bootstrap___},Symbol.toStringTag,{value:"Module"})),Vue___Todolist_Bootstrap___=`---
+title: Vue 的 Todolist(Bootstrap 版)
 date: 2021-06-03
 tags: ["Vue2","Bootstrap"]
 cover: 'img-cover-vue2.png'
@@ -18551,8 +16905,8 @@ let app = new Vue({
 
 -----------------------------------------------
 ## 補充說明
-[CodePen範例連結](https://codepen.io/jack842248/pen/mdOJNBB)`,__vite_glob_0_131=Object.freeze(Object.defineProperty({__proto__:null,default:Vue_Todolist_Bootstrap__},Symbol.toStringTag,{value:"Module"})),Vue_Todolist_____=`---
-title: Vue的Todolist(精簡版)
+[CodePen範例連結](https://codepen.io/jack842248/pen/mdOJNBB)`,__vite_glob_0_116=Object.freeze(Object.defineProperty({__proto__:null,default:Vue___Todolist_Bootstrap___},Symbol.toStringTag,{value:"Module"})),Vue___Todolist_____=`---
+title: Vue 的 Todolist(精簡版)
 date: 2021-06-02
 tags: ["Vue2"]
 cover: 'img-cover-vue2.png'
@@ -19049,8 +17403,8 @@ let app = new Vue({
 
 -----------------------------------------------
 ## 補充說明
-[CodePen範例連結](https://codepen.io/jack842248/pen/MWbYyKp)`,__vite_glob_0_132=Object.freeze(Object.defineProperty({__proto__:null,default:Vue_Todolist_____},Symbol.toStringTag,{value:"Module"})),Vue______=`---
-title: Vue進階應用方法
+[CodePen範例連結](https://codepen.io/jack842248/pen/MWbYyKp)`,__vite_glob_0_117=Object.freeze(Object.defineProperty({__proto__:null,default:Vue___Todolist_____},Symbol.toStringTag,{value:"Module"})),Vue_______=`---
+title: Vue 進階應用方法
 date: 2021-06-04
 tags: ["Vue2"]
 cover: 'img-cover-vue2.png'
@@ -19405,8 +17759,1697 @@ var app = new Vue({
     }
   }
 });
-\`\`\``,__vite_glob_0_133=Object.freeze(Object.defineProperty({__proto__:null,default:Vue______},Symbol.toStringTag,{value:"Module"})),Webpack____________=`---
-title: Webpack基本環境建置並渲染出畫面
+\`\`\``,__vite_glob_0_118=Object.freeze(Object.defineProperty({__proto__:null,default:Vue_______},Symbol.toStringTag,{value:"Module"})),Vue2____1_____Vue=`---
+title: Vue2 課程(1)：認識 Vue
+date: 2021-06-01
+tags: ["Vue2"]
+cover: "img-cover-vue2.png"
+---
+## 認識Vue
+* Vue.js是以資料狀態操作畫面，偏向MVVM軟體設計模式。
+
+-----------------------------------------------
+* MVVM(Model View ViewModel)
+* [視圖]→發送請求→[控制器]→[模型]→[資料庫]→回傳資料→[模型]→[控制器]→渲染→[視圖]
+
+|英文|Model|View|Controller|Database|
+|---|---|---|---|---|
+|中文|模型|視圖|控制器|資料庫|
+
+-----------------------------------------------
+* MVC(Model View Controller)
+* [視圖]←綁定→[資料聯繫器]→←[模型]
+
+|英文|Model|View|ViewModel|
+|---|---|---|---|
+|中文|模型|視圖|資料聯繫器|
+
+-----------------------------------------------
+## 生命週期
+|英文|中文|說明|
+|---|---|---|
+||開始創建|
+|beforeCreate|準備載入資料|
+||數據觀測建立|
+|created|載入資料|要載入AJAX要在這階段之後|
+||編譯模板|
+|beforeMount|準備繪製元件|
+||模板建立完成|
+|mounted|繪製元件|要操作DOM元素要在這階段之後|
+||資料變動|
+|updated|更新資料時觸發|
+|activated||有\\<keep-alive>時才會觸發|
+|deactivated||有\\<keep-alive>時才會觸發|
+|beforeDestroy|準備移除資料|
+||移除觀測、子元件、監聽事件|
+|destroyed|移除資料|`,__vite_glob_0_119=Object.freeze(Object.defineProperty({__proto__:null,default:Vue2____1_____Vue},Symbol.toStringTag,{value:"Module"})),Vue2____10________=`---
+title: Vue2 課程(10)：修飾符總整理
+date: 2021-06-10
+tags: ['Vue2']
+cover: 'img-cover-vue2.png'
+---
+
+## 表單修飾符
+
+| 修飾符  | 說明                               |
+| ------- | ---------------------------------- |
+| .lazy   | 離開輸入框時，才會顯示綁定的文字   |
+| .number | 能讓輸入框的數字轉換成Number型別   |
+| .trim   | 能讓輸入的文字與預設文字中間無空白 |
+
+---
+
+- 使用事件修飾符lazy，在輸入當下不會即時顯示變化，除非離開焦點時。
+
+\`\`\`html
+<div id="app">
+    <input
+        type="text"
+        v-model.lazy="apple" />
+    {{apple}}
+</div>
+\`\`\`
+
+\`\`\`js
+const app = new Vue({
+    el: '#app',
+    data: {
+        apple: '蘋果',
+    },
+});
+\`\`\`
+
+---
+
+- 使用事件修飾符number，可以讓原本輸入框的值變成number型別。
+
+\`\`\`html
+<div id="app">
+    <input
+        type="text"
+        v-model.number="price" />
+    {{ typeof(price) }}{{ price }}
+</div>
+\`\`\`
+
+\`\`\`js
+const app = new Vue({
+    el: '#app',
+    data: {
+        price: 20,
+    },
+});
+\`\`\`
+
+---
+
+- 使用事件修飾符trim，可以自動去除頭尾空白字元
+
+\`\`\`html
+<div id="app">
+    <input
+        type="text"
+        v-model.trim="price" />
+    {{ apple }}
+</div>
+\`\`\`
+
+\`\`\`js
+const app = new Vue({
+    el: '#app',
+    data: {
+        apple: ' 青森蘋果  ',
+    },
+});
+\`\`\`
+
+---
+
+## 事件修飾符
+
+| 修飾符   | 說明                   | 如同                    |
+| -------- | ---------------------- | ----------------------- |
+| 無使用   | 先觸發自己，再觸發外層 |
+| .capture | 先觸發外層，再觸發自己 |
+| .stop    | 只觸發自己             | event.stopPropagation() |
+| .self    | 只觸發自己             |
+| .once    | 只觸發一次             |
+| .prevent | 取消預設事件           | event.preventDefault()  |
+
+---
+
+- 正常情況：點擊蘋果時先觸發自己在觸發外層。
+
+\`\`\`html
+<div id="app">
+    <ul @click="showAlert('外層')">
+        <li @click="showAlert('蘋果')">蘋果</li>
+    </ul>
+</div>
+\`\`\`
+
+\`\`\`js
+const app = new Vue({
+    el: '#app',
+    methods: {
+        showAlert: function (name) {
+            alert('你成功觸發了' + name);
+        },
+    },
+});
+\`\`\`
+
+---
+
+- 當外層使用capture時：點擊蘋果時先觸發外層在觸發自己。
+
+\`\`\`html
+<div id="app">
+    <ul @click.capture="showAlert('外層')">
+        <li @click.capture="showAlert('蘋果')">蘋果</li>
+    </ul>
+</div>
+\`\`\`
+
+\`\`\`js
+const app = new Vue({
+    el: '#app',
+    methods: {
+        showAlert: function (name) {
+            alert('你成功觸發了' + name);
+        },
+    },
+});
+\`\`\`
+
+---
+
+- 當使用stop時：點擊蘋果可以阻止事件冒泡。
+
+\`\`\`html
+<div id="app">
+    <ul @click.stop="showAlert('外層')">
+        <li @click.stop="showAlert('蘋果')">蘋果</li>
+    </ul>
+</div>
+\`\`\`
+
+\`\`\`js
+const app = new Vue({
+    el: '#app',
+    methods: {
+        showAlert: function (name) {
+            alert('你成功觸發了' + name);
+        },
+    },
+});
+\`\`\`
+
+---
+
+- 當使用self時：可個別獨立事件。
+
+\`\`\`html
+<div id="app">
+    <ul @click.self="showAlert('外層')">
+        <li @click.self="showAlert('蘋果')">蘋果</li>
+    </ul>
+</div>
+\`\`\`
+
+\`\`\`js
+const app = new Vue({
+    el: '#app',
+    methods: {
+        showAlert: function (name) {
+            alert('你成功觸發了' + name);
+        },
+    },
+});
+\`\`\`
+
+---
+
+- 當使用once時：事件只能觸發一次。
+
+\`\`\`html
+<div id="app">
+    <ul @click.once="showAlert('外層')">
+        <li @click.once="showAlert('蘋果')">蘋果</li>
+    </ul>
+</div>
+\`\`\`
+
+\`\`\`js
+const app = new Vue({
+    el: '#app',
+    methods: {
+        showAlert: function (name) {
+            alert('你成功觸發了' + name);
+        },
+    },
+});
+\`\`\`
+
+---
+
+## 按鍵修飾符
+
+| keycode | .13    | .9   | .8/.46  | .27  | .32    | .38 | .40   | .37   | .39    |
+| ------- | ------ | ---- | ------- | ---- | ------ | --- | ----- | ----- | ------ |
+| 按鍵碼  | .enter | .tab | .delete | .esc | .space | .up | .down | .left | .right |
+
+| keycode |       |      |        |                                             |
+| ------- | ----- | ---- | ------ | ------------------------------------------- |
+| 系統鍵  | .ctrl | .alt | .shift | .meta(window是:Win鍵(⊞)、Mac是command鍵(⌘)) |
+
+\`\`\`html
+<div id="app">
+    <input
+        type="text"
+        placeholder="按下enter觸發"
+        @keyup.13="showAlert" />
+    <input
+        type="text"
+        placeholder="按下空白鍵觸發"
+        @keyup.space="showAlert" />
+    <input
+        type="text"
+        placeholder="按下shift+enter觸發"
+        @keyup.shift.enter="showAlert" />
+</div>
+\`\`\`
+
+\`\`\`js
+const app = new Vue({
+    el: '#app',
+    methods: {
+        showAlert: function () {
+            alert('你成功觸發了');
+        },
+    },
+});
+\`\`\`
+
+---
+
+## 滑鼠修飾符
+
+| 修飾符  | 說明                   |
+| ------- | ---------------------- |
+| .left   | 點擊滑鼠左鍵觸發       |
+| .right  | 點擊滑鼠右鍵觸發       |
+| .middle | 點擊滑鼠中鍵(滾輪)觸發 |
+
+\`\`\`html
+<div id="app">
+    <a
+        href="#"
+        @click.left="showAlert">
+        用滑鼠左鍵點我
+    </a>
+    <a
+        href="#"
+        @click.right="showAlert">
+        用滑鼠右鍵點我
+    </a>
+    <a
+        href="#"
+        @click.middle="showAlert">
+        用滑鼠中鍵點我
+    </a>
+</div>
+\`\`\`
+
+\`\`\`js
+const app = new Vue({
+    el: '#app',
+    methods: {
+        showAlert: function () {
+            alert('你成功觸發了');
+        },
+    },
+});
+\`\`\`
+`,__vite_glob_0_120=Object.freeze(Object.defineProperty({__proto__:null,default:Vue2____10________},Symbol.toStringTag,{value:"Module"})),Vue2____2__Vue_____=`---
+title: Vue2 課程(2)：Vue 模板語法
+date: 2021-06-02
+tags: ["Vue2"]
+cover: "img-cover-vue2.png"
+---
+## v-text
+* 使用\`v-text\`可將資料裡的"文字"帶入<標籤>，簡化寫法 **{{}}**。
+\`\`\`html
+<div id="app">
+  <p v-text="apple"></p>
+  <p>{{banana[0]}}</p>
+  <p>{{pineapple.name}}</p>
+</div>
+\`\`\`
+\`\`\`js
+const app = new Vue({
+  el: '#app',
+  data:{
+    apple: '蘋果',
+    banana: ['香蕉'],
+    pineapple:{
+      name:'鳳梨'
+    }
+  }
+});
+\`\`\`
+輸出結果：
+\`\`\`html
+<div id="app">
+  <p>蘋果</p>
+  <p>香蕉</p>
+  <p>鳳梨</p>
+</div>
+\`\`\`
+
+-----------------------------------------------
+* v-text + substring()截取過長自串
+\`\`\`html
+<div id="app">
+  <!-- 從第幾個開始擷取自串,截取到從前面數過來第幾個 -->
+  {{apple.substring(1,3)}}
+</div>
+\`\`\`
+\`\`\`js
+const app = new Vue({
+  el: '#app',
+  data:{
+    apple: '青森蘋果',
+  }
+});
+\`\`\`
+輸出結果：
+\`\`\`html
+<div id="app">
+  <p>森蘋</p>
+</div>
+\`\`\`
+
+-----------------------------------------------
+* 可以直接在{{}}內進行計算。
+\`\`\`html
+<div id="app">
+  <p>優惠價：<span>{{discount*100}}折</span>{{parseInt(price*discount)}}元</p>
+</div>
+\`\`\`
+\`\`\`js
+const app = new Vue({
+  el: '#app',
+  data:{
+    price: 360,
+    discount: 0.79,
+  }
+});
+\`\`\`
+輸出結果：
+\`\`\`html
+<div id="app">
+  <p>優惠價：<span>79折</span>284元</p>
+</div>
+\`\`\`
+
+-----------------------------------------------
+## v-html
+* 使用\`v-html\`可將資料裡的HTML帶入<標籤>。
+* 注意：不建議在網頁上任意使用v-html，因為會容易遭受XSS攻擊，例如:輸入框。
+\`\`\`html
+<p v-html="apple"></p>
+\`\`\`
+\`\`\`js
+const app = new Vue({
+  el: '#app',
+  data:{
+    apple:'<span class='apple'>蘋果</span>'
+  }
+});
+\`\`\`
+輸出結果：
+\`\`\`html
+<div id="app">
+  <p><span class="apple">蘋果</span></p>
+</div>
+\`\`\`
+
+-----------------------------------------------
+## v-if和v-show差異
+* v-show是用display:none去做切換，而v-if是直接讓DOM元素消失只留下註解。
+\`\`\`html
+<div id="app">
+  <p v-if="false">這段字要出現還是不出現？</p>
+  <p v-show="false">這段字要出現還是不出現？</p>
+</div>
+\`\`\`
+
+-----------------------------------------------
+* v-if、v-else適合用在只有兩種結果時
+\`\`\`html
+<div id="app">
+  <p v-if="showApple">蘋果</p>
+  <p v-else>香蕉</p>
+</div>
+\`\`\`
+\`\`\`js
+const app = new Vue({
+  el: '#app',
+  data:{
+    showApple: true
+  }
+});
+\`\`\`
+輸出結果：
+\`\`\`html
+<div id="app">
+  <p>蘋果</p>
+</div>
+\`\`\`
+
+-----------------------------------------------
+* v-if、v-else-if適合用在三種結果時
+\`\`\`html
+<div id="app">
+  <p v-if="showName == 'apple'">蘋果</p>
+  <p v-else-if="showName == 'banana'">香蕉</p>
+  <p v-else-if="showName == 'pineapple'">鳳梨</p>
+</div>
+\`\`\`
+\`\`\`js
+const app = new Vue({
+  el: '#app',
+  data:{
+    showName: 'pineapple'
+  }
+});
+\`\`\`
+輸出結果：
+\`\`\`html
+<div id="app">
+  <p>鳳梨</p>
+</div>
+\`\`\`
+
+`,__vite_glob_0_121=Object.freeze(Object.defineProperty({__proto__:null,default:Vue2____2__Vue_____},Symbol.toStringTag,{value:"Module"})),Vue2____3__vFor_____=`---
+title: Vue2 課程(3)：v-for 列印資料
+date: 2021-06-03
+tags: ["Vue2"]
+cover: "img-cover-vue2.png"
+---
+## v-for
+* 使用 **v-for** 可用來迴圈渲染陣列或物件。
+* 常搭配 **index** 與 **:key** 使用，確保DOM更新效率。
+
+-----------------------------------------------
+* v-for陣列，第一個參數是item **每一筆資料**，第二個參數是index **索引位置** 。
+\`\`\`html
+<div id="app">
+  <ul>
+    <li v-for="(item, index) in fruits">{{ index }}{{ item.name }}</li>
+  </ul>
+</div>
+\`\`\`
+\`\`\`js
+const app = new Vue({
+  el:'#app',
+  data:{
+    fruits:[
+      {
+        name: '蘋果',
+        price: 20
+      },
+      {
+        name: '香蕉',
+        price: 15
+      },
+      {
+        name: '鳳梨',
+        price: 35
+      },
+    ]
+  }
+});
+\`\`\`
+輸出結果：
+\`\`\`html
+<div id="app">
+  <ul>
+    <li>0蘋果</li>
+    <li>1香蕉</li>
+    <li>2鳳梨</li>
+  </ul>
+</div>
+\`\`\`
+
+-----------------------------------------------
+* v-for列印陣列，並加上v-if條件判斷。
+\`\`\`html
+<div id="app">
+  <ul>
+    <li
+      v-for="(item, index) in fruits"
+      v-if="item.price <= 20">{{ item.name }}
+    </li>
+  </ul>
+</div>
+\`\`\`
+\`\`\`js
+const app = new Vue({
+  el:'#app',
+  data:{
+    fruits:[
+      {
+        name: '蘋果',
+        price: 20
+      },
+      {
+        name: '香蕉',
+        price: 15
+      },
+      {
+        name: '鳳梨',
+        price: 35
+      },
+    ]
+  }
+});
+\`\`\`
+輸出結果：
+\`\`\`html
+<div id="app">
+  <ul>
+    <li>蘋果</li>
+    <li>香蕉</li>
+  </ul>
+</div>
+\`\`\`
+
+-----------------------------------------------
+* v-for列印陣列，在input輸入資料進行查詢。
+\`\`\`html
+<div id="app">
+  <input type="text" v-model="filterText" @keyup.enter="filterData">
+  <p v-for="(item, index) in filterArray">{{ item.price }}元</p>
+</div>
+\`\`\`
+\`\`\`js
+const app = new Vue({
+  el:'#app',
+  data:{
+    filterText: '',
+    filterArray: [],
+    fruits:[
+      {
+        name: '蘋果',
+        price: 20
+      },
+      {
+        name: '香蕉',
+        price: 15
+      },
+      {
+        name: '鳳梨',
+        price: 35
+      },
+    ]
+  },
+  methods:{
+    filterData: function(){
+      this.filterArray = this.fruits.filter((item)=>{
+        return item.name == this.filterText
+      })
+    }
+  }
+});
+\`\`\`
+
+-----------------------------------------------
+* 使用Vue.set(target,key,value)強制修改v-for資料。
+\`\`\`html
+<div id="app">
+  <button type="button" @click="changeData">按鈕</button>
+  <ul>
+    <li v-for="(item, index) in fruits">{{ item.name }}{{ item.price }}元</li>
+  </ul>
+</div>
+\`\`\`
+\`\`\`js
+const app = new Vue({
+  el:'#app',
+  data:{
+    fruits:[
+    {
+      name: '蘋果',
+      price: 20
+    },
+    {
+      name: '香蕉',
+      price: 15
+    },
+    {
+      name: '鳳梨',
+      price: 35
+    },
+    ]
+  },
+  methods:{
+    changeData: function(){
+      //這段方法會無效
+      // this.fruits[0] = {
+      //   name: '青森蘋果',
+      //   price: 40
+      // }
+      Vue.set(this.fruits,0,{
+        name: '青森蘋果',
+        price: 40
+      })
+    }
+  }
+});
+\`\`\`
+輸出結果：
+\`\`\`html
+<div id="app">
+  <ul>
+    <li>青森蘋果40元</li>
+    <li>香蕉15元</li>
+    <li>鳳梨35元</li>
+  </ul>
+</div>
+\`\`\`
+
+-----------------------------------------------
+* v-for物件，第一個參數是value值， 第二個參數是key屬性名稱，第三個參數是index索引位置。
+\`\`\`html
+<div id="app">
+  <ul>
+    <li v-for="(value, key, index) in apple">{{value}}{{key}}{{index}}</li>
+  </ul>
+</div>
+\`\`\`
+\`\`\`js
+const app = new Vue({
+  el:'#app',
+  data:{
+    apple:{
+      name:'蘋果',
+      color: '紅色',
+      price: 20
+    }
+  }
+});
+\`\`\`
+輸出結果：
+\`\`\`html
+<div id="app">
+  <ul>
+    <li>蘋果name0</li>
+    <li>紅色color1</li>
+    <li>20price2</li>
+  </ul>
+</div>
+\`\`\`
+
+-----------------------------------------------
+* v-for純數字
+\`\`\`html
+<div id="app">
+  <ul>
+    <li v-for="item in 6">{{ item }}</li>
+  </ul>
+</div>
+\`\`\`
+輸出結果：
+\`\`\`html
+<div id="app">
+  <ul>
+    <li>1</li>
+    <li>2</li>
+    <li>3</li>
+    <li>4</li>
+    <li>5</li>
+    <li>6</li>
+  </ul>
+</div>
+\`\`\``,__vite_glob_0_122=Object.freeze(Object.defineProperty({__proto__:null,default:Vue2____3__vFor_____},Symbol.toStringTag,{value:"Module"})),Vue2____4__vOn_____=`---
+title: Vue2 課程(4)：v-on 綁定事件
+date: 2021-06-04
+tags: ["Vue2"]
+cover: "img-cover-vue2.png"
+---
+## v-on
+* 使用\`v-on\`可增加使用者事件，例如滑鼠點擊、按下鍵盤等，簡化寫法\`@\`。
+\`\`\`html
+<div id="app">
+  <button type="button" v-on:click="addCount">按鈕</button>
+  {{ count }}
+</div>
+\`\`\`
+\`\`\`js
+const app = new Vue({
+  el:'#app',
+  data:{
+    count: 25
+  },
+  methods:{
+    addCount:function(){
+        this.count = this.count + 5;
+    }
+  }
+});
+\`\`\`
+
+-----------------------------------------------
+* 點擊按鈕並反轉文字。
+\`\`\`html
+<div id="app">
+  <button type="button" @click="reverseText">按鈕</button>
+  {{ apple }}
+</div>
+\`\`\`
+\`\`\`js
+const app = new Vue({
+  el: '#app',
+  data: {
+    apple: '青森蘋果',
+  },
+  methods:{
+    reverseText: function(){
+      //split讓'青森蘋果' ->> ['青', '森', '蘋', '果']
+      //reverse讓['青', '森', '蘋', '果'] ->> ['果', '蘋', '森', '青']
+      //join讓['果', '蘋', '森', '青'] ->> '果蘋森青'
+      this.apple = this.apple.split('').reverse().join('')
+    }
+  }
+});
+\`\`\`
+
+-----------------------------------------------
+* 使用事件修飾符，阻止a連結預設轉跳。
+\`\`\`html
+<div id="app">
+  <a href="http://yahoo.com/" @click.prevent="">前往Yahoo雅虎</a>
+</div>
+\`\`\`
+\`\`\`js
+const app = new Vue({
+  el: '#app',
+});
+\`\`\`
+
+-----------------------------------------------
+* 點擊刪除該筆資料
+\`\`\`html
+<div id="app">
+  <ul>
+    <li v-for="(item,index) in fruits">{{item}}
+      <button type="button" @click="removeData(index)">X</button>
+    </li>
+  </ul>
+</div>
+\`\`\`
+\`\`\`js
+const app = new Vue({
+  el: "#app",
+  data:{
+    fruits:["蘋果","香蕉","鳳梨","蓮霧"]
+  },
+  methods:{
+      removeData: function (index){
+        this.fruits.splice(index,1); //從第幾個開始刪除,刪除幾項
+      }
+  }
+});
+\`\`\``,__vite_glob_0_123=Object.freeze(Object.defineProperty({__proto__:null,default:Vue2____4__vOn_____},Symbol.toStringTag,{value:"Module"})),Vue2____5__vModel_____=`---
+title: Vue2 課程(5)：v-model 綁定表單
+date: 2021-06-05
+tags: ["Vue2"]
+cover: "img-cover-vue2.png"
+---
+## v-model
+* 使用 **v-model** 可將表單與資料進行雙向綁定。
+
+-----------------------------------------------
+* input輸入框
+\`\`\`html
+<div id="app">
+  <input type="text" v-model="apple">
+  {{apple}}
+</div>
+\`\`\`
+\`\`\`js
+const app = new Vue({
+  el: '#app',
+  data:{
+    apple: '蘋果'
+  }
+});
+\`\`\`
+輸出結果：
+\`\`\`html
+<div id="app">
+  <input type="text" v-model="apple">
+  "蘋果"
+</div>
+\`\`\`
+
+-----------------------------------------------
+* 如果在輸出標籤上加上 **v-onec** 只綁定初次綁定v-model的值。
+\`\`\`html
+<div id="app">
+  <input type="text" v-model="apple">
+  <div v-once>{{ apple }}</div>
+</div>
+\`\`\`
+\`\`\`js
+const app = new Vue({
+  el: '#app',
+  data:{
+    apple: '蘋果'
+  }
+});
+\`\`\`
+
+-----------------------------------------------
+* 綁定textarea多行文字
+\`\`\`html
+<div id="app">
+  <textarea v-model="textAreaValue"></textarea>
+</div>
+\`\`\`
+\`\`\`js
+const app = new Vue({
+  el: '#app',
+  data:{
+    textAreaValue: '蘋果'
+  }
+});
+\`\`\`
+
+-----------------------------------------------
+* 綁定checkbox單選
+\`\`\`html
+<div id="app">
+  <input type="checkbox" v-model="isSubscription">是否訂閱電子報
+  {{ isSubscription }}
+</div>
+\`\`\`
+\`\`\`js
+const app = new Vue({
+  el: '#app',
+  data:{
+    isSubscription: false
+  }
+});
+\`\`\`
+
+-----------------------------------------------
+* 綁定checkbox單選，並改變原有true和false結果。
+\`\`\`html
+<div id="app">
+  <input type="checkbox" v-model="isSubscription" true-value="同意" false-value="取消">
+  {{ isSubscription }}訂閱電子報
+</div>
+\`\`\`
+\`\`\`js
+const app = new Vue({
+  el: '#app',
+  data:{
+    isSubscription: "同意"
+  }
+});
+\`\`\`
+
+-----------------------------------------------
+* 綁定checkbox多選
+* 一定要預先給在data定義好，並且給陣列，勾選的會加入到陣列裡。
+\`\`\`html
+<div id="app">
+  <input type="checkbox" name="favoriteFruit" v-model="checkboxValue" value="蘋果">蘋果
+  <input type="checkbox" name="favoriteFruit" v-model="checkboxValue" value="香蕉">香蕉
+  <input type="checkbox" name="favoriteFruit" v-model="checkboxValue" value="鳳梨">鳳梨
+  <br>
+  你選擇的是：{{ checkboxValue }}
+</div>  
+\`\`\`
+\`\`\`js
+const app = new Vue({
+  el: '#app',
+  data: {
+    checkboxValue: []
+  }
+})
+\`\`\`
+
+-----------------------------------------------
+* 綁定radio單選
+\`\`\`html
+<div id="app">
+  <input type="radio" name="favoriteFruit" v-model="radioValue" value="蘋果">蘋果
+  <input type="radio" name="favoriteFruit" v-model="radioValue" value="香蕉">香蕉
+  <input type="radio" name="favoriteFruit" v-model="radioValue" value="鳳梨">鳳梨
+  <br>
+  你選擇的是：{{ radioValue }}
+</div>  
+\`\`\`
+\`\`\`js
+const app = new Vue({
+  el: '#app',
+  data: {
+    radioValue: ''
+  }
+})
+\`\`\`
+
+-----------------------------------------------
+* 綁定select下拉選單
+\`\`\`html
+<div id="app">
+  <select v-model="selectValue">
+    <option value="" disabled >-- 請選擇 --</option>
+    <option value="蘋果">蘋果</option>
+    <option value="香蕉">香蕉</option>
+    <option value="鳳梨">鳳梨</option>
+  </select>
+  <br>
+  你選擇的是：{{ selectValue }}
+</div>  
+\`\`\`
+\`\`\`js
+const app = new Vue({
+  el: '#app',
+  data: {
+    selectValue: ''
+  }
+})
+\`\`\``,__vite_glob_0_124=Object.freeze(Object.defineProperty({__proto__:null,default:Vue2____5__vModel_____},Symbol.toStringTag,{value:"Module"})),Vue2____6__vBind_______=`---
+title: Vue2 課程(6)：v-bind 動態切換屬性
+date: 2021-06-06
+tags: ["Vue2"]
+cover: "img-cover-vue2.png"
+---
+## v-bind
+* 使用\`v-bind\`可以動態載入屬性資料，縮寫：\`:\`。
+
+-----------------------------------------------
+* 將圖片路徑綁定動態資料
+\`\`\`html
+<div id="app">
+  <img :src="imgSrc" :style="imgFluid" alt="">
+</div>
+\`\`\`
+\`\`\`js
+const app = new Vue({
+  el:'#app',
+  data:{
+    imgUrl: 'https://images.unsplash.com/photo-1479568933336-ea01829af8de?ixlib=rb-0.3.5&ixid=eyJhcHBfaWQiOjEyMDd9&s=d9926ef56492b20aea8508ed32ec6030&auto=format&fit=crop&w=2250&q=80',
+    imgFluid: 'max-width:100%;height:auto'
+  }
+});
+\`\`\`
+輸出結果：
+\`\`\`html
+<div id="app">
+  <img src="https://images.unsplash.com/photo-1479568933336-ea01829af8de?ixlib=rb-0.3.5&ixid=eyJhcHBfaWQiOjEyMDd9&s=d9926ef56492b20aea8508ed32ec6030&auto=format&fit=crop&w=2250&q=80" alt="" style="max-width: 100%; height: auto;">
+</div>
+\`\`\`
+-----------------------------------------------
+* 動態綁定樣式，並用三元判斷式切換。
+\`\`\`html
+<div id="app">
+  <button
+    type="button"
+    :class="{ 'active': isClick }"
+    @click="isClick=!isClick">按鈕
+  </button>
+</div>
+\`\`\`
+\`\`\`js
+const app = new Vue({
+  el: '#app',
+  data:{
+    isClick: false
+  }
+});
+\`\`\`
+\`\`\`css
+.active{
+  background-color: red;
+}
+\`\`\`
+
+-----------------------------------------------
+* 選擇radio，切換style樣式(必須用小駝峯方式撰寫)。
+\`\`\`html
+<div id="app">
+  <input type="radio" v-model="color" value="red">紅色
+  <input type="radio" v-model="color" value="blue">藍色
+  <p :style="{'backgroundColor':color}">控制我的背景顏色</p>
+</div>
+\`\`\`
+\`\`\`js
+const app = new Vue({
+  el: '#app',
+  data:{
+    color: 'blue'
+  }
+});
+\`\`\`
+
+-----------------------------------------------
+* 勾選checkbox，切換style樣式。
+\`\`\`html
+<div id="app">
+  <input type="checkbox" v-model="isActive">
+  <p :style="{ backgroundColor:isActive? 'red':'' }">勾選後文字背景變紅色</p>
+</div>
+\`\`\`
+\`\`\`js
+const app = new Vue({
+  el: '#app',
+  data:{
+    isActive: false
+  }
+});
+\`\`\``,__vite_glob_0_125=Object.freeze(Object.defineProperty({__proto__:null,default:Vue2____6__vBind_______},Symbol.toStringTag,{value:"Module"})),Vue2____7__Computed_____=`---
+title: Vue2 課程(7)：Computed 自動計算
+date: 2021-06-07
+tags: ["Vue2"]
+cover: "img-cover-vue2.png"
+---
+## computed
+* 使用 **computed** 可建立計算後的資料，有快取機制。
+* **computed** 是在監控資料更動後，重新運算結果呈現於畫面上。
+
+-----------------------------------------------
+* 直接計算出總價
+\`\`\`html
+<div id="app">
+  總計：{{ totalPrice }} <!-- 70 -->
+</div>
+\`\`\`
+\`\`\`js
+const app = new Vue({
+  el: '#app',
+  data:{
+    fruits:[
+      {
+        name: '蘋果',
+        price: 20
+      },
+      {
+        name: '香蕉',
+        price: 15
+      },
+      {
+        name: '鳳梨',
+        price: 35
+      },
+    ]
+  },
+  computed: {
+    totalPrice: function(){
+      return this.fruits.reduce((acc,val)=>{
+        return acc + val.price
+      },0)
+    }
+  }
+});
+\`\`\`
+
+-----------------------------------------------
+* 搜尋資料名稱，自動顯示對應價錢。
+\`\`\`html
+<div id="app">
+  <input type="text" v-model="filterText">
+  <p v-for="item in filterArray">{{ item.price }}元</p>
+</div>
+\`\`\`
+\`\`\`js
+const app = new Vue({
+  el:'#app',
+  data:{
+    filterText: '',
+    fruits:[
+      {
+        name: '蘋果',
+        price: 20
+      },
+      {
+        name: '香蕉',
+        price: 15
+      },
+      {
+        name: '鳳梨',
+        price: 35
+      },
+    ]
+  },
+  computed:{
+    filterArray: function(){
+      return this.fruits.filter((item)=>{
+        return item.name == this.filterText
+      })
+    }
+  }
+});
+\`\`\`
+
+-----------------------------------------------
+* 時間格式化。
+\`\`\`html
+<div id="app">
+  {{ formatDate }}
+</div>
+\`\`\`
+\`\`\`js
+const app = new Vue({
+  el:'#app',
+  computed:{
+    formatDate: function(){
+      let nowDate = new Date();
+      let yyyy = nowDate.getFullYear();
+      let mm = String(nowDate.getMonth() + 1).padStart(2, '0');
+      let dd = String(nowDate.getDate()).padStart(2, '0');
+      return \`今天是，\${yyyy}年\${mm}月\${dd}日\`
+    }
+  }
+});
+\`\`\``,__vite_glob_0_126=Object.freeze(Object.defineProperty({__proto__:null,default:Vue2____7__Computed_____},Symbol.toStringTag,{value:"Module"})),Vue2____8__Watch_____=`---
+title: Vue2 課程(8)：Watch 監控資料
+date: 2021-06-08
+tags: ["Vue2"]
+cover: "img-cover-vue2.png"
+---
+## watch
+* 使用 **watch** 可監聽資料變化並執行動作。
+* 適合用在非同步操作或副作用處理（例如 API 呼叫）。
+
+-----------------------------------------------
+* 監控資料變化，並在三秒後進行修改。
+\`\`\`html
+<div id="app">
+  <button type="button" @click="apple = '香蕉'">按鈕</button>
+  {{ apple }}
+</div>
+\`\`\`
+\`\`\`js
+const app = new Vue({
+  el:'#app',
+  data:{
+    apple: '蘋果'
+  },
+  watch:{
+    apple: function(){
+      setTimeout(()=>{
+        this.apple = '蘋果'
+      },3000)
+    }
+  }
+});
+\`\`\``,__vite_glob_0_127=Object.freeze(Object.defineProperty({__proto__:null,default:Vue2____8__Watch_____},Symbol.toStringTag,{value:"Module"})),Vue2____9_____=`---
+title: Vue2 課程(9)：元件化
+date: 2021-06-09
+tags: ["Vue2"]
+cover: 'img-cover-vue2.png'
+---
+## 元件化
+* 若沒有元件化時，點擊按鈕改變同一個資料。
+\`\`\`html
+<div id="app">
+  <button type="button" @click="counter++">{{ counter }}按鈕</button>
+  <button type="button" @click="counter++">{{ counter }}按鈕</button>
+</div>
+\`\`\`
+\`\`\`js
+const app = new Vue({
+  el: '#app',
+  data:{
+    counter: 0
+  }
+});
+\`\`\`
+
+-----------------------------------------------
+* 元件化可以讓資料都個別獨立。
+\`\`\`html
+<div id="app">
+  <counter-button></counter-button>
+  <counter-button></counter-button>
+</div>
+\`\`\`
+\`\`\`js
+Vue.component('counterButton',{
+  data: function(){
+    return{
+      counter: 0
+    }
+  },
+  template:\`<button type="button" @click="counter++">{{ counter }}按鈕</button>\`
+})
+
+const app = new Vue({
+  el: '#app'
+});
+\`\`\`
+
+
+
+
+
+
+
+
+
+
+-----------------------------------------------
+## vue + ajax 載入api資料(一串純文字)
+\`\`\`html
+<div id="app">
+  <p>{{text}}</p>
+</div>
+\`\`\`
+\`\`\`js
+const app = new Vue({
+  el: "#app",
+  data:{
+    text: "這是預載入之前的文字"
+  },
+  ready: function(){
+    $.ajax({
+      url: "https://awiclass.monoame.com/api/command.php?type=get&name=notifydata",
+      success: function(item){
+        app.text = item;
+      }
+    })
+  }
+});
+\`\`\`
+### 輸出結果：
+\`\`\`html
+<div id="app">
+  <p>哈囉!! 這邊是你用AJAX載入的純文字公告!!</p>
+</div>
+\`\`\`
+
+-----------------------------------------------
+## vue + ajax 載入api資料(JSON)
+\`\`\`html
+<div id="app">
+  <h5 v-if="items.length==0">資料載入中...</h5>
+  <ul>
+    <li v-for="item in items">{{item.name}}\${{item.price}}</li>
+  </ul>
+</div>
+\`\`\`
+\`\`\`js
+const app = new Vue({
+  el: "#app",
+  data:{
+    items: []
+  },
+  ready: function(){
+    $.ajax({
+      url: "https://awiclass.monoame.com/api/command.php?type=get&name=itemdata",
+      success: function(item){
+        app.items = JSON.parse(item);
+      }
+    })
+  }
+});
+\`\`\`
+\`JSON.parse()是將JSON格式的字串解析為JavaScript物件或陣列\`
+
+-----------------------------------------------
+## vue + ajax + new Date()日期格式計算
+* 若要計算出「倒數剩餘天數」，利用開始時間-結束時間
+\`\`\`html
+<div id="app">
+  <div v-for="item in classDate">
+    <div>剩{{ remainingDays }}天</div>
+  </div>
+</div>
+\`\`\`
+\`\`\`js
+const app = new Vue({
+    el: '#app',
+    data:{
+        classDate: [],
+    },
+    ready: function(){
+        $.ajax({
+            url: "https://awiclass.monoame.com/api/command.php?type=get&name=hahowdata",
+            success: function(item){
+                app.classDate = JSON.parse(item);
+            }
+        })
+    },
+    computed: {
+        remainingDays: function(){
+            for (let i=0;i<this.classDate.length;i++){
+                return parseInt((new Date(this.classDate[i].proposalDueTime) - new Date(this.classDate[i].incubateTime)) / (1000 * 60 * 60 * 24));
+            }
+        }
+    }
+});
+\`\`\`
+\`將物件的日期格式使用new Date()即可相減做計算，將得到的值/毫秒(1000)/分鐘(60)/小時(60)/天(24)，最後再用parseInt()取得正整數\``,__vite_glob_0_128=Object.freeze(Object.defineProperty({__proto__:null,default:Vue2____9_____},Symbol.toStringTag,{value:"Module"})),Vue3___Font_Awesome_7_____=`---
+title: Vue3 + Font Awesome 7 使用方法
+date: 2026-02-05
+tags: ['Vue3']
+cover: 'img-cover-vue3.png'
+---
+
+#### 1.新增Vue組件
+
+\`\`\`bash
+npm install @fortawesome/vue-fontawesome@latest-3
+\`\`\`
+
+#### 2.加入SVG核心
+
+\`\`\`bash
+npm install @fortawesome/fontawesome-svg-core
+\`\`\`
+
+#### 3.使用SVG圖示包(免費)
+
+\`\`\`bash
+npm install @fortawesome/free-solid-svg-icons
+npm install @fortawesome/free-regular-svg-icons
+npm install @fortawesome/free-brands-svg-icons
+\`\`\`
+
+#### 4.在main.js使用SVG圖標包新增圖標
+
+\`\`\`js
+import { createApp } from 'vue';
+import App from './App.vue';
+
+/* 全域引用Font Awesome核心 */
+import { library } from '@fortawesome/fontawesome-svg-core';
+
+/* 全域引用Font Awesome元件 */
+import { FontAwesomeIcon } from '@fortawesome/vue-fontawesome';
+
+/* 自訂需要引入的icon(編輯) */
+/* 範例：fa-pencil，要寫成faPencil後面要引入的是solid還是... */
+import { faPencil } from '@fortawesome/free-solid-svg-icons';
+
+/* 加入到資料庫裡(不建議...all會很大) */
+library.add(faPencil);
+
+createApp(App).component('font-awesome-icon', FontAwesomeIcon).mount('#app');
+\`\`\`
+
+#### 5.開始使用元件
+
+\`\`\`vue
+<template>
+    <font-awesome-icon icon="fa-solid fa-pencil" />
+</template>
+\`\`\`
+
+#### 6.調整大小
+
+\`\`\`vue
+<template>
+    <font-awesome-icon
+        icon="fa-solid fa-pencil"
+        size="xs" />
+
+    /* 尺寸2xs~2xl */ /* 尺寸1x~10x */ /* 自動寬度widthAuto */
+</template>
+\`\`\`
+
+#### 7.旋轉或翻轉
+
+\`\`\`vue
+<template>
+    <font-awesome-icon
+        icon="fa-solid fa-coffee"
+        rotation="90" />
+    <font-awesome-icon
+        icon="fa-solid fa-coffee"
+        flip="horizontal" />
+    <font-awesome-icon
+        icon="fa-solid fa-coffee"
+        flip="vertical" />
+    <font-awesome-icon
+        icon="fa-solid fa-coffee"
+        flip="both" />
+</template>
+\`\`\`
+
+#### 8.自訂旋轉
+
+\`\`\`vue
+<template>
+    <font-awesome-icon
+        icon="fa-solid fa-coffee"
+        rotateBy
+        style="--fa-rotate-angle: 329deg" />
+</template>
+\`\`\`
+
+#### 9.動畫
+
+\`\`\`vue
+<template>
+    <font-awesome-icon
+        icon="fa-solid fa-heart"
+        beat />
+    <font-awesome-icon
+        icon="fa-solid fa-circle-info"
+        beat-fade />
+    <font-awesome-icon
+        icon="fa-solid fa-basketball"
+        bounce />
+    <font-awesome-icon
+        icon="fa-solid fa-exclamation-triangle"
+        fade />
+    <font-awesome-icon
+        icon="fa-solid fa-compact-disc"
+        flip />
+    <font-awesome-icon
+        icon="fa-solid fa-bell"
+        shake />
+    <font-awesome-icon
+        icon="fa-solid fa-cog"
+        spin />
+    <font-awesome-icon
+        icon="fa-solid fa-compass"
+        spin
+        spin-reverse />
+    <font-awesome-icon
+        icon="fa-solid fa-spinner"
+        spin-pulse />
+</template>
+\`\`\`
+
+資料來源：https://docs.fontawesome.com/web/use-with/vue/style
+`,__vite_glob_0_129=Object.freeze(Object.defineProperty({__proto__:null,default:Vue3___Font_Awesome_7_____},Symbol.toStringTag,{value:"Module"})),Vue3___Swiper___=`---
+title: Vue3 + Swiper 輪播
+date: 2026-02-03
+tags: ["Vue3"]
+cover: "img-cover-vue3.png"
+---
+
+1.安裝swiper
+\`\`\`bash
+npm i swiper
+\`\`\`
+
+2.建立元件
+\`\`\`vue
+<template>
+    <Swiper
+        :modules="modules"
+        :autoplay="{ delay: 1000, disableOnInteraction: false }">
+        <SwiperSlide>
+            <img src="/images/hexagon.jpg" alt="" />
+        </SwiperSlide>
+        <SwiperSlide>
+            <img src="/images/sphere.jpg" alt="" />
+        </SwiperSlide>
+        <SwiperSlide>
+            <img src="/images/triangle.jpg" alt="" />
+        </SwiperSlide>
+    </Swiper>
+</template>
+
+<script setup>
+import { Autoplay } from 'swiper/modules'
+import { Swiper, SwiperSlide } from 'swiper/vue';
+
+import 'swiper/css';
+
+const modules = [ Autoplay ]
+<\/script>
+\`\`\``,__vite_glob_0_130=Object.freeze(Object.defineProperty({__proto__:null,default:Vue3___Swiper___},Symbol.toStringTag,{value:"Module"})),Vue3__________GitHub_Pages=`---
+title: Vue3 + 將網站部署到 GitHub Pages
+date: 2026-01-19
+tags: ['Vue3', 'GitHub']
+cover: 'img-cover-vue3.png'
+---
+
+## 在Github建立新的Repository
+
+1. 建立\`repository\`時，網址為\`帳號\`/\`專案名稱\`
+2. 若已經在\`VSCode\`，建立了\`git\`檔，可以選擇推送儲存庫
+
+### 推送儲存庫指令：
+
+\`\`\`bash
+git remote add origin https://github.com/帳號/vuetest.git
+git branch -M main
+git push -u origin main
+\`\`\`
+
+3. 在專案中的終端機輸入以上指令，並且授權github允許存取vscode
+4. 回到github重整頁面，可以看到資料已上傳
+
+---
+
+## 將dist部署到GitHub Pages上
+
+1. 安裝\`gh-pages\`套件
+
+\`\`\`bash
+$ npm i gh-pages
+\`\`\`
+
+2. 新增\`部署\`指令，到\`package.json\`
+
+\`\`\`js
+"scripts": {
+  "dev": "vite",
+  "build": "vite build",
+  "preview": "vite preview",
+  "deploy": "vite build && gh-pages -d dist"
+},
+\`\`\`
+
+\`gh-pages -d dist\`指令表示將dist部署
+
+3. 此時若直接部署到\`github\`上，會因為網址不對而無法正常顯示，所以我們必須要再設定基本路徑：
+   新增\`base\`讓名稱跟\`帳號\`/\`vuetest\`相同
+
+\`\`\`js
+//vite.config.js
+
+export default defineConfig({
+    base: '/vuetest/',
+});
+\`\`\`
+`,__vite_glob_0_131=Object.freeze(Object.defineProperty({__proto__:null,default:Vue3__________GitHub_Pages},Symbol.toStringTag,{value:"Module"})),Vue3_emit_______=`---
+title: Vue3 emit 資料由內傳外
+date: 2026-03-30
+tags: ["Vue3"]
+cover: "img-cover-vue3.png"
+---
+## 內層按鈕改變外層標題
+
+* 口訣：前內後外
+
+\`\`\`vue
+//Button.vue
+
+<template>
+  <button type="button" @click="emitTitle()">按鈕</button>
+</template>
+
+
+<script setup>
+import { ref } from 'vue';
+
+const emit = defineEmits(['editTitle']) // 定義事件名稱
+
+const title = ref("這是要傳的標題");
+
+const emitTitle = ()=> {
+  emit('emitTitle',title.value); // 傳遞事件名稱, 參數
+}
+<\/script>
+\`\`\`
+外層接收：
+\`\`\`vue
+//ProductsView.vue
+
+<template>
+  <h2>{{ pageTitle }}</h2>
+  <Button @emitTitle="editTitle()"></Button>
+</template>
+
+
+<script setup>
+import { ref } from 'vue';
+import Button from '@/component/Button.vue'
+
+const pageTitle = ref("關於我們");
+
+const editTitle = (newTitle)=> {
+  pageTitle.value = newTitle
+}
+<\/script>
+\`\`\``,__vite_glob_0_132=Object.freeze(Object.defineProperty({__proto__:null,default:Vue3_emit_______},Symbol.toStringTag,{value:"Module"})),Vue3_props_______=`---
+title: Vue3 props 資料由外傳內
+date: 2026-03-30
+tags: ["Vue3"]
+cover: "img-cover-vue3.png"
+---
+## 把卡片資料由外傳入內
+
+* 口訣：前內後外
+  * content 是內層接收名稱
+  * cardData 是外層傳遞名稱
+* html屬性命名都是小駝峰
+\`\`\`vue
+//ProductsView.vue
+
+<template>
+  <Card :content="cardData"></Card>
+</template>
+
+<script setup>
+import { ref } from 'vue';
+import Card from '@/component/Card.vue';
+
+const cardData = ref({
+  imgUrl: 'https://plus.unsplash.com/premium_photo-1668367779826-afc94d000060?q=80&w=2634&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
+  title: '卡片標題',
+  content: '卡片內容',
+  link: 'https://www.youtube.com/' 
+})
+<\/script>
+\`\`\`
+內層接收：
+\`\`\`vue
+//Card.vue
+
+<template>
+  <div class="card" style="width: 18rem;">
+    <img :src="content.imgUrl" class="card-img-top">
+    <div class="card-body">
+      <h5 class="card-title">{{ content.title }}</h5>
+      <p class="card-text">{{ content.content }}</p>
+      <a href="content.link" class="btn btn-primary">Go somewhere</a>
+    </div>
+  </div>
+</template>
+
+<script setup>
+import Card from '@/component/Card.vue';
+
+defineProps(['content'])
+
+//也可寫成
+// const props = defineProps(['content']);
+<\/script>
+\`\`\``,__vite_glob_0_133=Object.freeze(Object.defineProperty({__proto__:null,default:Vue3_props_______},Symbol.toStringTag,{value:"Module"})),Webpack_____________=`---
+title: Webpack 基本環境建置並渲染出畫面
 date: 2024-05-01
 tags: ["Webpack"]
 cover: 'img-cover-webpack.png'
@@ -19452,10 +19495,10 @@ $ npm i webpack webpack-cli webpack-dev-server -D
 3. 補充說明：\`-D\` 是 \`--save-dev\`的縮寫
     * 沒有加-D的套件會安裝在package.json的"dependencies"底下，表示生產環境和開發環境都會使用到，例：bootstrap。
     * 有加-D的套件會安裝在package.json的放在"devDependencies"底下，表示開發期間的工具和插件，在生產環境下不需要運行，例：webpack-cli。
-\`\`\`bash
-you project
-├─── node_modules/        
-└─── package.json   
+\`\`\`text
+project/
+├── node_modules/
+└── package.json
 \`\`\`
 
 -----------------------------------------------
@@ -19506,17 +19549,14 @@ module.exports = {
 console.log('Hello World!!')
 \`\`\`
 
-\`\`\`markdown
-you project
-├─── node_modules/        
-├─── src/
-│     │
-│     └─── js/ 
-│           │
-│           └── main.js
-│ 
-├─── package.json
-└─── webpack.config.js   
+\`\`\`text
+project/
+├── node_modules/
+├── src/
+│   └── js/
+│       └── main.js
+├── package.json
+└── webpack.config.js
 \`\`\`
 
 -----------------------------------------------
@@ -19525,23 +19565,17 @@ you project
 \`\`\`bash
 $ npm run start
 \`\`\`
-\`\`\`markdown
-you project
-├─── dist/
-│     │
-│     └─── js/ 
-│           │
-│           └── main.js
-│  
-├─── node_modules/        
-├─── src/
-│     │
-│     └─── js/ 
-│           │
-│           └── main.js
-│ 
-├─── package.json
-└─── webpack.config.js   
+\`\`\`text
+project/
+├── dist/
+│   └── js/
+│       └── main.js
+├── node_modules/
+├── src/
+│   └── js/
+│       └── main.js
+├── package.json
+└── webpack.config.js
 \`\`\`
 
 -----------------------------------------------
@@ -19583,25 +19617,18 @@ module.exports = {
     ]
 }
 \`\`\`
-\`\`\`markdown
-you project
-├─── dist/
-│     │
-│     └─── js/ 
-│           │
-│           └── main.js
-│  
-├─── node_modules/        
-├─── src/
-│     │
-│     ├─── index.html 
-│     │
-│     └─── js/ 
-│           │
-│           └── main.js
-│ 
-├─── package.json
-└─── webpack.config.js   
+\`\`\`text
+project/
+├── dist/
+│   └── js/
+│       └── main.js
+├── node_modules/
+├── src/
+│   ├── index.html
+│   └── js/
+│       └── main.js
+├── package.json
+└── webpack.config.js
 \`\`\`
 
 -----------------------------------------------
@@ -19618,80 +19645,67 @@ $npm run dev
 \`\`\`
 
 3. 最後就能看到資料夾結構如下：
-\`\`\`markdown
-you project
-├─── dist/
-│     │
-│     ├─── index.html 
-│     │
-│     └─── js/ 
-│           │
-│           └── main.js
-│  
-├─── node_modules/        
-├─── src/
-│     │
-│     ├─── index.html 
-│     │
-│     └─── js/ 
-│           │
-│           └── main.js
-│ 
-├─── package.json
-└─── webpack.config.js   
-\`\`\``,__vite_glob_0_134=Object.freeze(Object.defineProperty({__proto__:null,default:Webpack____________},Symbol.toStringTag,{value:"Module"})),Webpack__SCSS________Bootstrap=`---
-title: Webpack編譯SCSS並優化+導入Bootstrap
+\`\`\`text
+project/
+├── dist/
+│   ├── index.html
+│   └── js/
+│       └── main.js
+├── node_modules/
+├── src/
+│   ├── index.html
+│   └── js/
+│       └── main.js
+├── package.json
+└── webpack.config.js
+\`\`\``,__vite_glob_0_134=Object.freeze(Object.defineProperty({__proto__:null,default:Webpack_____________},Symbol.toStringTag,{value:"Module"})),Webpack____SCSS__________Bootstrap=`---
+title: Webpack 編譯 SCSS 並優化 + 導入 Bootstrap
 date: 2024-05-02
-tags: ["Webpack","Bootstrap"]
+tags: ['Webpack', 'Bootstrap']
 cover: 'img-cover-webpack.png'
 ---
+
 ## 編譯css
 
 1. 安裝套件\`style-loader\`和\`css-loader\`套件
+
 \`\`\`bash
 $ npm i style-loader css-loader -D
 \`\`\`
 
 2. 在\`src\`資料夾底下手動建立\`css/style.css\`檔案，並在裡面寫一些樣式：
+
 \`\`\`css
-body{
+body {
     background-color: red;
 }
 
-::placeholder{
+::placeholder {
     display: flex;
     flex: 1 1 auto;
     transform: translateX(-30px);
 }
 \`\`\`
-\`\`\`markdown
-you project
-├─── dist/
-│     │
-│     ├─── index.html 
-│     │
-│     └─── js/ 
-│           │
-│           └── main.js
-│  
-├─── node_modules/        
-├─── src/
-│     │
-│     ├─── index.html 
-│     │
-│     ├─── js/ 
-│     │     │
-│     │     └── main.js
-│     │
-│     └─── css/ 
-│           │
-│           └── style.css
-│ 
-├─── package.json
-└─── webpack.config.js   
+
+\`\`\`text
+project/
+├── dist/
+│   ├── index.html
+│   └── js/
+│       └── main.js
+├── node_modules/
+├── src/
+│   ├── index.html
+│   ├── js/
+│   │   └── main.js
+│   └── css/
+│       └── style.css
+├── package.json
+└── webpack.config.js
 \`\`\`
 
 3. 在\`webpack.config.js\`新增：
+
 \`\`\`js
 const path = require('path');
 const HtmlWebpackPlugin = require('html-webpack-plugin');
@@ -19699,7 +19713,7 @@ const HtmlWebpackPlugin = require('html-webpack-plugin');
 module.exports = {
     entry: './src/js/main.js', //進入點
     output: {
-        path: path.resolve(__dirname,'dist'), //設置輸出檔案位置(絕對路徑)
+        path: path.resolve(__dirname, 'dist'), //設置輸出檔案位置(絕對路徑)
         filename: './js/main.js', //輸出檔案名稱
         clean: true, //是否自動刪除舊檔案
     },
@@ -19709,64 +19723,62 @@ module.exports = {
                 test: /\\.css$/,
                 use: [
                     'style-loader', //後執行，將css以<style>方式直接引入html
-                    'css-loader' //先執行，解析並壓縮代碼
-                ]
-            }
-        ]
+                    'css-loader', //先執行，解析並壓縮代碼
+                ],
+            },
+        ],
     },
     plugins: [
         new HtmlWebpackPlugin({
             template: 'src/index.html',
-        })
-    ]
-}
+        }),
+    ],
+};
 \`\`\`
+
 \`在loader裡的執行序是由下往上\`
 
 4. 在\`main.js\`裡新增：
+
 \`\`\`js
-import '../css/style.css'
+import '../css/style.css';
 \`\`\`
-5. 在終端機執行： 
+
+5. 在終端機執行：
+
 \`\`\`bash
 $ npm run start
 \`\`\`
-\`\`\`markdown
-you project
-├─── dist/
-│     │
-│     ├─── js/ 
-│     │     │
-│     │     └── main.js
-│     │
-│     └─── css/ 
-│           │
-│           └── style.css
-│  
-├─── node_modules/        
-├─── src/
-│     │
-│     ├─── js/ 
-│     │     │
-│     │     └── main.js
-│     │
-│     └─── css/ 
-│           │
-│           └── style.css
-│ 
-├─── package.json
-└─── webpack.config.js   
+
+\`\`\`text
+project/
+├── dist/
+│   ├── js/
+│   │   └── main.js
+│   └── css/
+│       └── style.css
+├── node_modules/
+├── src/
+│   ├── js/
+│   │   └── main.js
+│   └── css/
+│       └── style.css
+├── package.json
+└── webpack.config.js
 \`\`\`
 
------------------------------------------------
+---
+
 ## 將css以獨立方式帶入html
 
 1. 安裝\`mini-css-extract-plugin\`套件
+
 \`\`\`bash
 $ npm i mini-css-extract-plugin -D
 \`\`\`
 
 2. 在\`webpack.config.js\`新增：
+
 \`\`\`js
 const path = require('path');
 const HtmlWebpackPlugin = require('html-webpack-plugin');
@@ -19775,9 +19787,9 @@ const MiniCssExtractPlugin = require('mini-css-extract-plugin'); //引入套件
 module.exports = {
     entry: './src/js/main.js',
     output: {
-        path: path.resolve(__dirname,'dist'),
-        filename: './js/main.js', 
-        clean: true, 
+        path: path.resolve(__dirname, 'dist'),
+        filename: './js/main.js',
+        clean: true,
     },
     module: {
         rules: [
@@ -19785,36 +19797,40 @@ module.exports = {
                 test: /\\.css$/,
                 use: [
                     MiniCssExtractPlugin.loader, //將原本style-loader替換掉，改用<link>方式引入html
-                    'css-loader'
-                ]
-            }
-        ]
+                    'css-loader',
+                ],
+            },
+        ],
     },
     plugins: [
         new HtmlWebpackPlugin({
             template: 'src/index.html',
         }),
         new MiniCssExtractPlugin({
-            filename: 'css/style.css' //定義要輸出的名稱
-        })
-    ]
-}
+            filename: 'css/style.css', //定義要輸出的名稱
+        }),
+    ],
+};
 \`\`\`
 
-3. 在終端機執行： 
+3. 在終端機執行：
+
 \`\`\`bash
 $ npm run start
 \`\`\`
 
------------------------------------------------
+---
+
 ## 編譯scss檔案並將樣式帶入html
 
 1. 安裝\`sass\`、\`sass-loader\`、\`postcss\`、\`postcss-loader\`、\`postcss-preset-env\`、
+
 \`\`\`bash
 $ npm i sass sass-loader postcss postcss-loader postcss-preset-env -D
 \`\`\`
 
 2. 在\`webpack.config.js\`新增：
+
 \`\`\`js
 const path = require('path');
 const HtmlWebpackPlugin = require('html-webpack-plugin');
@@ -19823,9 +19839,9 @@ const MiniCssExtractPlugin = require('mini-css-extract-plugin');
 module.exports = {
     entry: './src/js/main.js',
     output: {
-        path: path.resolve(__dirname,'dist'),
-        filename: './js/main.js', 
-        clean: true, 
+        path: path.resolve(__dirname, 'dist'),
+        filename: './js/main.js',
+        clean: true,
     },
     module: {
         rules: [
@@ -19837,36 +19853,37 @@ module.exports = {
                     {
                         loader: 'postcss-loader', //使用postcss套件
                         options: {
-                            postcssOptions:{
-                                plugins:[
-                                    ['postcss-preset-env'] //包含autoprefixer
-                                ]
-                            }
-                        }
+                            postcssOptions: {
+                                plugins: [
+                                    ['postcss-preset-env'], //包含autoprefixer
+                                ],
+                            },
+                        },
                     },
-                    'sass-loader' //先編譯scss
-                ]
-            }
-        ]
+                    'sass-loader', //先編譯scss
+                ],
+            },
+        ],
     },
     plugins: [
         new HtmlWebpackPlugin({
             template: 'src/index.html',
         }),
         new MiniCssExtractPlugin({
-            filename: 'css/style.css' //定義要輸出的名稱
-        })
-    ]
-}
+            filename: 'css/style.css', //定義要輸出的名稱
+        }),
+    ],
+};
 \`\`\`
 
 3. 建立\`scss\`資料夾結構，並在裡面新增\`style.scss\`檔，簡單寫一些樣式：
+
 \`\`\`scss
-body{
+body {
     background-color: red;
 }
 
-::placeholder{
+::placeholder {
     display: flex;
     flex: 1 1 auto;
     transform: translateX(-30px);
@@ -19874,72 +19891,69 @@ body{
 \`\`\`
 
 4. 修改\`main.js\`裡的樣式路徑：
+
 \`\`\`js
-import '../scss/style.scss'
+import '../scss/style.scss';
 \`\`\`
 
 5. 在終端機執行：
+
 \`\`\`bash
 $ npm run start
 \`\`\`
-\`\`\`markdown
-you project
-├─── dist/
-│     │
-│     ├─── js/ 
-│     │     │
-│     │     └── main.js
-│     │
-│     └─── css/ 
-│           │
-│           └── style.css
-│  
-├─── node_modules/        
-├─── src/
-│     │
-│     ├─── js/ 
-│     │     │
-│     │     └── main.js
-│     │
-│     └─── scss/ 
-│           │
-│           └── style.scss
-│ 
-├─── package.json
-└─── webpack.config.js   
+
+\`\`\`text
+project/
+├── dist/
+│   ├── js/
+│   │   └── main.js
+│   └── css/
+│       └── style.css
+├── node_modules/
+├── src/
+│   ├── js/
+│   │   └── main.js
+│   └── scss/
+│       └── style.scss
+├── package.json
+└── webpack.config.js
 \`\`\`
 
 6. 可以看到在\`dist\`裡的\`style.css樣式自動增加前綴
+
 \`\`\`css
 body {
-  background-color: red;
+    background-color: red;
 }
 
 /* 這段是自動增加的 */
-::-moz-placeholder { 
-  display: flex;
-  flex: 1 1 auto;
-  transform: translateX(-30px);
+::-moz-placeholder {
+    display: flex;
+    flex: 1 1 auto;
+    transform: translateX(-30px);
 }
 
 ::placeholder {
-  display: flex;
-  flex: 1 1 auto;
-  transform: translateX(-30px);
+    display: flex;
+    flex: 1 1 auto;
+    transform: translateX(-30px);
 }
 \`\`\`
 
------------------------------------------------
+---
+
 ## 若要使用bootstrap(5.3.3)
 
 1. 安裝\`bootstrap\`套件:
-    * \`bootstrap\`是css樣板套件
-    * \`@popperjs/core\`是bootstrap定位套件
+    - \`bootstrap\`是css樣板套件
+    - \`@popperjs/core\`是bootstrap定位套件
+
 \`\`\`bash
 $ npm i bootstrap @popperjs/core
 \`\`\`
 
 2. 快速取用\`bootstrap\`方法，是直接在\`main.js\`引入：
+
 \`\`\`js
 import '../../node_modules/bootstrap/scss/bootstrap.scss'; //bootstrap核心
 import '../scss/style.scss'; //自定義樣式
@@ -19947,55 +19961,56 @@ import '../../node_modules/bootstrap/dist/js/bootstrap.bundle.min.js'; //bootstr
 \`\`\`
 
 3. 自訂\`bootstrap\`方法，在scss裡的\`style.scss\`引入：
+
 \`\`\`scss
 //bootstrap
-@import "../../node_modules/bootstrap/scss/functions";
+@import '../../node_modules/bootstrap/scss/functions';
 
 //自訂義變數
-@import "custom-variables"; //從bootstrap/scss/variables複製過來到本地端修改(切記要刪掉最後的import以免出跳錯)
+@import 'custom-variables'; //從bootstrap/scss/variables複製過來到本地端修改(切記要刪掉最後的import以免出跳錯)
 
 //bootstrap
-@import "../../node_modules/bootstrap/scss/variables";
-@import "../../node_modules/bootstrap/scss/variables-dark";
-@import "../../node_modules/bootstrap/scss/maps";
-@import "../../node_modules/bootstrap/scss/mixins";
-@import "../../node_modules/bootstrap/scss/utilities";
-@import "../../node_modules/bootstrap/scss/root";
-@import "../../node_modules/bootstrap/scss/reboot";
-@import "../../node_modules/bootstrap/scss/type";
-@import "../../node_modules/bootstrap/scss/images";
-@import "../../node_modules/bootstrap/scss/containers";
-@import "../../node_modules/bootstrap/scss/grid";
-@import "../../node_modules/bootstrap/scss/tables";
-@import "../../node_modules/bootstrap/scss/forms";
-@import "../../node_modules/bootstrap/scss/buttons";
-@import "../../node_modules/bootstrap/scss/transitions";
-@import "../../node_modules/bootstrap/scss/dropdown";
-@import "../../node_modules/bootstrap/scss/button-group";
-@import "../../node_modules/bootstrap/scss/nav";
-@import "../../node_modules/bootstrap/scss/navbar";
-@import "../../node_modules/bootstrap/scss/card";
-@import "../../node_modules/bootstrap/scss/accordion";
-@import "../../node_modules/bootstrap/scss/breadcrumb";
-@import "../../node_modules/bootstrap/scss/pagination";
-@import "../../node_modules/bootstrap/scss/badge";
-@import "../../node_modules/bootstrap/scss/alert";
-@import "../../node_modules/bootstrap/scss/progress";
-@import "../../node_modules/bootstrap/scss/list-group";
-@import "../../node_modules/bootstrap/scss/close";
-@import "../../node_modules/bootstrap/scss/toasts";
-@import "../../node_modules/bootstrap/scss/modal";
-@import "../../node_modules/bootstrap/scss/tooltip";
-@import "../../node_modules/bootstrap/scss/popover";
-@import "../../node_modules/bootstrap/scss/carousel";
-@import "../../node_modules/bootstrap/scss/spinners";
-@import "../../node_modules/bootstrap/scss/offcanvas";
-@import "../../node_modules/bootstrap/scss/placeholders";
-@import "../../node_modules/bootstrap/scss/helpers";
-@import "../../node_modules/bootstrap/scss/utilities/api";
+@import '../../node_modules/bootstrap/scss/variables';
+@import '../../node_modules/bootstrap/scss/variables-dark';
+@import '../../node_modules/bootstrap/scss/maps';
+@import '../../node_modules/bootstrap/scss/mixins';
+@import '../../node_modules/bootstrap/scss/utilities';
+@import '../../node_modules/bootstrap/scss/root';
+@import '../../node_modules/bootstrap/scss/reboot';
+@import '../../node_modules/bootstrap/scss/type';
+@import '../../node_modules/bootstrap/scss/images';
+@import '../../node_modules/bootstrap/scss/containers';
+@import '../../node_modules/bootstrap/scss/grid';
+@import '../../node_modules/bootstrap/scss/tables';
+@import '../../node_modules/bootstrap/scss/forms';
+@import '../../node_modules/bootstrap/scss/buttons';
+@import '../../node_modules/bootstrap/scss/transitions';
+@import '../../node_modules/bootstrap/scss/dropdown';
+@import '../../node_modules/bootstrap/scss/button-group';
+@import '../../node_modules/bootstrap/scss/nav';
+@import '../../node_modules/bootstrap/scss/navbar';
+@import '../../node_modules/bootstrap/scss/card';
+@import '../../node_modules/bootstrap/scss/accordion';
+@import '../../node_modules/bootstrap/scss/breadcrumb';
+@import '../../node_modules/bootstrap/scss/pagination';
+@import '../../node_modules/bootstrap/scss/badge';
+@import '../../node_modules/bootstrap/scss/alert';
+@import '../../node_modules/bootstrap/scss/progress';
+@import '../../node_modules/bootstrap/scss/list-group';
+@import '../../node_modules/bootstrap/scss/close';
+@import '../../node_modules/bootstrap/scss/toasts';
+@import '../../node_modules/bootstrap/scss/modal';
+@import '../../node_modules/bootstrap/scss/tooltip';
+@import '../../node_modules/bootstrap/scss/popover';
+@import '../../node_modules/bootstrap/scss/carousel';
+@import '../../node_modules/bootstrap/scss/spinners';
+@import '../../node_modules/bootstrap/scss/offcanvas';
+@import '../../node_modules/bootstrap/scss/placeholders';
+@import '../../node_modules/bootstrap/scss/helpers';
+@import '../../node_modules/bootstrap/scss/utilities/api';
 
 //自訂樣式
-@import "custom"
+@import 'custom';
 \`\`\`
 
 4. 重要補充：如果\`sass\`出現，關於變數等等的警告錯誤，請將\`sass\`版本降低到\`@1.77.6\`：
@@ -20003,10 +20018,181 @@ import '../../node_modules/bootstrap/dist/js/bootstrap.bundle.min.js'; //bootstr
 \`More info: https://sass-lang.com/d/color-functions\`
 
 \`More info: https://sass-lang.com/d/mixed-decls\`
+
 \`\`\`bash
 $ npm i sass@1.77.6
-\`\`\``,__vite_glob_0_135=Object.freeze(Object.defineProperty({__proto__:null,default:Webpack__SCSS________Bootstrap},Symbol.toStringTag,{value:"Module"})),Webpack_____________=`---
-title: Webpack複製檔案+自動壓縮圖片
+\`\`\`
+`,__vite_glob_0_135=Object.freeze(Object.defineProperty({__proto__:null,default:Webpack____SCSS__________Bootstrap},Symbol.toStringTag,{value:"Module"})),Webpack______JS___________jQuery=`---
+title: Webpack 自動轉譯 JS 版本 + 全域引用 jQuery
+date: 2024-05-03
+tags: ['Webpack', 'jQuery']
+cover: 'img-cover-webpack.png'
+---
+
+## 轉譯js
+
+1. 安裝套件\`babel-loader\`和\`@babel/core\`和\`@babel/preset-env\`套件
+    - \`babel-loader\`是webpack的loader套件
+    - \`@babel/core\`調用babel的api編譯
+    - \`@babel/preset-env\`可以使用最新版本的javascript去編譯
+
+\`\`\`bash
+$ npm i babel-loader @babel/core @babel/preset-env -D
+\`\`\`
+
+2. 在\`webpack.config.js\`新增：
+
+\`\`\`js
+const path = require('path');
+
+module.exports = {
+    entry: './src/js/main.js',
+    output: {
+        path: path.resolve(__dirname, 'dist'),
+        filename: './js/main.js',
+        clean: true,
+    },
+    module: {
+        rules: [
+            {
+                test: /\\.js$/, //找尋js副檔名的檔案(正規表達式)
+                exclude: /node_modules/,
+                use: {
+                    loader: 'babel-loader',
+                    options: {
+                        presets: ['@babel/preset-env'],
+                    },
+                },
+            },
+        ],
+    },
+};
+\`\`\`
+
+3. 在\`src\`底下新增\`all.js\`檔，並在檔案裡隨便寫一些程式：
+
+\`\`\`js
+const greet = (name = 'Jack') => {
+    return \`Hello, \${name}!\`;
+};
+\`\`\`
+
+\`\`\`text
+project/
+├── node_modules/
+├── src/
+│   ├── index.html
+│   └── js/
+│       ├── main.js
+│       └── all.js  # 新增一支js檔
+├── package.json
+└── webpack.config.js
+\`\`\`
+
+4. 在\`main.js\`引入這支\`all.js\`檔：
+
+\`\`\`js
+import './all.js';
+\`\`\`
+
+5. 在終端機執行：
+
+\`\`\`bash
+$ npm run start
+\`\`\`
+
+\`\`\`text
+project/
+├── dist/
+│   └── js/
+│       └── main.js
+├── node_modules/
+├── src/
+│   ├── index.html
+│   └── js/
+│       ├── main.js
+│       └── all.js  # 新增一支js檔
+├── package.json
+└── webpack.config.js
+\`\`\`
+
+6. 可以在編譯出來的\`dist\`檔底下的\`main.js\`看到轉譯的結果：
+
+\`\`\`js
+eval('var greet = function greet() {\\n  var name = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : \\'Jack\\';\\n  return "Hello, ".concat(name, "!");\\n};\\n\\n//# sourceURL=webpack:///./src/js/all.js?');
+\`\`\`
+
+---
+
+## 若要使用jquery
+
+1. 安裝套件\`jquery\`：
+
+\`\`\`bash
+$ npm i jquery
+\`\`\`
+
+2. 在\`main.js\`引用：
+
+\`\`\`js
+import '../../node_modules/jquery.min.js';
+\`\`\`
+
+3. 在\`webpack.config.js\`新增：
+
+\`\`\`js
+const webpack = require('webpack'); //引用webpack-cli內的工具
+const path = require('path');
+
+module.exports = {
+    entry: './src/js/main.js',
+    output: {
+        path: path.resolve(__dirname, 'dist'),
+        filename: './js/main.js',
+        clean: true,
+    },
+    module: {
+        rules: [
+            {
+                test: /\\.js$/, //找尋js副檔名的檔案(正規表達式)
+                exclude: /node_modules/,
+                use: {
+                    loader: 'babel-loader',
+                    options: {
+                        presets: ['@babel/preset-env'],
+                    },
+                },
+            },
+        ],
+    },
+    plugins: [
+        new webpack.ProvidePlugin({
+            //全域設置$變數
+            $: 'jquery',
+            jquery: 'jquery',
+            'window.jquery': 'jquery',
+        }),
+    ],
+};
+\`\`\`
+
+4. 測試\`jquery\`有沒有載入成功，可以在先前的\`all.js\`：
+
+\`\`\`js
+$(document).ready(function () {
+    $('body').css('backgroundColor', 'red');
+});
+\`\`\`
+
+5. 再次終端機執行：
+
+\`\`\`bash
+$ npm run start
+\`\`\`
+
+6. 如果頁面整個有成功變成\`紅色\`，表示成功。
+`,__vite_glob_0_136=Object.freeze(Object.defineProperty({__proto__:null,default:Webpack______JS___________jQuery},Symbol.toStringTag,{value:"Module"})),Webpack______________=`---
+title: Webpack 複製檔案 + 自動壓縮圖片
 date: 2024-05-04
 tags: ["Webpack"]
 cover: 'img-cover-webpack.png'
@@ -20044,19 +20230,15 @@ module.exports = {
 \`from是來源路徑，to是輸出路徑，統一使用物件方式包裹\`
 
 3. 在\`src\`底下新增\`images/favicon\`和\`fonts\`：
-\`\`\`markdown
-you project
-├─── node_modules/        
-├─── src/
-│     │
-│     ├──── fonts/ 
-│     │
-│     └──── images/ 
-│            │
-│            └── favicon/
-│ 
-├─── package.json
-└─── webpack.config.js   
+\`\`\`text
+project/
+├── node_modules/
+├── src/
+│   ├── fonts/
+│   └── images/
+│       └── favicon/
+├── package.json
+└── webpack.config.js
 \`\`\`
 
 4. 在終端機執行：
@@ -20065,27 +20247,19 @@ $ npm run start
 \`\`\`
 
 5. 可以發現資料夾被複製到\`dist\`底下：
-\`\`\`markdown
-you project
-├─── dist/
-│     │
-│     ├──── fonts/ 
-│     │
-│     └──── images/ 
-│            │
-│            └── favicon/
-│
-├─── node_modules/        
-├─── src/
-│     │
-│     ├──── fonts/ 
-│     │
-│     └──── images/ 
-│            │
-│            └── favicon/
-│ 
-├─── package.json
-└─── webpack.config.js   
+\`\`\`text
+project/
+├── dist/
+│   ├── fonts/
+│   └── images/
+│       └── favicon/
+├── node_modules/
+├── src/
+│   ├── fonts/
+│   └── images/
+│       └── favicon/
+├── package.json
+└── webpack.config.js
 \`\`\`
 \`此時images裡的檔案(除了favicon)並不會被複製，因為沒有為該路徑進行複製\`
 
@@ -20161,174 +20335,8 @@ function importAll(r){
 }
 importAll(require.context('../images',false,/\\.(gif|png|jpe?g|svg|webp)$/i));
 \`\`\`
-\`此時images裡的檔案會成功的複製，並且經過壓縮處理\``,__vite_glob_0_136=Object.freeze(Object.defineProperty({__proto__:null,default:Webpack_____________},Symbol.toStringTag,{value:"Module"})),Webpack__JS_______jQuery=`---
-title: Webpack自動轉譯JS版本+全域引用jQuery
-date: 2024-05-03
-tags: ["Webpack","jQuery"]
-cover: 'img-cover-webpack.png'
----
-## 轉譯js
-
-1. 安裝套件\`babel-loader\`和\`@babel/core\`和\`@babel/preset-env\`套件
-    * \`babel-loader\`是webpack的loader套件
-    * \`@babel/core\`調用babel的api編譯
-    * \`@babel/preset-env\`可以使用最新版本的javascript去編譯
-\`\`\`bash
-$ npm i babel-loader @babel/core @babel/preset-env -D
-\`\`\`
-
-2. 在\`webpack.config.js\`新增：
-\`\`\`js
-const path = require('path');
-
-module.exports = {
-    entry: './src/js/main.js',
-    output: {
-        path: path.resolve(__dirname,'dist'),
-        filename: './js/main.js', 
-        clean: true, 
-    },
-    module: {
-        rules: [
-            {
-                test: /\\.js$/, //找尋js副檔名的檔案(正規表達式)
-                exclude: /node_modules/,
-                use: {
-                    loader: 'babel-loader',
-                    options: {
-                        presets:['@babel/preset-env']
-                    },
-                }
-            }
-        ]
-    }
-}
-\`\`\`
-
-3. 在\`src\`底下新增\`all.js\`檔，並在檔案裡隨便寫一些程式：
-\`\`\`js
-const greet = (name = 'Jack') => {
-    return \`Hello, \${name}!\`;
-};
-\`\`\`
-\`\`\`markdown
-you project
-├─── node_modules/        
-├─── src/
-│     │
-│     ├─── index.html 
-│     │
-│     └──── js/ 
-│           │
-│           ├── main.js
-│           │
-│           └── all.js //新增一支js檔
-│ 
-├─── package.json
-└─── webpack.config.js   
-\`\`\`
-
-4. 在\`main.js\`引入這支\`all.js\`檔：
-\`\`\`js
-import './all.js';
-\`\`\`
-
-5. 在終端機執行：
-\`\`\`bash
-$ npm run start
-\`\`\`
-\`\`\`markdown
-you project
-├─── dist/
-│     │
-│     └─── js/ 
-│           │
-│           └── main.js
-│  
-├─── node_modules/        
-├─── src/
-│     │
-│     ├─── index.html 
-│     │
-│     └──── js/ 
-│           │
-│           ├── main.js
-│           │
-│           └── all.js //新增一支js檔
-│ 
-├─── package.json
-└─── webpack.config.js   
-\`\`\`
-
-6. 可以在編譯出來的\`dist\`檔底下的\`main.js\`看到轉譯的結果：
-\`\`\`js
-eval("var greet = function greet() {\\n  var name = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : 'Jack';\\n  return \\"Hello, \\".concat(name, \\"!\\");\\n};\\n\\n//# sourceURL=webpack:///./src/js/all.js?");
-\`\`\`
-
------------------------------------------------
-## 若要使用jquery
-
-1. 安裝套件\`jquery\`：
-\`\`\`bash
-$ npm i jquery
-\`\`\`
-
-2. 在\`main.js\`引用：
-\`\`\`js
-import '../../node_modules/jquery.min.js'
-\`\`\`
-
-3. 在\`webpack.config.js\`新增：
-\`\`\`js
-const webpack = require('webpack'); //引用webpack-cli內的工具
-const path = require('path');
-
-module.exports = {
-    entry: './src/js/main.js',
-    output: {
-        path: path.resolve(__dirname,'dist'),
-        filename: './js/main.js', 
-        clean: true, 
-    },
-    module: {
-        rules: [
-            {
-                test: /\\.js$/, //找尋js副檔名的檔案(正規表達式)
-                exclude: /node_modules/,
-                use: {
-                    loader: 'babel-loader',
-                    options: {
-                        presets:['@babel/preset-env']
-                    },
-                }
-            }
-        ]
-    },
-    plugins: [
-        new webpack.ProvidePlugin({ //全域設置$變數
-            $: 'jquery',
-            jquery: 'jquery',
-            'window.jquery': 'jquery'
-        })
-    ]
-}
-\`\`\`
-
-4. 測試\`jquery\`有沒有載入成功，可以在先前的\`all.js\`：
-\`\`\`js
-$(document).ready(function(){
-    $("body").css('backgroundColor','red')
-})
-\`\`\`
-
-5. 再次終端機執行：
-\`\`\`bash
-$ npm run start
-\`\`\`
-
-6. 如果頁面整個有成功變成\`紅色\`，表示成功。
-`,__vite_glob_0_137=Object.freeze(Object.defineProperty({__proto__:null,default:Webpack__JS_______jQuery},Symbol.toStringTag,{value:"Module"})),Webpack_________SourceMap__=`---
-title: Webpack開發環境設置+SourceMap生成
+\`此時images裡的檔案會成功的複製，並且經過壓縮處理\``,__vite_glob_0_137=Object.freeze(Object.defineProperty({__proto__:null,default:Webpack______________},Symbol.toStringTag,{value:"Module"})),Webpack__________SourceMap___=`---
+title: Webpack 開發環境設置 + SourceMap 生成
 date: 2024-05-05
 tags: ["Webpack"]
 cover: 'img-cover-webpack.png'
@@ -20377,8 +20385,8 @@ module.exports = {
     },
     devtool: 'source-map' //自動生成sourceMap檔
 }
-\`\`\``,__vite_glob_0_138=Object.freeze(Object.defineProperty({__proto__:null,default:Webpack_________SourceMap__},Symbol.toStringTag,{value:"Module"})),emit______=`---
-title: emit資料由內傳外
+\`\`\``,__vite_glob_0_138=Object.freeze(Object.defineProperty({__proto__:null,default:Webpack__________SourceMap___},Symbol.toStringTag,{value:"Module"})),emit_______=`---
+title: emit 資料由內傳外
 date: 2024-12-27
 tags: ["Vue2"]
 cover: 'img-cover-vue2.png'
@@ -20631,8 +20639,8 @@ app.component('alert-component',{
 })
 
 app.mount("#app");
-\`\`\``,__vite_glob_0_139=Object.freeze(Object.defineProperty({__proto__:null,default:emit______},Symbol.toStringTag,{value:"Module"})),html____=`---
-title: html樣式綁定
+\`\`\``,__vite_glob_0_139=Object.freeze(Object.defineProperty({__proto__:null,default:emit_______},Symbol.toStringTag,{value:"Module"})),html_____=`---
+title: html 樣式綁定
 date: 2024-12-14
 tags: ["Vue3"]
 cover: "img-cover-vue3.png"
@@ -20815,8 +20823,8 @@ Vue.createApp({
     }
   }
 }).mount("#app");
-\`\`\``,__vite_glob_0_140=Object.freeze(Object.defineProperty({__proto__:null,default:html____},Symbol.toStringTag,{value:"Module"})),input_______=`---
-title: input表單常用修飾符
+\`\`\``,__vite_glob_0_140=Object.freeze(Object.defineProperty({__proto__:null,default:html_____},Symbol.toStringTag,{value:"Module"})),input________=`---
+title: input 表單常用修飾符
 date: 2026-01-22
 tags: ["Vue3"]
 cover: "img-cover-vue3.png"
@@ -20919,8 +20927,8 @@ const messageText = ref("");
 import { ref } from 'vue';
 const messageText = ref("");
 <\/script>
-\`\`\``,__vite_glob_0_141=Object.freeze(Object.defineProperty({__proto__:null,default:input_______},Symbol.toStringTag,{value:"Module"})),jQuery___=`---
-title: jQuery判斷式
+\`\`\``,__vite_glob_0_141=Object.freeze(Object.defineProperty({__proto__:null,default:input________},Symbol.toStringTag,{value:"Module"})),jQuery____=`---
+title: jQuery 判斷式
 date: 2024-02-05
 tags: ["jQuery"]
 cover: 'img-cover-jquery.png'
@@ -20963,8 +20971,8 @@ $("li").click(function(){
 
   }
 });
-\`\`\``,__vite_glob_0_142=Object.freeze(Object.defineProperty({__proto__:null,default:jQuery___},Symbol.toStringTag,{value:"Module"})),jQuery______$2=`---
-title: jQuery加入聲音效果
+\`\`\``,__vite_glob_0_142=Object.freeze(Object.defineProperty({__proto__:null,default:jQuery____},Symbol.toStringTag,{value:"Module"})),jQuery_______$2=`---
+title: jQuery 加入聲音效果
 date: 2024-03-01
 tags: ["jQuery"]
 cover: 'img-cover-jquery.png'
@@ -20979,8 +20987,8 @@ var button_audio = new Audio("網址");
 $("#btn-play").click(function(){
   button_audio.play();
 });
-\`\`\``,__vite_glob_0_143=Object.freeze(Object.defineProperty({__proto__:null,default:jQuery______$2},Symbol.toStringTag,{value:"Module"})),jQuery_______$1=`---
-title: jQuery實作數量選擇器
+\`\`\``,__vite_glob_0_143=Object.freeze(Object.defineProperty({__proto__:null,default:jQuery_______$2},Symbol.toStringTag,{value:"Module"})),jQuery________$1=`---
+title: jQuery 實作數量選擇器
 date: 2024-02-06
 tags: ["jQuery"]
 cover: 'img-cover-jquery.png'
@@ -21006,8 +21014,8 @@ $(".add").click(function(){
   num+=1;
   $("span").text(num);
 });
-\`\`\``,__vite_glob_0_144=Object.freeze(Object.defineProperty({__proto__:null,default:jQuery_______$1},Symbol.toStringTag,{value:"Module"})),jQuery__________=`---
-title: jQuery實作滾動頁面頁籤變換
+\`\`\``,__vite_glob_0_144=Object.freeze(Object.defineProperty({__proto__:null,default:jQuery________$1},Symbol.toStringTag,{value:"Module"})),jQuery___________=`---
+title: jQuery 實作滾動頁面頁籤變換
 date: 2024-02-08
 tags: ["jQuery"]
 cover: 'img-cover-jquery.png'
@@ -21052,8 +21060,8 @@ $(".nav-link").click(function(event){
   },600);
 
 });
-\`\`\``,__vite_glob_0_145=Object.freeze(Object.defineProperty({__proto__:null,default:jQuery__________},Symbol.toStringTag,{value:"Module"})),jQuery____________$1=`---
-title: jQuery實作點擊錨點滑動至該區塊
+\`\`\``,__vite_glob_0_145=Object.freeze(Object.defineProperty({__proto__:null,default:jQuery___________},Symbol.toStringTag,{value:"Module"})),jQuery_____________$1=`---
+title: jQuery 實作點擊錨點滑動至該區塊
 date: 2024-02-07
 tags: ["jQuery"]
 cover: 'img-cover-jquery.png'
@@ -21098,8 +21106,8 @@ $(".nav-link").click(function(event){
   },600);
 
 });
-\`\`\``,__vite_glob_0_146=Object.freeze(Object.defineProperty({__proto__:null,default:jQuery____________$1},Symbol.toStringTag,{value:"Module"})),jQuery______$1=`---
-title: jQuery抓取滑鼠事件
+\`\`\``,__vite_glob_0_146=Object.freeze(Object.defineProperty({__proto__:null,default:jQuery_____________$1},Symbol.toStringTag,{value:"Module"})),jQuery_______$1=`---
+title: jQuery 抓取滑鼠事件
 date: 2024-02-02
 tags: ["jQuery"]
 cover: 'img-cover-jquery.png'
@@ -21285,8 +21293,8 @@ $("button").click(function(){
 $(".link").click(function(){
   event.preventDefault();//取消原本會連到google事件
 });
-\`\`\``,__vite_glob_0_147=Object.freeze(Object.defineProperty({__proto__:null,default:jQuery______$1},Symbol.toStringTag,{value:"Module"})),jQuery______=`---
-title: jQuery抓取鍵盤事件
+\`\`\``,__vite_glob_0_147=Object.freeze(Object.defineProperty({__proto__:null,default:jQuery_______$1},Symbol.toStringTag,{value:"Module"})),jQuery_______=`---
+title: jQuery 抓取鍵盤事件
 date: 2024-02-01
 tags: ["jQuery"]
 cover: 'img-cover-jquery.png'
@@ -21369,8 +21377,8 @@ $("p").text(String.fromCharCode(90));
 ### 輸出結果：
 \`\`\`html
 <p>Z</p>
-\`\`\``,__vite_glob_0_148=Object.freeze(Object.defineProperty({__proto__:null,default:jQuery______},Symbol.toStringTag,{value:"Module"})),jQuery_JS___CSS______=`---
-title: jQuery用JS+CSS實作常用元件
+\`\`\``,__vite_glob_0_148=Object.freeze(Object.defineProperty({__proto__:null,default:jQuery_______},Symbol.toStringTag,{value:"Module"})),jQuery___JS___CSS_______=`---
+title: jQuery 用 JS + CSS 實作常用元件
 date: 2024-02-09
 tags: ["jQuery"]
 cover: 'img-cover-jquery.png'
@@ -21667,8 +21675,8 @@ $(window).scroll(function(){
   $("#two").css('background-position-y', (scrollTop / 2) + 'px');
   $("#three").css('transform','translateY(' + (scrollTop / 2) + 'px)');
 });
-\`\`\``,__vite_glob_0_149=Object.freeze(Object.defineProperty({__proto__:null,default:jQuery_JS___CSS______},Symbol.toStringTag,{value:"Module"})),jQuery_______=`---
-title: jQuery處理物件與陣列
+\`\`\``,__vite_glob_0_149=Object.freeze(Object.defineProperty({__proto__:null,default:jQuery___JS___CSS_______},Symbol.toStringTag,{value:"Module"})),jQuery________=`---
+title: jQuery 處理物件與陣列
 date: 2024-02-04
 tags: ["jQuery"]
 cover: 'img-cover-jquery.png'
@@ -21759,8 +21767,8 @@ $("#shop").append("<li>商品菜單："+html_menu+"</li>");
 //樣板字面值+map寫法
 $("#shop").append(
   \`<li>商品菜單：<ul>\${shop.menu.map(item => \`<li>\${item}</li>\`).join('')}</ul></li>\`);
-\`\`\``,__vite_glob_0_150=Object.freeze(Object.defineProperty({__proto__:null,default:jQuery_______},Symbol.toStringTag,{value:"Module"})),jQuery____=`---
-title: jQuery處理陣列
+\`\`\``,__vite_glob_0_150=Object.freeze(Object.defineProperty({__proto__:null,default:jQuery________},Symbol.toStringTag,{value:"Module"})),jQuery_____=`---
+title: jQuery 處理陣列
 date: 2024-02-03
 tags: ["jQuery"]
 cover: 'img-cover-jquery.png'
@@ -21827,8 +21835,8 @@ let fruits = ["蘋果","香蕉","鳳梨","蓮霧"];
 fruits.push("榴槤","酪梨");
 
 console.log(fruits); //["蘋果","香蕉","鳳梨","蓮霧","榴槤","酪梨"]
-\`\`\``,__vite_glob_0_151=Object.freeze(Object.defineProperty({__proto__:null,default:jQuery____},Symbol.toStringTag,{value:"Module"})),jQuery______________$1=`---
-title: jQuery點擊事件+依層級抓取元素
+\`\`\``,__vite_glob_0_151=Object.freeze(Object.defineProperty({__proto__:null,default:jQuery_____},Symbol.toStringTag,{value:"Module"})),jQuery_______________$1=`---
+title: jQuery 點擊事件 + 依層級抓取元素
 date: 2024-01-26
 tags: ["jQuery"]
 cover: 'img-cover-jquery.png'
@@ -21951,8 +21959,8 @@ $(".nav-link").click(function(){
         .children() //底下的<a>
         .css("background-color","transparent");
 });
-\`\`\``,__vite_glob_0_152=Object.freeze(Object.defineProperty({__proto__:null,default:jQuery______________$1},Symbol.toStringTag,{value:"Module"})),jQuery______________=`---
-title: jQuery點擊事件+依順序抓取元素
+\`\`\``,__vite_glob_0_152=Object.freeze(Object.defineProperty({__proto__:null,default:jQuery_______________$1},Symbol.toStringTag,{value:"Module"})),jQuery_______________=`---
+title: jQuery 點擊事件 + 依順序抓取元素
 date: 2024-01-25
 tags: ["jQuery"]
 cover: 'img-cover-jquery.png'
@@ -22083,8 +22091,8 @@ $("button").click(function(){
   console.log(avocado); //酪梨
 });
 \`\`\`
-\`.eq(0)會抓取第一個\``,__vite_glob_0_153=Object.freeze(Object.defineProperty({__proto__:null,default:jQuery______________},Symbol.toStringTag,{value:"Module"})),jQuery___________$1=`---
-title: jQuery點擊事件+動態效果
+\`.eq(0)會抓取第一個\``,__vite_glob_0_153=Object.freeze(Object.defineProperty({__proto__:null,default:jQuery_______________},Symbol.toStringTag,{value:"Module"})),jQuery____________$1=`---
+title: jQuery 點擊事件 + 動態效果
 date: 2024-01-22
 tags: ["jQuery"]
 cover: 'img-cover-jquery.png'
@@ -22179,8 +22187,8 @@ $(".box").delay(2000).show(0);
     * false: 停止在最後狀態
 \`\`\`js
 $(".box").stop(false,true);
-\`\`\``,__vite_glob_0_154=Object.freeze(Object.defineProperty({__proto__:null,default:jQuery___________$1},Symbol.toStringTag,{value:"Module"})),jQuery_____________$1=`---
-title: jQuery點擊事件+抓取元素位置
+\`\`\``,__vite_glob_0_154=Object.freeze(Object.defineProperty({__proto__:null,default:jQuery____________$1},Symbol.toStringTag,{value:"Module"})),jQuery______________$1=`---
+title: jQuery 點擊事件 + 抓取元素位置
 date: 2024-01-24
 tags: ["jQuery"]
 cover: 'img-cover-jquery.png'
@@ -22271,8 +22279,8 @@ $(window).scroll(function() {
   let windowTop = $(window).scrollTop();
   console.log(windowTop);
 });
-\`\`\``,__vite_glob_0_155=Object.freeze(Object.defineProperty({__proto__:null,default:jQuery_____________$1},Symbol.toStringTag,{value:"Module"})),jQuery_____________=`---
-title: jQuery點擊事件+抓取元素尺寸
+\`\`\``,__vite_glob_0_155=Object.freeze(Object.defineProperty({__proto__:null,default:jQuery______________$1},Symbol.toStringTag,{value:"Module"})),jQuery______________=`---
+title: jQuery 點擊事件 + 抓取元素尺寸
 date: 2024-01-23
 tags: ["jQuery"]
 cover: 'img-cover-jquery.png'
@@ -22379,8 +22387,8 @@ $("button").click(function(){
   let boxHeight = $(".box").outerHeight(true)
   console.log(boxHeight); //50 + (上下margin) = 100
 });
-\`\`\``,__vite_glob_0_156=Object.freeze(Object.defineProperty({__proto__:null,default:jQuery_____________},Symbol.toStringTag,{value:"Module"})),jQuery___________=`---
-title: jQuery點擊事件+改變標籤
+\`\`\``,__vite_glob_0_156=Object.freeze(Object.defineProperty({__proto__:null,default:jQuery______________},Symbol.toStringTag,{value:"Module"})),jQuery____________=`---
+title: jQuery 點擊事件 + 改變標籤
 date: 2024-01-20
 tags: ["jQuery"]
 cover: 'img-cover-jquery.png'
@@ -22555,8 +22563,8 @@ $("button").click(function(){
 $("button").click(function(){
   $("ul").html();
 });
-\`\`\``,__vite_glob_0_157=Object.freeze(Object.defineProperty({__proto__:null,default:jQuery___________},Symbol.toStringTag,{value:"Module"})),jQuery____________=`---
-title: jQuery點擊事件+顯示或隱藏
+\`\`\``,__vite_glob_0_157=Object.freeze(Object.defineProperty({__proto__:null,default:jQuery____________},Symbol.toStringTag,{value:"Module"})),jQuery_____________=`---
+title: jQuery 點擊事件 + 顯示或隱藏
 date: 2024-01-21
 tags: ["jQuery"]
 cover: 'img-cover-jquery.png'
@@ -22703,8 +22711,8 @@ $("button").click(function(){
 $("button").click(function(){
   $("p").toggleClass("bg-red");
 });
-\`\`\``,__vite_glob_0_158=Object.freeze(Object.defineProperty({__proto__:null,default:jQuery____________},Symbol.toStringTag,{value:"Module"})),keyframes____=`---
-title: keyframes關鍵影格
+\`\`\``,__vite_glob_0_158=Object.freeze(Object.defineProperty({__proto__:null,default:jQuery_____________},Symbol.toStringTag,{value:"Module"})),keyframes_____=`---
+title: keyframes 關鍵影格
 date: 2022-04-05
 tags: ["CSS"]
 cover: "img-cover-css.png"
@@ -22800,8 +22808,8 @@ cover: "img-cover-css.png"
 
     transition: width 2s linear 1s; /*指定屬性/持續時間/進行速度/延遲時間*/
 }
-\`\`\``,__vite_glob_0_159=Object.freeze(Object.defineProperty({__proto__:null,default:keyframes____},Symbol.toStringTag,{value:"Module"})),mitt______=`---
-title: mitt跨元件傳資料
+\`\`\``,__vite_glob_0_159=Object.freeze(Object.defineProperty({__proto__:null,default:keyframes_____},Symbol.toStringTag,{value:"Module"})),mitt_______=`---
+title: mitt 跨元件傳資料
 date: 2024-12-30
 tags: ["Vue3"]
 cover: "img-cover-vue3.png"
@@ -22861,8 +22869,8 @@ app.component('send-component',{
 })
 
 app.mount("#app");
-\`\`\``,__vite_glob_0_160=Object.freeze(Object.defineProperty({__proto__:null,default:mitt______},Symbol.toStringTag,{value:"Module"})),promise_____=`---
-title: promise非同步觀念
+\`\`\``,__vite_glob_0_160=Object.freeze(Object.defineProperty({__proto__:null,default:mitt_______},Symbol.toStringTag,{value:"Module"})),promise______=`---
+title: promise 非同步觀念
 date: 2024-12-05
 tags: ["Vue3"]
 cover: "img-cover-vue3.png"
@@ -22955,8 +22963,8 @@ const component = {
 }
 component.init();
 \`\`\`
-\`使用元件的初始化事件，將api資料載入到data\``,__vite_glob_0_161=Object.freeze(Object.defineProperty({__proto__:null,default:promise_____},Symbol.toStringTag,{value:"Module"})),props______=`---
-title: props資料由外傳內
+\`使用元件的初始化事件，將api資料載入到data\``,__vite_glob_0_161=Object.freeze(Object.defineProperty({__proto__:null,default:promise______},Symbol.toStringTag,{value:"Module"})),props_______=`---
+title: props 資料由外傳內
 date: 2024-12-26
 tags: ["Vue2"]
 cover: 'img-cover-vue2.png'
@@ -23235,8 +23243,8 @@ app.component('table-component',{
 
 app.mount("#app");
 \`\`\`
-\`props沒有傳值時，propsD會自動顯示預設值：300\``,__vite_glob_0_162=Object.freeze(Object.defineProperty({__proto__:null,default:props______},Symbol.toStringTag,{value:"Module"})),ref__DOM__=`---
-title: ref操作DOM元素
+\`props沒有傳值時，propsD會自動顯示預設值：300\``,__vite_glob_0_162=Object.freeze(Object.defineProperty({__proto__:null,default:props_______},Symbol.toStringTag,{value:"Module"})),ref____DOM___=`---
+title: ref 操作 DOM 元素
 date: 2025-01-01
 tags: ["Vue3"]
 cover: "img-cover-vue3.png"
@@ -23393,8 +23401,8 @@ app.component('modal-component',{
 })
 
 app.mount("#app");
-\`\`\``,__vite_glob_0_163=Object.freeze(Object.defineProperty({__proto__:null,default:ref__DOM__},Symbol.toStringTag,{value:"Module"})),ref_reactive__=`---
-title: ref與reactive差別
+\`\`\``,__vite_glob_0_163=Object.freeze(Object.defineProperty({__proto__:null,default:ref____DOM___},Symbol.toStringTag,{value:"Module"})),ref___reactive___=`---
+title: ref 與 reactive 差別
 date: 2026-03-26
 tags: ["Vue3"]
 cover: "img-cover-vue3.png"
@@ -23454,8 +23462,8 @@ data = {
 \`\`\`
 
 
-`,__vite_glob_0_164=Object.freeze(Object.defineProperty({__proto__:null,default:ref_reactive__},Symbol.toStringTag,{value:"Module"})),slot____=`---
-title: slot元件插槽
+`,__vite_glob_0_164=Object.freeze(Object.defineProperty({__proto__:null,default:ref___reactive___},Symbol.toStringTag,{value:"Module"})),slot_____=`---
+title: slot 元件插槽
 date: 2024-12-29
 tags: ["Vue3"]
 cover: 'img-cover-vue3.png'
@@ -23642,169 +23650,8 @@ app.component('alert-component',{
 })
 
 app.mount("#app");
-\`\`\``,__vite_glob_0_165=Object.freeze(Object.defineProperty({__proto__:null,default:slot____},Symbol.toStringTag,{value:"Module"})),template__=`---
-title: Template模板
-date: 2024-12-25
-tags: ["Vue3"]
-cover: "img-cover-vue3.png"
----
-## 元件模板建立
-\`\`\`html
-<div id="app">
-  <alert></alert>
-</div>
-\`\`\`
-\`\`\`js
-const app = Vue.createApp({})
-
-app.component('alert',{
-  template:\`<div class="alert alert-primary">元件模板</div>\`
-})
-
-app.mount("#app");
-\`\`\`
------------------------------------------------
-## 元件模板＋v-for
-\`\`\`html
-<div id="app">
-  <alert v-for="item in ArrayData"></alert>
-</div>
-\`\`\`
-\`\`\`js
-const app = Vue.createApp({
-  data(){
-    return{
-      ArrayData:[1,2,3]
-    }
-  }
-})
-
-app.component('alert',{
-  template:\`<div class="alert alert-primary">元件模板</div>\`
-})
-
-app.mount("#app");
-\`\`\`
-\`因為沒有任何傳值動作，此v-for僅會複製三次\`
-
------------------------------------------------
-## x-template 以腳本方式引入模板
-\`\`\`html
-<script type="text/x-template" id="alert-template">
-  <div class="alert alert-primary">x-template所建立的模板</div>
-<\/script>
-
-<div id="app">
-  <alert></alert>
-</div>
-\`\`\`
-\`\`\`js
-const app = Vue.createApp({})
-
-app.component('alert',{
-  template: "#alert-template"
-})
-
-app.mount("#app");
-\`\`\`
------------------------------------------------
-## v-is載入模板
-\`\`\`html
-<div id="app">
-  <div v-is="'alert1'"></div>
-</div>
-\`\`\`
-\`\`\`js
-const app = Vue.createApp({})
-
-app.component('alert1',{
-  template:\`<div class="alert alert-primary">元件模板1</div>\`
-})
-
-app.component('alert2',{
-  template:\`<div class="alert alert-warning">元件模板2</div>\`
-})
-
-app.mount("#app");
-\`\`\`
------------------------------------------------
-## v-is載入模板＋動態切換
-\`\`\`html
-<div id="app">
-  <input type="text" v-model="componentName">
-  <div v-is="componentName"></div>
-</div>
-\`\`\`
-\`\`\`js
-const app = Vue.createApp({
-  data(){
-    return{
-      componentName: "alert1"
-    }
-  }
-})
-
-app.component('alert1',{
-  template:\`<div class="alert alert-primary">元件模板1</div>\`
-})
-
-app.component('alert2',{
-  template:\`<div class="alert alert-warning">元件模板2</div>\`
-})
-
-app.mount("#app");
-\`\`\`
-\`v-is裡面讀的是字串\`
-
------------------------------------------------
-## v-is＋table
-### 使用情境：在html結構下<tbody>裡只接受<tr>，因此<table-row>會跑版
-\`\`\`html
-<div id="app">
-  <table>
-    <thead>
-      <tr>
-        <td>標題</td>
-        <td>內容</td>
-      </tr>
-    </thead>
-    <tbody>
-      <table-row></table-row>
-    </tbody>
-  </table>
-</div>
-\`\`\`
-### 解決辦法：
-\`\`\`html
-<div id="app">
-  <table>
-    <thead>
-      <tr>
-        <td>標題</td>
-        <td>內容</td>
-      </tr>
-    </thead>
-    <tbody>
-      <tr v-is="'table-row'"></tr>
-    </tbody>
-  </table>
-</div>
-\`\`\`
-\`\`\`js
-const app = Vue.createApp({})
-
-app.component('table-row',{
-  template: \`
-    <tr>
-      <td>$</td>
-      <td>這是一段文字</td>
-    </tr>
-  \`
-})
-
-app.mount("#app");
-\`\`\``,__vite_glob_0_166=Object.freeze(Object.defineProperty({__proto__:null,default:template__},Symbol.toStringTag,{value:"Module"})),this___=`---
-title: this的指向
+\`\`\``,__vite_glob_0_165=Object.freeze(Object.defineProperty({__proto__:null,default:slot_____},Symbol.toStringTag,{value:"Module"})),this____=`---
+title: this 的指向
 date: 2024-12-02
 tags: ["Vue3"]
 cover: "img-cover-vue3.png"
@@ -23916,8 +23763,8 @@ const obj = {
   }
 }
 obj.sayApple(); //蘋果
-\`\`\``,__vite_glob_0_167=Object.freeze(Object.defineProperty({__proto__:null,default:this___},Symbol.toStringTag,{value:"Module"})),vBind____=`---
-title: v-bind屬性綁定
+\`\`\``,__vite_glob_0_166=Object.freeze(Object.defineProperty({__proto__:null,default:this____},Symbol.toStringTag,{value:"Module"})),vBind_____=`---
+title: v-bind 屬性綁定
 date: 2024-12-13
 tags: ["Vue3"]
 cover: "img-cover-vue3.png"
@@ -23988,8 +23835,8 @@ Vue.createApp({
     }
   }
 }).mount("#app");
-\`\`\``,__vite_glob_0_168=Object.freeze(Object.defineProperty({__proto__:null,default:vBind____},Symbol.toStringTag,{value:"Module"})),vFor______=`---
-title: v-for呈現多筆資料
+\`\`\``,__vite_glob_0_167=Object.freeze(Object.defineProperty({__proto__:null,default:vBind_____},Symbol.toStringTag,{value:"Module"})),vFor_______=`---
+title: v-for 呈現多筆資料
 date: 2024-12-11
 tags: ["Vue3"]
 cover: "img-cover-vue3.png"
@@ -24200,8 +24047,8 @@ Vue.createApp({
   }
 }).mount("#app");
 \`\`\`
-\`<template>可用來包覆需要重複的標籤\``,__vite_glob_0_169=Object.freeze(Object.defineProperty({__proto__:null,default:vFor______},Symbol.toStringTag,{value:"Module"})),vIf_____=`---
-title: v-if選擇性顯示
+\`<template>可用來包覆需要重複的標籤\``,__vite_glob_0_168=Object.freeze(Object.defineProperty({__proto__:null,default:vFor_______},Symbol.toStringTag,{value:"Module"})),vIf______=`---
+title: v-if 選擇性顯示
 date: 2024-12-12
 tags: ["Vue3"]
 cover: "img-cover-vue3.png"
@@ -24360,8 +24207,8 @@ Vue.createApp({
   }
 }).mount("#app");
 \`\`\`
-\`v-for和v-if官方不建議使用在同一個標籤上，因此可以使用template來拆開\``,__vite_glob_0_170=Object.freeze(Object.defineProperty({__proto__:null,default:vIf_____},Symbol.toStringTag,{value:"Module"})),vModel___=`---
-title: v-model修飾符
+\`v-for和v-if官方不建議使用在同一個標籤上，因此可以使用template來拆開\``,__vite_glob_0_169=Object.freeze(Object.defineProperty({__proto__:null,default:vIf______},Symbol.toStringTag,{value:"Module"})),vModel____=`---
+title: v-model 修飾符
 date: 2024-12-16
 tags: ["Vue3"]
 cover: "img-cover-vue3.png"
@@ -24421,8 +24268,8 @@ Vue.createApp({
   }
 }).mount("#app");
 \`\`\`
-\`適合使用在text或email格式\``,__vite_glob_0_171=Object.freeze(Object.defineProperty({__proto__:null,default:vModel___},Symbol.toStringTag,{value:"Module"})),vModel____=`---
-title: v-model雙向綁定
+\`適合使用在text或email格式\``,__vite_glob_0_170=Object.freeze(Object.defineProperty({__proto__:null,default:vModel____},Symbol.toStringTag,{value:"Module"})),vModel_____=`---
+title: v-model 雙向綁定
 date: 2024-12-15
 tags: ["Vue3"]
 cover: "img-cover-vue3.png"
@@ -24611,8 +24458,8 @@ Vue.createApp({
     }
   }
 }).mount("#app");
-\`\`\``,__vite_glob_0_172=Object.freeze(Object.defineProperty({__proto__:null,default:vModel____},Symbol.toStringTag,{value:"Module"})),vOn_____=`---
-title: v-on使用者事件
+\`\`\``,__vite_glob_0_171=Object.freeze(Object.defineProperty({__proto__:null,default:vModel_____},Symbol.toStringTag,{value:"Module"})),vOn______=`---
+title: v-on 使用者事件
 date: 2024-12-17
 tags: ["Vue3"]
 cover: "img-cover-vue3.png"
@@ -24747,8 +24594,8 @@ Vue.createApp({
   }
 }).mount("#app");
 \`\`\`
-\`當按下按鈕時不放，出現"按下";鬆開滑鼠左鍵後，出現"放開"\``,__vite_glob_0_173=Object.freeze(Object.defineProperty({__proto__:null,default:vOn_____},Symbol.toStringTag,{value:"Module"})),vOn___=`---
-title: v-on修飾符
+\`當按下按鈕時不放，出現"按下";鬆開滑鼠左鍵後，出現"放開"\``,__vite_glob_0_172=Object.freeze(Object.defineProperty({__proto__:null,default:vOn______},Symbol.toStringTag,{value:"Module"})),vOn____=`---
+title: v-on 修飾符
 date: 2024-12-18
 tags: ["Vue3"]
 cover: "img-cover-vue3.png"
@@ -24898,8 +24745,8 @@ Vue.createApp({
     }
   }
 }).mount("#app");
-\`\`\``,__vite_glob_0_174=Object.freeze(Object.defineProperty({__proto__:null,default:vOn___},Symbol.toStringTag,{value:"Module"})),vText____=`---
-title: v-text顯示資料
+\`\`\``,__vite_glob_0_173=Object.freeze(Object.defineProperty({__proto__:null,default:vOn____},Symbol.toStringTag,{value:"Module"})),vText_____=`---
+title: v-text 顯示資料
 date: 2024-12-10
 tags: ["Vue3"]
 cover: "img-cover-vue3.png"
@@ -25037,8 +24884,8 @@ Vue.createApp({
     }
   }
 }).mount("#app");
-\`\`\``,__vite_glob_0_175=Object.freeze(Object.defineProperty({__proto__:null,default:vText____},Symbol.toStringTag,{value:"Module"})),__Devtools__api__=`---
-title: 使用Devtools找出api資料
+\`\`\``,__vite_glob_0_174=Object.freeze(Object.defineProperty({__proto__:null,default:vText_____},Symbol.toStringTag,{value:"Module"})),___Devtools____api___=`---
+title: 使用 Devtools 找出 api 資料
 date: 2024-01-05
 tags: ["Web"]
 cover: "img-cover-web.png"
@@ -25053,8 +24900,8 @@ cover: "img-cover-web.png"
 
 -----------------------------------------------
 3. 點擊“Fetch/XHR”(JSON、XML、HTML)，並查找看是哪一隻檔案，並預覽查看資料內容
-![圖片](./images/使用Devtools找出api資料/使用Devtools找出api資料-3.png)`,__vite_glob_0_176=Object.freeze(Object.defineProperty({__proto__:null,default:__Devtools__api__},Symbol.toStringTag,{value:"Module"})),__axios__api=`---
-title: 使用axios串接api
+![圖片](./images/使用Devtools找出api資料/使用Devtools找出api資料-3.png)`,__vite_glob_0_175=Object.freeze(Object.defineProperty({__proto__:null,default:___Devtools____api___},Symbol.toStringTag,{value:"Module"})),___axios____api=`---
+title: 使用 axios 串接 api
 date: 2024-12-06
 tags: ["Vue3"]
 cover: "img-cover-vue3.png"
@@ -25086,8 +24933,8 @@ axios.get("https://randomuser.me/api/")
 \`\`\`
 \`.response是固定寫法\`
 
-`,__vite_glob_0_177=Object.freeze(Object.defineProperty({__proto__:null,default:__axios__api},Symbol.toStringTag,{value:"Module"})),__lozad_js________=`---
-title: 使用lozad.js實作圖片延遲載入
+`,__vite_glob_0_176=Object.freeze(Object.defineProperty({__proto__:null,default:___axios____api},Symbol.toStringTag,{value:"Module"})),___lozad_js_________=`---
+title: 使用 lozad.js 實作圖片延遲載入
 date: 2024-01-09
 tags: ["JavaScript"]
 cover: "img-cover-javascript.png"
@@ -25147,8 +24994,8 @@ observer.observe();
 
 <!--Bootstrap.js-->
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/js/bootstrap.min.js" integrity="sha384-w1Q4orYjBQndcko6MimVbzY0tgp4pWB4lZ7lr30WKz0vr/aWKhXdBNmNb5D92v7s" crossorigin="anonymous" defer><\/script>
-\`\`\``,__vite_glob_0_178=Object.freeze(Object.defineProperty({__proto__:null,default:__lozad_js________},Symbol.toStringTag,{value:"Module"})),__setup_defineProps__=`---
-title: 使用setup與defineProps傳值
+\`\`\``,__vite_glob_0_177=Object.freeze(Object.defineProperty({__proto__:null,default:___lozad_js_________},Symbol.toStringTag,{value:"Module"})),___setup___defineProps___=`---
+title: 使用 setup 與 defineProps 傳值
 date: 2026-01-18
 tags: ["Vue3"]
 cover: "img-cover-vue3.png"
@@ -25223,8 +25070,8 @@ defineProps({
   }
 })
 <\/script>
-\`\`\``,__vite_glob_0_179=Object.freeze(Object.defineProperty({__proto__:null,default:__setup_defineProps__},Symbol.toStringTag,{value:"Module"})),___if_else_switch=`---
-title: 判斷式if、else、switch
+\`\`\``,__vite_glob_0_178=Object.freeze(Object.defineProperty({__proto__:null,default:___setup___defineProps___},Symbol.toStringTag,{value:"Module"})),____if_else_switch=`---
+title: 判斷式 if、else、switch
 date: 2021-02-02
 tags: ["JavaScript"]
 cover: "img-cover-javascript.png"
@@ -25311,8 +25158,8 @@ switch (hungry){
         break;
 }
 \`\`\`
-\`當以上值都沒有就跑default\``,__vite_glob_0_180=Object.freeze(Object.defineProperty({__proto__:null,default:___if_else_switch},Symbol.toStringTag,{value:"Module"})),__nvm___node__=`---
-title: 利用nvm來控制node版本
+\`當以上值都沒有就跑default\``,__vite_glob_0_179=Object.freeze(Object.defineProperty({__proto__:null,default:____if_else_switch},Symbol.toStringTag,{value:"Module"})),___nvm_____node___=`---
+title: 利用 nvm 來控制 node 版本
 date: 2024-04-30
 tags: ['node']
 cover: 'img-cover-node.png'
@@ -25333,8 +25180,8 @@ $ curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.1/install.sh | bas
 | 列出可安裝的nodeLTS版本 | nvm ls-remote --lts       |                 |
 | 設定node預設使用版本    | nvm alias default 18.20.4 |                 |
 | 移除已安裝版本          | nvm uninstall 18.20.4     | nvm uni 18.20.4 |
-`,__vite_glob_0_181=Object.freeze(Object.defineProperty({__proto__:null,default:__nvm___node__},Symbol.toStringTag,{value:"Module"})),____Array__=`---
-title: 各種操作Array方法
+`,__vite_glob_0_180=Object.freeze(Object.defineProperty({__proto__:null,default:___nvm_____node___},Symbol.toStringTag,{value:"Module"})),_____Array___=`---
+title: 各種操作 Array 方法
 date: 2021-02-23
 tags: ["JavaScript"]
 cover: 'img-cover-javascript.png'
@@ -25698,7 +25545,7 @@ let a = [2,8,6,0,4];
 for(let i=0 ; i<a.length ; i++){
   console.log(a[i]);  //0  //1  //2  //3  //4
 }
-\`\`\``,__vite_glob_0_182=Object.freeze(Object.defineProperty({__proto__:null,default:____Array__},Symbol.toStringTag,{value:"Module"})),________$1=`---
+\`\`\``,__vite_glob_0_181=Object.freeze(Object.defineProperty({__proto__:null,default:_____Array___},Symbol.toStringTag,{value:"Module"})),________$1=`---
 title: 合成兩張不同的臉
 date: 2022-04-18
 tags: ["Photoshop"]
@@ -25742,131 +25589,8 @@ cover: "img-cover-photoshop.png"
 
 -----------------------------------------------
 10. 完成。
-![圖片](./images/合成兩張不同的臉/合成兩張不同的臉-10.jpg)`,__vite_glob_0_183=Object.freeze(Object.defineProperty({__proto__:null,default:________$1},Symbol.toStringTag,{value:"Module"})),_VSCode____________GitHub_Pages_='---\ntitle: 在VSCode輸入指令直接將網站部署到GitHub Pages上\ndate: 2026-01-19\ntags: ["Vue3","GitHub"]\ncover: "img-cover-vue3.png"\n---\n## 在Github建立新的Repository\n1. 建立`repository`時，網址為`帳號`/`專案名稱`\n2. 若已在`vscode`已經，建立了`git`檔，可以選擇推送儲存庫\n\n### 推送儲存庫指令：\n```markdown\ngit remote add origin https://github.com/帳號/vuetest.git\ngit branch -M main\ngit push -u origin main\n```\n3. 在專案中的終端機輸入以上指令，並且授權github允許存取vscode\n4. 回到github重整頁面，可以看到資料已上傳\n\n-----------------------------------------------\n## 將dist部署到GitHub Pages上\n\n1. 安裝`gh-pages`套件\n```bash\n$ npm i gh-pages\n```\n\n2. 新增`部署`指令，到`package.json`\n```js\n"scripts": {\n  "dev": "vite",\n  "build": "vite build",\n  "preview": "vite preview",\n  "deploy": "vite build && gh-pages -d dist"\n},\n```\n`gh-pages -d dist`指令表示將dist部署\n\n3. 此時若直接部署到`github`上，會因為網址不對而無法正常顯示，所以我們必須要再設定基本路徑：\n新增`base`讓名稱跟`帳號`/`vuetest`相同\n```js\n//vite.config.js\n\nexport default defineConfig({\n    base: \'/vuetest/\',\n});\n```',__vite_glob_0_184=Object.freeze(Object.defineProperty({__proto__:null,default:_VSCode____________GitHub_Pages_},Symbol.toStringTag,{value:"Module"})),__php__=`---
-title: 將PHP專案運行起來
-date: 2024-07-01
-tags: ['PHP']
-cover: 'img-cover-php.png'
----
-
-## 執行php專案
-
-1. 打開git中laravel專案
-2. control＋\`開啟終端機
-3. 複製.env.example輸入：cp .env.example .env
-4. 在.env裡的
-    - DB_DATABASE=(對照DB裡的SQL名稱)
-    - DB_USERNAME=root
-    - DB_PASSWORD=a1234567
-    - APP_URL=localhost
-5. 登入php(安裝在本機)
-    - http://127.0.0.1/public/phpMyAdmin/
-    - 帳號：root
-    - 密碼：a1234567
-6. 點“新增”
-    1. 資料表名稱：(對照DB裡的SQL名稱)
-    2. 選擇：utf8mb4_general_ci
-    3. 點“匯入”將DB裡的.sql匯入
-7. 回到終端機
-    1. 更新依賴套件：composer update
-    2. 產生應用程序金鑰：php artisan key:generate --ansi
-    3. 建立公開連結：php artisan storage:link
-    4. 啟動伺服器：php artisan serve
-
----
-
-## php專案結構
-
-\`\`\`markdown
-LaravelProject/
-├── app/ # 核心應用程式程式碼
-│ ├── Console/
-│ ├── Exceptions/
-│ ├── Http/
-│ │ ├── Controllers/
-│ │ ├── Middleware/
-│ │ └── Kernel.php
-│ ├── Models/
-│ └── Providers/
-│
-├── bootstrap/ # 啟動與自動載入設定
-│ ├── cache/
-│ └── app.php
-│
-├── config/ # 所有功能設定檔
-│ ├── app.php
-│ ├── database.php
-│ ├── mail.php
-│ └── services.php
-│
-├── database/ # 資料庫相關
-│ ├── factories/
-│ ├── migrations/
-│ └── seeders/
-│
-├── public/ # 唯一公開目錄（網站入口）
-│ ├── css/
-│ ├── js/
-│ ├── images/
-│ └── index.php
-│
-├── resources/ # 未編譯資源
-│ ├── views/ # Blade 模板
-│ ├── lang/ # 多語系
-│ ├── js/
-│ └── sass/
-│
-├── routes/ # 路由定義
-│ ├── web.php
-│ ├── api.php
-│ └── console.php
-│
-├── storage/ # 儲存編譯後檔案、log、session
-│ ├── app/
-│ ├── framework/
-│ └── logs/
-│
-├── tests/ # PHPUnit 測試
-│ ├── Feature/
-│ └── Unit/
-│
-├── vendor/ # Composer 套件
-│
-├── .env
-├── .env.example
-├── .gitignore
-├── artisan # Laravel 指令工具
-├── composer.json # PHP 套件設定
-├── composer.lock
-├── package.json # 前端套件
-├── phpunit.xml
-├── server.php
-└── webpack.mix.js # (舊版) 前端打包設定
-\`\`\`
-
-### 各資料夾說明
-
-- app：含此 App 的核心程式碼
-- bootstrap：含此框架啟動與自動載入設定的檔案
-- config：含此 App 所有功能的設定檔
-- database：含資料庫遷移與資料填充檔案
-- public：唯一公開目錄，使用者連到此 App 的進入點 (index.php)，含 JS、CSS 等資源檔
-- resources：含 Blade 模板 HTML、未編譯的資源檔（LESS、Vue 等）及多國語言資料檔案
-- routes：含此 App 的所有路由定義檔
-- storage：Laravel 用來儲存檔案的目錄，含編譯後的 Blade 模板、session、log 等檔案
-- tests：自動化測試目錄，含 PHPUnit 測試相關文件
-- vendor：含 Laravel 主程式框架與相依套件（composer 安裝的套件存放在此目錄底下）
-
-### 根目錄下一些重要文件說明
-
-- artisan：Laravel 輸入指令的工具，artisan 的配置文件
-- composer.json：每個 package 都需要，寫入 PHP 的相依套件與 namespace
-- package.json：與 composer.json 類似，寫入 node 的相依套件（因為打包靜態資源需要）
-- phpunit.xml：PHPUnit 的預設設定檔
-- server.php：啟動 server 後會執行的文件檔
-- webpack.mix.js：webpack 設定文件，因為 Laravel 版本 5.4 後，全部使用 webpack 打包靜態資源
-`,__vite_glob_0_185=Object.freeze(Object.defineProperty({__proto__:null,default:__php__},Symbol.toStringTag,{value:"Module"})),___alert____=`---
-title: 實作：alert彈跳視窗
+![圖片](./images/合成兩張不同的臉/合成兩張不同的臉-10.jpg)`,__vite_glob_0_182=Object.freeze(Object.defineProperty({__proto__:null,default:________$1},Symbol.toStringTag,{value:"Module"})),__VSCode______________GitHub_Pages__='---\ntitle: 在 VSCode 輸入指令直接將網站部署到 GitHub Pages 上\ndate: 2026-01-19\ntags: ["Vue3","GitHub"]\ncover: "img-cover-vue3.png"\n---\n## 在Github建立新的Repository\n1. 建立`repository`時，網址為`帳號`/`專案名稱`\n2. 若已在`vscode`已經，建立了`git`檔，可以選擇推送儲存庫\n\n### 推送儲存庫指令：\n```bash\ngit remote add origin https://github.com/帳號/vuetest.git\ngit branch -M main\ngit push -u origin main\n```\n3. 在專案中的終端機輸入以上指令，並且授權github允許存取vscode\n4. 回到github重整頁面，可以看到資料已上傳\n\n-----------------------------------------------\n## 將dist部署到GitHub Pages上\n\n1. 安裝`gh-pages`套件\n```bash\n$ npm i gh-pages\n```\n\n2. 新增`部署`指令，到`package.json`\n```js\n"scripts": {\n  "dev": "vite",\n  "build": "vite build",\n  "preview": "vite preview",\n  "deploy": "vite build && gh-pages -d dist"\n},\n```\n`gh-pages -d dist`指令表示將dist部署\n\n3. 此時若直接部署到`github`上，會因為網址不對而無法正常顯示，所以我們必須要再設定基本路徑：\n新增`base`讓名稱跟`帳號`/`vuetest`相同\n```js\n//vite.config.js\n\nexport default defineConfig({\n    base: \'/vuetest/\',\n});\n```',__vite_glob_0_183=Object.freeze(Object.defineProperty({__proto__:null,default:__VSCode______________GitHub_Pages__},Symbol.toStringTag,{value:"Module"})),___alert_____=`---
+title: 實作：alert 彈跳視窗
 date: 2024-12-28
 tags: ["Vue3"]
 cover: "img-cover-vue3.png"
@@ -25911,7 +25635,7 @@ app.component('alert-component',{
 })
 
 app.mount("#app");
-\`\`\``,__vite_glob_0_186=Object.freeze(Object.defineProperty({__proto__:null,default:___alert____},Symbol.toStringTag,{value:"Module"})),__________$2=`---
+\`\`\``,__vite_glob_0_184=Object.freeze(Object.defineProperty({__proto__:null,default:___alert_____},Symbol.toStringTag,{value:"Module"})),__________$2=`---
 title: 實作：新增或編輯資料
 date: 2024-12-09
 tags: ["Vue3"]
@@ -26016,7 +25740,7 @@ const app = {
 Vue.createApp(app).mount("#app");
 \`\`\`
 \`:key="唯一值"\`
-`,__vite_glob_0_187=Object.freeze(Object.defineProperty({__proto__:null,default:__________$2},Symbol.toStringTag,{value:"Module"})),____________=`---
+`,__vite_glob_0_185=Object.freeze(Object.defineProperty({__proto__:null,default:__________$2},Symbol.toStringTag,{value:"Module"})),____________=`---
 title: 實作：點擊商品加入購物車
 date: 2024-12-20
 tags: ["Vue3"]
@@ -26157,8 +25881,8 @@ Vue.createApp({
     }
   }
 }).mount("#app");
-\`\`\``,__vite_glob_0_188=Object.freeze(Object.defineProperty({__proto__:null,default:____________},Symbol.toStringTag,{value:"Module"})),_A_____B___=`---
-title: 將A物件融入到B背景裡
+\`\`\``,__vite_glob_0_186=Object.freeze(Object.defineProperty({__proto__:null,default:____________},Symbol.toStringTag,{value:"Module"})),__A_______B____=`---
+title: 將 A 物件融入到 B 背景裡
 date: 2022-04-19
 tags: ["Photoshop"]
 cover: "img-cover-photoshop.png"
@@ -26189,8 +25913,8 @@ cover: "img-cover-photoshop.png"
 
 -----------------------------------------------
 7. 完成。
-![圖片](./images/將A物件融入到B背景裡/將A物件融入到B背景裡-7.jpg)`,__vite_glob_0_189=Object.freeze(Object.defineProperty({__proto__:null,default:_A_____B___},Symbol.toStringTag,{value:"Module"})),_Hugo___GitHub=`---
-title: 將Hugo上傳到GitHub
+![圖片](./images/將A物件融入到B背景裡/將A物件融入到B背景裡-7.jpg)`,__vite_glob_0_187=Object.freeze(Object.defineProperty({__proto__:null,default:__A_______B____},Symbol.toStringTag,{value:"Module"})),__Hugo_____GitHub=`---
+title: 將 Hugo 上傳到 GitHub
 date: 2023-04-03
 tags: ["Hugo"]
 cover: "img-cover-hugo.png"
@@ -26267,8 +25991,8 @@ cover: "img-cover-hugo.png"
 
 -----------------------------------------------
 8. 再點Commit new file，之後過3~5分鐘後網站即可預覽
-![圖片](./images/將Hugo上傳到GitHub/將Hugo上傳到GitHub-18.png)`,__vite_glob_0_190=Object.freeze(Object.defineProperty({__proto__:null,default:_Hugo___GitHub},Symbol.toStringTag,{value:"Module"})),_Hugo__Disqus____=`---
-title: 將Hugo添加Disqus評論功能
+![圖片](./images/將Hugo上傳到GitHub/將Hugo上傳到GitHub-18.png)`,__vite_glob_0_188=Object.freeze(Object.defineProperty({__proto__:null,default:__Hugo_____GitHub},Symbol.toStringTag,{value:"Module"})),__Hugo____Disqus_____=`---
+title: 將 Hugo 添加 Disqus 評論功能
 date: 2023-04-04
 tags: ["Hugo"]
 cover: "img-cover-hugo.png"
@@ -26327,8 +26051,121 @@ cover: "img-cover-hugo.png"
 
 -----------------------------------------------
 14. 點開評論即可開始留言
-![圖片](./images/將Hugo添加Disqus評論功能/將Hugo添加Disqus評論功能-14.png)`,__vite_glob_0_191=Object.freeze(Object.defineProperty({__proto__:null,default:_Hugo__Disqus____},Symbol.toStringTag,{value:"Module"})),__________localStorage_=`---
-title: 將資料暫存在瀏覽器的localStorage裡
+![圖片](./images/將Hugo添加Disqus評論功能/將Hugo添加Disqus評論功能-14.png)`,__vite_glob_0_189=Object.freeze(Object.defineProperty({__proto__:null,default:__Hugo____Disqus_____},Symbol.toStringTag,{value:"Module"})),__PHP_______=`---
+title: 將 PHP 專案運行起來
+date: 2024-07-01
+tags: ['PHP']
+cover: 'img-cover-php.png'
+---
+
+## 執行php專案
+
+1. 打開git中laravel專案
+2. control＋\`開啟終端機
+3. 複製.env.example輸入：cp .env.example .env
+4. 在.env裡的
+    - DB_DATABASE=(對照DB裡的SQL名稱)
+    - DB_USERNAME=root
+    - DB_PASSWORD=a1234567
+    - APP_URL=localhost
+5. 登入php(安裝在本機)
+    - http://127.0.0.1/public/phpMyAdmin/
+    - 帳號：root
+    - 密碼：a1234567
+6. 點“新增”
+    1. 資料表名稱：(對照DB裡的SQL名稱)
+    2. 選擇：utf8mb4_general_ci
+    3. 點“匯入”將DB裡的.sql匯入
+7. 回到終端機
+    1. 更新依賴套件：composer update
+    2. 產生應用程序金鑰：php artisan key:generate --ansi
+    3. 建立公開連結：php artisan storage:link
+    4. 啟動伺服器：php artisan serve
+
+---
+
+## php專案結構
+
+\`\`\`text
+LaravelProject/
+├── app/            # 核心應用程式程式碼
+│   ├── Console/
+│   ├── Exceptions/
+│   ├── Http/
+│   │   ├── Controllers/
+│   │   ├── Middleware/
+│   │   └── Kernel.php
+│   ├── Models/
+│   └── Providers/
+├── bootstrap/      # 啟動與自動載入設定
+│   ├── cache/
+│   └── app.php
+├── config/         # 所有功能設定檔
+│   ├── app.php
+│   ├── database.php
+│   ├── mail.php
+│   └── services.php
+├── database/       # 資料庫相關
+│   ├── factories/
+│   ├── migrations/
+│   └── seeders/
+├── public/         # 唯一公開目錄（網站入口）
+│   ├── css/
+│   ├── js/
+│   ├── images/
+│   └── index.php
+├── resources/      # 未編譯資源
+│   ├── views/      # Blade 模板
+│   ├── lang/       # 多語系
+│   ├── js/
+│   └── sass/
+├── routes/         # 路由定義
+│   ├── web.php
+│   ├── api.php
+│   └── console.php
+├── storage/        # 儲存編譯後檔案、log、session
+│   ├── app/
+│   ├── framework/
+│   └── logs/
+├── tests/          # PHPUnit 測試
+│   ├── Feature/
+│   └── Unit/
+├── vendor/         # Composer 套件
+├── .env
+├── .env.example
+├── .gitignore
+├── artisan         # Laravel 指令工具
+├── composer.json   # PHP 套件設定
+├── composer.lock
+├── package.json    # 前端套件
+├── phpunit.xml
+├── server.php
+└── webpack.mix.js  # (舊版) 前端打包設定
+\`\`\`
+
+### 各資料夾說明
+
+- app：含此 App 的核心程式碼
+- bootstrap：含此框架啟動與自動載入設定的檔案
+- config：含此 App 所有功能的設定檔
+- database：含資料庫遷移與資料填充檔案
+- public：唯一公開目錄，使用者連到此 App 的進入點 (index.php)，含 JS、CSS 等資源檔
+- resources：含 Blade 模板 HTML、未編譯的資源檔（LESS、Vue 等）及多國語言資料檔案
+- routes：含此 App 的所有路由定義檔
+- storage：Laravel 用來儲存檔案的目錄，含編譯後的 Blade 模板、session、log 等檔案
+- tests：自動化測試目錄，含 PHPUnit 測試相關文件
+- vendor：含 Laravel 主程式框架與相依套件（composer 安裝的套件存放在此目錄底下）
+
+### 根目錄下一些重要文件說明
+
+- artisan：Laravel 輸入指令的工具，artisan 的配置文件
+- composer.json：每個 package 都需要，寫入 PHP 的相依套件與 namespace
+- package.json：與 composer.json 類似，寫入 node 的相依套件（因為打包靜態資源需要）
+- phpunit.xml：PHPUnit 的預設設定檔
+- server.php：啟動 server 後會執行的文件檔
+- webpack.mix.js：webpack 設定文件，因為 Laravel 版本 5.4 後，全部使用 webpack 打包靜態資源
+`,__vite_glob_0_190=Object.freeze(Object.defineProperty({__proto__:null,default:__PHP_______},Symbol.toStringTag,{value:"Module"})),___________localStorage__=`---
+title: 將資料暫存在瀏覽器的 localStorage 裡
 date: 2021-02-07
 tags: ["JavaScript"]
 cover: 'img-cover-javascript.png'
@@ -26466,7 +26303,7 @@ list.addEventListener("click",function(event){
         updateList();
     }
 })
-\`\`\``,__vite_glob_0_192=Object.freeze(Object.defineProperty({__proto__:null,default:__________localStorage_},Symbol.toStringTag,{value:"Module"})),_______$5=`---
+\`\`\``,__vite_glob_0_191=Object.freeze(Object.defineProperty({__proto__:null,default:___________localStorage__},Symbol.toStringTag,{value:"Module"})),_______$5=`---
 title: 將透明玻璃去背
 date: 2022-04-20
 tags: ["Photoshop"]
@@ -26526,8 +26363,8 @@ cover: "img-cover-photoshop.png"
 
 -----------------------------------------------
 14. 在白色圖層適度還原玻璃的反射效果
-![圖片](./images/將透明玻璃去背/將透明玻璃去背-14.png)`,__vite_glob_0_193=Object.freeze(Object.defineProperty({__proto__:null,default:_______$5},Symbol.toStringTag,{value:"Module"})),__Google__=`---
-title: 嵌入Google地圖
+![圖片](./images/將透明玻璃去背/將透明玻璃去背-14.png)`,__vite_glob_0_192=Object.freeze(Object.defineProperty({__proto__:null,default:_______$5},Symbol.toStringTag,{value:"Module"})),___Google___=`---
+title: 嵌入 Google 地圖
 date: 2024-01-06
 tags: ["HTML"]
 cover: "img-cover-html.png"
@@ -26541,8 +26378,8 @@ cover: "img-cover-html.png"
 |title|影片標題|
 |frameborder|iframe邊框|
 |allow|開啟youtube預設允許功能|
-|allowfullscreen|允許全螢幕播放(有添加就有這項功能，移除就無這項功能)|`,__vite_glob_0_194=Object.freeze(Object.defineProperty({__proto__:null,default:__Google__},Symbol.toStringTag,{value:"Module"})),__Youtube__=`---
-title: 嵌入Youtube影片
+|allowfullscreen|允許全螢幕播放(有添加就有這項功能，移除就無這項功能)|`,__vite_glob_0_193=Object.freeze(Object.defineProperty({__proto__:null,default:___Google___},Symbol.toStringTag,{value:"Module"})),___Youtube___=`---
+title: 嵌入 Youtube 影片
 date: 2024-01-07
 tags: ["HTML"]
 cover: "img-cover-html.png"
@@ -26583,7 +26420,7 @@ cover: "img-cover-html.png"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
     referrerpolicy="strict-origin-when-cross-origin">
 </iframe>
-\`\`\``,__vite_glob_0_195=Object.freeze(Object.defineProperty({__proto__:null,default:__Youtube__},Symbol.toStringTag,{value:"Module"})),______=`---
+\`\`\``,__vite_glob_0_194=Object.freeze(Object.defineProperty({__proto__:null,default:___Youtube___},Symbol.toStringTag,{value:"Module"})),______=`---
 title: 嵌入字體方法
 date: 2024-01-08
 tags: ["CSS"]
@@ -26674,8 +26511,8 @@ body{
 4. import方法：在custom.scss檔中引入
 \`\`\`scss
 @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
-\`\`\``,__vite_glob_0_196=Object.freeze(Object.defineProperty({__proto__:null,default:______},Symbol.toStringTag,{value:"Module"})),__Hugo___=`---
-title: 建立Hugo部落格
+\`\`\``,__vite_glob_0_195=Object.freeze(Object.defineProperty({__proto__:null,default:______},Symbol.toStringTag,{value:"Module"})),___Hugo____=`---
+title: 建立 Hugo 部落格
 date: 2023-04-02
 tags: ["Hugo"]
 cover: "img-cover-hugo.png"
@@ -26786,8 +26623,8 @@ brew install hugo
 2. 下載後解壓縮並開啟，將\`hugo.exe\`放進exampleSite資料夾裡
 3. 接著將該資料夾路徑刪除，並輸入cmd開啟終端機
 4. 接著輸入\`hugo server\`後按enter執行
-5. 將運行成功網址，貼到瀏覽器即可看到網站成功運行`,__vite_glob_0_197=Object.freeze(Object.defineProperty({__proto__:null,default:__Hugo___},Symbol.toStringTag,{value:"Module"})),__GA4____GA4=`---
-title: 從舊GA4升級為新GA4
+5. 將運行成功網址，貼到瀏覽器即可看到網站成功運行`,__vite_glob_0_196=Object.freeze(Object.defineProperty({__proto__:null,default:___Hugo____},Symbol.toStringTag,{value:"Module"})),___GA4______GA4=`---
+title: 從舊 GA4 升級為新 GA4
 date: 2023-04-05
 tags: ["Web"]
 cover: "img-cover-web.png"
@@ -26834,7 +26671,7 @@ cover: "img-cover-web.png"
 
 -----------------------------------------------
 11. 重新更新網站後，回到[Google Analytics](https://analytics.google.com/analytics/web)首頁顯示該畫面，表示升級成功
-![圖片](./images/從舊GA4升級為新GA4/從舊GA4升級為新GA4-11.png)`,__vite_glob_0_198=Object.freeze(Object.defineProperty({__proto__:null,default:__GA4____GA4},Symbol.toStringTag,{value:"Module"})),_______$4=`---
+![圖片](./images/從舊GA4升級為新GA4/從舊GA4升級為新GA4-11.png)`,__vite_glob_0_197=Object.freeze(Object.defineProperty({__proto__:null,default:___GA4______GA4},Symbol.toStringTag,{value:"Module"})),_______$4=`---
 title: 把色版調整回來
 date: 2022-04-21
 tags: ["Photoshop"]
@@ -26854,8 +26691,8 @@ cover: "img-cover-photoshop.png"
 
 -----------------------------------------------
 4. 取消勾選後，色版恢復原本設定。
-![圖片](./images/把色版調整回來/把色版調整回來-4.png)`,__vite_glob_0_199=Object.freeze(Object.defineProperty({__proto__:null,default:_______$4},Symbol.toStringTag,{value:"Module"})),___Route_Router______=`---
-title: 搞清楚Route與Router分別在做什麼
+![圖片](./images/把色版調整回來/把色版調整回來-4.png)`,__vite_glob_0_198=Object.freeze(Object.defineProperty({__proto__:null,default:_______$4},Symbol.toStringTag,{value:"Module"})),____Route___Router_______=`---
+title: 搞清楚 Route 與 Router 分別在做什麼
 date: 2026-02-01
 tags: ["Vue2"]
 cover: 'img-cover-vue2.png'
@@ -26914,7 +26751,107 @@ router.push(
     replace: true // 取代歷史紀錄
   }"
 />
-\`\`\``,__vite_glob_0_200=Object.freeze(Object.defineProperty({__proto__:null,default:___Route_Router______},Symbol.toStringTag,{value:"Module"})),______________ISO=`---
+\`\`\``,__vite_glob_0_199=Object.freeze(Object.defineProperty({__proto__:null,default:____Route___Router_______},Symbol.toStringTag,{value:"Module"})),___BOM______=`---
+title: 操作 BOM 瀏覽器物件
+date: 2021-02-08
+tags: ["JavaScript"]
+cover: "img-cover-javascript.png"
+---
+## BOM(Browser Object Model)
+* 瀏覽器(window)提供的物件原型。
+
+|名稱|中文|
+|---|---|
+|history|瀏覽歷史紀錄|
+|frames|框架|
+|location|路徑位置|
+|document|DOM元素|
+|screen|使用裝置資訊|
+|navigator|版本資訊|
+
+-----------------------------------------------
+## 回到上一頁、下一頁
+\`\`\`html
+<button class="back" type="button">回上一頁</button>
+<button class="next" type="button">往下一頁</button>
+\`\`\`
+\`\`\`js
+let back = document.querySelector(".back");
+let next = document.querySelector(".next");
+
+//點擊"回上一頁"按鈕時
+back.addEventListener("click",function(){
+  window.history.back();
+})
+
+//點擊"往下一頁"按鈕時
+next.addEventListener("click",function(){
+  window.history.forward();
+})
+\`\`\`
+
+-----------------------------------------------
+## 列印
+\`\`\`html
+<button class="print" type="button">列印</button>
+\`\`\`
+\`\`\`js
+let print = document.querySelector(".print");
+
+print.addEventListener("click",function(){
+  window.print();
+})
+\`\`\`
+\`跟對網頁按右鍵"列印"一樣\`
+
+-----------------------------------------------
+## 前往網址
+\`\`\`html
+<button class="toLink" type="button">網址</button>
+\`\`\`
+\`\`\`js
+//範例一
+let toLink1 = document.querySelector(".toLink");
+toLink1.addEventListener("click",function(){
+  window.open("https://www.google.com.tw/");
+})
+
+//範例二
+let toLink2 = document.querySelector(".toLink");
+toLink2.addEventListener("click",function(){
+  location.href = "https://www.google.com.tw/";
+})
+\`\`\`
+
+-----------------------------------------------
+## 讓banner佔滿整個視窗高度
+|方法|說明|
+|---|---|
+|window.innerHeight|可以取得瀏覽器可視高度|
+|window.outerHeight|可以取得整個瀏覽器高度|
+|window.onresize|當拖動瀏覽器時觸發|
+
+\`\`\`html
+<div class="banner"></div>
+\`\`\`
+\`\`\`css
+.banner{
+  width: 100%;
+  height: auto;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-image: url("https://images.unsplash.com/photo-1731466450638-959a6f0d1514?q=80&w=2675&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+}
+\`\`\`
+\`\`\`js
+let banner = document.querySelector(".banner");
+
+banner.style.height = window.innerHeight+"px";
+
+window.onresize = function(){
+  banner.style.height = window.innerHeight+"px";
+}
+\`\`\``,__vite_glob_0_200=Object.freeze(Object.defineProperty({__proto__:null,default:___BOM______},Symbol.toStringTag,{value:"Module"})),______________ISO=`---
 title: 攝影必學三要素：光圈、快門、ISO
 date: 2023-04-09
 tags: ["Design"]
@@ -26983,8 +26920,8 @@ cover: 'img-cover-design.png'
 |P程式自動模式|\`自動\`|\`自動\`|手動|聚焦物體亦離開容易模糊|
 |A光圈先決模式|手動|\`自動\`|手動|靜物模式，留意畫面是否模糊|
 |S快門先決模式|\`自動\`|手動|手動|留意畫面是否過曝或太暗|
-|M純手動模式|手動|手動|手動|所有數值自己掌控|`,__vite_glob_0_201=Object.freeze(Object.defineProperty({__proto__:null,default:______________ISO},Symbol.toStringTag,{value:"Module"})),__Gulp__final_=`---
-title: Gulp完整final版
+|M純手動模式|手動|手動|手動|所有數值自己掌控|`,__vite_glob_0_201=Object.freeze(Object.defineProperty({__proto__:null,default:______________ISO},Symbol.toStringTag,{value:"Module"})),___Gulp____final__=`---
+title: 最終 Gulp 完整 final 版
 date: 2023-08-21
 tags: ["Gulp"]
 cover: "img-cover-gulp.png"
@@ -27112,7 +27049,7 @@ function watch(){
 
 
 exports.default = series('clean', 'copyHTML', 'sass', 'babel', 'imagemin', 'watch');
-\`\`\``,__vite_glob_0_202=Object.freeze(Object.defineProperty({__proto__:null,default:__Gulp__final_},Symbol.toStringTag,{value:"Module"})),_______$3=`---
+\`\`\``,__vite_glob_0_202=Object.freeze(Object.defineProperty({__proto__:null,default:___Gulp____final__},Symbol.toStringTag,{value:"Module"})),_______$3=`---
 title: 混合圖層的應用
 date: 2022-04-22
 tags: ["Photoshop"]
@@ -27338,8 +27275,8 @@ fruits2.name = "香蕉";
 console.log(fruits.name); //蘋果
 console.log(fruits2.name); //香蕉
 \`\`\`
-\`當物件賦予到另一個物件時，就等於指向同一個物件\``,__vite_glob_0_205=Object.freeze(Object.defineProperty({__proto__:null,default:_______$2},Symbol.toStringTag,{value:"Module"})),_computed______$1=`---
-title: 用computed進行搜尋過濾
+\`當物件賦予到另一個物件時，就等於指向同一個物件\``,__vite_glob_0_205=Object.freeze(Object.defineProperty({__proto__:null,default:_______$2},Symbol.toStringTag,{value:"Module"})),__computed_______$1=`---
+title: 用 computed 進行搜尋過濾
 date: 2024-12-21
 tags: ["Vue3"]
 cover: "img-cover-vue3.png"
@@ -27393,8 +27330,8 @@ Vue.createApp({
     }
   }
 }).mount("#app");
-\`\`\``,__vite_glob_0_206=Object.freeze(Object.defineProperty({__proto__:null,default:_computed______$1},Symbol.toStringTag,{value:"Module"})),_computed______=`---
-title: 用computed進行計算處理
+\`\`\``,__vite_glob_0_206=Object.freeze(Object.defineProperty({__proto__:null,default:__computed_______$1},Symbol.toStringTag,{value:"Module"})),__computed_______=`---
+title: 用 computed 進行計算處理
 date: 2024-12-22
 tags: ["Vue3"]
 cover: "img-cover-vue3.png"
@@ -27472,8 +27409,8 @@ Vue.createApp({
   }
 }).mount("#app");
 \`\`\`
-\`get會自動接收傳入的值進行計算，set會將值更新到data\``,__vite_glob_0_207=Object.freeze(Object.defineProperty({__proto__:null,default:_computed______},Symbol.toStringTag,{value:"Module"})),_watch__data__=`---
-title: 用watch監聽data資料
+\`get會自動接收傳入的值進行計算，set會將值更新到data\``,__vite_glob_0_207=Object.freeze(Object.defineProperty({__proto__:null,default:__computed_______},Symbol.toStringTag,{value:"Module"})),__watch____data___=`---
+title: 用 watch 監聽 data 資料
 date: 2024-12-23
 tags: ["Vue3"]
 cover: "img-cover-vue3.png"
@@ -27620,8 +27557,8 @@ Vue.createApp({
   }
 }).mount("#app");
 \`\`\`
-\`handler(n,o){},deep: true是固定寫法\``,__vite_glob_0_208=Object.freeze(Object.defineProperty({__proto__:null,default:_watch__data__},Symbol.toStringTag,{value:"Module"})),___for______=`---
-title: 用傳統for迴圈列印資料
+\`handler(n,o){},deep: true是固定寫法\``,__vite_glob_0_208=Object.freeze(Object.defineProperty({__proto__:null,default:__watch____data___},Symbol.toStringTag,{value:"Module"})),____for_______=`---
+title: 用傳統 for 迴圈列印資料
 date: 2021-02-05
 tags: ["JavaScript"]
 cover: "img-cover-javascript.png"
@@ -27837,8 +27774,8 @@ list.addEventListener("click",function(e){
   let targetNum = e.target.dataset.num;
   console.log("你點擊的是第"+targetNum+"資料");
 })
-\`\`\``,__vite_glob_0_209=Object.freeze(Object.defineProperty({__proto__:null,default:___for______},Symbol.toStringTag,{value:"Module"})),___Javascript__DOM____=`---
-title: 用原生Javascript抓取DOM元素方法
+\`\`\``,__vite_glob_0_209=Object.freeze(Object.defineProperty({__proto__:null,default:____for_______},Symbol.toStringTag,{value:"Module"})),____Javascript____DOM_____=`---
+title: 用原生 Javascript 抓取 DOM 元素方法
 date: 2021-02-03
 tags: ["JavaScript"]
 cover: "img-cover-javascript.png"
@@ -27942,8 +27879,8 @@ console.log(typeof(apple.value)); //string
 ### 輸出結果：
 \`\`\`html
 <input class="apple" type="text" value="香蕉">
-\`\`\``,__vite_glob_0_210=Object.freeze(Object.defineProperty({__proto__:null,default:___Javascript__DOM____},Symbol.toStringTag,{value:"Module"})),___Javascript__DOM_____=`---
-title: 用原生Javascript改變DOM樣式和內容
+\`\`\``,__vite_glob_0_210=Object.freeze(Object.defineProperty({__proto__:null,default:____Javascript____DOM_____},Symbol.toStringTag,{value:"Module"})),____Javascript____DOM______=`---
+title: 用原生 Javascript 改變 DOM 樣式和內容
 date: 2021-02-04
 tags: ["JavaScript"]
 cover: 'img-cover-javascript.png'
@@ -28086,8 +28023,8 @@ btn.onclick = function(){
 |---|---|---|
 |使用方法|組完字串再帶入|以DOM節點來處理|
 |效能|比較好|比較差|
-|安全性|比較差|比較好|`,__vite_glob_0_211=Object.freeze(Object.defineProperty({__proto__:null,default:___Javascript__DOM_____},Symbol.toStringTag,{value:"Module"})),__AJAX__=`---
-title: 發送AJAX請求
+|安全性|比較差|比較好|`,__vite_glob_0_211=Object.freeze(Object.defineProperty({__proto__:null,default:____Javascript____DOM______},Symbol.toStringTag,{value:"Module"})),___AJAX___=`---
+title: 發送 AJAX 請求
 date: 2021-02-09
 tags: ["JavaScript"]
 cover: 'img-cover-javascript.png'
@@ -28250,7 +28187,7 @@ xhr.onload = function(){
 \`\`\`html
 <div class="message">王小名</div>
 \`\`\`
-\`正常情況下都會使用true非同步載入資料，因為資料龐大頁面會載入很久\``,__vite_glob_0_212=Object.freeze(Object.defineProperty({__proto__:null,default:__AJAX__},Symbol.toStringTag,{value:"Module"})),__________=`---
+\`正常情況下都會使用true非同步載入資料，因為資料龐大頁面會載入很久\``,__vite_glob_0_212=Object.freeze(Object.defineProperty({__proto__:null,default:___AJAX___},Symbol.toStringTag,{value:"Module"})),__________=`---
 title: 給設計師的印刷懶人包
 date: 2023-02-18
 tags: ["Design"]
@@ -28481,8 +28418,8 @@ www.example.com
     2. 安裝 Node.js
     3. 部署網站
     4. 重啟服務
-    5. 設定防火牆`,__vite_glob_0_214=Object.freeze(Object.defineProperty({__proto__:null,default:________},Symbol.toStringTag,{value:"Module"})),_______footer____=`---
-title: 網頁排版技巧：footer置底方法
+    5. 設定防火牆`,__vite_glob_0_214=Object.freeze(Object.defineProperty({__proto__:null,default:________},Symbol.toStringTag,{value:"Module"})),_______footer_____=`---
+title: 網頁排版技巧：footer 置底方法
 date: 2024-01-01
 tags: ["CSS"]
 cover: "img-cover-css.png"
@@ -28504,14 +28441,14 @@ body{
 footer{
   margin-top: auto;
 }
-\`\`\``,__vite_glob_0_215=Object.freeze(Object.defineProperty({__proto__:null,default:_______footer____},Symbol.toStringTag,{value:"Module"})),_______$1=`---
+\`\`\``,__vite_glob_0_215=Object.freeze(Object.defineProperty({__proto__:null,default:_______footer_____},Symbol.toStringTag,{value:"Module"})),_______$1=`---
 title: 網頁相關大小事
 date: 2022-04-17
 tags: ["Web"]
 cover: "img-cover-web.png"
 ---
 ## 檔案路徑
-\`\`\`markdown
+\`\`\`text
 project/
 └── src/
     └── css/
@@ -28597,8 +28534,8 @@ data-aos-once="false" <!--動畫不重複-->
 $("button").click(funtion(){
     $(".box").addClass("shank");
 })
-\`\`\``,__vite_glob_0_216=Object.freeze(Object.defineProperty({__proto__:null,default:_______$1},Symbol.toStringTag,{value:"Module"})),__Vue3______=`---
-title: 製作Vue3音樂播放按鈕
+\`\`\``,__vite_glob_0_216=Object.freeze(Object.defineProperty({__proto__:null,default:_______$1},Symbol.toStringTag,{value:"Module"})),___Vue3_______=`---
+title: 製作 Vue3 音樂播放按鈕
 date: 2026-02-02
 tags: ["Vue2"]
 cover: 'img-cover-vue2.png'
@@ -28668,8 +28605,8 @@ const playMusic = () => {
 |靜音|muted=true|---|
 |循環播放|loop=true|---|
 |播放速度|playbackRate=1.5;|1.5倍速|
-|播放速度|playbackRate=1.5;|1.5倍速|`,__vite_glob_0_217=Object.freeze(Object.defineProperty({__proto__:null,default:__Vue3______},Symbol.toStringTag,{value:"Module"})),__Mac_______=`---
-title: 解決Mac無法存取隨身碟
+|播放速度|playbackRate=1.5;|1.5倍速|`,__vite_glob_0_217=Object.freeze(Object.defineProperty({__proto__:null,default:___Vue3_______},Symbol.toStringTag,{value:"Module"})),___Mac________=`---
+title: 解決 Mac 無法存取隨身碟
 date: 2022-06-08
 tags: ["Mac"]
 cover: 'img-cover-mac.png'
@@ -28706,8 +28643,8 @@ cover: 'img-cover-mac.png'
 
 -----------------------------------------------
 8. 完成後，會看到磁碟格式變成(FAT32)即完成。
-![圖片](./images/解決Mac無法存取隨身碟/解決Mac無法存取隨身碟-8.jpg)`,__vite_glob_0_218=Object.freeze(Object.defineProperty({__proto__:null,default:__Mac_______},Symbol.toStringTag,{value:"Module"})),__Router_______=`---
-title: 設定Router轉址到指定頁面
+![圖片](./images/解決Mac無法存取隨身碟/解決Mac無法存取隨身碟-8.jpg)`,__vite_glob_0_218=Object.freeze(Object.defineProperty({__proto__:null,default:___Mac________},Symbol.toStringTag,{value:"Module"})),___Router________=`---
+title: 設定 Router 轉址到指定頁面
 date: 2026-03-24
 tags: ["Vue2"]
 cover: 'img-cover-vue2.png'
@@ -28764,8 +28701,8 @@ onMounted(() => {
   path: '/:pathMatch(.*)*',
   redirect: '/about'
 }
-\`\`\``,__vite_glob_0_219=Object.freeze(Object.defineProperty({__proto__:null,default:__Router_______},Symbol.toStringTag,{value:"Module"})),__Chrome_____=`---
-title: 認識Chrome開發者工具
+\`\`\``,__vite_glob_0_219=Object.freeze(Object.defineProperty({__proto__:null,default:___Router________},Symbol.toStringTag,{value:"Module"})),___Chrome______=`---
+title: 認識 Chrome 開發者工具
 date: 2021-01-24
 tags: ["Web"]
 cover: "img-cover-web.png"
@@ -28875,8 +28812,8 @@ setTimeout(function(){
 * 離開斷點的function。
 * 將斷點都隱藏。
 * 若有錯誤則停止。
-![圖片](./images/認識ChromeDevtools開發者工具/認識ChromeDevtools開發者工具-20.png)`,__vite_glob_0_220=Object.freeze(Object.defineProperty({__proto__:null,default:__Chrome_____},Symbol.toStringTag,{value:"Module"})),__GitHub____=`---
-title: 認識GitHub版本控制
+![圖片](./images/認識ChromeDevtools開發者工具/認識ChromeDevtools開發者工具-20.png)`,__vite_glob_0_220=Object.freeze(Object.defineProperty({__proto__:null,default:___Chrome______},Symbol.toStringTag,{value:"Module"})),___GitHub_____=`---
+title: 認識 GitHub 版本控制
 date: 2023-04-01
 tags: ["Hugo","GitHub"]
 cover: "img-cover-hugo.png"
@@ -28956,8 +28893,8 @@ cover: "img-cover-hugo.png"
 
 -----------------------------------------------
 13. 接著回到Github上即可看到上傳的文字檔
-![圖片](./images/認識GitHub版本控制/認識GitHub版本控制-10.png)`,__vite_glob_0_221=Object.freeze(Object.defineProperty({__proto__:null,default:__GitHub____},Symbol.toStringTag,{value:"Module"})),_Google___________=`---
-title: 讓Google搜尋引擎找到自己的網站
+![圖片](./images/認識GitHub版本控制/認識GitHub版本控制-10.png)`,__vite_glob_0_221=Object.freeze(Object.defineProperty({__proto__:null,default:___GitHub_____},Symbol.toStringTag,{value:"Module"})),__Google____________=`---
+title: 讓 Google 搜尋引擎找到自己的網站
 date: 2023-04-06
 tags: ["Web"]
 cover: "img-cover-web.png"
@@ -29007,8 +28944,8 @@ cover: "img-cover-web.png"
 
 -----------------------------------------------
 4. 出現已要求建立索引，即代表google將安排建立索引
-![圖片](./images/讓Google搜尋引擎找到自己的網站/讓Google搜尋引擎找到自己的網站-11.png)`,__vite_glob_0_222=Object.freeze(Object.defineProperty({__proto__:null,default:_Google___________},Symbol.toStringTag,{value:"Module"})),__Bluehost___=`---
-title: 進入Bluehost的主機
+![圖片](./images/讓Google搜尋引擎找到自己的網站/讓Google搜尋引擎找到自己的網站-11.png)`,__vite_glob_0_222=Object.freeze(Object.defineProperty({__proto__:null,default:__Google____________},Symbol.toStringTag,{value:"Module"})),___Bluehost____=`---
+title: 進入 Bluehost 的主機
 date: 2023-04-08
 tags: ["Web"]
 cover: "img-cover-web.png"
@@ -29056,8 +28993,8 @@ cover: "img-cover-web.png"
 -----------------------------------------------
 11. 到瀏覽器上輸入對應網址可以查看相對應的檔案
 ![圖片](./images/進入Bluehost的主機/進入Bluehost的主機-11.png)
-`,__vite_glob_0_223=Object.freeze(Object.defineProperty({__proto__:null,default:__Bluehost___},Symbol.toStringTag,{value:"Module"})),__ES__=`---
-title: 運行ES模組
+`,__vite_glob_0_223=Object.freeze(Object.defineProperty({__proto__:null,default:___Bluehost____},Symbol.toStringTag,{value:"Module"})),___ES___=`---
+title: 運行 ES 模組
 date: 2024-12-07
 tags: ["Vue3"]
 cover: "img-cover-vue3.png"
@@ -29205,8 +29142,8 @@ const apple = {
 
 createApp(apple).mount('#app');
 <\/script>
-\`\`\``,__vite_glob_0_224=Object.freeze(Object.defineProperty({__proto__:null,default:__ES__},Symbol.toStringTag,{value:"Module"})),____Vue3=`---
-title: 開始使用Vue3
+\`\`\``,__vite_glob_0_224=Object.freeze(Object.defineProperty({__proto__:null,default:___ES___},Symbol.toStringTag,{value:"Module"})),_____Vue3=`---
+title: 開始使用 Vue3
 date: 2024-12-08
 tags: ["Vue3"]
 cover: "img-cover-vue3.png"
@@ -29308,7 +29245,7 @@ const app = {
 }
 
 Vue.createApp(app).mount("#app");
-\`\`\``,__vite_glob_0_225=Object.freeze(Object.defineProperty({__proto__:null,default:____Vue3},Symbol.toStringTag,{value:"Module"})),_______=`---
+\`\`\``,__vite_glob_0_225=Object.freeze(Object.defineProperty({__proto__:null,default:_____Vue3},Symbol.toStringTag,{value:"Module"})),_______=`---
 title: 關注點分離實作
 date: 2024-12-03
 tags: ["Vue3"]
@@ -29351,8 +29288,8 @@ const component = {
   }
 }
 component.initData();
-\`\`\``,__vite_glob_0_226=Object.freeze(Object.defineProperty({__proto__:null,default:_______},Symbol.toStringTag,{value:"Module"})),___reduce__=`---
-title: reduce加總
+\`\`\``,__vite_glob_0_226=Object.freeze(Object.defineProperty({__proto__:null,default:_______},Symbol.toStringTag,{value:"Module"})),___reduce___=`---
+title: 陣列：reduce 加總
 date: 2026-03-27
 tags: ["JavaScript"]
 cover: 'img-cover-javascript.png'
@@ -29409,7 +29346,7 @@ const total = data.reduce((acc, item) => {
   }
   return acc
 }, 0)
-\`\`\``,__vite_glob_0_227=Object.freeze(Object.defineProperty({__proto__:null,default:___reduce__},Symbol.toStringTag,{value:"Module"})),____Mac___="---\ntitle: 靈活運用MAC快捷鍵\ndate: 2023-02-17\ntags: [\"Mac\"]\ncover: 'img-cover-mac.png'\n---\n## 關於mac輸入法\n1. 在英文輸入法只能打出`半形`\n    * 按`fn` 切換中文\n    * 短按`中/英` 切換中文\n    * 長按`中/英` 切換大寫\n2. 中文模式只能打出`全形`(英文、數字、標點符號)\n    * `shift`＋`英文` 全形數字\n    * `option`＋`數字` 全形數字\n    * `control`＋`符號鍵` 全形符號\n\n-----------------------------------------------\n## 電腦一般操作\n|指令|作用|\n|---|---|\n|`control`＋`左鍵`|滑鼠右鍵|\n|`option`＋`shift`＋`F1`|微減少亮度|\n|`option`＋`shift`＋`F2`|微增大亮度|\n|`option`＋`shift`＋`F11`|微減少音量|\n|`option`＋`shift`＋`F12`|微增大音量|\n|`command`＋`空白鍵`|搜尋(spotlight)|\n|`option`＋`點擊視窗放大` |視窗放大(保留Dock)|\n|`游標選取文字`＋`control`＋`command`＋`D`|翻譯辭典|\n|`control`＋`command`＋`Q`|使用者登出|\n|`command`＋`shift`＋`3`|擷取當前螢幕畫面|\n|`command`＋`shift`＋`4`|框選擷取畫面|\n|`command`＋`shift`＋`5`|框選錄製畫面|\n|`control`＋`上`|打開指揮中心(三指上滑觸控)|\n\n-----------------------------------------------\n## 使用瀏覽器時\n|指令|作用|\n|---|---|\n|`command`＋`T`|新增分頁|\n|`command`＋`N`|另開新分頁|\n|`command`＋`shift`＋`N`|另開無痕分頁|\n|`command`＋`W`|關閉分頁|\n|`control`＋`tab`|切換分頁(往右)|\n|`command`＋`shift`＋`]`|切換分頁(往右)|\n|`command`＋`shift`＋`[`|切換分頁(往左)|\n|`command`＋`數字鍵`|切換分頁(第幾個)|\n|`command`＋`9`|切換分頁(最後一個)|\n|`command`＋`tab`|切換視窗|\n|`command`＋`+`|放大文字|\n|`command`＋`-`|縮小文字|\n|`command`＋`0`|回到100%|\n|`command`＋`F`|快速尋找|\n\n-----------------------------------------------\n## 使用finder時\n|指令|作用|\n|---|---|\n|`點檔案`＋`command`＋`C`再到空白處`command`＋`V`|複製檔案|\n|`點檔案`＋`command`＋`C`再到空白處`command`＋`option`＋`V`|移動檔案|\n|`點檔案`＋`command`＋`倒退鍵`|刪除檔案|\n|`點檔案`＋`command`＋`Ｉ`|查看檔案資訊|\n|`點檔案`＋`command`＋`option`＋`Ｉ`|開啟固定查看檔案資訊窗口|\n|`點檔案`＋`右鍵`＋`option`＋`每次都使用此應用程式來打開`|更改預設開啟應用程式|\n|`按住option`＋`點資料夾前方小箭頭`|展開所有內容資料夾|\n|`command`＋`shift`＋`倒退鍵`|清空垃圾桶|\n\n-----------------------------------------------\n## 使用應用程式時\n|指令|作用|\n|---|---|\n|`command`＋`Q`|關閉程式|\n|`command`＋`W`|關閉目前程式|\n|`command`＋`M`|縮小程式|\n|`command`＋`N`|新建視窗|\n|`command`＋`O`|開啟舊檔|\n|`command`＋`~`|切換視窗|\n|`command`＋`tab`|切換程式(往右)|\n|`command`＋`shift`＋`tab`|切換程式(往左)|\n|`command`+`option`+`esc`|跳出強制結束應用程式視窗|\n\n-----------------------------------------------\n## 在編輯文件時\n|指令|作用|\n|---|---|\n|`command`＋`A`|全選|\n|`command`＋`C`|複製|\n|`command`＋`X`|剪下|\n|`command`＋`V`|貼上|\n|`command`＋`S`|儲存|\n|`command`＋`Z`|復原|\n|`command`＋`shift`＋`Z`|返回|\n|`option`＋`shift`＋`B`|插入符號|\n|`control`＋`command`＋`空白鍵`|插入表情符號|\n|`Fn`＋`倒退鍵`|刪除游標右側文字|\n|`游標點選位置`＋`按著shift`＋`方向鍵`|選取文字範圍|",__vite_glob_0_228=Object.freeze(Object.defineProperty({__proto__:null,default:____Mac___},Symbol.toStringTag,{value:"Module"})),____=`---
+\`\`\``,__vite_glob_0_227=Object.freeze(Object.defineProperty({__proto__:null,default:___reduce___},Symbol.toStringTag,{value:"Module"})),_____Mac____="---\ntitle: 靈活運用 Mac 快捷鍵\ndate: 2023-02-17\ntags: [\"Mac\"]\ncover: 'img-cover-mac.png'\n---\n## 關於mac輸入法\n1. 在英文輸入法只能打出`半形`\n    * 按`fn` 切換中文\n    * 短按`中/英` 切換中文\n    * 長按`中/英` 切換大寫\n2. 中文模式只能打出`全形`(英文、數字、標點符號)\n    * `shift`＋`英文` 全形數字\n    * `option`＋`數字` 全形數字\n    * `control`＋`符號鍵` 全形符號\n\n-----------------------------------------------\n## 電腦一般操作\n|指令|作用|\n|---|---|\n|`control`＋`左鍵`|滑鼠右鍵|\n|`option`＋`shift`＋`F1`|微減少亮度|\n|`option`＋`shift`＋`F2`|微增大亮度|\n|`option`＋`shift`＋`F11`|微減少音量|\n|`option`＋`shift`＋`F12`|微增大音量|\n|`command`＋`空白鍵`|搜尋(spotlight)|\n|`option`＋`點擊視窗放大` |視窗放大(保留Dock)|\n|`游標選取文字`＋`control`＋`command`＋`D`|翻譯辭典|\n|`control`＋`command`＋`Q`|使用者登出|\n|`command`＋`shift`＋`3`|擷取當前螢幕畫面|\n|`command`＋`shift`＋`4`|框選擷取畫面|\n|`command`＋`shift`＋`5`|框選錄製畫面|\n|`control`＋`上`|打開指揮中心(三指上滑觸控)|\n\n-----------------------------------------------\n## 使用瀏覽器時\n|指令|作用|\n|---|---|\n|`command`＋`T`|新增分頁|\n|`command`＋`N`|另開新分頁|\n|`command`＋`shift`＋`N`|另開無痕分頁|\n|`command`＋`W`|關閉分頁|\n|`control`＋`tab`|切換分頁(往右)|\n|`command`＋`shift`＋`]`|切換分頁(往右)|\n|`command`＋`shift`＋`[`|切換分頁(往左)|\n|`command`＋`數字鍵`|切換分頁(第幾個)|\n|`command`＋`9`|切換分頁(最後一個)|\n|`command`＋`tab`|切換視窗|\n|`command`＋`+`|放大文字|\n|`command`＋`-`|縮小文字|\n|`command`＋`0`|回到100%|\n|`command`＋`F`|快速尋找|\n\n-----------------------------------------------\n## 使用finder時\n|指令|作用|\n|---|---|\n|`點檔案`＋`command`＋`C`再到空白處`command`＋`V`|複製檔案|\n|`點檔案`＋`command`＋`C`再到空白處`command`＋`option`＋`V`|移動檔案|\n|`點檔案`＋`command`＋`倒退鍵`|刪除檔案|\n|`點檔案`＋`command`＋`Ｉ`|查看檔案資訊|\n|`點檔案`＋`command`＋`option`＋`Ｉ`|開啟固定查看檔案資訊窗口|\n|`點檔案`＋`右鍵`＋`option`＋`每次都使用此應用程式來打開`|更改預設開啟應用程式|\n|`按住option`＋`點資料夾前方小箭頭`|展開所有內容資料夾|\n|`command`＋`shift`＋`倒退鍵`|清空垃圾桶|\n\n-----------------------------------------------\n## 使用應用程式時\n|指令|作用|\n|---|---|\n|`command`＋`Q`|關閉程式|\n|`command`＋`W`|關閉目前程式|\n|`command`＋`M`|縮小程式|\n|`command`＋`N`|新建視窗|\n|`command`＋`O`|開啟舊檔|\n|`command`＋`~`|切換視窗|\n|`command`＋`tab`|切換程式(往右)|\n|`command`＋`shift`＋`tab`|切換程式(往左)|\n|`command`+`option`+`esc`|跳出強制結束應用程式視窗|\n\n-----------------------------------------------\n## 在編輯文件時\n|指令|作用|\n|---|---|\n|`command`＋`A`|全選|\n|`command`＋`C`|複製|\n|`command`＋`X`|剪下|\n|`command`＋`V`|貼上|\n|`command`＋`S`|儲存|\n|`command`＋`Z`|復原|\n|`command`＋`shift`＋`Z`|返回|\n|`option`＋`shift`＋`B`|插入符號|\n|`control`＋`command`＋`空白鍵`|插入表情符號|\n|`Fn`＋`倒退鍵`|刪除游標右側文字|\n|`游標點選位置`＋`按著shift`＋`方向鍵`|選取文字範圍|",__vite_glob_0_228=Object.freeze(Object.defineProperty({__proto__:null,default:_____Mac____},Symbol.toStringTag,{value:"Module"})),____=`---
 title: 驗證表單
 date: 2021-02-10
 tags: ["JavaScript"]
@@ -29528,18 +29465,18 @@ Chrome→"右鍵"→"檢查"→"Network"→"Response"
 `+e.repeat(" ",_+this.position-E+w.length)+"^"},a.prototype.toString=function(_){var x,w="";return this.name&&(w+='in "'+this.name+'" '),w+="at line "+(this.line+1)+", column "+(this.column+1),_||(x=this.getSnippet(),x&&(w+=`:
 `+x)),w},mark=a,mark}var type,hasRequiredType;function requireType(){if(hasRequiredType)return type;hasRequiredType=1;var e=requireException(),a=["kind","resolve","construct","instanceOf","predicate","represent","defaultStyle","styleAliases"],f=["scalar","sequence","mapping"];function _(w){var E={};return w!==null&&Object.keys(w).forEach(function(P){w[P].forEach(function(C){E[String(C)]=P})}),E}function x(w,E){if(E=E||{},Object.keys(E).forEach(function(P){if(a.indexOf(P)===-1)throw new e('Unknown option "'+P+'" is met in definition of "'+w+'" YAML type.')}),this.tag=w,this.kind=E.kind||null,this.resolve=E.resolve||function(){return!0},this.construct=E.construct||function(P){return P},this.instanceOf=E.instanceOf||null,this.predicate=E.predicate||null,this.represent=E.represent||null,this.defaultStyle=E.defaultStyle||null,this.styleAliases=_(E.styleAliases||null),f.indexOf(this.kind)===-1)throw new e('Unknown kind "'+this.kind+'" is specified for "'+w+'" YAML type.')}return type=x,type}var schema,hasRequiredSchema;function requireSchema(){if(hasRequiredSchema)return schema;hasRequiredSchema=1;var e=requireCommon(),a=requireException(),f=requireType();function _(E,P,C){var M=[];return E.include.forEach(function(B){C=_(B,P,C)}),E[P].forEach(function(B){C.forEach(function(z,Y){z.tag===B.tag&&z.kind===B.kind&&M.push(Y)}),C.push(B)}),C.filter(function(B,z){return M.indexOf(z)===-1})}function x(){var E={scalar:{},sequence:{},mapping:{},fallback:{}},P,C;function M(B){E[B.kind][B.tag]=E.fallback[B.tag]=B}for(P=0,C=arguments.length;P<C;P+=1)arguments[P].forEach(M);return E}function w(E){this.include=E.include||[],this.implicit=E.implicit||[],this.explicit=E.explicit||[],this.implicit.forEach(function(P){if(P.loadKind&&P.loadKind!=="scalar")throw new a("There is a non-scalar type in the implicit list of a schema. Implicit resolving of such types is not supported.")}),this.compiledImplicit=_(this,"implicit",[]),this.compiledExplicit=_(this,"explicit",[]),this.compiledTypeMap=x(this.compiledImplicit,this.compiledExplicit)}return w.DEFAULT=null,w.create=function(){var P,C;switch(arguments.length){case 1:P=w.DEFAULT,C=arguments[0];break;case 2:P=arguments[0],C=arguments[1];break;default:throw new a("Wrong number of arguments for Schema.create function")}if(P=e.toArray(P),C=e.toArray(C),!P.every(function(M){return M instanceof w}))throw new a("Specified list of super schemas (or a single Schema object) contains a non-Schema object.");if(!C.every(function(M){return M instanceof f}))throw new a("Specified list of YAML types (or a single Type object) contains a non-Type object.");return new w({include:P,explicit:C})},schema=w,schema}var str,hasRequiredStr;function requireStr(){if(hasRequiredStr)return str;hasRequiredStr=1;var e=requireType();return str=new e("tag:yaml.org,2002:str",{kind:"scalar",construct:function(a){return a!==null?a:""}}),str}var seq,hasRequiredSeq;function requireSeq(){if(hasRequiredSeq)return seq;hasRequiredSeq=1;var e=requireType();return seq=new e("tag:yaml.org,2002:seq",{kind:"sequence",construct:function(a){return a!==null?a:[]}}),seq}var map,hasRequiredMap;function requireMap(){if(hasRequiredMap)return map;hasRequiredMap=1;var e=requireType();return map=new e("tag:yaml.org,2002:map",{kind:"mapping",construct:function(a){return a!==null?a:{}}}),map}var failsafe,hasRequiredFailsafe;function requireFailsafe(){if(hasRequiredFailsafe)return failsafe;hasRequiredFailsafe=1;var e=requireSchema();return failsafe=new e({explicit:[requireStr(),requireSeq(),requireMap()]}),failsafe}var _null,hasRequired_null;function require_null(){if(hasRequired_null)return _null;hasRequired_null=1;var e=requireType();function a(x){if(x===null)return!0;var w=x.length;return w===1&&x==="~"||w===4&&(x==="null"||x==="Null"||x==="NULL")}function f(){return null}function _(x){return x===null}return _null=new e("tag:yaml.org,2002:null",{kind:"scalar",resolve:a,construct:f,predicate:_,represent:{canonical:function(){return"~"},lowercase:function(){return"null"},uppercase:function(){return"NULL"},camelcase:function(){return"Null"}},defaultStyle:"lowercase"}),_null}var bool,hasRequiredBool;function requireBool(){if(hasRequiredBool)return bool;hasRequiredBool=1;var e=requireType();function a(x){if(x===null)return!1;var w=x.length;return w===4&&(x==="true"||x==="True"||x==="TRUE")||w===5&&(x==="false"||x==="False"||x==="FALSE")}function f(x){return x==="true"||x==="True"||x==="TRUE"}function _(x){return Object.prototype.toString.call(x)==="[object Boolean]"}return bool=new e("tag:yaml.org,2002:bool",{kind:"scalar",resolve:a,construct:f,predicate:_,represent:{lowercase:function(x){return x?"true":"false"},uppercase:function(x){return x?"TRUE":"FALSE"},camelcase:function(x){return x?"True":"False"}},defaultStyle:"lowercase"}),bool}var int,hasRequiredInt;function requireInt(){if(hasRequiredInt)return int;hasRequiredInt=1;var e=requireCommon(),a=requireType();function f(C){return 48<=C&&C<=57||65<=C&&C<=70||97<=C&&C<=102}function _(C){return 48<=C&&C<=55}function x(C){return 48<=C&&C<=57}function w(C){if(C===null)return!1;var M=C.length,B=0,z=!1,Y;if(!M)return!1;if(Y=C[B],(Y==="-"||Y==="+")&&(Y=C[++B]),Y==="0"){if(B+1===M)return!0;if(Y=C[++B],Y==="b"){for(B++;B<M;B++)if(Y=C[B],Y!=="_"){if(Y!=="0"&&Y!=="1")return!1;z=!0}return z&&Y!=="_"}if(Y==="x"){for(B++;B<M;B++)if(Y=C[B],Y!=="_"){if(!f(C.charCodeAt(B)))return!1;z=!0}return z&&Y!=="_"}for(;B<M;B++)if(Y=C[B],Y!=="_"){if(!_(C.charCodeAt(B)))return!1;z=!0}return z&&Y!=="_"}if(Y==="_")return!1;for(;B<M;B++)if(Y=C[B],Y!=="_"){if(Y===":")break;if(!x(C.charCodeAt(B)))return!1;z=!0}return!z||Y==="_"?!1:Y!==":"?!0:/^(:[0-5]?[0-9])+$/.test(C.slice(B))}function E(C){var M=C,B=1,z,Y,J=[];return M.indexOf("_")!==-1&&(M=M.replace(/_/g,"")),z=M[0],(z==="-"||z==="+")&&(z==="-"&&(B=-1),M=M.slice(1),z=M[0]),M==="0"?0:z==="0"?M[1]==="b"?B*parseInt(M.slice(2),2):M[1]==="x"?B*parseInt(M,16):B*parseInt(M,8):M.indexOf(":")!==-1?(M.split(":").forEach(function(X){J.unshift(parseInt(X,10))}),M=0,Y=1,J.forEach(function(X){M+=X*Y,Y*=60}),B*M):B*parseInt(M,10)}function P(C){return Object.prototype.toString.call(C)==="[object Number]"&&C%1===0&&!e.isNegativeZero(C)}return int=new a("tag:yaml.org,2002:int",{kind:"scalar",resolve:w,construct:E,predicate:P,represent:{binary:function(C){return C>=0?"0b"+C.toString(2):"-0b"+C.toString(2).slice(1)},octal:function(C){return C>=0?"0"+C.toString(8):"-0"+C.toString(8).slice(1)},decimal:function(C){return C.toString(10)},hexadecimal:function(C){return C>=0?"0x"+C.toString(16).toUpperCase():"-0x"+C.toString(16).toUpperCase().slice(1)}},defaultStyle:"decimal",styleAliases:{binary:[2,"bin"],octal:[8,"oct"],decimal:[10,"dec"],hexadecimal:[16,"hex"]}}),int}var float,hasRequiredFloat;function requireFloat(){if(hasRequiredFloat)return float;hasRequiredFloat=1;var e=requireCommon(),a=requireType(),f=new RegExp("^(?:[-+]?(?:0|[1-9][0-9_]*)(?:\\.[0-9_]*)?(?:[eE][-+]?[0-9]+)?|\\.[0-9_]+(?:[eE][-+]?[0-9]+)?|[-+]?[0-9][0-9_]*(?::[0-5]?[0-9])+\\.[0-9_]*|[-+]?\\.(?:inf|Inf|INF)|\\.(?:nan|NaN|NAN))$");function _(C){return!(C===null||!f.test(C)||C[C.length-1]==="_")}function x(C){var M,B,z,Y;return M=C.replace(/_/g,"").toLowerCase(),B=M[0]==="-"?-1:1,Y=[],"+-".indexOf(M[0])>=0&&(M=M.slice(1)),M===".inf"?B===1?Number.POSITIVE_INFINITY:Number.NEGATIVE_INFINITY:M===".nan"?NaN:M.indexOf(":")>=0?(M.split(":").forEach(function(J){Y.unshift(parseFloat(J,10))}),M=0,z=1,Y.forEach(function(J){M+=J*z,z*=60}),B*M):B*parseFloat(M,10)}var w=/^[-+]?[0-9]+e/;function E(C,M){var B;if(isNaN(C))switch(M){case"lowercase":return".nan";case"uppercase":return".NAN";case"camelcase":return".NaN"}else if(Number.POSITIVE_INFINITY===C)switch(M){case"lowercase":return".inf";case"uppercase":return".INF";case"camelcase":return".Inf"}else if(Number.NEGATIVE_INFINITY===C)switch(M){case"lowercase":return"-.inf";case"uppercase":return"-.INF";case"camelcase":return"-.Inf"}else if(e.isNegativeZero(C))return"-0.0";return B=C.toString(10),w.test(B)?B.replace("e",".e"):B}function P(C){return Object.prototype.toString.call(C)==="[object Number]"&&(C%1!==0||e.isNegativeZero(C))}return float=new a("tag:yaml.org,2002:float",{kind:"scalar",resolve:_,construct:x,predicate:P,represent:E,defaultStyle:"lowercase"}),float}var json,hasRequiredJson;function requireJson(){if(hasRequiredJson)return json;hasRequiredJson=1;var e=requireSchema();return json=new e({include:[requireFailsafe()],implicit:[require_null(),requireBool(),requireInt(),requireFloat()]}),json}var core,hasRequiredCore;function requireCore(){if(hasRequiredCore)return core;hasRequiredCore=1;var e=requireSchema();return core=new e({include:[requireJson()]}),core}var timestamp,hasRequiredTimestamp;function requireTimestamp(){if(hasRequiredTimestamp)return timestamp;hasRequiredTimestamp=1;var e=requireType(),a=new RegExp("^([0-9][0-9][0-9][0-9])-([0-9][0-9])-([0-9][0-9])$"),f=new RegExp("^([0-9][0-9][0-9][0-9])-([0-9][0-9]?)-([0-9][0-9]?)(?:[Tt]|[ \\t]+)([0-9][0-9]?):([0-9][0-9]):([0-9][0-9])(?:\\.([0-9]*))?(?:[ \\t]*(Z|([-+])([0-9][0-9]?)(?::([0-9][0-9]))?))?$");function _(E){return E===null?!1:a.exec(E)!==null||f.exec(E)!==null}function x(E){var P,C,M,B,z,Y,J,X=0,en=null,dn,pn,an;if(P=a.exec(E),P===null&&(P=f.exec(E)),P===null)throw new Error("Date resolve error");if(C=+P[1],M=+P[2]-1,B=+P[3],!P[4])return new Date(Date.UTC(C,M,B));if(z=+P[4],Y=+P[5],J=+P[6],P[7]){for(X=P[7].slice(0,3);X.length<3;)X+="0";X=+X}return P[9]&&(dn=+P[10],pn=+(P[11]||0),en=(dn*60+pn)*6e4,P[9]==="-"&&(en=-en)),an=new Date(Date.UTC(C,M,B,z,Y,J,X)),en&&an.setTime(an.getTime()-en),an}function w(E){return E.toISOString()}return timestamp=new e("tag:yaml.org,2002:timestamp",{kind:"scalar",resolve:_,construct:x,instanceOf:Date,represent:w}),timestamp}var merge,hasRequiredMerge;function requireMerge(){if(hasRequiredMerge)return merge;hasRequiredMerge=1;var e=requireType();function a(f){return f==="<<"||f===null}return merge=new e("tag:yaml.org,2002:merge",{kind:"scalar",resolve:a}),merge}function commonjsRequire(e){throw new Error('Could not dynamically require "'+e+'". Please configure the dynamicRequireTargets or/and ignoreDynamicRequires option of @rollup/plugin-commonjs appropriately for this require call to work.')}var binary,hasRequiredBinary;function requireBinary(){if(hasRequiredBinary)return binary;hasRequiredBinary=1;var e;try{var a=commonjsRequire;e=a("buffer").Buffer}catch{}var f=requireType(),_=`ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/=
 \r`;function x(C){if(C===null)return!1;var M,B,z=0,Y=C.length,J=_;for(B=0;B<Y;B++)if(M=J.indexOf(C.charAt(B)),!(M>64)){if(M<0)return!1;z+=6}return z%8===0}function w(C){var M,B,z=C.replace(/[\r\n=]/g,""),Y=z.length,J=_,X=0,en=[];for(M=0;M<Y;M++)M%4===0&&M&&(en.push(X>>16&255),en.push(X>>8&255),en.push(X&255)),X=X<<6|J.indexOf(z.charAt(M));return B=Y%4*6,B===0?(en.push(X>>16&255),en.push(X>>8&255),en.push(X&255)):B===18?(en.push(X>>10&255),en.push(X>>2&255)):B===12&&en.push(X>>4&255),e?e.from?e.from(en):new e(en):en}function E(C){var M="",B=0,z,Y,J=C.length,X=_;for(z=0;z<J;z++)z%3===0&&z&&(M+=X[B>>18&63],M+=X[B>>12&63],M+=X[B>>6&63],M+=X[B&63]),B=(B<<8)+C[z];return Y=J%3,Y===0?(M+=X[B>>18&63],M+=X[B>>12&63],M+=X[B>>6&63],M+=X[B&63]):Y===2?(M+=X[B>>10&63],M+=X[B>>4&63],M+=X[B<<2&63],M+=X[64]):Y===1&&(M+=X[B>>2&63],M+=X[B<<4&63],M+=X[64],M+=X[64]),M}function P(C){return e&&e.isBuffer(C)}return binary=new f("tag:yaml.org,2002:binary",{kind:"scalar",resolve:x,construct:w,predicate:P,represent:E}),binary}var omap,hasRequiredOmap;function requireOmap(){if(hasRequiredOmap)return omap;hasRequiredOmap=1;var e=requireType(),a=Object.prototype.hasOwnProperty,f=Object.prototype.toString;function _(w){if(w===null)return!0;var E=[],P,C,M,B,z,Y=w;for(P=0,C=Y.length;P<C;P+=1){if(M=Y[P],z=!1,f.call(M)!=="[object Object]")return!1;for(B in M)if(a.call(M,B))if(!z)z=!0;else return!1;if(!z)return!1;if(E.indexOf(B)===-1)E.push(B);else return!1}return!0}function x(w){return w!==null?w:[]}return omap=new e("tag:yaml.org,2002:omap",{kind:"sequence",resolve:_,construct:x}),omap}var pairs,hasRequiredPairs;function requirePairs(){if(hasRequiredPairs)return pairs;hasRequiredPairs=1;var e=requireType(),a=Object.prototype.toString;function f(x){if(x===null)return!0;var w,E,P,C,M,B=x;for(M=new Array(B.length),w=0,E=B.length;w<E;w+=1){if(P=B[w],a.call(P)!=="[object Object]"||(C=Object.keys(P),C.length!==1))return!1;M[w]=[C[0],P[C[0]]]}return!0}function _(x){if(x===null)return[];var w,E,P,C,M,B=x;for(M=new Array(B.length),w=0,E=B.length;w<E;w+=1)P=B[w],C=Object.keys(P),M[w]=[C[0],P[C[0]]];return M}return pairs=new e("tag:yaml.org,2002:pairs",{kind:"sequence",resolve:f,construct:_}),pairs}var set,hasRequiredSet;function requireSet(){if(hasRequiredSet)return set;hasRequiredSet=1;var e=requireType(),a=Object.prototype.hasOwnProperty;function f(x){if(x===null)return!0;var w,E=x;for(w in E)if(a.call(E,w)&&E[w]!==null)return!1;return!0}function _(x){return x!==null?x:{}}return set=new e("tag:yaml.org,2002:set",{kind:"mapping",resolve:f,construct:_}),set}var default_safe,hasRequiredDefault_safe;function requireDefault_safe(){if(hasRequiredDefault_safe)return default_safe;hasRequiredDefault_safe=1;var e=requireSchema();return default_safe=new e({include:[requireCore()],implicit:[requireTimestamp(),requireMerge()],explicit:[requireBinary(),requireOmap(),requirePairs(),requireSet()]}),default_safe}var _undefined,hasRequired_undefined;function require_undefined(){if(hasRequired_undefined)return _undefined;hasRequired_undefined=1;var e=requireType();function a(){return!0}function f(){}function _(){return""}function x(w){return typeof w>"u"}return _undefined=new e("tag:yaml.org,2002:js/undefined",{kind:"scalar",resolve:a,construct:f,predicate:x,represent:_}),_undefined}var regexp,hasRequiredRegexp;function requireRegexp(){if(hasRequiredRegexp)return regexp;hasRequiredRegexp=1;var e=requireType();function a(w){if(w===null||w.length===0)return!1;var E=w,P=/\/([gim]*)$/.exec(w),C="";return!(E[0]==="/"&&(P&&(C=P[1]),C.length>3||E[E.length-C.length-1]!=="/"))}function f(w){var E=w,P=/\/([gim]*)$/.exec(w),C="";return E[0]==="/"&&(P&&(C=P[1]),E=E.slice(1,E.length-C.length-1)),new RegExp(E,C)}function _(w){var E="/"+w.source+"/";return w.global&&(E+="g"),w.multiline&&(E+="m"),w.ignoreCase&&(E+="i"),E}function x(w){return Object.prototype.toString.call(w)==="[object RegExp]"}return regexp=new e("tag:yaml.org,2002:js/regexp",{kind:"scalar",resolve:a,construct:f,predicate:x,represent:_}),regexp}var _function,hasRequired_function;function require_function(){if(hasRequired_function)return _function;hasRequired_function=1;var e;try{var a=commonjsRequire;e=a("esprima")}catch{typeof window<"u"&&(e=window.esprima)}var f=requireType();function _(P){if(P===null)return!1;try{var C="("+P+")",M=e.parse(C,{range:!0});return!(M.type!=="Program"||M.body.length!==1||M.body[0].type!=="ExpressionStatement"||M.body[0].expression.type!=="ArrowFunctionExpression"&&M.body[0].expression.type!=="FunctionExpression")}catch{return!1}}function x(P){var C="("+P+")",M=e.parse(C,{range:!0}),B=[],z;if(M.type!=="Program"||M.body.length!==1||M.body[0].type!=="ExpressionStatement"||M.body[0].expression.type!=="ArrowFunctionExpression"&&M.body[0].expression.type!=="FunctionExpression")throw new Error("Failed to resolve function");return M.body[0].expression.params.forEach(function(Y){B.push(Y.name)}),z=M.body[0].expression.body.range,M.body[0].expression.body.type==="BlockStatement"?new Function(B,C.slice(z[0]+1,z[1]-1)):new Function(B,"return "+C.slice(z[0],z[1]))}function w(P){return P.toString()}function E(P){return Object.prototype.toString.call(P)==="[object Function]"}return _function=new f("tag:yaml.org,2002:js/function",{kind:"scalar",resolve:_,construct:x,predicate:E,represent:w}),_function}var default_full,hasRequiredDefault_full;function requireDefault_full(){if(hasRequiredDefault_full)return default_full;hasRequiredDefault_full=1;var e=requireSchema();return default_full=e.DEFAULT=new e({include:[requireDefault_safe()],explicit:[require_undefined(),requireRegexp(),require_function()]}),default_full}var hasRequiredLoader;function requireLoader(){if(hasRequiredLoader)return loader;hasRequiredLoader=1;var e=requireCommon(),a=requireException(),f=requireMark(),_=requireDefault_safe(),x=requireDefault_full(),w=Object.prototype.hasOwnProperty,E=1,P=2,C=3,M=4,B=1,z=2,Y=3,J=/[\x00-\x08\x0B\x0C\x0E-\x1F\x7F-\x84\x86-\x9F\uFFFE\uFFFF]|[\uD800-\uDBFF](?![\uDC00-\uDFFF])|(?:[^\uD800-\uDBFF]|^)[\uDC00-\uDFFF]/,X=/[\x85\u2028\u2029]/,en=/[,\[\]\{\}]/,dn=/^(?:!|!!|![a-z\-]+!)$/i,pn=/^(?:!|[^,\[\]\{\}])(?:%[0-9a-f]{2}|[0-9a-z\-#;\/\?:@&=\+\$,_\.!~\*'\(\)\[\]])*$/i;function an(D){return Object.prototype.toString.call(D)}function un(D){return D===10||D===13}function fn(D){return D===9||D===32}function mn(D){return D===9||D===32||D===10||D===13}function Rn(D){return D===44||D===91||D===93||D===123||D===125}function An(D){var ln;return 48<=D&&D<=57?D-48:(ln=D|32,97<=ln&&ln<=102?ln-97+10:-1)}function sn(D){return D===120?2:D===117?4:D===85?8:0}function wn(D){return 48<=D&&D<=57?D-48:-1}function Tn(D){return D===48?"\0":D===97?"\x07":D===98?"\b":D===116||D===9?"	":D===110?`
-`:D===118?"\v":D===102?"\f":D===114?"\r":D===101?"\x1B":D===32?" ":D===34?'"':D===47?"/":D===92?"\\":D===78?"":D===95?" ":D===76?"\u2028":D===80?"\u2029":""}function gn(D){return D<=65535?String.fromCharCode(D):String.fromCharCode((D-65536>>10)+55296,(D-65536&1023)+56320)}function cn(D,ln,G){ln==="__proto__"?Object.defineProperty(D,ln,{configurable:!0,enumerable:!0,writable:!0,value:G}):D[ln]=G}for(var On=new Array(256),En=new Array(256),Ln=0;Ln<256;Ln++)On[Ln]=Tn(Ln)?1:0,En[Ln]=Tn(Ln);function qn(D,ln){this.input=D,this.filename=ln.filename||null,this.schema=ln.schema||x,this.onWarning=ln.onWarning||null,this.legacy=ln.legacy||!1,this.json=ln.json||!1,this.listener=ln.listener||null,this.implicitTypes=this.schema.compiledImplicit,this.typeMap=this.schema.compiledTypeMap,this.length=D.length,this.position=0,this.line=0,this.lineStart=0,this.lineIndent=0,this.documents=[]}function Mn(D,ln){return new a(ln,new f(D.filename,D.input,D.position,D.line,D.position-D.lineStart))}function _n(D,ln){throw Mn(D,ln)}function Gn(D,ln){D.onWarning&&D.onWarning.call(null,Mn(D,ln))}var Xn={YAML:function(ln,G,I){var H,q,K;ln.version!==null&&_n(ln,"duplication of %YAML directive"),I.length!==1&&_n(ln,"YAML directive accepts exactly one argument"),H=/^([0-9]+)\.([0-9]+)$/.exec(I[0]),H===null&&_n(ln,"ill-formed argument of the YAML directive"),q=parseInt(H[1],10),K=parseInt(H[2],10),q!==1&&_n(ln,"unacceptable YAML version of the document"),ln.version=I[0],ln.checkLineBreaks=K<2,K!==1&&K!==2&&Gn(ln,"unsupported YAML version of the document")},TAG:function(ln,G,I){var H,q;I.length!==2&&_n(ln,"TAG directive accepts exactly two arguments"),H=I[0],q=I[1],dn.test(H)||_n(ln,"ill-formed tag handle (first argument) of the TAG directive"),w.call(ln.tagMap,H)&&_n(ln,'there is a previously declared suffix for "'+H+'" tag handle'),pn.test(q)||_n(ln,"ill-formed tag prefix (second argument) of the TAG directive"),ln.tagMap[H]=q}};function Un(D,ln,G,I){var H,q,K,Z;if(ln<G){if(Z=D.input.slice(ln,G),I)for(H=0,q=Z.length;H<q;H+=1)K=Z.charCodeAt(H),K===9||32<=K&&K<=1114111||_n(D,"expected valid JSON character");else J.test(Z)&&_n(D,"the stream contains non-printable characters");D.result+=Z}}function Yn(D,ln,G,I){var H,q,K,Z;for(e.isObject(G)||_n(D,"cannot merge mappings; the provided source object is unacceptable"),H=Object.keys(G),K=0,Z=H.length;K<Z;K+=1)q=H[K],w.call(ln,q)||(cn(ln,q,G[q]),I[q]=!0)}function Zn(D,ln,G,I,H,q,K,Z){var on,bn;if(Array.isArray(H))for(H=Array.prototype.slice.call(H),on=0,bn=H.length;on<bn;on+=1)Array.isArray(H[on])&&_n(D,"nested arrays are not supported inside keys"),typeof H=="object"&&an(H[on])==="[object Object]"&&(H[on]="[object Object]");if(typeof H=="object"&&an(H)==="[object Object]"&&(H="[object Object]"),H=String(H),ln===null&&(ln={}),I==="tag:yaml.org,2002:merge")if(Array.isArray(q))for(on=0,bn=q.length;on<bn;on+=1)Yn(D,ln,q[on],G);else Yn(D,ln,q,G);else!D.json&&!w.call(G,H)&&w.call(ln,H)&&(D.line=K||D.line,D.position=Z||D.position,_n(D,"duplicated mapping key")),cn(ln,H,q),delete G[H];return ln}function te(D){var ln;ln=D.input.charCodeAt(D.position),ln===10?D.position++:ln===13?(D.position++,D.input.charCodeAt(D.position)===10&&D.position++):_n(D,"a line break is expected"),D.line+=1,D.lineStart=D.position}function Kn(D,ln,G){for(var I=0,H=D.input.charCodeAt(D.position);H!==0;){for(;fn(H);)H=D.input.charCodeAt(++D.position);if(ln&&H===35)do H=D.input.charCodeAt(++D.position);while(H!==10&&H!==13&&H!==0);if(un(H))for(te(D),H=D.input.charCodeAt(D.position),I++,D.lineIndent=0;H===32;)D.lineIndent++,H=D.input.charCodeAt(++D.position);else break}return G!==-1&&I!==0&&D.lineIndent<G&&Gn(D,"deficient indentation"),I}function ne(D){var ln=D.position,G;return G=D.input.charCodeAt(ln),!!((G===45||G===46)&&G===D.input.charCodeAt(ln+1)&&G===D.input.charCodeAt(ln+2)&&(ln+=3,G=D.input.charCodeAt(ln),G===0||mn(G)))}function vn(D,ln){ln===1?D.result+=" ":ln>1&&(D.result+=e.repeat(`
-`,ln-1))}function Nn(D,ln,G){var I,H,q,K,Z,on,bn,xn,hn=D.kind,Pn=D.result,jn;if(jn=D.input.charCodeAt(D.position),mn(jn)||Rn(jn)||jn===35||jn===38||jn===42||jn===33||jn===124||jn===62||jn===39||jn===34||jn===37||jn===64||jn===96||(jn===63||jn===45)&&(H=D.input.charCodeAt(D.position+1),mn(H)||G&&Rn(H)))return!1;for(D.kind="scalar",D.result="",q=K=D.position,Z=!1;jn!==0;){if(jn===58){if(H=D.input.charCodeAt(D.position+1),mn(H)||G&&Rn(H))break}else if(jn===35){if(I=D.input.charCodeAt(D.position-1),mn(I))break}else{if(D.position===D.lineStart&&ne(D)||G&&Rn(jn))break;if(un(jn))if(on=D.line,bn=D.lineStart,xn=D.lineIndent,Kn(D,!1,-1),D.lineIndent>=ln){Z=!0,jn=D.input.charCodeAt(D.position);continue}else{D.position=K,D.line=on,D.lineStart=bn,D.lineIndent=xn;break}}Z&&(Un(D,q,K,!1),vn(D,D.line-on),q=K=D.position,Z=!1),fn(jn)||(K=D.position+1),jn=D.input.charCodeAt(++D.position)}return Un(D,q,K,!1),D.result?!0:(D.kind=hn,D.result=Pn,!1)}function Dn(D,ln){var G,I,H;if(G=D.input.charCodeAt(D.position),G!==39)return!1;for(D.kind="scalar",D.result="",D.position++,I=H=D.position;(G=D.input.charCodeAt(D.position))!==0;)if(G===39)if(Un(D,I,D.position,!0),G=D.input.charCodeAt(++D.position),G===39)I=D.position,D.position++,H=D.position;else return!0;else un(G)?(Un(D,I,H,!0),vn(D,Kn(D,!1,ln)),I=H=D.position):D.position===D.lineStart&&ne(D)?_n(D,"unexpected end of the document within a single quoted scalar"):(D.position++,H=D.position);_n(D,"unexpected end of the stream within a single quoted scalar")}function Hn(D,ln){var G,I,H,q,K,Z;if(Z=D.input.charCodeAt(D.position),Z!==34)return!1;for(D.kind="scalar",D.result="",D.position++,G=I=D.position;(Z=D.input.charCodeAt(D.position))!==0;){if(Z===34)return Un(D,G,D.position,!0),D.position++,!0;if(Z===92){if(Un(D,G,D.position,!0),Z=D.input.charCodeAt(++D.position),un(Z))Kn(D,!1,ln);else if(Z<256&&On[Z])D.result+=En[Z],D.position++;else if((K=sn(Z))>0){for(H=K,q=0;H>0;H--)Z=D.input.charCodeAt(++D.position),(K=An(Z))>=0?q=(q<<4)+K:_n(D,"expected hexadecimal character");D.result+=gn(q),D.position++}else _n(D,"unknown escape sequence");G=I=D.position}else un(Z)?(Un(D,G,I,!0),vn(D,Kn(D,!1,ln)),G=I=D.position):D.position===D.lineStart&&ne(D)?_n(D,"unexpected end of the document within a double quoted scalar"):(D.position++,I=D.position)}_n(D,"unexpected end of the stream within a double quoted scalar")}function Wn(D,ln){var G=!0,I,H=D.tag,q,K=D.anchor,Z,on,bn,xn,hn,Pn={},jn,Jn,ee,Qn;if(Qn=D.input.charCodeAt(D.position),Qn===91)on=93,hn=!1,q=[];else if(Qn===123)on=125,hn=!0,q={};else return!1;for(D.anchor!==null&&(D.anchorMap[D.anchor]=q),Qn=D.input.charCodeAt(++D.position);Qn!==0;){if(Kn(D,!0,ln),Qn=D.input.charCodeAt(D.position),Qn===on)return D.position++,D.tag=H,D.anchor=K,D.kind=hn?"mapping":"sequence",D.result=q,!0;G||_n(D,"missed comma between flow collection entries"),Jn=jn=ee=null,bn=xn=!1,Qn===63&&(Z=D.input.charCodeAt(D.position+1),mn(Z)&&(bn=xn=!0,D.position++,Kn(D,!0,ln))),I=D.line,Bn(D,ln,E,!1,!0),Jn=D.tag,jn=D.result,Kn(D,!0,ln),Qn=D.input.charCodeAt(D.position),(xn||D.line===I)&&Qn===58&&(bn=!0,Qn=D.input.charCodeAt(++D.position),Kn(D,!0,ln),Bn(D,ln,E,!1,!0),ee=D.result),hn?Zn(D,q,Pn,Jn,jn,ee):bn?q.push(Zn(D,null,Pn,Jn,jn,ee)):q.push(jn),Kn(D,!0,ln),Qn=D.input.charCodeAt(D.position),Qn===44?(G=!0,Qn=D.input.charCodeAt(++D.position)):G=!1}_n(D,"unexpected end of the stream within a flow collection")}function nn(D,ln){var G,I,H=B,q=!1,K=!1,Z=ln,on=0,bn=!1,xn,hn;if(hn=D.input.charCodeAt(D.position),hn===124)I=!1;else if(hn===62)I=!0;else return!1;for(D.kind="scalar",D.result="";hn!==0;)if(hn=D.input.charCodeAt(++D.position),hn===43||hn===45)B===H?H=hn===43?Y:z:_n(D,"repeat of a chomping mode identifier");else if((xn=wn(hn))>=0)xn===0?_n(D,"bad explicit indentation width of a block scalar; it cannot be less than one"):K?_n(D,"repeat of an indentation width identifier"):(Z=ln+xn-1,K=!0);else break;if(fn(hn)){do hn=D.input.charCodeAt(++D.position);while(fn(hn));if(hn===35)do hn=D.input.charCodeAt(++D.position);while(!un(hn)&&hn!==0)}for(;hn!==0;){for(te(D),D.lineIndent=0,hn=D.input.charCodeAt(D.position);(!K||D.lineIndent<Z)&&hn===32;)D.lineIndent++,hn=D.input.charCodeAt(++D.position);if(!K&&D.lineIndent>Z&&(Z=D.lineIndent),un(hn)){on++;continue}if(D.lineIndent<Z){H===Y?D.result+=e.repeat(`
+`:D===118?"\v":D===102?"\f":D===114?"\r":D===101?"\x1B":D===32?" ":D===34?'"':D===47?"/":D===92?"\\":D===78?"":D===95?" ":D===76?"\u2028":D===80?"\u2029":""}function _n(D){return D<=65535?String.fromCharCode(D):String.fromCharCode((D-65536>>10)+55296,(D-65536&1023)+56320)}function cn(D,ln,G){ln==="__proto__"?Object.defineProperty(D,ln,{configurable:!0,enumerable:!0,writable:!0,value:G}):D[ln]=G}for(var On=new Array(256),En=new Array(256),Ln=0;Ln<256;Ln++)On[Ln]=Tn(Ln)?1:0,En[Ln]=Tn(Ln);function qn(D,ln){this.input=D,this.filename=ln.filename||null,this.schema=ln.schema||x,this.onWarning=ln.onWarning||null,this.legacy=ln.legacy||!1,this.json=ln.json||!1,this.listener=ln.listener||null,this.implicitTypes=this.schema.compiledImplicit,this.typeMap=this.schema.compiledTypeMap,this.length=D.length,this.position=0,this.line=0,this.lineStart=0,this.lineIndent=0,this.documents=[]}function Mn(D,ln){return new a(ln,new f(D.filename,D.input,D.position,D.line,D.position-D.lineStart))}function gn(D,ln){throw Mn(D,ln)}function Gn(D,ln){D.onWarning&&D.onWarning.call(null,Mn(D,ln))}var Xn={YAML:function(ln,G,I){var H,q,K;ln.version!==null&&gn(ln,"duplication of %YAML directive"),I.length!==1&&gn(ln,"YAML directive accepts exactly one argument"),H=/^([0-9]+)\.([0-9]+)$/.exec(I[0]),H===null&&gn(ln,"ill-formed argument of the YAML directive"),q=parseInt(H[1],10),K=parseInt(H[2],10),q!==1&&gn(ln,"unacceptable YAML version of the document"),ln.version=I[0],ln.checkLineBreaks=K<2,K!==1&&K!==2&&Gn(ln,"unsupported YAML version of the document")},TAG:function(ln,G,I){var H,q;I.length!==2&&gn(ln,"TAG directive accepts exactly two arguments"),H=I[0],q=I[1],dn.test(H)||gn(ln,"ill-formed tag handle (first argument) of the TAG directive"),w.call(ln.tagMap,H)&&gn(ln,'there is a previously declared suffix for "'+H+'" tag handle'),pn.test(q)||gn(ln,"ill-formed tag prefix (second argument) of the TAG directive"),ln.tagMap[H]=q}};function Un(D,ln,G,I){var H,q,K,Z;if(ln<G){if(Z=D.input.slice(ln,G),I)for(H=0,q=Z.length;H<q;H+=1)K=Z.charCodeAt(H),K===9||32<=K&&K<=1114111||gn(D,"expected valid JSON character");else J.test(Z)&&gn(D,"the stream contains non-printable characters");D.result+=Z}}function Yn(D,ln,G,I){var H,q,K,Z;for(e.isObject(G)||gn(D,"cannot merge mappings; the provided source object is unacceptable"),H=Object.keys(G),K=0,Z=H.length;K<Z;K+=1)q=H[K],w.call(ln,q)||(cn(ln,q,G[q]),I[q]=!0)}function Zn(D,ln,G,I,H,q,K,Z){var on,bn;if(Array.isArray(H))for(H=Array.prototype.slice.call(H),on=0,bn=H.length;on<bn;on+=1)Array.isArray(H[on])&&gn(D,"nested arrays are not supported inside keys"),typeof H=="object"&&an(H[on])==="[object Object]"&&(H[on]="[object Object]");if(typeof H=="object"&&an(H)==="[object Object]"&&(H="[object Object]"),H=String(H),ln===null&&(ln={}),I==="tag:yaml.org,2002:merge")if(Array.isArray(q))for(on=0,bn=q.length;on<bn;on+=1)Yn(D,ln,q[on],G);else Yn(D,ln,q,G);else!D.json&&!w.call(G,H)&&w.call(ln,H)&&(D.line=K||D.line,D.position=Z||D.position,gn(D,"duplicated mapping key")),cn(ln,H,q),delete G[H];return ln}function te(D){var ln;ln=D.input.charCodeAt(D.position),ln===10?D.position++:ln===13?(D.position++,D.input.charCodeAt(D.position)===10&&D.position++):gn(D,"a line break is expected"),D.line+=1,D.lineStart=D.position}function Kn(D,ln,G){for(var I=0,H=D.input.charCodeAt(D.position);H!==0;){for(;fn(H);)H=D.input.charCodeAt(++D.position);if(ln&&H===35)do H=D.input.charCodeAt(++D.position);while(H!==10&&H!==13&&H!==0);if(un(H))for(te(D),H=D.input.charCodeAt(D.position),I++,D.lineIndent=0;H===32;)D.lineIndent++,H=D.input.charCodeAt(++D.position);else break}return G!==-1&&I!==0&&D.lineIndent<G&&Gn(D,"deficient indentation"),I}function ne(D){var ln=D.position,G;return G=D.input.charCodeAt(ln),!!((G===45||G===46)&&G===D.input.charCodeAt(ln+1)&&G===D.input.charCodeAt(ln+2)&&(ln+=3,G=D.input.charCodeAt(ln),G===0||mn(G)))}function vn(D,ln){ln===1?D.result+=" ":ln>1&&(D.result+=e.repeat(`
+`,ln-1))}function Nn(D,ln,G){var I,H,q,K,Z,on,bn,xn,hn=D.kind,Pn=D.result,jn;if(jn=D.input.charCodeAt(D.position),mn(jn)||Rn(jn)||jn===35||jn===38||jn===42||jn===33||jn===124||jn===62||jn===39||jn===34||jn===37||jn===64||jn===96||(jn===63||jn===45)&&(H=D.input.charCodeAt(D.position+1),mn(H)||G&&Rn(H)))return!1;for(D.kind="scalar",D.result="",q=K=D.position,Z=!1;jn!==0;){if(jn===58){if(H=D.input.charCodeAt(D.position+1),mn(H)||G&&Rn(H))break}else if(jn===35){if(I=D.input.charCodeAt(D.position-1),mn(I))break}else{if(D.position===D.lineStart&&ne(D)||G&&Rn(jn))break;if(un(jn))if(on=D.line,bn=D.lineStart,xn=D.lineIndent,Kn(D,!1,-1),D.lineIndent>=ln){Z=!0,jn=D.input.charCodeAt(D.position);continue}else{D.position=K,D.line=on,D.lineStart=bn,D.lineIndent=xn;break}}Z&&(Un(D,q,K,!1),vn(D,D.line-on),q=K=D.position,Z=!1),fn(jn)||(K=D.position+1),jn=D.input.charCodeAt(++D.position)}return Un(D,q,K,!1),D.result?!0:(D.kind=hn,D.result=Pn,!1)}function Dn(D,ln){var G,I,H;if(G=D.input.charCodeAt(D.position),G!==39)return!1;for(D.kind="scalar",D.result="",D.position++,I=H=D.position;(G=D.input.charCodeAt(D.position))!==0;)if(G===39)if(Un(D,I,D.position,!0),G=D.input.charCodeAt(++D.position),G===39)I=D.position,D.position++,H=D.position;else return!0;else un(G)?(Un(D,I,H,!0),vn(D,Kn(D,!1,ln)),I=H=D.position):D.position===D.lineStart&&ne(D)?gn(D,"unexpected end of the document within a single quoted scalar"):(D.position++,H=D.position);gn(D,"unexpected end of the stream within a single quoted scalar")}function Hn(D,ln){var G,I,H,q,K,Z;if(Z=D.input.charCodeAt(D.position),Z!==34)return!1;for(D.kind="scalar",D.result="",D.position++,G=I=D.position;(Z=D.input.charCodeAt(D.position))!==0;){if(Z===34)return Un(D,G,D.position,!0),D.position++,!0;if(Z===92){if(Un(D,G,D.position,!0),Z=D.input.charCodeAt(++D.position),un(Z))Kn(D,!1,ln);else if(Z<256&&On[Z])D.result+=En[Z],D.position++;else if((K=sn(Z))>0){for(H=K,q=0;H>0;H--)Z=D.input.charCodeAt(++D.position),(K=An(Z))>=0?q=(q<<4)+K:gn(D,"expected hexadecimal character");D.result+=_n(q),D.position++}else gn(D,"unknown escape sequence");G=I=D.position}else un(Z)?(Un(D,G,I,!0),vn(D,Kn(D,!1,ln)),G=I=D.position):D.position===D.lineStart&&ne(D)?gn(D,"unexpected end of the document within a double quoted scalar"):(D.position++,I=D.position)}gn(D,"unexpected end of the stream within a double quoted scalar")}function Wn(D,ln){var G=!0,I,H=D.tag,q,K=D.anchor,Z,on,bn,xn,hn,Pn={},jn,Jn,ee,Qn;if(Qn=D.input.charCodeAt(D.position),Qn===91)on=93,hn=!1,q=[];else if(Qn===123)on=125,hn=!0,q={};else return!1;for(D.anchor!==null&&(D.anchorMap[D.anchor]=q),Qn=D.input.charCodeAt(++D.position);Qn!==0;){if(Kn(D,!0,ln),Qn=D.input.charCodeAt(D.position),Qn===on)return D.position++,D.tag=H,D.anchor=K,D.kind=hn?"mapping":"sequence",D.result=q,!0;G||gn(D,"missed comma between flow collection entries"),Jn=jn=ee=null,bn=xn=!1,Qn===63&&(Z=D.input.charCodeAt(D.position+1),mn(Z)&&(bn=xn=!0,D.position++,Kn(D,!0,ln))),I=D.line,Bn(D,ln,E,!1,!0),Jn=D.tag,jn=D.result,Kn(D,!0,ln),Qn=D.input.charCodeAt(D.position),(xn||D.line===I)&&Qn===58&&(bn=!0,Qn=D.input.charCodeAt(++D.position),Kn(D,!0,ln),Bn(D,ln,E,!1,!0),ee=D.result),hn?Zn(D,q,Pn,Jn,jn,ee):bn?q.push(Zn(D,null,Pn,Jn,jn,ee)):q.push(jn),Kn(D,!0,ln),Qn=D.input.charCodeAt(D.position),Qn===44?(G=!0,Qn=D.input.charCodeAt(++D.position)):G=!1}gn(D,"unexpected end of the stream within a flow collection")}function nn(D,ln){var G,I,H=B,q=!1,K=!1,Z=ln,on=0,bn=!1,xn,hn;if(hn=D.input.charCodeAt(D.position),hn===124)I=!1;else if(hn===62)I=!0;else return!1;for(D.kind="scalar",D.result="";hn!==0;)if(hn=D.input.charCodeAt(++D.position),hn===43||hn===45)B===H?H=hn===43?Y:z:gn(D,"repeat of a chomping mode identifier");else if((xn=wn(hn))>=0)xn===0?gn(D,"bad explicit indentation width of a block scalar; it cannot be less than one"):K?gn(D,"repeat of an indentation width identifier"):(Z=ln+xn-1,K=!0);else break;if(fn(hn)){do hn=D.input.charCodeAt(++D.position);while(fn(hn));if(hn===35)do hn=D.input.charCodeAt(++D.position);while(!un(hn)&&hn!==0)}for(;hn!==0;){for(te(D),D.lineIndent=0,hn=D.input.charCodeAt(D.position);(!K||D.lineIndent<Z)&&hn===32;)D.lineIndent++,hn=D.input.charCodeAt(++D.position);if(!K&&D.lineIndent>Z&&(Z=D.lineIndent),un(hn)){on++;continue}if(D.lineIndent<Z){H===Y?D.result+=e.repeat(`
 `,q?1+on:on):H===B&&q&&(D.result+=`
 `);break}for(I?fn(hn)?(bn=!0,D.result+=e.repeat(`
 `,q?1+on:on)):bn?(bn=!1,D.result+=e.repeat(`
 `,on+1)):on===0?q&&(D.result+=" "):D.result+=e.repeat(`
 `,on):D.result+=e.repeat(`
-`,q?1+on:on),q=!0,K=!0,on=0,G=D.position;!un(hn)&&hn!==0;)hn=D.input.charCodeAt(++D.position);Un(D,G,D.position,!1)}return!0}function tn(D,ln){var G,I=D.tag,H=D.anchor,q=[],K,Z=!1,on;for(D.anchor!==null&&(D.anchorMap[D.anchor]=q),on=D.input.charCodeAt(D.position);on!==0&&!(on!==45||(K=D.input.charCodeAt(D.position+1),!mn(K)));){if(Z=!0,D.position++,Kn(D,!0,-1)&&D.lineIndent<=ln){q.push(null),on=D.input.charCodeAt(D.position);continue}if(G=D.line,Bn(D,ln,C,!1,!0),q.push(D.result),Kn(D,!0,-1),on=D.input.charCodeAt(D.position),(D.line===G||D.lineIndent>ln)&&on!==0)_n(D,"bad indentation of a sequence entry");else if(D.lineIndent<ln)break}return Z?(D.tag=I,D.anchor=H,D.kind="sequence",D.result=q,!0):!1}function rn(D,ln,G){var I,H,q,K,Z=D.tag,on=D.anchor,bn={},xn={},hn=null,Pn=null,jn=null,Jn=!1,ee=!1,Qn;for(D.anchor!==null&&(D.anchorMap[D.anchor]=bn),Qn=D.input.charCodeAt(D.position);Qn!==0;){if(I=D.input.charCodeAt(D.position+1),q=D.line,K=D.position,(Qn===63||Qn===58)&&mn(I))Qn===63?(Jn&&(Zn(D,bn,xn,hn,Pn,null),hn=Pn=jn=null),ee=!0,Jn=!0,H=!0):Jn?(Jn=!1,H=!0):_n(D,"incomplete explicit mapping pair; a key node is missed; or followed by a non-tabulated empty line"),D.position+=1,Qn=I;else if(Bn(D,G,P,!1,!0))if(D.line===q){for(Qn=D.input.charCodeAt(D.position);fn(Qn);)Qn=D.input.charCodeAt(++D.position);if(Qn===58)Qn=D.input.charCodeAt(++D.position),mn(Qn)||_n(D,"a whitespace character is expected after the key-value separator within a block mapping"),Jn&&(Zn(D,bn,xn,hn,Pn,null),hn=Pn=jn=null),ee=!0,Jn=!1,H=!1,hn=D.tag,Pn=D.result;else if(ee)_n(D,"can not read an implicit mapping pair; a colon is missed");else return D.tag=Z,D.anchor=on,!0}else if(ee)_n(D,"can not read a block mapping entry; a multiline key may not be an implicit key");else return D.tag=Z,D.anchor=on,!0;else break;if((D.line===q||D.lineIndent>ln)&&(Bn(D,ln,M,!0,H)&&(Jn?Pn=D.result:jn=D.result),Jn||(Zn(D,bn,xn,hn,Pn,jn,q,K),hn=Pn=jn=null),Kn(D,!0,-1),Qn=D.input.charCodeAt(D.position)),D.lineIndent>ln&&Qn!==0)_n(D,"bad indentation of a mapping entry");else if(D.lineIndent<ln)break}return Jn&&Zn(D,bn,xn,hn,Pn,null),ee&&(D.tag=Z,D.anchor=on,D.kind="mapping",D.result=bn),ee}function yn(D){var ln,G=!1,I=!1,H,q,K;if(K=D.input.charCodeAt(D.position),K!==33)return!1;if(D.tag!==null&&_n(D,"duplication of a tag property"),K=D.input.charCodeAt(++D.position),K===60?(G=!0,K=D.input.charCodeAt(++D.position)):K===33?(I=!0,H="!!",K=D.input.charCodeAt(++D.position)):H="!",ln=D.position,G){do K=D.input.charCodeAt(++D.position);while(K!==0&&K!==62);D.position<D.length?(q=D.input.slice(ln,D.position),K=D.input.charCodeAt(++D.position)):_n(D,"unexpected end of the stream within a verbatim tag")}else{for(;K!==0&&!mn(K);)K===33&&(I?_n(D,"tag suffix cannot contain exclamation marks"):(H=D.input.slice(ln-1,D.position+1),dn.test(H)||_n(D,"named tag handle cannot contain such characters"),I=!0,ln=D.position+1)),K=D.input.charCodeAt(++D.position);q=D.input.slice(ln,D.position),en.test(q)&&_n(D,"tag suffix cannot contain flow indicator characters")}return q&&!pn.test(q)&&_n(D,"tag name cannot contain such characters: "+q),G?D.tag=q:w.call(D.tagMap,H)?D.tag=D.tagMap[H]+q:H==="!"?D.tag="!"+q:H==="!!"?D.tag="tag:yaml.org,2002:"+q:_n(D,'undeclared tag handle "'+H+'"'),!0}function kn(D){var ln,G;if(G=D.input.charCodeAt(D.position),G!==38)return!1;for(D.anchor!==null&&_n(D,"duplication of an anchor property"),G=D.input.charCodeAt(++D.position),ln=D.position;G!==0&&!mn(G)&&!Rn(G);)G=D.input.charCodeAt(++D.position);return D.position===ln&&_n(D,"name of an anchor node must contain at least one character"),D.anchor=D.input.slice(ln,D.position),!0}function Sn(D){var ln,G,I;if(I=D.input.charCodeAt(D.position),I!==42)return!1;for(I=D.input.charCodeAt(++D.position),ln=D.position;I!==0&&!mn(I)&&!Rn(I);)I=D.input.charCodeAt(++D.position);return D.position===ln&&_n(D,"name of an alias node must contain at least one character"),G=D.input.slice(ln,D.position),w.call(D.anchorMap,G)||_n(D,'unidentified alias "'+G+'"'),D.result=D.anchorMap[G],Kn(D,!0,-1),!0}function Bn(D,ln,G,I,H){var q,K,Z,on=1,bn=!1,xn=!1,hn,Pn,jn,Jn,ee;if(D.listener!==null&&D.listener("open",D),D.tag=null,D.anchor=null,D.kind=null,D.result=null,q=K=Z=M===G||C===G,I&&Kn(D,!0,-1)&&(bn=!0,D.lineIndent>ln?on=1:D.lineIndent===ln?on=0:D.lineIndent<ln&&(on=-1)),on===1)for(;yn(D)||kn(D);)Kn(D,!0,-1)?(bn=!0,Z=q,D.lineIndent>ln?on=1:D.lineIndent===ln?on=0:D.lineIndent<ln&&(on=-1)):Z=!1;if(Z&&(Z=bn||H),(on===1||M===G)&&(E===G||P===G?Jn=ln:Jn=ln+1,ee=D.position-D.lineStart,on===1?Z&&(tn(D,ee)||rn(D,ee,Jn))||Wn(D,Jn)?xn=!0:(K&&nn(D,Jn)||Dn(D,Jn)||Hn(D,Jn)?xn=!0:Sn(D)?(xn=!0,(D.tag!==null||D.anchor!==null)&&_n(D,"alias node should not have any properties")):Nn(D,Jn,E===G)&&(xn=!0,D.tag===null&&(D.tag="?")),D.anchor!==null&&(D.anchorMap[D.anchor]=D.result)):on===0&&(xn=Z&&tn(D,ee))),D.tag!==null&&D.tag!=="!")if(D.tag==="?"){for(D.result!==null&&D.kind!=="scalar"&&_n(D,'unacceptable node kind for !<?> tag; it should be "scalar", not "'+D.kind+'"'),hn=0,Pn=D.implicitTypes.length;hn<Pn;hn+=1)if(jn=D.implicitTypes[hn],jn.resolve(D.result)){D.result=jn.construct(D.result),D.tag=jn.tag,D.anchor!==null&&(D.anchorMap[D.anchor]=D.result);break}}else w.call(D.typeMap[D.kind||"fallback"],D.tag)?(jn=D.typeMap[D.kind||"fallback"][D.tag],D.result!==null&&jn.kind!==D.kind&&_n(D,"unacceptable node kind for !<"+D.tag+'> tag; it should be "'+jn.kind+'", not "'+D.kind+'"'),jn.resolve(D.result)?(D.result=jn.construct(D.result),D.anchor!==null&&(D.anchorMap[D.anchor]=D.result)):_n(D,"cannot resolve a node with !<"+D.tag+"> explicit tag")):_n(D,"unknown tag !<"+D.tag+">");return D.listener!==null&&D.listener("close",D),D.tag!==null||D.anchor!==null||xn}function Vn(D){var ln=D.position,G,I,H,q=!1,K;for(D.version=null,D.checkLineBreaks=D.legacy,D.tagMap={},D.anchorMap={};(K=D.input.charCodeAt(D.position))!==0&&(Kn(D,!0,-1),K=D.input.charCodeAt(D.position),!(D.lineIndent>0||K!==37));){for(q=!0,K=D.input.charCodeAt(++D.position),G=D.position;K!==0&&!mn(K);)K=D.input.charCodeAt(++D.position);for(I=D.input.slice(G,D.position),H=[],I.length<1&&_n(D,"directive name must not be less than one character in length");K!==0;){for(;fn(K);)K=D.input.charCodeAt(++D.position);if(K===35){do K=D.input.charCodeAt(++D.position);while(K!==0&&!un(K));break}if(un(K))break;for(G=D.position;K!==0&&!mn(K);)K=D.input.charCodeAt(++D.position);H.push(D.input.slice(G,D.position))}K!==0&&te(D),w.call(Xn,I)?Xn[I](D,I,H):Gn(D,'unknown document directive "'+I+'"')}if(Kn(D,!0,-1),D.lineIndent===0&&D.input.charCodeAt(D.position)===45&&D.input.charCodeAt(D.position+1)===45&&D.input.charCodeAt(D.position+2)===45?(D.position+=3,Kn(D,!0,-1)):q&&_n(D,"directives end mark is expected"),Bn(D,D.lineIndent-1,M,!1,!0),Kn(D,!0,-1),D.checkLineBreaks&&X.test(D.input.slice(ln,D.position))&&Gn(D,"non-ASCII line breaks are interpreted as content"),D.documents.push(D.result),D.position===D.lineStart&&ne(D)){D.input.charCodeAt(D.position)===46&&(D.position+=3,Kn(D,!0,-1));return}if(D.position<D.length-1)_n(D,"end of the stream or a document separator is expected");else return}function In(D,ln){D=String(D),ln=ln||{},D.length!==0&&(D.charCodeAt(D.length-1)!==10&&D.charCodeAt(D.length-1)!==13&&(D+=`
-`),D.charCodeAt(0)===65279&&(D=D.slice(1)));var G=new qn(D,ln),I=D.indexOf("\0");for(I!==-1&&(G.position=I,_n(G,"null byte is not allowed in input")),G.input+="\0";G.input.charCodeAt(G.position)===32;)G.lineIndent+=1,G.position+=1;for(;G.position<G.length-1;)Vn(G);return G.documents}function Cn(D,ln,G){ln!==null&&typeof ln=="object"&&typeof G>"u"&&(G=ln,ln=null);var I=In(D,G);if(typeof ln!="function")return I;for(var H=0,q=I.length;H<q;H+=1)ln(I[H])}function Fn(D,ln){var G=In(D,ln);if(G.length!==0){if(G.length===1)return G[0];throw new a("expected a single document in the stream, but found more")}}function $n(D,ln,G){return typeof ln=="object"&&ln!==null&&typeof G>"u"&&(G=ln,ln=null),Cn(D,ln,e.extend({schema:_},G))}function zn(D,ln){return Fn(D,e.extend({schema:_},ln))}return loader.loadAll=Cn,loader.load=Fn,loader.safeLoadAll=$n,loader.safeLoad=zn,loader}var dumper={},hasRequiredDumper;function requireDumper(){if(hasRequiredDumper)return dumper;hasRequiredDumper=1;var e=requireCommon(),a=requireException(),f=requireDefault_full(),_=requireDefault_safe(),x=Object.prototype.toString,w=Object.prototype.hasOwnProperty,E=9,P=10,C=13,M=32,B=33,z=34,Y=35,J=37,X=38,en=39,dn=42,pn=44,an=45,un=58,fn=61,mn=62,Rn=63,An=64,sn=91,wn=93,Tn=96,gn=123,cn=124,On=125,En={};En[0]="\\0",En[7]="\\a",En[8]="\\b",En[9]="\\t",En[10]="\\n",En[11]="\\v",En[12]="\\f",En[13]="\\r",En[27]="\\e",En[34]='\\"',En[92]="\\\\",En[133]="\\N",En[160]="\\_",En[8232]="\\L",En[8233]="\\P";var Ln=["y","Y","yes","Yes","YES","on","On","ON","n","N","no","No","NO","off","Off","OFF"];function qn(q,K){var Z,on,bn,xn,hn,Pn,jn;if(K===null)return{};for(Z={},on=Object.keys(K),bn=0,xn=on.length;bn<xn;bn+=1)hn=on[bn],Pn=String(K[hn]),hn.slice(0,2)==="!!"&&(hn="tag:yaml.org,2002:"+hn.slice(2)),jn=q.compiledTypeMap.fallback[hn],jn&&w.call(jn.styleAliases,Pn)&&(Pn=jn.styleAliases[Pn]),Z[hn]=Pn;return Z}function Mn(q){var K,Z,on;if(K=q.toString(16).toUpperCase(),q<=255)Z="x",on=2;else if(q<=65535)Z="u",on=4;else if(q<=4294967295)Z="U",on=8;else throw new a("code point within a string may not be greater than 0xFFFFFFFF");return"\\"+Z+e.repeat("0",on-K.length)+K}function _n(q){this.schema=q.schema||f,this.indent=Math.max(1,q.indent||2),this.noArrayIndent=q.noArrayIndent||!1,this.skipInvalid=q.skipInvalid||!1,this.flowLevel=e.isNothing(q.flowLevel)?-1:q.flowLevel,this.styleMap=qn(this.schema,q.styles||null),this.sortKeys=q.sortKeys||!1,this.lineWidth=q.lineWidth||80,this.noRefs=q.noRefs||!1,this.noCompatMode=q.noCompatMode||!1,this.condenseFlow=q.condenseFlow||!1,this.implicitTypes=this.schema.compiledImplicit,this.explicitTypes=this.schema.compiledExplicit,this.tag=null,this.result="",this.duplicates=[],this.usedDuplicates=null}function Gn(q,K){for(var Z=e.repeat(" ",K),on=0,bn=-1,xn="",hn,Pn=q.length;on<Pn;)bn=q.indexOf(`
+`,q?1+on:on),q=!0,K=!0,on=0,G=D.position;!un(hn)&&hn!==0;)hn=D.input.charCodeAt(++D.position);Un(D,G,D.position,!1)}return!0}function tn(D,ln){var G,I=D.tag,H=D.anchor,q=[],K,Z=!1,on;for(D.anchor!==null&&(D.anchorMap[D.anchor]=q),on=D.input.charCodeAt(D.position);on!==0&&!(on!==45||(K=D.input.charCodeAt(D.position+1),!mn(K)));){if(Z=!0,D.position++,Kn(D,!0,-1)&&D.lineIndent<=ln){q.push(null),on=D.input.charCodeAt(D.position);continue}if(G=D.line,Bn(D,ln,C,!1,!0),q.push(D.result),Kn(D,!0,-1),on=D.input.charCodeAt(D.position),(D.line===G||D.lineIndent>ln)&&on!==0)gn(D,"bad indentation of a sequence entry");else if(D.lineIndent<ln)break}return Z?(D.tag=I,D.anchor=H,D.kind="sequence",D.result=q,!0):!1}function rn(D,ln,G){var I,H,q,K,Z=D.tag,on=D.anchor,bn={},xn={},hn=null,Pn=null,jn=null,Jn=!1,ee=!1,Qn;for(D.anchor!==null&&(D.anchorMap[D.anchor]=bn),Qn=D.input.charCodeAt(D.position);Qn!==0;){if(I=D.input.charCodeAt(D.position+1),q=D.line,K=D.position,(Qn===63||Qn===58)&&mn(I))Qn===63?(Jn&&(Zn(D,bn,xn,hn,Pn,null),hn=Pn=jn=null),ee=!0,Jn=!0,H=!0):Jn?(Jn=!1,H=!0):gn(D,"incomplete explicit mapping pair; a key node is missed; or followed by a non-tabulated empty line"),D.position+=1,Qn=I;else if(Bn(D,G,P,!1,!0))if(D.line===q){for(Qn=D.input.charCodeAt(D.position);fn(Qn);)Qn=D.input.charCodeAt(++D.position);if(Qn===58)Qn=D.input.charCodeAt(++D.position),mn(Qn)||gn(D,"a whitespace character is expected after the key-value separator within a block mapping"),Jn&&(Zn(D,bn,xn,hn,Pn,null),hn=Pn=jn=null),ee=!0,Jn=!1,H=!1,hn=D.tag,Pn=D.result;else if(ee)gn(D,"can not read an implicit mapping pair; a colon is missed");else return D.tag=Z,D.anchor=on,!0}else if(ee)gn(D,"can not read a block mapping entry; a multiline key may not be an implicit key");else return D.tag=Z,D.anchor=on,!0;else break;if((D.line===q||D.lineIndent>ln)&&(Bn(D,ln,M,!0,H)&&(Jn?Pn=D.result:jn=D.result),Jn||(Zn(D,bn,xn,hn,Pn,jn,q,K),hn=Pn=jn=null),Kn(D,!0,-1),Qn=D.input.charCodeAt(D.position)),D.lineIndent>ln&&Qn!==0)gn(D,"bad indentation of a mapping entry");else if(D.lineIndent<ln)break}return Jn&&Zn(D,bn,xn,hn,Pn,null),ee&&(D.tag=Z,D.anchor=on,D.kind="mapping",D.result=bn),ee}function yn(D){var ln,G=!1,I=!1,H,q,K;if(K=D.input.charCodeAt(D.position),K!==33)return!1;if(D.tag!==null&&gn(D,"duplication of a tag property"),K=D.input.charCodeAt(++D.position),K===60?(G=!0,K=D.input.charCodeAt(++D.position)):K===33?(I=!0,H="!!",K=D.input.charCodeAt(++D.position)):H="!",ln=D.position,G){do K=D.input.charCodeAt(++D.position);while(K!==0&&K!==62);D.position<D.length?(q=D.input.slice(ln,D.position),K=D.input.charCodeAt(++D.position)):gn(D,"unexpected end of the stream within a verbatim tag")}else{for(;K!==0&&!mn(K);)K===33&&(I?gn(D,"tag suffix cannot contain exclamation marks"):(H=D.input.slice(ln-1,D.position+1),dn.test(H)||gn(D,"named tag handle cannot contain such characters"),I=!0,ln=D.position+1)),K=D.input.charCodeAt(++D.position);q=D.input.slice(ln,D.position),en.test(q)&&gn(D,"tag suffix cannot contain flow indicator characters")}return q&&!pn.test(q)&&gn(D,"tag name cannot contain such characters: "+q),G?D.tag=q:w.call(D.tagMap,H)?D.tag=D.tagMap[H]+q:H==="!"?D.tag="!"+q:H==="!!"?D.tag="tag:yaml.org,2002:"+q:gn(D,'undeclared tag handle "'+H+'"'),!0}function kn(D){var ln,G;if(G=D.input.charCodeAt(D.position),G!==38)return!1;for(D.anchor!==null&&gn(D,"duplication of an anchor property"),G=D.input.charCodeAt(++D.position),ln=D.position;G!==0&&!mn(G)&&!Rn(G);)G=D.input.charCodeAt(++D.position);return D.position===ln&&gn(D,"name of an anchor node must contain at least one character"),D.anchor=D.input.slice(ln,D.position),!0}function Sn(D){var ln,G,I;if(I=D.input.charCodeAt(D.position),I!==42)return!1;for(I=D.input.charCodeAt(++D.position),ln=D.position;I!==0&&!mn(I)&&!Rn(I);)I=D.input.charCodeAt(++D.position);return D.position===ln&&gn(D,"name of an alias node must contain at least one character"),G=D.input.slice(ln,D.position),w.call(D.anchorMap,G)||gn(D,'unidentified alias "'+G+'"'),D.result=D.anchorMap[G],Kn(D,!0,-1),!0}function Bn(D,ln,G,I,H){var q,K,Z,on=1,bn=!1,xn=!1,hn,Pn,jn,Jn,ee;if(D.listener!==null&&D.listener("open",D),D.tag=null,D.anchor=null,D.kind=null,D.result=null,q=K=Z=M===G||C===G,I&&Kn(D,!0,-1)&&(bn=!0,D.lineIndent>ln?on=1:D.lineIndent===ln?on=0:D.lineIndent<ln&&(on=-1)),on===1)for(;yn(D)||kn(D);)Kn(D,!0,-1)?(bn=!0,Z=q,D.lineIndent>ln?on=1:D.lineIndent===ln?on=0:D.lineIndent<ln&&(on=-1)):Z=!1;if(Z&&(Z=bn||H),(on===1||M===G)&&(E===G||P===G?Jn=ln:Jn=ln+1,ee=D.position-D.lineStart,on===1?Z&&(tn(D,ee)||rn(D,ee,Jn))||Wn(D,Jn)?xn=!0:(K&&nn(D,Jn)||Dn(D,Jn)||Hn(D,Jn)?xn=!0:Sn(D)?(xn=!0,(D.tag!==null||D.anchor!==null)&&gn(D,"alias node should not have any properties")):Nn(D,Jn,E===G)&&(xn=!0,D.tag===null&&(D.tag="?")),D.anchor!==null&&(D.anchorMap[D.anchor]=D.result)):on===0&&(xn=Z&&tn(D,ee))),D.tag!==null&&D.tag!=="!")if(D.tag==="?"){for(D.result!==null&&D.kind!=="scalar"&&gn(D,'unacceptable node kind for !<?> tag; it should be "scalar", not "'+D.kind+'"'),hn=0,Pn=D.implicitTypes.length;hn<Pn;hn+=1)if(jn=D.implicitTypes[hn],jn.resolve(D.result)){D.result=jn.construct(D.result),D.tag=jn.tag,D.anchor!==null&&(D.anchorMap[D.anchor]=D.result);break}}else w.call(D.typeMap[D.kind||"fallback"],D.tag)?(jn=D.typeMap[D.kind||"fallback"][D.tag],D.result!==null&&jn.kind!==D.kind&&gn(D,"unacceptable node kind for !<"+D.tag+'> tag; it should be "'+jn.kind+'", not "'+D.kind+'"'),jn.resolve(D.result)?(D.result=jn.construct(D.result),D.anchor!==null&&(D.anchorMap[D.anchor]=D.result)):gn(D,"cannot resolve a node with !<"+D.tag+"> explicit tag")):gn(D,"unknown tag !<"+D.tag+">");return D.listener!==null&&D.listener("close",D),D.tag!==null||D.anchor!==null||xn}function Vn(D){var ln=D.position,G,I,H,q=!1,K;for(D.version=null,D.checkLineBreaks=D.legacy,D.tagMap={},D.anchorMap={};(K=D.input.charCodeAt(D.position))!==0&&(Kn(D,!0,-1),K=D.input.charCodeAt(D.position),!(D.lineIndent>0||K!==37));){for(q=!0,K=D.input.charCodeAt(++D.position),G=D.position;K!==0&&!mn(K);)K=D.input.charCodeAt(++D.position);for(I=D.input.slice(G,D.position),H=[],I.length<1&&gn(D,"directive name must not be less than one character in length");K!==0;){for(;fn(K);)K=D.input.charCodeAt(++D.position);if(K===35){do K=D.input.charCodeAt(++D.position);while(K!==0&&!un(K));break}if(un(K))break;for(G=D.position;K!==0&&!mn(K);)K=D.input.charCodeAt(++D.position);H.push(D.input.slice(G,D.position))}K!==0&&te(D),w.call(Xn,I)?Xn[I](D,I,H):Gn(D,'unknown document directive "'+I+'"')}if(Kn(D,!0,-1),D.lineIndent===0&&D.input.charCodeAt(D.position)===45&&D.input.charCodeAt(D.position+1)===45&&D.input.charCodeAt(D.position+2)===45?(D.position+=3,Kn(D,!0,-1)):q&&gn(D,"directives end mark is expected"),Bn(D,D.lineIndent-1,M,!1,!0),Kn(D,!0,-1),D.checkLineBreaks&&X.test(D.input.slice(ln,D.position))&&Gn(D,"non-ASCII line breaks are interpreted as content"),D.documents.push(D.result),D.position===D.lineStart&&ne(D)){D.input.charCodeAt(D.position)===46&&(D.position+=3,Kn(D,!0,-1));return}if(D.position<D.length-1)gn(D,"end of the stream or a document separator is expected");else return}function In(D,ln){D=String(D),ln=ln||{},D.length!==0&&(D.charCodeAt(D.length-1)!==10&&D.charCodeAt(D.length-1)!==13&&(D+=`
+`),D.charCodeAt(0)===65279&&(D=D.slice(1)));var G=new qn(D,ln),I=D.indexOf("\0");for(I!==-1&&(G.position=I,gn(G,"null byte is not allowed in input")),G.input+="\0";G.input.charCodeAt(G.position)===32;)G.lineIndent+=1,G.position+=1;for(;G.position<G.length-1;)Vn(G);return G.documents}function Cn(D,ln,G){ln!==null&&typeof ln=="object"&&typeof G>"u"&&(G=ln,ln=null);var I=In(D,G);if(typeof ln!="function")return I;for(var H=0,q=I.length;H<q;H+=1)ln(I[H])}function Fn(D,ln){var G=In(D,ln);if(G.length!==0){if(G.length===1)return G[0];throw new a("expected a single document in the stream, but found more")}}function $n(D,ln,G){return typeof ln=="object"&&ln!==null&&typeof G>"u"&&(G=ln,ln=null),Cn(D,ln,e.extend({schema:_},G))}function zn(D,ln){return Fn(D,e.extend({schema:_},ln))}return loader.loadAll=Cn,loader.load=Fn,loader.safeLoadAll=$n,loader.safeLoad=zn,loader}var dumper={},hasRequiredDumper;function requireDumper(){if(hasRequiredDumper)return dumper;hasRequiredDumper=1;var e=requireCommon(),a=requireException(),f=requireDefault_full(),_=requireDefault_safe(),x=Object.prototype.toString,w=Object.prototype.hasOwnProperty,E=9,P=10,C=13,M=32,B=33,z=34,Y=35,J=37,X=38,en=39,dn=42,pn=44,an=45,un=58,fn=61,mn=62,Rn=63,An=64,sn=91,wn=93,Tn=96,_n=123,cn=124,On=125,En={};En[0]="\\0",En[7]="\\a",En[8]="\\b",En[9]="\\t",En[10]="\\n",En[11]="\\v",En[12]="\\f",En[13]="\\r",En[27]="\\e",En[34]='\\"',En[92]="\\\\",En[133]="\\N",En[160]="\\_",En[8232]="\\L",En[8233]="\\P";var Ln=["y","Y","yes","Yes","YES","on","On","ON","n","N","no","No","NO","off","Off","OFF"];function qn(q,K){var Z,on,bn,xn,hn,Pn,jn;if(K===null)return{};for(Z={},on=Object.keys(K),bn=0,xn=on.length;bn<xn;bn+=1)hn=on[bn],Pn=String(K[hn]),hn.slice(0,2)==="!!"&&(hn="tag:yaml.org,2002:"+hn.slice(2)),jn=q.compiledTypeMap.fallback[hn],jn&&w.call(jn.styleAliases,Pn)&&(Pn=jn.styleAliases[Pn]),Z[hn]=Pn;return Z}function Mn(q){var K,Z,on;if(K=q.toString(16).toUpperCase(),q<=255)Z="x",on=2;else if(q<=65535)Z="u",on=4;else if(q<=4294967295)Z="U",on=8;else throw new a("code point within a string may not be greater than 0xFFFFFFFF");return"\\"+Z+e.repeat("0",on-K.length)+K}function gn(q){this.schema=q.schema||f,this.indent=Math.max(1,q.indent||2),this.noArrayIndent=q.noArrayIndent||!1,this.skipInvalid=q.skipInvalid||!1,this.flowLevel=e.isNothing(q.flowLevel)?-1:q.flowLevel,this.styleMap=qn(this.schema,q.styles||null),this.sortKeys=q.sortKeys||!1,this.lineWidth=q.lineWidth||80,this.noRefs=q.noRefs||!1,this.noCompatMode=q.noCompatMode||!1,this.condenseFlow=q.condenseFlow||!1,this.implicitTypes=this.schema.compiledImplicit,this.explicitTypes=this.schema.compiledExplicit,this.tag=null,this.result="",this.duplicates=[],this.usedDuplicates=null}function Gn(q,K){for(var Z=e.repeat(" ",K),on=0,bn=-1,xn="",hn,Pn=q.length;on<Pn;)bn=q.indexOf(`
 `,on),bn===-1?(hn=q.slice(on),on=Pn):(hn=q.slice(on,bn+1),on=bn+1),hn.length&&hn!==`
 `&&(xn+=Z),xn+=hn;return xn}function Xn(q,K){return`
-`+e.repeat(" ",q.indent*K)}function Un(q,K){var Z,on,bn;for(Z=0,on=q.implicitTypes.length;Z<on;Z+=1)if(bn=q.implicitTypes[Z],bn.resolve(K))return!0;return!1}function Yn(q){return q===M||q===E}function Zn(q){return 32<=q&&q<=126||161<=q&&q<=55295&&q!==8232&&q!==8233||57344<=q&&q<=65533&&q!==65279||65536<=q&&q<=1114111}function te(q){return Zn(q)&&!Yn(q)&&q!==65279&&q!==C&&q!==P}function Kn(q,K){return Zn(q)&&q!==65279&&q!==pn&&q!==sn&&q!==wn&&q!==gn&&q!==On&&q!==un&&(q!==Y||K&&te(K))}function ne(q){return Zn(q)&&q!==65279&&!Yn(q)&&q!==an&&q!==Rn&&q!==un&&q!==pn&&q!==sn&&q!==wn&&q!==gn&&q!==On&&q!==Y&&q!==X&&q!==dn&&q!==B&&q!==cn&&q!==fn&&q!==mn&&q!==en&&q!==z&&q!==J&&q!==An&&q!==Tn}function vn(q){var K=/^\n* /;return K.test(q)}var Nn=1,Dn=2,Hn=3,Wn=4,nn=5;function tn(q,K,Z,on,bn){var xn,hn,Pn,jn=!1,Jn=!1,ee=on!==-1,Qn=-1,oe=ne(q.charCodeAt(0))&&!Yn(q.charCodeAt(q.length-1));if(K)for(xn=0;xn<q.length;xn++){if(hn=q.charCodeAt(xn),!Zn(hn))return nn;Pn=xn>0?q.charCodeAt(xn-1):null,oe=oe&&Kn(hn,Pn)}else{for(xn=0;xn<q.length;xn++){if(hn=q.charCodeAt(xn),hn===P)jn=!0,ee&&(Jn=Jn||xn-Qn-1>on&&q[Qn+1]!==" ",Qn=xn);else if(!Zn(hn))return nn;Pn=xn>0?q.charCodeAt(xn-1):null,oe=oe&&Kn(hn,Pn)}Jn=Jn||ee&&xn-Qn-1>on&&q[Qn+1]!==" "}return!jn&&!Jn?oe&&!bn(q)?Nn:Dn:Z>9&&vn(q)?nn:Jn?Wn:Hn}function rn(q,K,Z,on){q.dump=(function(){if(K.length===0)return"''";if(!q.noCompatMode&&Ln.indexOf(K)!==-1)return"'"+K+"'";var bn=q.indent*Math.max(1,Z),xn=q.lineWidth===-1?-1:Math.max(Math.min(q.lineWidth,40),q.lineWidth-bn),hn=on||q.flowLevel>-1&&Z>=q.flowLevel;function Pn(jn){return Un(q,jn)}switch(tn(K,hn,q.indent,xn,Pn)){case Nn:return K;case Dn:return"'"+K.replace(/'/g,"''")+"'";case Hn:return"|"+yn(K,q.indent)+kn(Gn(K,bn));case Wn:return">"+yn(K,q.indent)+kn(Gn(Sn(K,xn),bn));case nn:return'"'+Vn(K)+'"';default:throw new a("impossible error: invalid scalar style")}})()}function yn(q,K){var Z=vn(q)?String(K):"",on=q[q.length-1]===`
+`+e.repeat(" ",q.indent*K)}function Un(q,K){var Z,on,bn;for(Z=0,on=q.implicitTypes.length;Z<on;Z+=1)if(bn=q.implicitTypes[Z],bn.resolve(K))return!0;return!1}function Yn(q){return q===M||q===E}function Zn(q){return 32<=q&&q<=126||161<=q&&q<=55295&&q!==8232&&q!==8233||57344<=q&&q<=65533&&q!==65279||65536<=q&&q<=1114111}function te(q){return Zn(q)&&!Yn(q)&&q!==65279&&q!==C&&q!==P}function Kn(q,K){return Zn(q)&&q!==65279&&q!==pn&&q!==sn&&q!==wn&&q!==_n&&q!==On&&q!==un&&(q!==Y||K&&te(K))}function ne(q){return Zn(q)&&q!==65279&&!Yn(q)&&q!==an&&q!==Rn&&q!==un&&q!==pn&&q!==sn&&q!==wn&&q!==_n&&q!==On&&q!==Y&&q!==X&&q!==dn&&q!==B&&q!==cn&&q!==fn&&q!==mn&&q!==en&&q!==z&&q!==J&&q!==An&&q!==Tn}function vn(q){var K=/^\n* /;return K.test(q)}var Nn=1,Dn=2,Hn=3,Wn=4,nn=5;function tn(q,K,Z,on,bn){var xn,hn,Pn,jn=!1,Jn=!1,ee=on!==-1,Qn=-1,oe=ne(q.charCodeAt(0))&&!Yn(q.charCodeAt(q.length-1));if(K)for(xn=0;xn<q.length;xn++){if(hn=q.charCodeAt(xn),!Zn(hn))return nn;Pn=xn>0?q.charCodeAt(xn-1):null,oe=oe&&Kn(hn,Pn)}else{for(xn=0;xn<q.length;xn++){if(hn=q.charCodeAt(xn),hn===P)jn=!0,ee&&(Jn=Jn||xn-Qn-1>on&&q[Qn+1]!==" ",Qn=xn);else if(!Zn(hn))return nn;Pn=xn>0?q.charCodeAt(xn-1):null,oe=oe&&Kn(hn,Pn)}Jn=Jn||ee&&xn-Qn-1>on&&q[Qn+1]!==" "}return!jn&&!Jn?oe&&!bn(q)?Nn:Dn:Z>9&&vn(q)?nn:Jn?Wn:Hn}function rn(q,K,Z,on){q.dump=(function(){if(K.length===0)return"''";if(!q.noCompatMode&&Ln.indexOf(K)!==-1)return"'"+K+"'";var bn=q.indent*Math.max(1,Z),xn=q.lineWidth===-1?-1:Math.max(Math.min(q.lineWidth,40),q.lineWidth-bn),hn=on||q.flowLevel>-1&&Z>=q.flowLevel;function Pn(jn){return Un(q,jn)}switch(tn(K,hn,q.indent,xn,Pn)){case Nn:return K;case Dn:return"'"+K.replace(/'/g,"''")+"'";case Hn:return"|"+yn(K,q.indent)+kn(Gn(K,bn));case Wn:return">"+yn(K,q.indent)+kn(Gn(Sn(K,xn),bn));case nn:return'"'+Vn(K)+'"';default:throw new a("impossible error: invalid scalar style")}})()}function yn(q,K){var Z=vn(q)?String(K):"",on=q[q.length-1]===`
 `,bn=on&&(q[q.length-2]===`
 `||q===`
 `),xn=bn?"+":on?"":"-";return Z+xn+`
@@ -29550,15 +29487,15 @@ Chrome→"右鍵"→"檢查"→"Network"→"Response"
 `:"")+Bn(jn,K),bn=xn}return on}function Bn(q,K){if(q===""||q[0]===" ")return q;for(var Z=/ [^ ]/g,on,bn=0,xn,hn=0,Pn=0,jn="";on=Z.exec(q);)Pn=on.index,Pn-bn>K&&(xn=hn>bn?hn:Pn,jn+=`
 `+q.slice(bn,xn),bn=xn+1),hn=Pn;return jn+=`
 `,q.length-bn>K&&hn>bn?jn+=q.slice(bn,hn)+`
-`+q.slice(hn+1):jn+=q.slice(bn),jn.slice(1)}function Vn(q){for(var K="",Z,on,bn,xn=0;xn<q.length;xn++){if(Z=q.charCodeAt(xn),Z>=55296&&Z<=56319&&(on=q.charCodeAt(xn+1),on>=56320&&on<=57343)){K+=Mn((Z-55296)*1024+on-56320+65536),xn++;continue}bn=En[Z],K+=!bn&&Zn(Z)?q[xn]:bn||Mn(Z)}return K}function In(q,K,Z){var on="",bn=q.tag,xn,hn;for(xn=0,hn=Z.length;xn<hn;xn+=1)D(q,K,Z[xn],!1,!1)&&(xn!==0&&(on+=","+(q.condenseFlow?"":" ")),on+=q.dump);q.tag=bn,q.dump="["+on+"]"}function Cn(q,K,Z,on){var bn="",xn=q.tag,hn,Pn;for(hn=0,Pn=Z.length;hn<Pn;hn+=1)D(q,K+1,Z[hn],!0,!0)&&((!on||hn!==0)&&(bn+=Xn(q,K)),q.dump&&P===q.dump.charCodeAt(0)?bn+="-":bn+="- ",bn+=q.dump);q.tag=xn,q.dump=bn||"[]"}function Fn(q,K,Z){var on="",bn=q.tag,xn=Object.keys(Z),hn,Pn,jn,Jn,ee;for(hn=0,Pn=xn.length;hn<Pn;hn+=1)ee="",hn!==0&&(ee+=", "),q.condenseFlow&&(ee+='"'),jn=xn[hn],Jn=Z[jn],D(q,K,jn,!1,!1)&&(q.dump.length>1024&&(ee+="? "),ee+=q.dump+(q.condenseFlow?'"':"")+":"+(q.condenseFlow?"":" "),D(q,K,Jn,!1,!1)&&(ee+=q.dump,on+=ee));q.tag=bn,q.dump="{"+on+"}"}function $n(q,K,Z,on){var bn="",xn=q.tag,hn=Object.keys(Z),Pn,jn,Jn,ee,Qn,oe;if(q.sortKeys===!0)hn.sort();else if(typeof q.sortKeys=="function")hn.sort(q.sortKeys);else if(q.sortKeys)throw new a("sortKeys must be a boolean or a function");for(Pn=0,jn=hn.length;Pn<jn;Pn+=1)oe="",(!on||Pn!==0)&&(oe+=Xn(q,K)),Jn=hn[Pn],ee=Z[Jn],D(q,K+1,Jn,!0,!0,!0)&&(Qn=q.tag!==null&&q.tag!=="?"||q.dump&&q.dump.length>1024,Qn&&(q.dump&&P===q.dump.charCodeAt(0)?oe+="?":oe+="? "),oe+=q.dump,Qn&&(oe+=Xn(q,K)),D(q,K+1,ee,!0,Qn)&&(q.dump&&P===q.dump.charCodeAt(0)?oe+=":":oe+=": ",oe+=q.dump,bn+=oe));q.tag=xn,q.dump=bn||"{}"}function zn(q,K,Z){var on,bn,xn,hn,Pn,jn;for(bn=Z?q.explicitTypes:q.implicitTypes,xn=0,hn=bn.length;xn<hn;xn+=1)if(Pn=bn[xn],(Pn.instanceOf||Pn.predicate)&&(!Pn.instanceOf||typeof K=="object"&&K instanceof Pn.instanceOf)&&(!Pn.predicate||Pn.predicate(K))){if(q.tag=Z?Pn.tag:"?",Pn.represent){if(jn=q.styleMap[Pn.tag]||Pn.defaultStyle,x.call(Pn.represent)==="[object Function]")on=Pn.represent(K,jn);else if(w.call(Pn.represent,jn))on=Pn.represent[jn](K,jn);else throw new a("!<"+Pn.tag+'> tag resolver accepts not "'+jn+'" style');q.dump=on}return!0}return!1}function D(q,K,Z,on,bn,xn){q.tag=null,q.dump=Z,zn(q,Z,!1)||zn(q,Z,!0);var hn=x.call(q.dump);on&&(on=q.flowLevel<0||q.flowLevel>K);var Pn=hn==="[object Object]"||hn==="[object Array]",jn,Jn;if(Pn&&(jn=q.duplicates.indexOf(Z),Jn=jn!==-1),(q.tag!==null&&q.tag!=="?"||Jn||q.indent!==2&&K>0)&&(bn=!1),Jn&&q.usedDuplicates[jn])q.dump="*ref_"+jn;else{if(Pn&&Jn&&!q.usedDuplicates[jn]&&(q.usedDuplicates[jn]=!0),hn==="[object Object]")on&&Object.keys(q.dump).length!==0?($n(q,K,q.dump,bn),Jn&&(q.dump="&ref_"+jn+q.dump)):(Fn(q,K,q.dump),Jn&&(q.dump="&ref_"+jn+" "+q.dump));else if(hn==="[object Array]"){var ee=q.noArrayIndent&&K>0?K-1:K;on&&q.dump.length!==0?(Cn(q,ee,q.dump,bn),Jn&&(q.dump="&ref_"+jn+q.dump)):(In(q,ee,q.dump),Jn&&(q.dump="&ref_"+jn+" "+q.dump))}else if(hn==="[object String]")q.tag!=="?"&&rn(q,q.dump,K,xn);else{if(q.skipInvalid)return!1;throw new a("unacceptable kind of an object to dump "+hn)}q.tag!==null&&q.tag!=="?"&&(q.dump="!<"+q.tag+"> "+q.dump)}return!0}function ln(q,K){var Z=[],on=[],bn,xn;for(G(q,Z,on),bn=0,xn=on.length;bn<xn;bn+=1)K.duplicates.push(Z[on[bn]]);K.usedDuplicates=new Array(xn)}function G(q,K,Z){var on,bn,xn;if(q!==null&&typeof q=="object")if(bn=K.indexOf(q),bn!==-1)Z.indexOf(bn)===-1&&Z.push(bn);else if(K.push(q),Array.isArray(q))for(bn=0,xn=q.length;bn<xn;bn+=1)G(q[bn],K,Z);else for(on=Object.keys(q),bn=0,xn=on.length;bn<xn;bn+=1)G(q[on[bn]],K,Z)}function I(q,K){K=K||{};var Z=new _n(K);return Z.noRefs||ln(q,Z),D(Z,0,q,!0,!0)?Z.dump+`
+`+q.slice(hn+1):jn+=q.slice(bn),jn.slice(1)}function Vn(q){for(var K="",Z,on,bn,xn=0;xn<q.length;xn++){if(Z=q.charCodeAt(xn),Z>=55296&&Z<=56319&&(on=q.charCodeAt(xn+1),on>=56320&&on<=57343)){K+=Mn((Z-55296)*1024+on-56320+65536),xn++;continue}bn=En[Z],K+=!bn&&Zn(Z)?q[xn]:bn||Mn(Z)}return K}function In(q,K,Z){var on="",bn=q.tag,xn,hn;for(xn=0,hn=Z.length;xn<hn;xn+=1)D(q,K,Z[xn],!1,!1)&&(xn!==0&&(on+=","+(q.condenseFlow?"":" ")),on+=q.dump);q.tag=bn,q.dump="["+on+"]"}function Cn(q,K,Z,on){var bn="",xn=q.tag,hn,Pn;for(hn=0,Pn=Z.length;hn<Pn;hn+=1)D(q,K+1,Z[hn],!0,!0)&&((!on||hn!==0)&&(bn+=Xn(q,K)),q.dump&&P===q.dump.charCodeAt(0)?bn+="-":bn+="- ",bn+=q.dump);q.tag=xn,q.dump=bn||"[]"}function Fn(q,K,Z){var on="",bn=q.tag,xn=Object.keys(Z),hn,Pn,jn,Jn,ee;for(hn=0,Pn=xn.length;hn<Pn;hn+=1)ee="",hn!==0&&(ee+=", "),q.condenseFlow&&(ee+='"'),jn=xn[hn],Jn=Z[jn],D(q,K,jn,!1,!1)&&(q.dump.length>1024&&(ee+="? "),ee+=q.dump+(q.condenseFlow?'"':"")+":"+(q.condenseFlow?"":" "),D(q,K,Jn,!1,!1)&&(ee+=q.dump,on+=ee));q.tag=bn,q.dump="{"+on+"}"}function $n(q,K,Z,on){var bn="",xn=q.tag,hn=Object.keys(Z),Pn,jn,Jn,ee,Qn,oe;if(q.sortKeys===!0)hn.sort();else if(typeof q.sortKeys=="function")hn.sort(q.sortKeys);else if(q.sortKeys)throw new a("sortKeys must be a boolean or a function");for(Pn=0,jn=hn.length;Pn<jn;Pn+=1)oe="",(!on||Pn!==0)&&(oe+=Xn(q,K)),Jn=hn[Pn],ee=Z[Jn],D(q,K+1,Jn,!0,!0,!0)&&(Qn=q.tag!==null&&q.tag!=="?"||q.dump&&q.dump.length>1024,Qn&&(q.dump&&P===q.dump.charCodeAt(0)?oe+="?":oe+="? "),oe+=q.dump,Qn&&(oe+=Xn(q,K)),D(q,K+1,ee,!0,Qn)&&(q.dump&&P===q.dump.charCodeAt(0)?oe+=":":oe+=": ",oe+=q.dump,bn+=oe));q.tag=xn,q.dump=bn||"{}"}function zn(q,K,Z){var on,bn,xn,hn,Pn,jn;for(bn=Z?q.explicitTypes:q.implicitTypes,xn=0,hn=bn.length;xn<hn;xn+=1)if(Pn=bn[xn],(Pn.instanceOf||Pn.predicate)&&(!Pn.instanceOf||typeof K=="object"&&K instanceof Pn.instanceOf)&&(!Pn.predicate||Pn.predicate(K))){if(q.tag=Z?Pn.tag:"?",Pn.represent){if(jn=q.styleMap[Pn.tag]||Pn.defaultStyle,x.call(Pn.represent)==="[object Function]")on=Pn.represent(K,jn);else if(w.call(Pn.represent,jn))on=Pn.represent[jn](K,jn);else throw new a("!<"+Pn.tag+'> tag resolver accepts not "'+jn+'" style');q.dump=on}return!0}return!1}function D(q,K,Z,on,bn,xn){q.tag=null,q.dump=Z,zn(q,Z,!1)||zn(q,Z,!0);var hn=x.call(q.dump);on&&(on=q.flowLevel<0||q.flowLevel>K);var Pn=hn==="[object Object]"||hn==="[object Array]",jn,Jn;if(Pn&&(jn=q.duplicates.indexOf(Z),Jn=jn!==-1),(q.tag!==null&&q.tag!=="?"||Jn||q.indent!==2&&K>0)&&(bn=!1),Jn&&q.usedDuplicates[jn])q.dump="*ref_"+jn;else{if(Pn&&Jn&&!q.usedDuplicates[jn]&&(q.usedDuplicates[jn]=!0),hn==="[object Object]")on&&Object.keys(q.dump).length!==0?($n(q,K,q.dump,bn),Jn&&(q.dump="&ref_"+jn+q.dump)):(Fn(q,K,q.dump),Jn&&(q.dump="&ref_"+jn+" "+q.dump));else if(hn==="[object Array]"){var ee=q.noArrayIndent&&K>0?K-1:K;on&&q.dump.length!==0?(Cn(q,ee,q.dump,bn),Jn&&(q.dump="&ref_"+jn+q.dump)):(In(q,ee,q.dump),Jn&&(q.dump="&ref_"+jn+" "+q.dump))}else if(hn==="[object String]")q.tag!=="?"&&rn(q,q.dump,K,xn);else{if(q.skipInvalid)return!1;throw new a("unacceptable kind of an object to dump "+hn)}q.tag!==null&&q.tag!=="?"&&(q.dump="!<"+q.tag+"> "+q.dump)}return!0}function ln(q,K){var Z=[],on=[],bn,xn;for(G(q,Z,on),bn=0,xn=on.length;bn<xn;bn+=1)K.duplicates.push(Z[on[bn]]);K.usedDuplicates=new Array(xn)}function G(q,K,Z){var on,bn,xn;if(q!==null&&typeof q=="object")if(bn=K.indexOf(q),bn!==-1)Z.indexOf(bn)===-1&&Z.push(bn);else if(K.push(q),Array.isArray(q))for(bn=0,xn=q.length;bn<xn;bn+=1)G(q[bn],K,Z);else for(on=Object.keys(q),bn=0,xn=on.length;bn<xn;bn+=1)G(q[on[bn]],K,Z)}function I(q,K){K=K||{};var Z=new gn(K);return Z.noRefs||ln(q,Z),D(Z,0,q,!0,!0)?Z.dump+`
 `:""}function H(q,K){return I(q,e.extend({schema:_},K))}return dumper.dump=I,dumper.safeDump=H,dumper}var hasRequiredJsYaml$1;function requireJsYaml$1(){if(hasRequiredJsYaml$1)return jsYaml$1;hasRequiredJsYaml$1=1;var e=requireLoader(),a=requireDumper();function f(_){return function(){throw new Error("Function "+_+" is deprecated and cannot be used.")}}return jsYaml$1.Type=requireType(),jsYaml$1.Schema=requireSchema(),jsYaml$1.FAILSAFE_SCHEMA=requireFailsafe(),jsYaml$1.JSON_SCHEMA=requireJson(),jsYaml$1.CORE_SCHEMA=requireCore(),jsYaml$1.DEFAULT_SAFE_SCHEMA=requireDefault_safe(),jsYaml$1.DEFAULT_FULL_SCHEMA=requireDefault_full(),jsYaml$1.load=e.load,jsYaml$1.loadAll=e.loadAll,jsYaml$1.safeLoad=e.safeLoad,jsYaml$1.safeLoadAll=e.safeLoadAll,jsYaml$1.dump=a.dump,jsYaml$1.safeDump=a.safeDump,jsYaml$1.YAMLException=requireException(),jsYaml$1.MINIMAL_SCHEMA=requireFailsafe(),jsYaml$1.SAFE_SCHEMA=requireDefault_safe(),jsYaml$1.DEFAULT_SCHEMA=requireDefault_full(),jsYaml$1.scan=f("scan"),jsYaml$1.parse=f("parse"),jsYaml$1.compose=f("compose"),jsYaml$1.addConstructor=f("addConstructor"),jsYaml$1}var jsYaml,hasRequiredJsYaml;function requireJsYaml(){if(hasRequiredJsYaml)return jsYaml;hasRequiredJsYaml=1;var e=requireJsYaml$1();return jsYaml=e,jsYaml}var hasRequiredEngines;function requireEngines(){return hasRequiredEngines||(hasRequiredEngines=1,(function(module,exports$1){const yaml=requireJsYaml(),engines=module.exports;engines.yaml={parse:yaml.safeLoad.bind(yaml),stringify:yaml.safeDump.bind(yaml)},engines.json={parse:JSON.parse.bind(JSON),stringify:function(e,a){const f=Object.assign({replacer:null,space:2},a);return JSON.stringify(e,f.replacer,f.space)}},engines.javascript={parse:function parse(str,options,wrap){try{return wrap!==!1&&(str=`(function() {
 return `+str.trim()+`;
 }());`),eval(str)||{}}catch(e){if(wrap!==!1&&/(unexpected|identifier)/i.test(e.message))return parse(str,options,!1);throw new SyntaxError(e)}},stringify:function(){throw new Error("stringifying JavaScript is not supported")}}})(engines)),engines.exports}var utils={};var stripBomString,hasRequiredStripBomString;function requireStripBomString(){return hasRequiredStripBomString||(hasRequiredStripBomString=1,stripBomString=function(e){return typeof e=="string"&&e.charAt(0)==="\uFEFF"?e.slice(1):e}),stripBomString}var hasRequiredUtils;function requireUtils(){return hasRequiredUtils||(hasRequiredUtils=1,(function(e){const a=requireStripBomString(),f=requireKindOf();e.define=function(_,x,w){Reflect.defineProperty(_,x,{enumerable:!1,configurable:!0,writable:!0,value:w})},e.isBuffer=function(_){return f(_)==="buffer"},e.isObject=function(_){return f(_)==="object"},e.toBuffer=function(_){return typeof _=="string"?Buffer.from(_):_},e.toString=function(_){if(e.isBuffer(_))return a(String(_));if(typeof _!="string")throw new TypeError("expected input to be a string or buffer");return a(_)},e.arrayify=function(_){return _?Array.isArray(_)?_:[_]:[]},e.startsWith=function(_,x,w){return typeof w!="number"&&(w=x.length),_.slice(0,w)===x}})(utils)),utils}var defaults$1,hasRequiredDefaults;function requireDefaults(){if(hasRequiredDefaults)return defaults$1;hasRequiredDefaults=1;const e=requireEngines(),a=requireUtils();return defaults$1=function(f){const _=Object.assign({},f);return _.delimiters=a.arrayify(_.delims||_.delimiters||"---"),_.delimiters.length===1&&_.delimiters.push(_.delimiters[0]),_.language=(_.language||_.lang||"yaml").toLowerCase(),_.engines=Object.assign({},e,_.parsers,_.engines),_},defaults$1}var engine,hasRequiredEngine;function requireEngine(){if(hasRequiredEngine)return engine;hasRequiredEngine=1,engine=function(a,f){let _=f.engines[a]||f.engines[e(a)];if(typeof _>"u")throw new Error('gray-matter engine "'+a+'" is not registered');return typeof _=="function"&&(_={parse:_}),_};function e(a){switch(a.toLowerCase()){case"js":case"javascript":return"javascript";case"coffee":case"coffeescript":case"cson":return"coffee";case"yaml":case"yml":return"yaml";default:return a}}return engine}var stringify,hasRequiredStringify;function requireStringify(){if(hasRequiredStringify)return stringify;hasRequiredStringify=1;const e=requireKindOf(),a=requireEngine(),f=requireDefaults();stringify=function(x,w,E){if(w==null&&E==null)switch(e(x)){case"object":w=x.data,E={};break;case"string":return x;default:throw new TypeError("expected file to be a string or object")}const P=x.content,C=f(E);if(w==null){if(!C.data)return x;w=C.data}const M=x.language||C.language,B=a(M,C);if(typeof B.stringify!="function")throw new TypeError('expected "'+M+'.stringify" to be a function');w=Object.assign({},x.data,w);const z=C.delimiters[0],Y=C.delimiters[1],J=B.stringify(w,E).trim();let X="";return J!=="{}"&&(X=_(z)+_(J)+_(Y)),typeof x.excerpt=="string"&&x.excerpt!==""&&P.indexOf(x.excerpt.trim())===-1&&(X+=_(x.excerpt)+_(Y)),X+_(P)};function _(x){return x.slice(-1)!==`
 `?x+`
 `:x}return stringify}var excerpt,hasRequiredExcerpt;function requireExcerpt(){if(hasRequiredExcerpt)return excerpt;hasRequiredExcerpt=1;const e=requireDefaults();return excerpt=function(a,f){const _=e(f);if(a.data==null&&(a.data={}),typeof _.excerpt=="function")return _.excerpt(a,_);const x=a.data.excerpt_separator||_.excerpt_separator;if(x==null&&(_.excerpt===!1||_.excerpt==null))return a;const w=typeof _.excerpt=="string"?_.excerpt:x||_.delimiters[0],E=a.content.indexOf(w);return E!==-1&&(a.excerpt=a.content.slice(0,E)),a},excerpt}var toFile,hasRequiredToFile;function requireToFile(){if(hasRequiredToFile)return toFile;hasRequiredToFile=1;const e=requireKindOf(),a=requireStringify(),f=requireUtils();return toFile=function(_){return e(_)!=="object"&&(_={content:_}),e(_.data)!=="object"&&(_.data={}),_.contents&&_.content==null&&(_.content=_.contents),f.define(_,"orig",f.toBuffer(_.content)),f.define(_,"language",_.language||""),f.define(_,"matter",_.matter||""),f.define(_,"stringify",function(x,w){return w&&w.language&&(_.language=w.language),a(_,x,w)}),_.content=f.toString(_.content),_.isEmpty=!1,_.excerpt="",_},toFile}var parse,hasRequiredParse;function requireParse(){if(hasRequiredParse)return parse;hasRequiredParse=1;const e=requireEngine(),a=requireDefaults();return parse=function(f,_,x){const w=a(x),E=e(f,w);if(typeof E.parse!="function")throw new TypeError('expected "'+f+'.parse" to be a function');return E.parse(_,w)},parse}var grayMatter,hasRequiredGrayMatter;function requireGrayMatter(){if(hasRequiredGrayMatter)return grayMatter;hasRequiredGrayMatter=1;const e=require$$0,a=requireSectionMatter(),f=requireDefaults(),_=requireStringify(),x=requireExcerpt(),w=requireEngines(),E=requireToFile(),P=requireParse(),C=requireUtils();function M(z,Y){if(z==="")return{data:{},content:z,excerpt:"",orig:z};let J=E(z);const X=M.cache[J.content];if(!Y){if(X)return J=Object.assign({},X),J.orig=X.orig,J;M.cache[J.content]=J}return B(J,Y)}function B(z,Y){const J=f(Y),X=J.delimiters[0],en=`
 `+J.delimiters[1];let dn=z.content;J.language&&(z.language=J.language);const pn=X.length;if(!C.startsWith(dn,X,pn))return x(z,J),z;if(dn.charAt(pn)===X.slice(-1))return z;dn=dn.slice(pn);const an=dn.length,un=M.language(dn,J);un.name&&(z.language=un.name,dn=dn.slice(un.raw.length));let fn=dn.indexOf(en);return fn===-1&&(fn=an),z.matter=dn.slice(0,fn),z.matter.replace(/^\s*#[^\n]+/gm,"").trim()===""?(z.isEmpty=!0,z.empty=z.content,z.data={}):z.data=P(z.language,z.matter,J),fn===an?z.content="":(z.content=dn.slice(fn+en.length),z.content[0]==="\r"&&(z.content=z.content.slice(1)),z.content[0]===`
-`&&(z.content=z.content.slice(1))),x(z,J),(J.sections===!0||typeof J.section=="function")&&a(z,J.section),z}return M.engines=w,M.stringify=function(z,Y,J){return typeof z=="string"&&(z=M(z,J)),_(z,Y,J)},M.read=function(z,Y){const J=e.readFileSync(z,"utf8"),X=M(J,Y);return X.path=z,X},M.test=function(z,Y){return C.startsWith(z,f(Y).delimiters[0])},M.language=function(z,Y){const X=f(Y).delimiters[0];M.test(z)&&(z=z.slice(X.length));const en=z.slice(0,z.search(/\r?\n/));return{raw:en,name:en?en.trim():""}},M.cache={},M.clearCache=function(){M.cache={}},grayMatter=M,grayMatter}var grayMatterExports=requireGrayMatter();const matter=getDefaultExportFromCjs(grayMatterExports);let cachedPosts;function getBlogPosts(){if(cachedPosts)return cachedPosts;const e=Object.assign({"./posts/Axios打API後Token存cookie範例.md":__vite_glob_0_0,"./posts/BOM瀏覽器物件.md":__vite_glob_0_1,"./posts/Bootstrap4實作元件.md":__vite_glob_0_2,"./posts/CSS Media Screen.md":__vite_glob_0_3,"./posts/CSS元件樣式.md":__vite_glob_0_4,"./posts/CSS基本樣式.md":__vite_glob_0_5,"./posts/Chrome瀏覽器的內建截圖方法.md":__vite_glob_0_6,"./posts/Component元件.md":__vite_glob_0_7,"./posts/Figma使用教學.md":__vite_glob_0_8,"./posts/Flexbox彈性盒子.md":__vite_glob_0_9,"./posts/Fontawesome.md":__vite_glob_0_10,"./posts/Google Maps API.md":__vite_glob_0_11,"./posts/Gulp壓縮圖片並優化.md":__vite_glob_0_12,"./posts/Gulp安裝並建立bootstrap開發環境.md":__vite_glob_0_13,"./posts/Gulp將css樣式加上前綴增加瀏覽器兼容性.md":__vite_glob_0_14,"./posts/Gulp將javascript整合成穩定版本.md":__vite_glob_0_15,"./posts/Gulp將scss自動編譯成css.md":__vite_glob_0_16,"./posts/Gulp將引入的js套件合併成一個檔案.md":__vite_glob_0_17,"./posts/Gulp生成程式碼map以利除錯編譯.md":__vite_glob_0_18,"./posts/Gulp網頁模版Nunjucks.md":__vite_glob_0_19,"./posts/Gulp自動刪除上一次的編譯結果.md":__vite_glob_0_20,"./posts/Gulp開啟本地端伺服器瀏覽網站.md":__vite_glob_0_21,"./posts/HTML標籤大全.md":__vite_glob_0_22,"./posts/Hugo Blog建立成功.md":__vite_glob_0_23,"./posts/JSON Server模擬串接API.md":__vite_glob_0_24,"./posts/JS核心篇(1)：認識JavaScript.md":__vite_glob_0_25,"./posts/JS核心篇(10)：物件.md":__vite_glob_0_26,"./posts/JS核心篇(11)：傳純值與傳參考特性.md":__vite_glob_0_27,"./posts/JS核心篇(12)：淺層拷貝與深層拷貝.md":__vite_glob_0_28,"./posts/JS核心篇(13)：陣列.md":__vite_glob_0_29,"./posts/JS核心篇(14)：JSON.md":__vite_glob_0_30,"./posts/JS核心篇(15)：函式.md":__vite_glob_0_31,"./posts/JS核心篇(16)：參數.md":__vite_glob_0_32,"./posts/JS核心篇(17)：閉包.md":__vite_glob_0_33,"./posts/JS核心篇(18)：this的呼叫方式.md":__vite_glob_0_34,"./posts/JS核心篇(19)：嚴格模式.md":__vite_glob_0_35,"./posts/JS核心篇(2)：陳述式與表達式.md":__vite_glob_0_36,"./posts/JS核心篇(20)：原型.md":__vite_glob_0_37,"./posts/JS核心篇(21)：自定義原型.md":__vite_glob_0_38,"./posts/JS核心篇(22)：物件屬性.md":__vite_glob_0_39,"./posts/JS核心篇(23)：物件鎖定機制.md":__vite_glob_0_40,"./posts/JS核心篇(24)：存取器.md":__vite_glob_0_41,"./posts/JS核心篇(25)：宣告變數三劍客.md":__vite_glob_0_42,"./posts/JS核心篇(26)：箭頭函式.md":__vite_glob_0_43,"./posts/JS核心篇(27)：箭頭函式的實戰運用.md":__vite_glob_0_44,"./posts/JS核心篇(28)：樣板字面值.md":__vite_glob_0_45,"./posts/JS核心篇(29)：Promise.md":__vite_glob_0_46,"./posts/JS核心篇(3)：ASI自動插入分號.md":__vite_glob_0_47,"./posts/JS核心篇(30)：Async.md":__vite_glob_0_48,"./posts/JS核心篇(31)：Class.md":__vite_glob_0_49,"./posts/JS核心篇(4)：原始型別與物件型別.md":__vite_glob_0_50,"./posts/JS核心篇(5)：運算子.md":__vite_glob_0_51,"./posts/JS核心篇(6)：運算子的優先序.md":__vite_glob_0_52,"./posts/JS核心篇(7)：運算子的相等性.md":__vite_glob_0_53,"./posts/JS核心篇(8)：邏輯運算子.md":__vite_glob_0_54,"./posts/JS核心篇(9)：真值與假值.md":__vite_glob_0_55,"./posts/JavaScript縮寫.md":__vite_glob_0_56,"./posts/Javascript監聽事件總整理.md":__vite_glob_0_57,"./posts/Lightbox2燈箱效果.md":__vite_glob_0_58,"./posts/Mac檔案加密方法.md":__vite_glob_0_59,"./posts/Mac網頁動態效果消失.md":__vite_glob_0_60,"./posts/Markdown語法與HTML的對照.md":__vite_glob_0_61,"./posts/Object處理方法.md":__vite_glob_0_62,"./posts/Photoshop常用快捷鍵.md":__vite_glob_0_63,"./posts/Pinia狀態管理工具.md":__vite_glob_0_64,"./posts/React課程(1)：開始使用React.md":__vite_glob_0_65,"./posts/React課程(10)：巢狀元件.md":__vite_glob_0_66,"./posts/React課程(11)：拆分元件.md":__vite_glob_0_67,"./posts/React課程(12)：拆分版型元件.md":__vite_glob_0_68,"./posts/React課程(13)：更新useState資料狀態.md":__vite_glob_0_69,"./posts/React課程(14)：將useState資料props給元件.md":__vite_glob_0_70,"./posts/React課程(15)：用useEffect控制非同步事件.md":__vite_glob_0_71,"./posts/React課程(16)：setState更新舊值.md":__vite_glob_0_72,"./posts/React課程(17)：製作unsplash圖片搜尋.md":__vite_glob_0_73,"./posts/React課程(18)：在React使用BoostrapModal.md":__vite_glob_0_74,"./posts/React課程(19)：完整製作unsplash圖片搜尋.md":__vite_glob_0_75,"./posts/React課程(2)：JSX大括弧規則.md":__vite_glob_0_76,"./posts/React課程(20)：綁定表單.md":__vite_glob_0_77,"./posts/React課程(21)：監聽表單事件.md":__vite_glob_0_78,"./posts/React課程(22)：ReactHookForm綁定表單.md":__vite_glob_0_79,"./posts/React課程(23)：ReactHookForm驗證回饋.md":__vite_glob_0_80,"./posts/React課程(24)：ReactHookForm元件化.md":__vite_glob_0_81,"./posts/React課程(25)：useMemo.md":__vite_glob_0_82,"./posts/React課程(26)：使用memo和useCallback保護子元件.md":__vite_glob_0_83,"./posts/React課程(27)：useLayoutEffect.md":__vite_glob_0_84,"./posts/React課程(28)：自定義Hook.md":__vite_glob_0_85,"./posts/React課程(29)：useDebounce延遲作用.md":__vite_glob_0_86,"./posts/React課程(3)：JSX標籤屬性規則.md":__vite_glob_0_87,"./posts/React課程(30)：useContext跨元件資料.md":__vite_glob_0_88,"./posts/React課程(31)：useReducer進行狀態管理.md":__vite_glob_0_89,"./posts/React課程(32)：用state管理所有狀態.md":__vite_glob_0_90,"./posts/React課程(33)：建立React專案.md":__vite_glob_0_91,"./posts/React課程(34)：載入axios套件.md":__vite_glob_0_92,"./posts/React課程(35)：導入bootstrap.md":__vite_glob_0_93,"./posts/React課程(36)：設置環境變數.md":__vite_glob_0_94,"./posts/React課程(37)：實作跨元件傳遞資料.md":__vite_glob_0_95,"./posts/React課程(38)：加入Router.md":__vite_glob_0_96,"./posts/React課程(39)：巢狀路由的建立.md":__vite_glob_0_97,"./posts/React課程(4)：理解JSX運作.md":__vite_glob_0_98,"./posts/React課程(40)：傳送Outlet內容給子頁面.md":__vite_glob_0_99,"./posts/React課程(5)：解構.md":__vite_glob_0_100,"./posts/React課程(6)：用map列印資料在JSX.md":__vite_glob_0_101,"./posts/React課程(7)：用axios寫API.md":__vite_glob_0_102,"./posts/React課程(8)：ES模組.md":__vite_glob_0_103,"./posts/React課程(9)：props給元件.md":__vite_glob_0_104,"./posts/Sass快速編譯 + 變數使用.md":__vite_glob_0_105,"./posts/Skrollr頁面滾動效果.md":__vite_glob_0_106,"./posts/Swiper輪播效果.md":__vite_glob_0_107,"./posts/UIUX核心觀念.md":__vite_glob_0_108,"./posts/VSCode技巧 + 實用套件.md":__vite_glob_0_109,"./posts/Vite + Vue3 + Tailwind4.1環境.md":__vite_glob_0_110,"./posts/Vue2課程(1)：認識Vue.md":__vite_glob_0_111,"./posts/Vue2課程(10)：修飾符總整理.md":__vite_glob_0_112,"./posts/Vue2課程(2)：Vue模板語法.md":__vite_glob_0_113,"./posts/Vue2課程(3)：v-for列印資料.md":__vite_glob_0_114,"./posts/Vue2課程(4)：v-on綁定事件.md":__vite_glob_0_115,"./posts/Vue2課程(5)：v-model綁定表單.md":__vite_glob_0_116,"./posts/Vue2課程(6)：v-bind動態切換屬性.md":__vite_glob_0_117,"./posts/Vue2課程(7)：Computed自動計算.md":__vite_glob_0_118,"./posts/Vue2課程(8)：Watch監控資料.md":__vite_glob_0_119,"./posts/Vue2課程(9)：元件化.md":__vite_glob_0_120,"./posts/Vue3 + Font Awesome 7使用方法.md":__vite_glob_0_121,"./posts/Vue3 + 將網站部署到GitHub Pages.md":__vite_glob_0_122,"./posts/Vue3 emit資料由內傳外.md":__vite_glob_0_123,"./posts/Vue3 props資料由外傳內.md":__vite_glob_0_124,"./posts/Vue3+Swiper輪播.md":__vite_glob_0_125,"./posts/Vue元件的切換與插槽.md":__vite_glob_0_126,"./posts/Vue元件的建立與傳值.md":__vite_glob_0_127,"./posts/Vue切換應用方法.md":__vite_glob_0_128,"./posts/Vue的Devtools安裝.md":__vite_glob_0_129,"./posts/Vue的Table排序(Bootstrap版).md":__vite_glob_0_130,"./posts/Vue的Todolist(Bootstrap版).md":__vite_glob_0_131,"./posts/Vue的Todolist(精簡版).md":__vite_glob_0_132,"./posts/Vue進階應用方法.md":__vite_glob_0_133,"./posts/Webpack基本環境建置並渲染出畫面.md":__vite_glob_0_134,"./posts/Webpack編譯SCSS並優化 + 導入Bootstrap.md":__vite_glob_0_135,"./posts/Webpack複製檔案 + 自動壓縮圖片.md":__vite_glob_0_136,"./posts/Webpack轉譯JS版本 + 引用jQuery.md":__vite_glob_0_137,"./posts/Webpack開發環境設置 + SourceMap生成.md":__vite_glob_0_138,"./posts/emit資料由內傳外.md":__vite_glob_0_139,"./posts/html樣式綁定.md":__vite_glob_0_140,"./posts/input表單常用修飾符.md":__vite_glob_0_141,"./posts/jQuery判斷式.md":__vite_glob_0_142,"./posts/jQuery加入聲音效果.md":__vite_glob_0_143,"./posts/jQuery實作數量選擇器.md":__vite_glob_0_144,"./posts/jQuery實作滾動頁面頁籤變換.md":__vite_glob_0_145,"./posts/jQuery實作點擊錨點滑動至該區塊.md":__vite_glob_0_146,"./posts/jQuery抓取滑鼠事件.md":__vite_glob_0_147,"./posts/jQuery抓取鍵盤事件.md":__vite_glob_0_148,"./posts/jQuery用JS + CSS實作常用元件.md":__vite_glob_0_149,"./posts/jQuery處理物件與陣列.md":__vite_glob_0_150,"./posts/jQuery處理陣列.md":__vite_glob_0_151,"./posts/jQuery點擊事件 + 依層級抓取元素.md":__vite_glob_0_152,"./posts/jQuery點擊事件 + 依順序抓取元素.md":__vite_glob_0_153,"./posts/jQuery點擊事件 + 動態效果.md":__vite_glob_0_154,"./posts/jQuery點擊事件 + 抓取元素位置.md":__vite_glob_0_155,"./posts/jQuery點擊事件 + 抓取元素尺寸.md":__vite_glob_0_156,"./posts/jQuery點擊事件 + 改變標籤.md":__vite_glob_0_157,"./posts/jQuery點擊事件 + 顯示或隱藏.md":__vite_glob_0_158,"./posts/keyframes關鍵影格.md":__vite_glob_0_159,"./posts/mitt跨元件傳資料.md":__vite_glob_0_160,"./posts/promise非同步觀念.md":__vite_glob_0_161,"./posts/props資料由外傳內.md":__vite_glob_0_162,"./posts/ref操作DOM元素.md":__vite_glob_0_163,"./posts/ref與reactive差別.md":__vite_glob_0_164,"./posts/slot元件插槽.md":__vite_glob_0_165,"./posts/template模板.md":__vite_glob_0_166,"./posts/this的指向.md":__vite_glob_0_167,"./posts/v-bind屬性綁定.md":__vite_glob_0_168,"./posts/v-for呈現多筆資料.md":__vite_glob_0_169,"./posts/v-if選擇性顯示.md":__vite_glob_0_170,"./posts/v-model修飾符.md":__vite_glob_0_171,"./posts/v-model雙向綁定.md":__vite_glob_0_172,"./posts/v-on使用者事件.md":__vite_glob_0_173,"./posts/v-on修飾符.md":__vite_glob_0_174,"./posts/v-text顯示資料.md":__vite_glob_0_175,"./posts/使用Devtools找出api資料.md":__vite_glob_0_176,"./posts/使用axios串接api.md":__vite_glob_0_177,"./posts/使用lozad.js實作圖片延遲載入.md":__vite_glob_0_178,"./posts/使用setup與defineProps傳值.md":__vite_glob_0_179,"./posts/判斷式if、else、switch.md":__vite_glob_0_180,"./posts/利用nvm來控制node版本.md":__vite_glob_0_181,"./posts/各種操作Array方法.md":__vite_glob_0_182,"./posts/合成兩張不同的臉.md":__vite_glob_0_183,"./posts/在VSCode輸入指令直接將網站部署到GitHub Pages上.md":__vite_glob_0_184,"./posts/執行php專案.md":__vite_glob_0_185,"./posts/實作：alert彈跳視窗.md":__vite_glob_0_186,"./posts/實作：新增或編輯資料.md":__vite_glob_0_187,"./posts/實作：點擊商品加入購物車.md":__vite_glob_0_188,"./posts/將A物件融入到B背景裡.md":__vite_glob_0_189,"./posts/將Hugo上傳到GitHub.md":__vite_glob_0_190,"./posts/將Hugo添加Disqus評論功能.md":__vite_glob_0_191,"./posts/將資料暫存在瀏覽器的localStorage裡.md":__vite_glob_0_192,"./posts/將透明玻璃去背.md":__vite_glob_0_193,"./posts/嵌入Google地圖.md":__vite_glob_0_194,"./posts/嵌入Youtube影片.md":__vite_glob_0_195,"./posts/嵌入字體方法.md":__vite_glob_0_196,"./posts/建立Hugo部落格.md":__vite_glob_0_197,"./posts/從舊GA4升級為新GA4.md":__vite_glob_0_198,"./posts/把色版調整回來.md":__vite_glob_0_199,"./posts/搞清楚Route與Router分別在做什麼.md":__vite_glob_0_200,"./posts/攝影必學三要素：光圈、快門、ISO.md":__vite_glob_0_201,"./posts/最終Gulp完整final版.md":__vite_glob_0_202,"./posts/混合圖層的應用.md":__vite_glob_0_203,"./posts/瀏覽器搜尋與快取技巧.md":__vite_glob_0_204,"./posts/物件傳參考特性.md":__vite_glob_0_205,"./posts/用computed進行搜尋過濾.md":__vite_glob_0_206,"./posts/用computed進行計算處理.md":__vite_glob_0_207,"./posts/用watch監聽data資料.md":__vite_glob_0_208,"./posts/用傳統for迴圈列印資料.md":__vite_glob_0_209,"./posts/用原生Javascript抓取DOM元素方法.md":__vite_glob_0_210,"./posts/用原生Javascript改變DOM樣式和內容.md":__vite_glob_0_211,"./posts/發送AJAX請求.md":__vite_glob_0_212,"./posts/給設計師的印刷懶人包.md":__vite_glob_0_213,"./posts/網站架設基本概念.md":__vite_glob_0_214,"./posts/網頁排版技巧：footer置底方法.md":__vite_glob_0_215,"./posts/網頁相關大小事.md":__vite_glob_0_216,"./posts/製作Vue3音樂播放按鈕.md":__vite_glob_0_217,"./posts/解決Mac無法存取隨身碟.md":__vite_glob_0_218,"./posts/設定Router轉址到指定頁面.md":__vite_glob_0_219,"./posts/認識Chrome開發者工具.md":__vite_glob_0_220,"./posts/認識GitHub版本控制.md":__vite_glob_0_221,"./posts/讓Google搜尋引擎找到自己的網站.md":__vite_glob_0_222,"./posts/進入Bluehost的主機.md":__vite_glob_0_223,"./posts/運行ES模組.md":__vite_glob_0_224,"./posts/開始使用Vue3.md":__vite_glob_0_225,"./posts/關注點分離實作.md":__vite_glob_0_226,"./posts/陣列：reduce加總.md":__vite_glob_0_227,"./posts/靈活運用Mac快捷鍵.md":__vite_glob_0_228,"./posts/驗證表單.md":__vite_glob_0_229}),a=Object.keys(e).map(x=>{const w=e[x].default,{data:E,content:P}=matter(w),C=E.date instanceof Date?E.date.toISOString().split("T")[0]:E.date,B=P.replace(/```[\s\S]*?```/g,"").replace(/<[^>]*>/g,"").replace(/[#*`-]/g,"").replace(/\n/g," ").trim().slice(0,150)+"...";return{id:x.split("/").pop().replace(".md",""),title:E.title,date:C,content:B,tags:E.tags,cover:E.cover||"img-cover-bootstrap.png"}});a.sort((x,w)=>new Date(w.date)-new Date(x.date));const f=new Map;for(const x of a)for(const w of x.tags)f.has(w)||f.set(w,[]),f.get(w).push(x.id);const _=Array.from(f,([x,w])=>({name:x,posts:w,count:w.length})).sort((x,w)=>x.name.localeCompare(w.name));return cachedPosts={postData:a,tagsData:_},cachedPosts}const _hoisted_1$1={class:"grow"},_hoisted_2$1={class:"flex flex-col gap-1 min-w-0"},_hoisted_3$1={class:"group-hover:pl-2 transition-all"},_hoisted_4$1={class:"group-hover:bg-emerald-700 group-hover:text-white flex justify-center items-center text-sm text-neutral-500 bg-neutral-100 rounded px-2 transition-all"},_hoisted_5$1=["id"],_hoisted_6={class:"min-h-0 text-sm text-neutral-500"},_hoisted_7={class:"flex flex-col gap-1"},_sfc_main$2={__name:"BlogSidebar",emits:["showResults"],setup(e){const a=ref(null),f=new ResizeObserver(([C])=>{const M=C.borderBoxSize[0].blockSize;C.target.style.setProperty("--sidebar-height",`${M}px`)});onMounted(()=>f.observe(a.value,{box:"border-box"})),onBeforeUnmount(()=>f.disconnect());const{tagsData:_}=getBlogPosts(),x=useRoute(),w=useRouter(),E=computed(()=>x.query.tag);function P(C){w.push({name:"list",params:{id:1},query:E.value===C?{}:{tag:C}})}return(C,M)=>{const B=resolveComponent("Router-link");return openBlock(),createElementBlock("aside",{ref_key:"sidebar",ref:a,class:"flex px-3 py-5 mb-3 max-lg:not-[.show]:p-0 max-lg:not-[.show]:mb-0"},[M[2]||(M[2]=createBaseVNode("div",{class:"w-1 h-4 rounded bg-emerald-700 shrink-0 m-1 mr-2"},null,-1)),createBaseVNode("div",_hoisted_1$1,[M[1]||(M[1]=createBaseVNode("div",{class:"text-neutral-900 font-medium mb-5"},"Categories",-1)),createBaseVNode("nav",null,[createBaseVNode("ul",_hoisted_2$1,[(openBlock(!0),createElementBlock(Fragment,null,renderList(unref(_),(z,Y)=>(openBlock(),createElementBlock("li",{key:z.name,class:"mb-1"},[(openBlock(),createBlock(unref(N$1),{key:E.value===z.name,"default-open":E.value===z.name,as:"div"},{default:withCtx(()=>[createVNode(unref(Q$1),{class:normalizeClass(["group flex justify-between w-full text-neutral-800 hover:text-emerald-700 py-1",{"font-semibold text-emerald-700":E.value===z.name}]),"aria-controls":`category-${Y}`,onClick:J=>P(z.name)},{default:withCtx(()=>[createBaseVNode("span",_hoisted_3$1,toDisplayString(z.name),1),createBaseVNode("span",_hoisted_4$1,toDisplayString(z.count),1)]),_:2},1032,["class","aria-controls","onClick"])]),_:2},1032,["default-open"])),createVNode(Transition,{"enter-active-class":"transition-[grid-template-rows,opacity] duration-300 ease-out","enter-from-class":"grid-rows-[0fr] opacity-0","enter-to-class":"grid-rows-[1fr] opacity-100","leave-active-class":"transition-[grid-template-rows,opacity] duration-200 ease-in","leave-from-class":"grid-rows-[1fr] opacity-100","leave-to-class":"grid-rows-[0fr] opacity-0"},{default:withCtx(()=>[withDirectives(createBaseVNode("div",{id:`category-${Y}`,class:"grid overflow-hidden"},[createBaseVNode("div",_hoisted_6,[createBaseVNode("button",{type:"button",class:"lg:hidden py-2 text-emerald-700",onClick:M[0]||(M[0]=J=>C.$emit("showResults"))}," 查看此分類文章 "),createBaseVNode("ul",_hoisted_7,[(openBlock(!0),createElementBlock(Fragment,null,renderList(z.posts,J=>(openBlock(),createElementBlock("li",{key:J,class:"border-b border-b-neutral-300"},[createVNode(B,{to:{name:"post",query:{tag:z.name},params:{id:J}},class:normalizeClass(["block py-2",unref(x).name==="post"&&unref(x).params.id===J?"text-emerald-700":"hover:text-emerald-700"])},{default:withCtx(()=>[createTextVNode(toDisplayString(J),1)]),_:2},1032,["to","class"])]))),128))])])],8,_hoisted_5$1),[[vShow,E.value===z.name]])]),_:2},1024)]))),128))])])])],512)}}},_imports_5="/images/banner1.jpg",_imports_6="/images/banner2.jpg",_imports_7="/images/banner4.jpg";function isObject$2(e){return e!==null&&typeof e=="object"&&"constructor"in e&&e.constructor===Object}function extend$2(e={},a={}){const f=["__proto__","constructor","prototype"];Object.keys(a).filter(_=>f.indexOf(_)<0).forEach(_=>{typeof e[_]>"u"?e[_]=a[_]:isObject$2(a[_])&&isObject$2(e[_])&&Object.keys(a[_]).length>0&&extend$2(e[_],a[_])})}const ssrDocument={body:{},addEventListener(){},removeEventListener(){},activeElement:{blur(){},nodeName:""},querySelector(){return null},querySelectorAll(){return[]},getElementById(){return null},createEvent(){return{initEvent(){}}},createElement(){return{children:[],childNodes:[],style:{},setAttribute(){},getElementsByTagName(){return[]}}},createElementNS(){return{}},importNode(){return null},location:{hash:"",host:"",hostname:"",href:"",origin:"",pathname:"",protocol:"",search:""}};function getDocument(){const e=typeof document<"u"?document:{};return extend$2(e,ssrDocument),e}const ssrWindow={document:ssrDocument,navigator:{userAgent:""},location:{hash:"",host:"",hostname:"",href:"",origin:"",pathname:"",protocol:"",search:""},history:{replaceState(){},pushState(){},go(){},back(){}},CustomEvent:function e(){return this},addEventListener(){},removeEventListener(){},getComputedStyle(){return{getPropertyValue(){return""}}},Image(){},Date(){},screen:{},setTimeout(){},clearTimeout(){},matchMedia(){return{}},requestAnimationFrame(e){return typeof setTimeout>"u"?(e(),null):setTimeout(e,0)},cancelAnimationFrame(e){typeof setTimeout>"u"||clearTimeout(e)}};function getWindow(){const e=typeof window<"u"?window:{};return extend$2(e,ssrWindow),e}function classesToTokens(e=""){return e.trim().split(" ").filter(a=>!!a.trim())}function deleteProps(e){const a=e;Object.keys(a).forEach(f=>{try{a[f]=null}catch{}try{delete a[f]}catch{}})}function nextTick(e,a=0){return setTimeout(e,a)}function now(){return Date.now()}function getComputedStyle$1(e){const a=getWindow();let f;return a.getComputedStyle&&(f=a.getComputedStyle(e,null)),!f&&e.currentStyle&&(f=e.currentStyle),f||(f=e.style),f}function getTranslate(e,a="x"){const f=getWindow();let _,x,w;const E=getComputedStyle$1(e);return f.WebKitCSSMatrix?(x=E.transform||E.webkitTransform,x.split(",").length>6&&(x=x.split(", ").map(P=>P.replace(",",".")).join(", ")),w=new f.WebKitCSSMatrix(x==="none"?"":x)):(w=E.MozTransform||E.OTransform||E.MsTransform||E.msTransform||E.transform||E.getPropertyValue("transform").replace("translate(","matrix(1, 0, 0, 1,"),_=w.toString().split(",")),a==="x"&&(f.WebKitCSSMatrix?x=w.m41:_.length===16?x=parseFloat(_[12]):x=parseFloat(_[4])),a==="y"&&(f.WebKitCSSMatrix?x=w.m42:_.length===16?x=parseFloat(_[13]):x=parseFloat(_[5])),x||0}function isObject$1(e){return typeof e=="object"&&e!==null&&e.constructor&&Object.prototype.toString.call(e).slice(8,-1)==="Object"}function isNode(e){return typeof window<"u"&&typeof window.HTMLElement<"u"?e instanceof HTMLElement:e&&(e.nodeType===1||e.nodeType===11)}function extend$1(...e){const a=Object(e[0]);for(let f=1;f<e.length;f+=1){const _=e[f];if(_!=null&&!isNode(_)){const x=Object.keys(Object(_)).filter(w=>w!=="__proto__"&&w!=="constructor"&&w!=="prototype");for(let w=0,E=x.length;w<E;w+=1){const P=x[w],C=Object.getOwnPropertyDescriptor(_,P);C!==void 0&&C.enumerable&&(isObject$1(a[P])&&isObject$1(_[P])?_[P].__swiper__?a[P]=_[P]:extend$1(a[P],_[P]):!isObject$1(a[P])&&isObject$1(_[P])?(a[P]={},_[P].__swiper__?a[P]=_[P]:extend$1(a[P],_[P])):a[P]=_[P])}}}return a}function setCSSProperty(e,a,f){e.style.setProperty(a,f)}function animateCSSModeScroll({swiper:e,targetPosition:a,side:f}){const _=getWindow(),x=-e.translate;let w=null,E;const P=e.params.speed;e.wrapperEl.style.scrollSnapType="none",_.cancelAnimationFrame(e.cssModeFrameID);const C=a>x?"next":"prev",M=(z,Y)=>C==="next"&&z>=Y||C==="prev"&&z<=Y,B=()=>{E=new Date().getTime(),w===null&&(w=E);const z=Math.max(Math.min((E-w)/P,1),0),Y=.5-Math.cos(z*Math.PI)/2;let J=x+Y*(a-x);if(M(J,a)&&(J=a),e.wrapperEl.scrollTo({[f]:J}),M(J,a)){e.wrapperEl.style.overflow="hidden",e.wrapperEl.style.scrollSnapType="",setTimeout(()=>{e.wrapperEl.style.overflow="",e.wrapperEl.scrollTo({[f]:J})}),_.cancelAnimationFrame(e.cssModeFrameID);return}e.cssModeFrameID=_.requestAnimationFrame(B)};B()}function getSlideTransformEl(e){return e.querySelector(".swiper-slide-transform")||e.shadowRoot&&e.shadowRoot.querySelector(".swiper-slide-transform")||e}function elementChildren(e,a=""){const f=getWindow(),_=[...e.children];return f.HTMLSlotElement&&e instanceof HTMLSlotElement&&_.push(...e.assignedElements()),a?_.filter(x=>x.matches(a)):_}function elementIsChildOfSlot(e,a){const f=[a];for(;f.length>0;){const _=f.shift();if(e===_)return!0;f.push(..._.children,..._.shadowRoot?_.shadowRoot.children:[],..._.assignedElements?_.assignedElements():[])}}function elementIsChildOf(e,a){const f=getWindow();let _=a.contains(e);return!_&&f.HTMLSlotElement&&a instanceof HTMLSlotElement&&(_=[...a.assignedElements()].includes(e),_||(_=elementIsChildOfSlot(e,a))),_}function showWarning(e){try{console.warn(e);return}catch{}}function createElement(e,a=[]){const f=document.createElement(e);return f.classList.add(...Array.isArray(a)?a:classesToTokens(a)),f}function elementPrevAll(e,a){const f=[];for(;e.previousElementSibling;){const _=e.previousElementSibling;a?_.matches(a)&&f.push(_):f.push(_),e=_}return f}function elementNextAll(e,a){const f=[];for(;e.nextElementSibling;){const _=e.nextElementSibling;a?_.matches(a)&&f.push(_):f.push(_),e=_}return f}function elementStyle(e,a){return getWindow().getComputedStyle(e,null).getPropertyValue(a)}function elementIndex(e){let a=e,f;if(a){for(f=0;(a=a.previousSibling)!==null;)a.nodeType===1&&(f+=1);return f}}function elementParents(e,a){const f=[];let _=e.parentElement;for(;_;)a?_.matches(a)&&f.push(_):f.push(_),_=_.parentElement;return f}function elementTransitionEnd(e,a){function f(_){_.target===e&&(a.call(e,_),e.removeEventListener("transitionend",f))}a&&e.addEventListener("transitionend",f)}function elementOuterSize(e,a,f){const _=getWindow();return e[a==="width"?"offsetWidth":"offsetHeight"]+parseFloat(_.getComputedStyle(e,null).getPropertyValue(a==="width"?"margin-right":"margin-top"))+parseFloat(_.getComputedStyle(e,null).getPropertyValue(a==="width"?"margin-left":"margin-bottom"))}function makeElementsArray(e){return(Array.isArray(e)?e:[e]).filter(a=>!!a)}function getRotateFix(e){return a=>Math.abs(a)>0&&e.browser&&e.browser.need3dFix&&Math.abs(a)%90===0?a+.001:a}function setInnerHTML(e,a=""){typeof trustedTypes<"u"?e.innerHTML=trustedTypes.createPolicy("html",{createHTML:f=>f}).createHTML(a):e.innerHTML=a}let support;function calcSupport(){const e=getWindow(),a=getDocument();return{smoothScroll:a.documentElement&&a.documentElement.style&&"scrollBehavior"in a.documentElement.style,touch:!!("ontouchstart"in e||e.DocumentTouch&&a instanceof e.DocumentTouch)}}function getSupport(){return support||(support=calcSupport()),support}let deviceCached;function calcDevice({userAgent:e}={}){const a=getSupport(),f=getWindow(),_=f.navigator.platform,x=e||f.navigator.userAgent,w={ios:!1,android:!1},E=f.screen.width,P=f.screen.height,C=x.match(/(Android);?[\s\/]+([\d.]+)?/);let M=x.match(/(iPad)(?!\1).*OS\s([\d_]+)/);const B=x.match(/(iPod)(.*OS\s([\d_]+))?/),z=!M&&x.match(/(iPhone\sOS|iOS)\s([\d_]+)/),Y=_==="Win32";let J=_==="MacIntel";const X=["1024x1366","1366x1024","834x1194","1194x834","834x1112","1112x834","768x1024","1024x768","820x1180","1180x820","810x1080","1080x810"];return!M&&J&&a.touch&&X.indexOf(`${E}x${P}`)>=0&&(M=x.match(/(Version)\/([\d.]+)/),M||(M=[0,1,"13_0_0"]),J=!1),C&&!Y&&(w.os="android",w.android=!0),(M||z||B)&&(w.os="ios",w.ios=!0),w}function getDevice(e={}){return deviceCached||(deviceCached=calcDevice(e)),deviceCached}let browser;function calcBrowser(){const e=getWindow(),a=getDevice();let f=!1;function _(){const P=e.navigator.userAgent.toLowerCase();return P.indexOf("safari")>=0&&P.indexOf("chrome")<0&&P.indexOf("android")<0}if(_()){const P=String(e.navigator.userAgent);if(P.includes("Version/")){const[C,M]=P.split("Version/")[1].split(" ")[0].split(".").map(B=>Number(B));f=C<16||C===16&&M<2}}const x=/(iPhone|iPod|iPad).*AppleWebKit(?!.*Safari)/i.test(e.navigator.userAgent),w=_(),E=w||x&&a.ios;return{isSafari:f||w,needPerspectiveFix:f,need3dFix:E,isWebView:x}}function getBrowser(){return browser||(browser=calcBrowser()),browser}function Resize({swiper:e,on:a,emit:f}){const _=getWindow();let x=null,w=null;const E=()=>{!e||e.destroyed||!e.initialized||(f("beforeResize"),f("resize"))},P=()=>{!e||e.destroyed||!e.initialized||(x=new ResizeObserver(B=>{w=_.requestAnimationFrame(()=>{const{width:z,height:Y}=e;let J=z,X=Y;B.forEach(({contentBoxSize:en,contentRect:dn,target:pn})=>{pn&&pn!==e.el||(J=dn?dn.width:(en[0]||en).inlineSize,X=dn?dn.height:(en[0]||en).blockSize)}),(J!==z||X!==Y)&&E()})}),x.observe(e.el))},C=()=>{w&&_.cancelAnimationFrame(w),x&&x.unobserve&&e.el&&(x.unobserve(e.el),x=null)},M=()=>{!e||e.destroyed||!e.initialized||f("orientationchange")};a("init",()=>{if(e.params.resizeObserver&&typeof _.ResizeObserver<"u"){P();return}_.addEventListener("resize",E),_.addEventListener("orientationchange",M)}),a("destroy",()=>{C(),_.removeEventListener("resize",E),_.removeEventListener("orientationchange",M)})}function Observer({swiper:e,extendParams:a,on:f,emit:_}){const x=[],w=getWindow(),E=(M,B={})=>{const z=w.MutationObserver||w.WebkitMutationObserver,Y=new z(J=>{if(e.__preventObserver__)return;if(J.length===1){_("observerUpdate",J[0]);return}const X=function(){_("observerUpdate",J[0])};w.requestAnimationFrame?w.requestAnimationFrame(X):w.setTimeout(X,0)});Y.observe(M,{attributes:typeof B.attributes>"u"?!0:B.attributes,childList:e.isElement||(typeof B.childList>"u"?!0:B).childList,characterData:typeof B.characterData>"u"?!0:B.characterData}),x.push(Y)},P=()=>{if(e.params.observer){if(e.params.observeParents){const M=elementParents(e.hostEl);for(let B=0;B<M.length;B+=1)E(M[B])}E(e.hostEl,{childList:e.params.observeSlideChildren}),E(e.wrapperEl,{attributes:!1})}},C=()=>{x.forEach(M=>{M.disconnect()}),x.splice(0,x.length)};a({observer:!1,observeParents:!1,observeSlideChildren:!1}),f("init",P),f("destroy",C)}var eventsEmitter={on(e,a,f){const _=this;if(!_.eventsListeners||_.destroyed||typeof a!="function")return _;const x=f?"unshift":"push";return e.split(" ").forEach(w=>{_.eventsListeners[w]||(_.eventsListeners[w]=[]),_.eventsListeners[w][x](a)}),_},once(e,a,f){const _=this;if(!_.eventsListeners||_.destroyed||typeof a!="function")return _;function x(...w){_.off(e,x),x.__emitterProxy&&delete x.__emitterProxy,a.apply(_,w)}return x.__emitterProxy=a,_.on(e,x,f)},onAny(e,a){const f=this;if(!f.eventsListeners||f.destroyed||typeof e!="function")return f;const _=a?"unshift":"push";return f.eventsAnyListeners.indexOf(e)<0&&f.eventsAnyListeners[_](e),f},offAny(e){const a=this;if(!a.eventsListeners||a.destroyed||!a.eventsAnyListeners)return a;const f=a.eventsAnyListeners.indexOf(e);return f>=0&&a.eventsAnyListeners.splice(f,1),a},off(e,a){const f=this;return!f.eventsListeners||f.destroyed||!f.eventsListeners||e.split(" ").forEach(_=>{typeof a>"u"?f.eventsListeners[_]=[]:f.eventsListeners[_]&&f.eventsListeners[_].forEach((x,w)=>{(x===a||x.__emitterProxy&&x.__emitterProxy===a)&&f.eventsListeners[_].splice(w,1)})}),f},emit(...e){const a=this;if(!a.eventsListeners||a.destroyed||!a.eventsListeners)return a;let f,_,x;return typeof e[0]=="string"||Array.isArray(e[0])?(f=e[0],_=e.slice(1,e.length),x=a):(f=e[0].events,_=e[0].data,x=e[0].context||a),_.unshift(x),(Array.isArray(f)?f:f.split(" ")).forEach(E=>{a.eventsAnyListeners&&a.eventsAnyListeners.length&&a.eventsAnyListeners.forEach(P=>{P.apply(x,[E,..._])}),a.eventsListeners&&a.eventsListeners[E]&&a.eventsListeners[E].forEach(P=>{P.apply(x,_)})}),a}};function updateSize(){const e=this;let a,f;const _=e.el;typeof e.params.width<"u"&&e.params.width!==null?a=e.params.width:a=_.clientWidth,typeof e.params.height<"u"&&e.params.height!==null?f=e.params.height:f=_.clientHeight,!(a===0&&e.isHorizontal()||f===0&&e.isVertical())&&(a=a-parseInt(elementStyle(_,"padding-left")||0,10)-parseInt(elementStyle(_,"padding-right")||0,10),f=f-parseInt(elementStyle(_,"padding-top")||0,10)-parseInt(elementStyle(_,"padding-bottom")||0,10),Number.isNaN(a)&&(a=0),Number.isNaN(f)&&(f=0),Object.assign(e,{width:a,height:f,size:e.isHorizontal()?a:f}))}function updateSlides(){const e=this;function a(Tn,gn){return parseFloat(Tn.getPropertyValue(e.getDirectionLabel(gn))||0)}const f=e.params,{wrapperEl:_,slidesEl:x,rtlTranslate:w,wrongRTL:E}=e,P=e.virtual&&f.virtual.enabled,C=P?e.virtual.slides.length:e.slides.length,M=elementChildren(x,`.${e.params.slideClass}, swiper-slide`),B=P?e.virtual.slides.length:M.length;let z=[];const Y=[],J=[];let X=f.slidesOffsetBefore;typeof X=="function"&&(X=f.slidesOffsetBefore.call(e));let en=f.slidesOffsetAfter;typeof en=="function"&&(en=f.slidesOffsetAfter.call(e));const dn=e.snapGrid.length,pn=e.slidesGrid.length,an=e.size-X-en;let un=f.spaceBetween,fn=-X,mn=0,Rn=0;if(typeof an>"u")return;typeof un=="string"&&un.indexOf("%")>=0?un=parseFloat(un.replace("%",""))/100*an:typeof un=="string"&&(un=parseFloat(un)),e.virtualSize=-un-X-en,M.forEach(Tn=>{w?Tn.style.marginLeft="":Tn.style.marginRight="",Tn.style.marginBottom="",Tn.style.marginTop=""}),f.centeredSlides&&f.cssMode&&(setCSSProperty(_,"--swiper-centered-offset-before",""),setCSSProperty(_,"--swiper-centered-offset-after","")),f.cssMode&&(setCSSProperty(_,"--swiper-slides-offset-before",`${X}px`),setCSSProperty(_,"--swiper-slides-offset-after",`${en}px`));const An=f.grid&&f.grid.rows>1&&e.grid;An?e.grid.initSlides(M):e.grid&&e.grid.unsetSlides();let sn;const wn=f.slidesPerView==="auto"&&f.breakpoints&&Object.keys(f.breakpoints).filter(Tn=>typeof f.breakpoints[Tn].slidesPerView<"u").length>0;for(let Tn=0;Tn<B;Tn+=1){sn=0;const gn=M[Tn];if(!(gn&&(An&&e.grid.updateSlide(Tn,gn,M),elementStyle(gn,"display")==="none"))){if(P&&f.slidesPerView==="auto")f.virtual.slidesPerViewAutoSlideSize&&(sn=f.virtual.slidesPerViewAutoSlideSize),sn&&gn&&(f.roundLengths&&(sn=Math.floor(sn)),gn.style[e.getDirectionLabel("width")]=`${sn}px`);else if(f.slidesPerView==="auto"){wn&&(gn.style[e.getDirectionLabel("width")]="");const cn=getComputedStyle(gn),On=gn.style.transform,En=gn.style.webkitTransform;if(On&&(gn.style.transform="none"),En&&(gn.style.webkitTransform="none"),f.roundLengths)sn=e.isHorizontal()?elementOuterSize(gn,"width"):elementOuterSize(gn,"height");else{const Ln=a(cn,"width"),qn=a(cn,"padding-left"),Mn=a(cn,"padding-right"),_n=a(cn,"margin-left"),Gn=a(cn,"margin-right"),Xn=cn.getPropertyValue("box-sizing");if(Xn&&Xn==="border-box")sn=Ln+_n+Gn;else{const{clientWidth:Un,offsetWidth:Yn}=gn;sn=Ln+qn+Mn+_n+Gn+(Yn-Un)}}On&&(gn.style.transform=On),En&&(gn.style.webkitTransform=En),f.roundLengths&&(sn=Math.floor(sn))}else sn=(an-(f.slidesPerView-1)*un)/f.slidesPerView,f.roundLengths&&(sn=Math.floor(sn)),gn&&(gn.style[e.getDirectionLabel("width")]=`${sn}px`);gn&&(gn.swiperSlideSize=sn),J.push(sn),f.centeredSlides?(fn=fn+sn/2+mn/2+un,mn===0&&Tn!==0&&(fn=fn-an/2-un),Tn===0&&(fn=fn-an/2-un),Math.abs(fn)<1/1e3&&(fn=0),f.roundLengths&&(fn=Math.floor(fn)),Rn%f.slidesPerGroup===0&&z.push(fn),Y.push(fn)):(f.roundLengths&&(fn=Math.floor(fn)),(Rn-Math.min(e.params.slidesPerGroupSkip,Rn))%e.params.slidesPerGroup===0&&z.push(fn),Y.push(fn),fn=fn+sn+un),e.virtualSize+=sn+un,mn=sn,Rn+=1}}if(e.virtualSize=Math.max(e.virtualSize,an)+en,w&&E&&(f.effect==="slide"||f.effect==="coverflow")&&(_.style.width=`${e.virtualSize+un}px`),f.setWrapperSize&&(_.style[e.getDirectionLabel("width")]=`${e.virtualSize+un}px`),An&&e.grid.updateWrapperSize(sn,z),!f.centeredSlides){const Tn=f.slidesPerView!=="auto"&&f.slidesPerView%1!==0,gn=f.snapToSlideEdge&&!f.loop&&(f.slidesPerView==="auto"||Tn);let cn=z.length;if(gn){let En;if(f.slidesPerView==="auto"){En=1;let Ln=0;for(let qn=J.length-1;qn>=0&&(Ln+=J[qn]+(qn<J.length-1?un:0),Ln<=an);qn-=1)En=J.length-qn}else En=Math.floor(f.slidesPerView);cn=Math.max(B-En,0)}const On=[];for(let En=0;En<z.length;En+=1){let Ln=z[En];f.roundLengths&&(Ln=Math.floor(Ln)),gn?En<=cn&&On.push(Ln):z[En]<=e.virtualSize-an&&On.push(Ln)}z=On,Math.floor(e.virtualSize-an)-Math.floor(z[z.length-1])>1&&(gn||z.push(e.virtualSize-an))}if(P&&f.loop){const Tn=J[0]+un;if(f.slidesPerGroup>1){const gn=Math.ceil((e.virtual.slidesBefore+e.virtual.slidesAfter)/f.slidesPerGroup),cn=Tn*f.slidesPerGroup;for(let On=0;On<gn;On+=1)z.push(z[z.length-1]+cn)}for(let gn=0;gn<e.virtual.slidesBefore+e.virtual.slidesAfter;gn+=1)f.slidesPerGroup===1&&z.push(z[z.length-1]+Tn),Y.push(Y[Y.length-1]+Tn),e.virtualSize+=Tn}if(z.length===0&&(z=[0]),un!==0){const Tn=e.isHorizontal()&&w?"marginLeft":e.getDirectionLabel("marginRight");M.filter((gn,cn)=>!f.cssMode||f.loop?!0:cn!==M.length-1).forEach(gn=>{gn.style[Tn]=`${un}px`})}if(f.centeredSlides&&f.centeredSlidesBounds){let Tn=0;J.forEach(cn=>{Tn+=cn+(un||0)}),Tn-=un;const gn=Tn>an?Tn-an:0;z=z.map(cn=>cn<=0?-X:cn>gn?gn+en:cn)}if(f.centerInsufficientSlides){let Tn=0;if(J.forEach(gn=>{Tn+=gn+(un||0)}),Tn-=un,Tn<an){const gn=(an-Tn)/2;z.forEach((cn,On)=>{z[On]=cn-gn}),Y.forEach((cn,On)=>{Y[On]=cn+gn})}}if(Object.assign(e,{slides:M,snapGrid:z,slidesGrid:Y,slidesSizesGrid:J}),f.centeredSlides&&f.cssMode&&!f.centeredSlidesBounds){setCSSProperty(_,"--swiper-centered-offset-before",`${-z[0]}px`),setCSSProperty(_,"--swiper-centered-offset-after",`${e.size/2-J[J.length-1]/2}px`);const Tn=-e.snapGrid[0],gn=-e.slidesGrid[0];e.snapGrid=e.snapGrid.map(cn=>cn+Tn),e.slidesGrid=e.slidesGrid.map(cn=>cn+gn)}if(B!==C&&e.emit("slidesLengthChange"),z.length!==dn&&(e.params.watchOverflow&&e.checkOverflow(),e.emit("snapGridLengthChange")),Y.length!==pn&&e.emit("slidesGridLengthChange"),f.watchSlidesProgress&&e.updateSlidesOffset(),e.emit("slidesUpdated"),!P&&!f.cssMode&&(f.effect==="slide"||f.effect==="fade")){const Tn=`${f.containerModifierClass}backface-hidden`,gn=e.el.classList.contains(Tn);B<=f.maxBackfaceHiddenSlides?gn||e.el.classList.add(Tn):gn&&e.el.classList.remove(Tn)}}function updateAutoHeight(e){const a=this,f=[],_=a.virtual&&a.params.virtual.enabled;let x=0,w;typeof e=="number"?a.setTransition(e):e===!0&&a.setTransition(a.params.speed);const E=P=>_?a.slides[a.getSlideIndexByData(P)]:a.slides[P];if(a.params.slidesPerView!=="auto"&&a.params.slidesPerView>1)if(a.params.centeredSlides)(a.visibleSlides||[]).forEach(P=>{f.push(P)});else for(w=0;w<Math.ceil(a.params.slidesPerView);w+=1){const P=a.activeIndex+w;if(P>a.slides.length&&!_)break;f.push(E(P))}else f.push(E(a.activeIndex));for(w=0;w<f.length;w+=1)if(typeof f[w]<"u"){const P=f[w].offsetHeight;x=P>x?P:x}(x||x===0)&&(a.wrapperEl.style.height=`${x}px`)}function updateSlidesOffset(){const e=this,a=e.slides,f=e.isElement?e.isHorizontal()?e.wrapperEl.offsetLeft:e.wrapperEl.offsetTop:0;for(let _=0;_<a.length;_+=1)a[_].swiperSlideOffset=(e.isHorizontal()?a[_].offsetLeft:a[_].offsetTop)-f-e.cssOverflowAdjustment()}const toggleSlideClasses$1=(e,a,f)=>{a&&!e.classList.contains(f)?e.classList.add(f):!a&&e.classList.contains(f)&&e.classList.remove(f)};function updateSlidesProgress(e=this&&this.translate||0){const a=this,f=a.params,{slides:_,rtlTranslate:x,snapGrid:w}=a;if(_.length===0)return;typeof _[0].swiperSlideOffset>"u"&&a.updateSlidesOffset();let E=-e;x&&(E=e),a.visibleSlidesIndexes=[],a.visibleSlides=[];let P=f.spaceBetween;typeof P=="string"&&P.indexOf("%")>=0?P=parseFloat(P.replace("%",""))/100*a.size:typeof P=="string"&&(P=parseFloat(P));for(let C=0;C<_.length;C+=1){const M=_[C];let B=M.swiperSlideOffset;f.cssMode&&f.centeredSlides&&(B-=_[0].swiperSlideOffset);const z=(E+(f.centeredSlides?a.minTranslate():0)-B)/(M.swiperSlideSize+P),Y=(E-w[0]+(f.centeredSlides?a.minTranslate():0)-B)/(M.swiperSlideSize+P),J=-(E-B),X=J+a.slidesSizesGrid[C],en=J>=0&&J<=a.size-a.slidesSizesGrid[C],dn=J>=0&&J<a.size-1||X>1&&X<=a.size||J<=0&&X>=a.size;dn&&(a.visibleSlides.push(M),a.visibleSlidesIndexes.push(C)),toggleSlideClasses$1(M,dn,f.slideVisibleClass),toggleSlideClasses$1(M,en,f.slideFullyVisibleClass),M.progress=x?-z:z,M.originalProgress=x?-Y:Y}}function updateProgress(e){const a=this;if(typeof e>"u"){const B=a.rtlTranslate?-1:1;e=a&&a.translate&&a.translate*B||0}const f=a.params,_=a.maxTranslate()-a.minTranslate();let{progress:x,isBeginning:w,isEnd:E,progressLoop:P}=a;const C=w,M=E;if(_===0)x=0,w=!0,E=!0;else{x=(e-a.minTranslate())/_;const B=Math.abs(e-a.minTranslate())<1,z=Math.abs(e-a.maxTranslate())<1;w=B||x<=0,E=z||x>=1,B&&(x=0),z&&(x=1)}if(f.loop){const B=a.getSlideIndexByData(0),z=a.getSlideIndexByData(a.slides.length-1),Y=a.slidesGrid[B],J=a.slidesGrid[z],X=a.slidesGrid[a.slidesGrid.length-1],en=Math.abs(e);en>=Y?P=(en-Y)/X:P=(en+X-J)/X,P>1&&(P-=1)}Object.assign(a,{progress:x,progressLoop:P,isBeginning:w,isEnd:E}),(f.watchSlidesProgress||f.centeredSlides&&f.autoHeight)&&a.updateSlidesProgress(e),w&&!C&&a.emit("reachBeginning toEdge"),E&&!M&&a.emit("reachEnd toEdge"),(C&&!w||M&&!E)&&a.emit("fromEdge"),a.emit("progress",x)}const toggleSlideClasses=(e,a,f)=>{a&&!e.classList.contains(f)?e.classList.add(f):!a&&e.classList.contains(f)&&e.classList.remove(f)};function updateSlidesClasses(){const e=this,{slides:a,params:f,slidesEl:_,activeIndex:x}=e,w=e.virtual&&f.virtual.enabled,E=e.grid&&f.grid&&f.grid.rows>1,P=z=>elementChildren(_,`.${f.slideClass}${z}, swiper-slide${z}`)[0];let C,M,B;if(w)if(f.loop){let z=x-e.virtual.slidesBefore;z<0&&(z=e.virtual.slides.length+z),z>=e.virtual.slides.length&&(z-=e.virtual.slides.length),C=P(`[data-swiper-slide-index="${z}"]`)}else C=P(`[data-swiper-slide-index="${x}"]`);else E?(C=a.find(z=>z.column===x),B=a.find(z=>z.column===x+1),M=a.find(z=>z.column===x-1)):C=a[x];C&&(E||(B=elementNextAll(C,`.${f.slideClass}, swiper-slide`)[0],f.loop&&!B&&(B=a[0]),M=elementPrevAll(C,`.${f.slideClass}, swiper-slide`)[0],f.loop&&!M===0&&(M=a[a.length-1]))),a.forEach(z=>{toggleSlideClasses(z,z===C,f.slideActiveClass),toggleSlideClasses(z,z===B,f.slideNextClass),toggleSlideClasses(z,z===M,f.slidePrevClass)}),e.emitSlidesClasses()}const processLazyPreloader=(e,a)=>{if(!e||e.destroyed||!e.params)return;const f=()=>e.isElement?"swiper-slide":`.${e.params.slideClass}`,_=a.closest(f());if(_){let x=_.querySelector(`.${e.params.lazyPreloaderClass}`);!x&&e.isElement&&(_.shadowRoot?x=_.shadowRoot.querySelector(`.${e.params.lazyPreloaderClass}`):requestAnimationFrame(()=>{_.shadowRoot&&(x=_.shadowRoot.querySelector(`.${e.params.lazyPreloaderClass}`),x&&!x.lazyPreloaderManaged&&x.remove())})),x&&!x.lazyPreloaderManaged&&x.remove()}},unlazy=(e,a)=>{if(!e.slides[a])return;const f=e.slides[a].querySelector('[loading="lazy"]');f&&f.removeAttribute("loading")},preload=e=>{if(!e||e.destroyed||!e.params)return;let a=e.params.lazyPreloadPrevNext;const f=e.slides.length;if(!f||!a||a<0)return;a=Math.min(a,f);const _=e.params.slidesPerView==="auto"?e.slidesPerViewDynamic():Math.ceil(e.params.slidesPerView),x=e.activeIndex;if(e.params.grid&&e.params.grid.rows>1){const E=x,P=[E-a];P.push(...Array.from({length:a}).map((C,M)=>E+_+M)),e.slides.forEach((C,M)=>{P.includes(C.column)&&unlazy(e,M)});return}const w=x+_-1;if(e.params.rewind||e.params.loop)for(let E=x-a;E<=w+a;E+=1){const P=(E%f+f)%f;(P<x||P>w)&&unlazy(e,P)}else for(let E=Math.max(x-a,0);E<=Math.min(w+a,f-1);E+=1)E!==x&&(E>w||E<x)&&unlazy(e,E)};function getActiveIndexByTranslate(e){const{slidesGrid:a,params:f}=e,_=e.rtlTranslate?e.translate:-e.translate;let x;for(let w=0;w<a.length;w+=1)typeof a[w+1]<"u"?_>=a[w]&&_<a[w+1]-(a[w+1]-a[w])/2?x=w:_>=a[w]&&_<a[w+1]&&(x=w+1):_>=a[w]&&(x=w);return f.normalizeSlideIndex&&(x<0||typeof x>"u")&&(x=0),x}function updateActiveIndex(e){const a=this,f=a.rtlTranslate?a.translate:-a.translate,{snapGrid:_,params:x,activeIndex:w,realIndex:E,snapIndex:P}=a;let C=e,M;const B=J=>{let X=J-a.virtual.slidesBefore;return X<0&&(X=a.virtual.slides.length+X),X>=a.virtual.slides.length&&(X-=a.virtual.slides.length),X};if(typeof C>"u"&&(C=getActiveIndexByTranslate(a)),_.indexOf(f)>=0)M=_.indexOf(f);else{const J=Math.min(x.slidesPerGroupSkip,C);M=J+Math.floor((C-J)/x.slidesPerGroup)}if(M>=_.length&&(M=_.length-1),C===w&&!a.params.loop){M!==P&&(a.snapIndex=M,a.emit("snapIndexChange"));return}if(C===w&&a.params.loop&&a.virtual&&a.params.virtual.enabled){a.realIndex=B(C);return}const z=a.grid&&x.grid&&x.grid.rows>1;let Y;if(a.virtual&&x.virtual.enabled)x.loop?Y=B(C):Y=C;else if(z){const J=a.slides.find(en=>en.column===C);let X=parseInt(J.getAttribute("data-swiper-slide-index"),10);Number.isNaN(X)&&(X=Math.max(a.slides.indexOf(J),0)),Y=Math.floor(X/x.grid.rows)}else if(a.slides[C]){const J=a.slides[C].getAttribute("data-swiper-slide-index");J?Y=parseInt(J,10):Y=C}else Y=C;Object.assign(a,{previousSnapIndex:P,snapIndex:M,previousRealIndex:E,realIndex:Y,previousIndex:w,activeIndex:C}),a.initialized&&preload(a),a.emit("activeIndexChange"),a.emit("snapIndexChange"),(a.initialized||a.params.runCallbacksOnInit)&&(E!==Y&&a.emit("realIndexChange"),a.emit("slideChange"))}function updateClickedSlide(e,a){const f=this,_=f.params;let x=e.closest(`.${_.slideClass}, swiper-slide`);!x&&f.isElement&&a&&a.length>1&&a.includes(e)&&[...a.slice(a.indexOf(e)+1,a.length)].forEach(P=>{!x&&P.matches&&P.matches(`.${_.slideClass}, swiper-slide`)&&(x=P)});let w=!1,E;if(x){for(let P=0;P<f.slides.length;P+=1)if(f.slides[P]===x){w=!0,E=P;break}}if(x&&w)f.clickedSlide=x,f.virtual&&f.params.virtual.enabled?f.clickedIndex=parseInt(x.getAttribute("data-swiper-slide-index"),10):f.clickedIndex=E;else{f.clickedSlide=void 0,f.clickedIndex=void 0;return}_.slideToClickedSlide&&f.clickedIndex!==void 0&&f.clickedIndex!==f.activeIndex&&f.slideToClickedSlide()}var update={updateSize,updateSlides,updateAutoHeight,updateSlidesOffset,updateSlidesProgress,updateProgress,updateSlidesClasses,updateActiveIndex,updateClickedSlide};function getSwiperTranslate(e=this.isHorizontal()?"x":"y"){const a=this,{params:f,rtlTranslate:_,translate:x,wrapperEl:w}=a;if(f.virtualTranslate)return _?-x:x;if(f.cssMode)return x;let E=getTranslate(w,e);return E+=a.cssOverflowAdjustment(),_&&(E=-E),E||0}function setTranslate(e,a){const f=this,{rtlTranslate:_,params:x,wrapperEl:w,progress:E}=f;let P=0,C=0;const M=0;f.isHorizontal()?P=_?-e:e:C=e,x.roundLengths&&(P=Math.floor(P),C=Math.floor(C)),f.previousTranslate=f.translate,f.translate=f.isHorizontal()?P:C,x.cssMode?w[f.isHorizontal()?"scrollLeft":"scrollTop"]=f.isHorizontal()?-P:-C:x.virtualTranslate||(f.isHorizontal()?P-=f.cssOverflowAdjustment():C-=f.cssOverflowAdjustment(),w.style.transform=`translate3d(${P}px, ${C}px, ${M}px)`);let B;const z=f.maxTranslate()-f.minTranslate();z===0?B=0:B=(e-f.minTranslate())/z,B!==E&&f.updateProgress(e),f.emit("setTranslate",f.translate,a)}function minTranslate(){return-this.snapGrid[0]}function maxTranslate(){return-this.snapGrid[this.snapGrid.length-1]}function translateTo(e=0,a=this.params.speed,f=!0,_=!0,x){const w=this,{params:E,wrapperEl:P}=w;if(w.animating&&E.preventInteractionOnTransition)return!1;const C=w.minTranslate(),M=w.maxTranslate();let B;if(_&&e>C?B=C:_&&e<M?B=M:B=e,w.updateProgress(B),E.cssMode){const z=w.isHorizontal();if(a===0)P[z?"scrollLeft":"scrollTop"]=-B;else{if(!w.support.smoothScroll)return animateCSSModeScroll({swiper:w,targetPosition:-B,side:z?"left":"top"}),!0;P.scrollTo({[z?"left":"top"]:-B,behavior:"smooth"})}return!0}return a===0?(w.setTransition(0),w.setTranslate(B),f&&(w.emit("beforeTransitionStart",a,x),w.emit("transitionEnd"))):(w.setTransition(a),w.setTranslate(B),f&&(w.emit("beforeTransitionStart",a,x),w.emit("transitionStart")),w.animating||(w.animating=!0,w.onTranslateToWrapperTransitionEnd||(w.onTranslateToWrapperTransitionEnd=function(Y){!w||w.destroyed||Y.target===this&&(w.wrapperEl.removeEventListener("transitionend",w.onTranslateToWrapperTransitionEnd),w.onTranslateToWrapperTransitionEnd=null,delete w.onTranslateToWrapperTransitionEnd,w.animating=!1,f&&w.emit("transitionEnd"))}),w.wrapperEl.addEventListener("transitionend",w.onTranslateToWrapperTransitionEnd))),!0}var translate={getTranslate:getSwiperTranslate,setTranslate,minTranslate,maxTranslate,translateTo};function setTransition(e,a){const f=this;f.params.cssMode||(f.wrapperEl.style.transitionDuration=`${e}ms`,f.wrapperEl.style.transitionDelay=e===0?"0ms":""),f.emit("setTransition",e,a)}function transitionEmit({swiper:e,runCallbacks:a,direction:f,step:_}){const{activeIndex:x,previousIndex:w}=e;let E=f;E||(x>w?E="next":x<w?E="prev":E="reset"),e.emit(`transition${_}`),a&&E==="reset"?e.emit(`slideResetTransition${_}`):a&&x!==w&&(e.emit(`slideChangeTransition${_}`),E==="next"?e.emit(`slideNextTransition${_}`):e.emit(`slidePrevTransition${_}`))}function transitionStart(e=!0,a){const f=this,{params:_}=f;_.cssMode||(_.autoHeight&&f.updateAutoHeight(),transitionEmit({swiper:f,runCallbacks:e,direction:a,step:"Start"}))}function transitionEnd(e=!0,a){const f=this,{params:_}=f;f.animating=!1,!_.cssMode&&(f.setTransition(0),transitionEmit({swiper:f,runCallbacks:e,direction:a,step:"End"}))}var transition={setTransition,transitionStart,transitionEnd};function slideTo(e=0,a,f=!0,_,x){typeof e=="string"&&(e=parseInt(e,10));const w=this;let E=e;E<0&&(E=0);const{params:P,snapGrid:C,slidesGrid:M,previousIndex:B,activeIndex:z,rtlTranslate:Y,wrapperEl:J,enabled:X}=w;if(!X&&!_&&!x||w.destroyed||w.animating&&P.preventInteractionOnTransition)return!1;typeof a>"u"&&(a=w.params.speed);const en=Math.min(w.params.slidesPerGroupSkip,E);let dn=en+Math.floor((E-en)/w.params.slidesPerGroup);dn>=C.length&&(dn=C.length-1);const pn=-C[dn];if(P.normalizeSlideIndex)for(let An=0;An<M.length;An+=1){const sn=-Math.floor(pn*100),wn=Math.floor(M[An]*100),Tn=Math.floor(M[An+1]*100);typeof M[An+1]<"u"?sn>=wn&&sn<Tn-(Tn-wn)/2?E=An:sn>=wn&&sn<Tn&&(E=An+1):sn>=wn&&(E=An)}if(w.initialized&&E!==z&&(!w.allowSlideNext&&(Y?pn>w.translate&&pn>w.minTranslate():pn<w.translate&&pn<w.minTranslate())||!w.allowSlidePrev&&pn>w.translate&&pn>w.maxTranslate()&&(z||0)!==E))return!1;E!==(B||0)&&f&&w.emit("beforeSlideChangeStart"),w.updateProgress(pn);let an;E>z?an="next":E<z?an="prev":an="reset";const un=w.virtual&&w.params.virtual.enabled;if(!(un&&x)&&(Y&&-pn===w.translate||!Y&&pn===w.translate))return w.updateActiveIndex(E),P.autoHeight&&w.updateAutoHeight(),w.updateSlidesClasses(),P.effect!=="slide"&&w.setTranslate(pn),an!=="reset"&&(w.transitionStart(f,an),w.transitionEnd(f,an)),!1;if(P.cssMode){const An=w.isHorizontal(),sn=Y?pn:-pn;if(a===0)un&&(w.wrapperEl.style.scrollSnapType="none",w._immediateVirtual=!0),un&&!w._cssModeVirtualInitialSet&&w.params.initialSlide>0?(w._cssModeVirtualInitialSet=!0,requestAnimationFrame(()=>{J[An?"scrollLeft":"scrollTop"]=sn})):J[An?"scrollLeft":"scrollTop"]=sn,un&&requestAnimationFrame(()=>{w.wrapperEl.style.scrollSnapType="",w._immediateVirtual=!1});else{if(!w.support.smoothScroll)return animateCSSModeScroll({swiper:w,targetPosition:sn,side:An?"left":"top"}),!0;J.scrollTo({[An?"left":"top"]:sn,behavior:"smooth"})}return!0}const Rn=getBrowser().isSafari;return un&&!x&&Rn&&w.isElement&&w.virtual.update(!1,!1,E),w.setTransition(a),w.setTranslate(pn),w.updateActiveIndex(E),w.updateSlidesClasses(),w.emit("beforeTransitionStart",a,_),w.transitionStart(f,an),a===0?w.transitionEnd(f,an):w.animating||(w.animating=!0,w.onSlideToWrapperTransitionEnd||(w.onSlideToWrapperTransitionEnd=function(sn){!w||w.destroyed||sn.target===this&&(w.wrapperEl.removeEventListener("transitionend",w.onSlideToWrapperTransitionEnd),w.onSlideToWrapperTransitionEnd=null,delete w.onSlideToWrapperTransitionEnd,w.transitionEnd(f,an))}),w.wrapperEl.addEventListener("transitionend",w.onSlideToWrapperTransitionEnd)),!0}function slideToLoop(e=0,a,f=!0,_){typeof e=="string"&&(e=parseInt(e,10));const x=this;if(x.destroyed)return;typeof a>"u"&&(a=x.params.speed);const w=x.grid&&x.params.grid&&x.params.grid.rows>1;let E=e;if(x.params.loop)if(x.virtual&&x.params.virtual.enabled)E=E+x.virtual.slidesBefore;else{let P;if(w){const en=E*x.params.grid.rows;P=x.slides.find(dn=>dn.getAttribute("data-swiper-slide-index")*1===en).column}else P=x.getSlideIndexByData(E);const C=w?Math.ceil(x.slides.length/x.params.grid.rows):x.slides.length,{centeredSlides:M,slidesOffsetBefore:B,slidesOffsetAfter:z}=x.params,Y=M||!!B||!!z;let J=x.params.slidesPerView;J==="auto"?J=x.slidesPerViewDynamic():(J=Math.ceil(parseFloat(x.params.slidesPerView,10)),Y&&J%2===0&&(J=J+1));let X=C-P<J;if(Y&&(X=X||P<Math.ceil(J/2)),_&&Y&&x.params.slidesPerView!=="auto"&&!w&&(X=!1),X){const en=Y?P<x.activeIndex?"prev":"next":P-x.activeIndex-1<x.params.slidesPerView?"next":"prev";x.loopFix({direction:en,slideTo:!0,activeSlideIndex:en==="next"?P+1:P-C+1,slideRealIndex:en==="next"?x.realIndex:void 0})}if(w){const en=E*x.params.grid.rows;E=x.slides.find(dn=>dn.getAttribute("data-swiper-slide-index")*1===en).column}else E=x.getSlideIndexByData(E)}return requestAnimationFrame(()=>{x.slideTo(E,a,f,_)}),x}function slideNext(e,a=!0,f){const _=this,{enabled:x,params:w,animating:E}=_;if(!x||_.destroyed)return _;typeof e>"u"&&(e=_.params.speed);let P=w.slidesPerGroup;w.slidesPerView==="auto"&&w.slidesPerGroup===1&&w.slidesPerGroupAuto&&(P=Math.max(_.slidesPerViewDynamic("current",!0),1));const C=_.activeIndex<w.slidesPerGroupSkip?1:P,M=_.virtual&&w.virtual.enabled;if(w.loop){if(E&&!M&&w.loopPreventsSliding)return!1;if(_.loopFix({direction:"next"}),_._clientLeft=_.wrapperEl.clientLeft,_.activeIndex===_.slides.length-1&&w.cssMode)return requestAnimationFrame(()=>{_.slideTo(_.activeIndex+C,e,a,f)}),!0}return w.rewind&&_.isEnd?_.slideTo(0,e,a,f):_.slideTo(_.activeIndex+C,e,a,f)}function slidePrev(e,a=!0,f){const _=this,{params:x,snapGrid:w,slidesGrid:E,rtlTranslate:P,enabled:C,animating:M}=_;if(!C||_.destroyed)return _;typeof e>"u"&&(e=_.params.speed);const B=_.virtual&&x.virtual.enabled;if(x.loop){if(M&&!B&&x.loopPreventsSliding)return!1;_.loopFix({direction:"prev"}),_._clientLeft=_.wrapperEl.clientLeft}const z=P?_.translate:-_.translate;function Y(an){return an<0?-Math.floor(Math.abs(an)):Math.floor(an)}const J=Y(z),X=w.map(an=>Y(an)),en=x.freeMode&&x.freeMode.enabled;let dn=w[X.indexOf(J)-1];if(typeof dn>"u"&&(x.cssMode||en)){let an;w.forEach((un,fn)=>{J>=un&&(an=fn)}),typeof an<"u"&&(dn=en?w[an]:w[an>0?an-1:an])}let pn=0;if(typeof dn<"u"&&(pn=E.indexOf(dn),pn<0&&(pn=_.activeIndex-1),x.slidesPerView==="auto"&&x.slidesPerGroup===1&&x.slidesPerGroupAuto&&(pn=pn-_.slidesPerViewDynamic("previous",!0)+1,pn=Math.max(pn,0))),x.rewind&&_.isBeginning){const an=_.params.virtual&&_.params.virtual.enabled&&_.virtual?_.virtual.slides.length-1:_.slides.length-1;return _.slideTo(an,e,a,f)}else if(x.loop&&_.activeIndex===0&&x.cssMode)return requestAnimationFrame(()=>{_.slideTo(pn,e,a,f)}),!0;return _.slideTo(pn,e,a,f)}function slideReset(e,a=!0,f){const _=this;if(!_.destroyed)return typeof e>"u"&&(e=_.params.speed),_.slideTo(_.activeIndex,e,a,f)}function slideToClosest(e,a=!0,f,_=.5){const x=this;if(x.destroyed)return;typeof e>"u"&&(e=x.params.speed);let w=x.activeIndex;const E=Math.min(x.params.slidesPerGroupSkip,w),P=E+Math.floor((w-E)/x.params.slidesPerGroup),C=x.rtlTranslate?x.translate:-x.translate;if(C>=x.snapGrid[P]){const M=x.snapGrid[P],B=x.snapGrid[P+1];C-M>(B-M)*_&&(w+=x.params.slidesPerGroup)}else{const M=x.snapGrid[P-1],B=x.snapGrid[P];C-M<=(B-M)*_&&(w-=x.params.slidesPerGroup)}return w=Math.max(w,0),w=Math.min(w,x.slidesGrid.length-1),x.slideTo(w,e,a,f)}function slideToClickedSlide(){const e=this;if(e.destroyed)return;const{params:a,slidesEl:f}=e,_=a.slidesPerView==="auto"?e.slidesPerViewDynamic():a.slidesPerView;let x=e.getSlideIndexWhenGrid(e.clickedIndex),w;const E=e.isElement?"swiper-slide":`.${a.slideClass}`,P=e.grid&&e.params.grid&&e.params.grid.rows>1;if(a.loop){if(e.animating)return;w=parseInt(e.clickedSlide.getAttribute("data-swiper-slide-index"),10),a.centeredSlides?e.slideToLoop(w):x>(P?(e.slides.length-_)/2-(e.params.grid.rows-1):e.slides.length-_)?(e.loopFix(),x=e.getSlideIndex(elementChildren(f,`${E}[data-swiper-slide-index="${w}"]`)[0]),nextTick(()=>{e.slideTo(x)})):e.slideTo(x)}else e.slideTo(x)}var slide={slideTo,slideToLoop,slideNext,slidePrev,slideReset,slideToClosest,slideToClickedSlide};function loopCreate(e,a){const f=this,{params:_,slidesEl:x}=f;if(!_.loop||f.virtual&&f.params.virtual.enabled)return;const w=()=>{elementChildren(x,`.${_.slideClass}, swiper-slide`).forEach((X,en)=>{X.setAttribute("data-swiper-slide-index",en)})},E=()=>{const J=elementChildren(x,`.${_.slideBlankClass}`);J.forEach(X=>{X.remove()}),J.length>0&&(f.recalcSlides(),f.updateSlides())},P=f.grid&&_.grid&&_.grid.rows>1;_.loopAddBlankSlides&&(_.slidesPerGroup>1||P)&&E();const C=_.slidesPerGroup*(P?_.grid.rows:1),M=f.slides.length%C!==0,B=P&&f.slides.length%_.grid.rows!==0,z=J=>{for(let X=0;X<J;X+=1){const en=f.isElement?createElement("swiper-slide",[_.slideBlankClass]):createElement("div",[_.slideClass,_.slideBlankClass]);f.slidesEl.append(en)}};if(M){if(_.loopAddBlankSlides){const J=C-f.slides.length%C;z(J),f.recalcSlides(),f.updateSlides()}else showWarning("Swiper Loop Warning: The number of slides is not even to slidesPerGroup, loop mode may not function properly. You need to add more slides (or make duplicates, or empty slides)");w()}else if(B){if(_.loopAddBlankSlides){const J=_.grid.rows-f.slides.length%_.grid.rows;z(J),f.recalcSlides(),f.updateSlides()}else showWarning("Swiper Loop Warning: The number of slides is not even to grid.rows, loop mode may not function properly. You need to add more slides (or make duplicates, or empty slides)");w()}else w();const Y=_.centeredSlides||!!_.slidesOffsetBefore||!!_.slidesOffsetAfter;f.loopFix({slideRealIndex:e,direction:Y?void 0:"next",initial:a})}function loopFix({slideRealIndex:e,slideTo:a=!0,direction:f,setTranslate:_,activeSlideIndex:x,initial:w,byController:E,byMousewheel:P}={}){const C=this;if(!C.params.loop)return;C.emit("beforeLoopFix");const{slides:M,allowSlidePrev:B,allowSlideNext:z,slidesEl:Y,params:J}=C,{centeredSlides:X,slidesOffsetBefore:en,slidesOffsetAfter:dn,initialSlide:pn}=J,an=X||!!en||!!dn;if(C.allowSlidePrev=!0,C.allowSlideNext=!0,C.virtual&&J.virtual.enabled){a&&(!an&&C.snapIndex===0?C.slideTo(C.virtual.slides.length,0,!1,!0):an&&C.snapIndex<J.slidesPerView?C.slideTo(C.virtual.slides.length+C.snapIndex,0,!1,!0):C.snapIndex===C.snapGrid.length-1&&C.slideTo(C.virtual.slidesBefore,0,!1,!0)),C.allowSlidePrev=B,C.allowSlideNext=z,C.emit("loopFix");return}let un=J.slidesPerView;un==="auto"?un=C.slidesPerViewDynamic():(un=Math.ceil(parseFloat(J.slidesPerView,10)),an&&un%2===0&&(un=un+1));const fn=J.slidesPerGroupAuto?un:J.slidesPerGroup;let mn=an?Math.max(fn,Math.ceil(un/2)):fn;mn%fn!==0&&(mn+=fn-mn%fn),mn+=J.loopAdditionalSlides,C.loopedSlides=mn;const Rn=C.grid&&J.grid&&J.grid.rows>1;M.length<un+mn||C.params.effect==="cards"&&M.length<un+mn*2?showWarning("Swiper Loop Warning: The number of slides is not enough for loop mode, it will be disabled or not function properly. You need to add more slides (or make duplicates) or lower the values of slidesPerView and slidesPerGroup parameters"):Rn&&J.grid.fill==="row"&&showWarning("Swiper Loop Warning: Loop mode is not compatible with grid.fill = `row`");const An=[],sn=[],wn=Rn?Math.ceil(M.length/J.grid.rows):M.length,Tn=w&&wn-pn<un&&!an;let gn=Tn?pn:C.activeIndex;typeof x>"u"?x=C.getSlideIndex(M.find(_n=>_n.classList.contains(J.slideActiveClass))):gn=x;const cn=f==="next"||!f,On=f==="prev"||!f;let En=0,Ln=0;const Mn=(Rn?M[x].column:x)+(an&&typeof _>"u"?-un/2+.5:0);if(Mn<mn){En=Math.max(mn-Mn,fn);for(let _n=0;_n<mn-Mn;_n+=1){const Gn=_n-Math.floor(_n/wn)*wn;if(Rn){const Xn=wn-Gn-1;for(let Un=M.length-1;Un>=0;Un-=1)M[Un].column===Xn&&An.push(Un)}else An.push(wn-Gn-1)}}else if(Mn+un>wn-mn){Ln=Math.max(Mn-(wn-mn*2),fn),Tn&&(Ln=Math.max(Ln,un-wn+pn+1));for(let _n=0;_n<Ln;_n+=1){const Gn=_n-Math.floor(_n/wn)*wn;Rn?M.forEach((Xn,Un)=>{Xn.column===Gn&&sn.push(Un)}):sn.push(Gn)}}if(C.__preventObserver__=!0,requestAnimationFrame(()=>{C.__preventObserver__=!1}),C.params.effect==="cards"&&M.length<un+mn*2&&(sn.includes(x)&&sn.splice(sn.indexOf(x),1),An.includes(x)&&An.splice(An.indexOf(x),1)),On&&An.forEach(_n=>{M[_n].swiperLoopMoveDOM=!0,Y.prepend(M[_n]),M[_n].swiperLoopMoveDOM=!1}),cn&&sn.forEach(_n=>{M[_n].swiperLoopMoveDOM=!0,Y.append(M[_n]),M[_n].swiperLoopMoveDOM=!1}),C.recalcSlides(),J.slidesPerView==="auto"?C.updateSlides():Rn&&(An.length>0&&On||sn.length>0&&cn)&&C.slides.forEach((_n,Gn)=>{C.grid.updateSlide(Gn,_n,C.slides)}),J.watchSlidesProgress&&C.updateSlidesOffset(),a){if(An.length>0&&On){if(typeof e>"u"){const _n=C.slidesGrid[gn],Xn=C.slidesGrid[gn+En]-_n;P?C.setTranslate(C.translate-Xn):(C.slideTo(gn+Math.ceil(En),0,!1,!0),_&&(C.touchEventsData.startTranslate=C.touchEventsData.startTranslate-Xn,C.touchEventsData.currentTranslate=C.touchEventsData.currentTranslate-Xn))}else if(_){const _n=Rn?An.length/J.grid.rows:An.length;C.slideTo(C.activeIndex+_n,0,!1,!0),C.touchEventsData.currentTranslate=C.translate}}else if(sn.length>0&&cn)if(typeof e>"u"){const _n=C.slidesGrid[gn],Xn=C.slidesGrid[gn-Ln]-_n;P?C.setTranslate(C.translate-Xn):(C.slideTo(gn-Ln,0,!1,!0),_&&(C.touchEventsData.startTranslate=C.touchEventsData.startTranslate-Xn,C.touchEventsData.currentTranslate=C.touchEventsData.currentTranslate-Xn))}else{const _n=Rn?sn.length/J.grid.rows:sn.length;C.slideTo(C.activeIndex-_n,0,!1,!0)}}if(C.allowSlidePrev=B,C.allowSlideNext=z,C.controller&&C.controller.control&&!E){const _n={slideRealIndex:e,direction:f,setTranslate:_,activeSlideIndex:x,byController:!0};Array.isArray(C.controller.control)?C.controller.control.forEach(Gn=>{!Gn.destroyed&&Gn.params.loop&&Gn.loopFix({..._n,slideTo:Gn.params.slidesPerView===J.slidesPerView?a:!1})}):C.controller.control instanceof C.constructor&&C.controller.control.params.loop&&C.controller.control.loopFix({..._n,slideTo:C.controller.control.params.slidesPerView===J.slidesPerView?a:!1})}C.emit("loopFix")}function loopDestroy(){const e=this,{params:a,slidesEl:f}=e;if(!a.loop||!f||e.virtual&&e.params.virtual.enabled)return;e.recalcSlides();const _=[];e.slides.forEach(x=>{const w=typeof x.swiperSlideIndex>"u"?x.getAttribute("data-swiper-slide-index")*1:x.swiperSlideIndex;_[w]=x}),e.slides.forEach(x=>{x.removeAttribute("data-swiper-slide-index")}),_.forEach(x=>{f.append(x)}),e.recalcSlides(),e.slideTo(e.realIndex,0)}var loop={loopCreate,loopFix,loopDestroy};function setGrabCursor(e){const a=this;if(!a.params.simulateTouch||a.params.watchOverflow&&a.isLocked||a.params.cssMode)return;const f=a.params.touchEventsTarget==="container"?a.el:a.wrapperEl;a.isElement&&(a.__preventObserver__=!0),f.style.cursor="move",f.style.cursor=e?"grabbing":"grab",a.isElement&&requestAnimationFrame(()=>{a.__preventObserver__=!1})}function unsetGrabCursor(){const e=this;e.params.watchOverflow&&e.isLocked||e.params.cssMode||(e.isElement&&(e.__preventObserver__=!0),e[e.params.touchEventsTarget==="container"?"el":"wrapperEl"].style.cursor="",e.isElement&&requestAnimationFrame(()=>{e.__preventObserver__=!1}))}var grabCursor={setGrabCursor,unsetGrabCursor};function closestElement(e,a=this){function f(_){if(!_||_===getDocument()||_===getWindow())return null;_.assignedSlot&&(_=_.assignedSlot);const x=_.closest(e);return!x&&!_.getRootNode?null:x||f(_.getRootNode().host)}return f(a)}function preventEdgeSwipe(e,a,f){const _=getWindow(),{params:x}=e,w=x.edgeSwipeDetection,E=x.edgeSwipeThreshold;return w&&(f<=E||f>=_.innerWidth-E)?w==="prevent"?(a.preventDefault(),!0):!1:!0}function onTouchStart(e){const a=this,f=getDocument();let _=e;_.originalEvent&&(_=_.originalEvent);const x=a.touchEventsData;if(_.type==="pointerdown"){if(x.pointerId!==null&&x.pointerId!==_.pointerId)return;x.pointerId=_.pointerId}else _.type==="touchstart"&&_.targetTouches.length===1&&(x.touchId=_.targetTouches[0].identifier);if(_.type==="touchstart"){preventEdgeSwipe(a,_,_.targetTouches[0].pageX);return}const{params:w,touches:E,enabled:P}=a;if(!P||!w.simulateTouch&&_.pointerType==="mouse"||a.animating&&w.preventInteractionOnTransition)return;!a.animating&&w.cssMode&&w.loop&&a.loopFix();let C=_.target;if(w.touchEventsTarget==="wrapper"&&!elementIsChildOf(C,a.wrapperEl)||"which"in _&&_.which===3||"button"in _&&_.button>0||x.isTouched&&x.isMoved)return;const M=!!w.noSwipingClass&&w.noSwipingClass!=="",B=_.composedPath?_.composedPath():_.path;M&&_.target&&_.target.shadowRoot&&B&&(C=B[0]);const z=w.noSwipingSelector?w.noSwipingSelector:`.${w.noSwipingClass}`,Y=!!(_.target&&_.target.shadowRoot);if(w.noSwiping&&(Y?closestElement(z,C):C.closest(z))){a.allowClick=!0;return}if(w.swipeHandler&&!C.closest(w.swipeHandler))return;E.currentX=_.pageX,E.currentY=_.pageY;const J=E.currentX,X=E.currentY;if(!preventEdgeSwipe(a,_,J))return;Object.assign(x,{isTouched:!0,isMoved:!1,allowTouchCallbacks:!0,isScrolling:void 0,startMoving:void 0}),E.startX=J,E.startY=X,x.touchStartTime=now(),a.allowClick=!0,a.updateSize(),a.swipeDirection=void 0,w.threshold>0&&(x.allowThresholdMove=!1);let en=!0;C.matches(x.focusableElements)&&(en=!1,C.nodeName==="SELECT"&&(x.isTouched=!1)),f.activeElement&&f.activeElement.matches(x.focusableElements)&&f.activeElement!==C&&(_.pointerType==="mouse"||_.pointerType!=="mouse"&&!C.matches(x.focusableElements))&&f.activeElement.blur();const dn=en&&a.allowTouchMove&&w.touchStartPreventDefault;(w.touchStartForcePreventDefault||dn)&&!C.isContentEditable&&_.preventDefault(),w.freeMode&&w.freeMode.enabled&&a.freeMode&&a.animating&&!w.cssMode&&a.freeMode.onTouchStart(),a.emit("touchStart",_)}function onTouchMove(e){const a=getDocument(),f=this,_=f.touchEventsData,{params:x,touches:w,rtlTranslate:E,enabled:P}=f;if(!P||!x.simulateTouch&&e.pointerType==="mouse")return;let C=e;if(C.originalEvent&&(C=C.originalEvent),C.type==="pointermove"&&(_.touchId!==null||C.pointerId!==_.pointerId))return;let M;if(C.type==="touchmove"){if(M=[...C.changedTouches].find(mn=>mn.identifier===_.touchId),!M||M.identifier!==_.touchId)return}else M=C;if(!_.isTouched){_.startMoving&&_.isScrolling&&f.emit("touchMoveOpposite",C);return}const B=M.pageX,z=M.pageY;if(C.preventedByNestedSwiper){w.startX=B,w.startY=z;return}if(!f.allowTouchMove){C.target.matches(_.focusableElements)||(f.allowClick=!1),_.isTouched&&(Object.assign(w,{startX:B,startY:z,currentX:B,currentY:z}),_.touchStartTime=now());return}if(x.touchReleaseOnEdges&&!x.loop)if(f.isVertical()){if(z<w.startY&&f.translate<=f.maxTranslate()||z>w.startY&&f.translate>=f.minTranslate()){_.isTouched=!1,_.isMoved=!1;return}}else{if(E&&(B>w.startX&&-f.translate<=f.maxTranslate()||B<w.startX&&-f.translate>=f.minTranslate()))return;if(!E&&(B<w.startX&&f.translate<=f.maxTranslate()||B>w.startX&&f.translate>=f.minTranslate()))return}if(a.activeElement&&a.activeElement.matches(_.focusableElements)&&a.activeElement!==C.target&&C.pointerType!=="mouse"&&a.activeElement.blur(),a.activeElement&&C.target===a.activeElement&&C.target.matches(_.focusableElements)){_.isMoved=!0,f.allowClick=!1;return}_.allowTouchCallbacks&&f.emit("touchMove",C),w.previousX=w.currentX,w.previousY=w.currentY,w.currentX=B,w.currentY=z;const Y=w.currentX-w.startX,J=w.currentY-w.startY;if(f.params.threshold&&Math.sqrt(Y**2+J**2)<f.params.threshold)return;if(typeof _.isScrolling>"u"){let mn;f.isHorizontal()&&w.currentY===w.startY||f.isVertical()&&w.currentX===w.startX?_.isScrolling=!1:Y*Y+J*J>=25&&(mn=Math.atan2(Math.abs(J),Math.abs(Y))*180/Math.PI,_.isScrolling=f.isHorizontal()?mn>x.touchAngle:90-mn>x.touchAngle)}if(_.isScrolling&&f.emit("touchMoveOpposite",C),typeof _.startMoving>"u"&&(w.currentX!==w.startX||w.currentY!==w.startY)&&(_.startMoving=!0),_.isScrolling||C.type==="touchmove"&&_.preventTouchMoveFromPointerMove){_.isTouched=!1;return}if(!_.startMoving)return;f.allowClick=!1,!x.cssMode&&C.cancelable&&C.preventDefault(),x.touchMoveStopPropagation&&!x.nested&&C.stopPropagation();let X=f.isHorizontal()?Y:J,en=f.isHorizontal()?w.currentX-w.previousX:w.currentY-w.previousY;x.oneWayMovement&&(X=Math.abs(X)*(E?1:-1),en=Math.abs(en)*(E?1:-1)),w.diff=X,X*=x.touchRatio,E&&(X=-X,en=-en);const dn=f.touchesDirection;f.swipeDirection=X>0?"prev":"next",f.touchesDirection=en>0?"prev":"next";const pn=f.params.loop&&!x.cssMode,an=f.touchesDirection==="next"&&f.allowSlideNext||f.touchesDirection==="prev"&&f.allowSlidePrev;if(!_.isMoved){if(pn&&an&&f.loopFix({direction:f.swipeDirection}),_.startTranslate=f.getTranslate(),f.setTransition(0),f.animating){const mn=new window.CustomEvent("transitionend",{bubbles:!0,cancelable:!0,detail:{bySwiperTouchMove:!0}});f.wrapperEl.dispatchEvent(mn)}_.allowMomentumBounce=!1,x.grabCursor&&(f.allowSlideNext===!0||f.allowSlidePrev===!0)&&f.setGrabCursor(!0),f.emit("sliderFirstMove",C)}if(new Date().getTime(),x._loopSwapReset!==!1&&_.isMoved&&_.allowThresholdMove&&dn!==f.touchesDirection&&pn&&an&&Math.abs(X)>=1){Object.assign(w,{startX:B,startY:z,currentX:B,currentY:z,startTranslate:_.currentTranslate}),_.loopSwapReset=!0,_.startTranslate=_.currentTranslate;return}f.emit("sliderMove",C),_.isMoved=!0,_.currentTranslate=X+_.startTranslate;let un=!0,fn=x.resistanceRatio;if(x.touchReleaseOnEdges&&(fn=0),X>0?(pn&&an&&_.allowThresholdMove&&_.currentTranslate>(x.centeredSlides?f.minTranslate()-f.slidesSizesGrid[f.activeIndex+1]-(x.slidesPerView!=="auto"&&f.slides.length-x.slidesPerView>=2?f.slidesSizesGrid[f.activeIndex+1]+f.params.spaceBetween:0)-f.params.spaceBetween:f.minTranslate())&&f.loopFix({direction:"prev",setTranslate:!0,activeSlideIndex:0}),_.currentTranslate>f.minTranslate()&&(un=!1,x.resistance&&(_.currentTranslate=f.minTranslate()-1+(-f.minTranslate()+_.startTranslate+X)**fn))):X<0&&(pn&&an&&_.allowThresholdMove&&_.currentTranslate<(x.centeredSlides?f.maxTranslate()+f.slidesSizesGrid[f.slidesSizesGrid.length-1]+f.params.spaceBetween+(x.slidesPerView!=="auto"&&f.slides.length-x.slidesPerView>=2?f.slidesSizesGrid[f.slidesSizesGrid.length-1]+f.params.spaceBetween:0):f.maxTranslate())&&f.loopFix({direction:"next",setTranslate:!0,activeSlideIndex:f.slides.length-(x.slidesPerView==="auto"?f.slidesPerViewDynamic():Math.ceil(parseFloat(x.slidesPerView,10)))}),_.currentTranslate<f.maxTranslate()&&(un=!1,x.resistance&&(_.currentTranslate=f.maxTranslate()+1-(f.maxTranslate()-_.startTranslate-X)**fn))),un&&(C.preventedByNestedSwiper=!0),!f.allowSlideNext&&f.swipeDirection==="next"&&_.currentTranslate<_.startTranslate&&(_.currentTranslate=_.startTranslate),!f.allowSlidePrev&&f.swipeDirection==="prev"&&_.currentTranslate>_.startTranslate&&(_.currentTranslate=_.startTranslate),!f.allowSlidePrev&&!f.allowSlideNext&&(_.currentTranslate=_.startTranslate),x.threshold>0)if(Math.abs(X)>x.threshold||_.allowThresholdMove){if(!_.allowThresholdMove){_.allowThresholdMove=!0,w.startX=w.currentX,w.startY=w.currentY,_.currentTranslate=_.startTranslate,w.diff=f.isHorizontal()?w.currentX-w.startX:w.currentY-w.startY;return}}else{_.currentTranslate=_.startTranslate;return}!x.followFinger||x.cssMode||((x.freeMode&&x.freeMode.enabled&&f.freeMode||x.watchSlidesProgress)&&(f.updateActiveIndex(),f.updateSlidesClasses()),x.freeMode&&x.freeMode.enabled&&f.freeMode&&f.freeMode.onTouchMove(),f.updateProgress(_.currentTranslate),f.setTranslate(_.currentTranslate))}function onTouchEnd(e){const a=this,f=a.touchEventsData;let _=e;_.originalEvent&&(_=_.originalEvent);let x;if(_.type==="touchend"||_.type==="touchcancel"){if(x=[..._.changedTouches].find(mn=>mn.identifier===f.touchId),!x||x.identifier!==f.touchId)return}else{if(f.touchId!==null||_.pointerId!==f.pointerId)return;x=_}if(["pointercancel","pointerout","pointerleave","contextmenu"].includes(_.type)&&!(["pointercancel","contextmenu"].includes(_.type)&&(a.browser.isSafari||a.browser.isWebView)))return;f.pointerId=null,f.touchId=null;const{params:E,touches:P,rtlTranslate:C,slidesGrid:M,enabled:B}=a;if(!B||!E.simulateTouch&&_.pointerType==="mouse")return;if(f.allowTouchCallbacks&&a.emit("touchEnd",_),f.allowTouchCallbacks=!1,!f.isTouched){f.isMoved&&E.grabCursor&&a.setGrabCursor(!1),f.isMoved=!1,f.startMoving=!1;return}E.grabCursor&&f.isMoved&&f.isTouched&&(a.allowSlideNext===!0||a.allowSlidePrev===!0)&&a.setGrabCursor(!1);const z=now(),Y=z-f.touchStartTime;if(a.allowClick){const mn=_.path||_.composedPath&&_.composedPath();a.updateClickedSlide(mn&&mn[0]||_.target,mn),a.emit("tap click",_),Y<300&&z-f.lastClickTime<300&&a.emit("doubleTap doubleClick",_)}if(f.lastClickTime=now(),nextTick(()=>{a.destroyed||(a.allowClick=!0)}),!f.isTouched||!f.isMoved||!a.swipeDirection||P.diff===0&&!f.loopSwapReset||f.currentTranslate===f.startTranslate&&!f.loopSwapReset){f.isTouched=!1,f.isMoved=!1,f.startMoving=!1;return}f.isTouched=!1,f.isMoved=!1,f.startMoving=!1;let J;if(E.followFinger?J=C?a.translate:-a.translate:J=-f.currentTranslate,E.cssMode)return;if(E.freeMode&&E.freeMode.enabled){a.freeMode.onTouchEnd({currentPos:J});return}const X=J>=-a.maxTranslate()&&!a.params.loop;let en=0,dn=a.slidesSizesGrid[0];for(let mn=0;mn<M.length;mn+=mn<E.slidesPerGroupSkip?1:E.slidesPerGroup){const Rn=mn<E.slidesPerGroupSkip-1?1:E.slidesPerGroup;typeof M[mn+Rn]<"u"?(X||J>=M[mn]&&J<M[mn+Rn])&&(en=mn,dn=M[mn+Rn]-M[mn]):(X||J>=M[mn])&&(en=mn,dn=M[M.length-1]-M[M.length-2])}let pn=null,an=null;E.rewind&&(a.isBeginning?an=E.virtual&&E.virtual.enabled&&a.virtual?a.virtual.slides.length-1:a.slides.length-1:a.isEnd&&(pn=0));const un=(J-M[en])/dn,fn=en<E.slidesPerGroupSkip-1?1:E.slidesPerGroup;if(Y>E.longSwipesMs){if(!E.longSwipes){a.slideTo(a.activeIndex);return}a.swipeDirection==="next"&&(un>=E.longSwipesRatio?a.slideTo(E.rewind&&a.isEnd?pn:en+fn):a.slideTo(en)),a.swipeDirection==="prev"&&(un>1-E.longSwipesRatio?a.slideTo(en+fn):an!==null&&un<0&&Math.abs(un)>E.longSwipesRatio?a.slideTo(an):a.slideTo(en))}else{if(!E.shortSwipes){a.slideTo(a.activeIndex);return}a.navigation&&(_.target===a.navigation.nextEl||_.target===a.navigation.prevEl)?_.target===a.navigation.nextEl?a.slideTo(en+fn):a.slideTo(en):(a.swipeDirection==="next"&&a.slideTo(pn!==null?pn:en+fn),a.swipeDirection==="prev"&&a.slideTo(an!==null?an:en))}}function onResize(){const e=this,{params:a,el:f}=e;if(f&&f.offsetWidth===0)return;a.breakpoints&&e.setBreakpoint();const{allowSlideNext:_,allowSlidePrev:x,snapGrid:w}=e,E=e.virtual&&e.params.virtual.enabled;e.allowSlideNext=!0,e.allowSlidePrev=!0,e.updateSize(),e.updateSlides(),e.updateSlidesClasses();const P=E&&a.loop;(a.slidesPerView==="auto"||a.slidesPerView>1)&&e.isEnd&&!e.isBeginning&&!e.params.centeredSlides&&!P?e.slideTo(e.slides.length-1,0,!1,!0):e.params.loop&&!E?e.slideToLoop(e.realIndex,0,!1,!0):e.slideTo(e.activeIndex,0,!1,!0),e.autoplay&&e.autoplay.running&&e.autoplay.paused&&(clearTimeout(e.autoplay.resizeTimeout),e.autoplay.resizeTimeout=setTimeout(()=>{e.autoplay&&e.autoplay.running&&e.autoplay.paused&&e.autoplay.resume()},500)),e.allowSlidePrev=x,e.allowSlideNext=_,e.params.watchOverflow&&w!==e.snapGrid&&e.checkOverflow()}function onClick(e){const a=this;a.enabled&&(a.allowClick||(a.params.preventClicks&&e.preventDefault(),a.params.preventClicksPropagation&&a.animating&&(e.stopPropagation(),e.stopImmediatePropagation())))}function onScroll(){const e=this,{wrapperEl:a,rtlTranslate:f,enabled:_}=e;if(!_)return;e.previousTranslate=e.translate,e.isHorizontal()?e.translate=-a.scrollLeft:e.translate=-a.scrollTop,e.translate===0&&(e.translate=0),e.updateActiveIndex(),e.updateSlidesClasses();let x;const w=e.maxTranslate()-e.minTranslate();w===0?x=0:x=(e.translate-e.minTranslate())/w,x!==e.progress&&e.updateProgress(f?-e.translate:e.translate),e.emit("setTranslate",e.translate,!1)}function onLoad(e){const a=this;processLazyPreloader(a,e.target),!(a.params.cssMode||a.params.slidesPerView!=="auto"&&!a.params.autoHeight)&&a.update()}function onDocumentTouchStart(){const e=this;e.documentTouchHandlerProceeded||(e.documentTouchHandlerProceeded=!0,e.params.touchReleaseOnEdges&&(e.el.style.touchAction="auto"))}const events=(e,a)=>{const f=getDocument(),{params:_,el:x,wrapperEl:w,device:E}=e,P=!!_.nested,C=a==="on"?"addEventListener":"removeEventListener",M=a;!x||typeof x=="string"||(f[C]("touchstart",e.onDocumentTouchStart,{passive:!1,capture:P}),x[C]("touchstart",e.onTouchStart,{passive:!1}),x[C]("pointerdown",e.onTouchStart,{passive:!1}),f[C]("touchmove",e.onTouchMove,{passive:!1,capture:P}),f[C]("pointermove",e.onTouchMove,{passive:!1,capture:P}),f[C]("touchend",e.onTouchEnd,{passive:!0}),f[C]("pointerup",e.onTouchEnd,{passive:!0}),f[C]("pointercancel",e.onTouchEnd,{passive:!0}),f[C]("touchcancel",e.onTouchEnd,{passive:!0}),f[C]("pointerout",e.onTouchEnd,{passive:!0}),f[C]("pointerleave",e.onTouchEnd,{passive:!0}),f[C]("contextmenu",e.onTouchEnd,{passive:!0}),(_.preventClicks||_.preventClicksPropagation)&&x[C]("click",e.onClick,!0),_.cssMode&&w[C]("scroll",e.onScroll),_.updateOnWindowResize?e[M](E.ios||E.android?"resize orientationchange observerUpdate":"resize observerUpdate",onResize,!0):e[M]("observerUpdate",onResize,!0),x[C]("load",e.onLoad,{capture:!0}))};function attachEvents(){const e=this,{params:a}=e;e.onTouchStart=onTouchStart.bind(e),e.onTouchMove=onTouchMove.bind(e),e.onTouchEnd=onTouchEnd.bind(e),e.onDocumentTouchStart=onDocumentTouchStart.bind(e),a.cssMode&&(e.onScroll=onScroll.bind(e)),e.onClick=onClick.bind(e),e.onLoad=onLoad.bind(e),events(e,"on")}function detachEvents(){events(this,"off")}var events$1={attachEvents,detachEvents};const isGridEnabled=(e,a)=>e.grid&&a.grid&&a.grid.rows>1;function setBreakpoint(){const e=this,{realIndex:a,initialized:f,params:_,el:x}=e,w=_.breakpoints;if(!w||w&&Object.keys(w).length===0)return;const E=getDocument(),P=_.breakpointsBase==="window"||!_.breakpointsBase?_.breakpointsBase:"container",C=["window","container"].includes(_.breakpointsBase)||!_.breakpointsBase?e.el:E.querySelector(_.breakpointsBase),M=e.getBreakpoint(w,P,C);if(!M||e.currentBreakpoint===M)return;const z=(M in w?w[M]:void 0)||e.originalParams,Y=isGridEnabled(e,_),J=isGridEnabled(e,z),X=e.params.grabCursor,en=z.grabCursor,dn=_.enabled;Y&&!J?(x.classList.remove(`${_.containerModifierClass}grid`,`${_.containerModifierClass}grid-column`),e.emitContainerClasses()):!Y&&J&&(x.classList.add(`${_.containerModifierClass}grid`),(z.grid.fill&&z.grid.fill==="column"||!z.grid.fill&&_.grid.fill==="column")&&x.classList.add(`${_.containerModifierClass}grid-column`),e.emitContainerClasses()),X&&!en?e.unsetGrabCursor():!X&&en&&e.setGrabCursor(),["navigation","pagination","scrollbar"].forEach(Rn=>{if(typeof z[Rn]>"u")return;const An=_[Rn]&&_[Rn].enabled,sn=z[Rn]&&z[Rn].enabled;An&&!sn&&e[Rn].disable(),!An&&sn&&e[Rn].enable()});const pn=z.direction&&z.direction!==_.direction,an=_.loop&&(z.slidesPerView!==_.slidesPerView||pn),un=_.loop;pn&&f&&e.changeDirection(),extend$1(e.params,z);const fn=e.params.enabled,mn=e.params.loop;Object.assign(e,{allowTouchMove:e.params.allowTouchMove,allowSlideNext:e.params.allowSlideNext,allowSlidePrev:e.params.allowSlidePrev}),dn&&!fn?e.disable():!dn&&fn&&e.enable(),e.currentBreakpoint=M,e.emit("_beforeBreakpoint",z),f&&(an?(e.loopDestroy(),e.loopCreate(a),e.updateSlides()):!un&&mn?(e.loopCreate(a),e.updateSlides()):un&&!mn&&e.loopDestroy()),e.emit("breakpoint",z)}function getBreakpoint(e,a="window",f){if(!e||a==="container"&&!f)return;let _=!1;const x=getWindow(),w=a==="window"?x.innerHeight:f.clientHeight,E=Object.keys(e).map(P=>{if(typeof P=="string"&&P.indexOf("@")===0){const C=parseFloat(P.substr(1));return{value:w*C,point:P}}return{value:P,point:P}});E.sort((P,C)=>parseInt(P.value,10)-parseInt(C.value,10));for(let P=0;P<E.length;P+=1){const{point:C,value:M}=E[P];a==="window"?x.matchMedia(`(min-width: ${M}px)`).matches&&(_=C):M<=f.clientWidth&&(_=C)}return _||"max"}var breakpoints={setBreakpoint,getBreakpoint};function prepareClasses(e,a){const f=[];return e.forEach(_=>{typeof _=="object"?Object.keys(_).forEach(x=>{_[x]&&f.push(a+x)}):typeof _=="string"&&f.push(a+_)}),f}function addClasses(){const e=this,{classNames:a,params:f,rtl:_,el:x,device:w}=e,E=prepareClasses(["initialized",f.direction,{"free-mode":e.params.freeMode&&f.freeMode.enabled},{autoheight:f.autoHeight},{rtl:_},{grid:f.grid&&f.grid.rows>1},{"grid-column":f.grid&&f.grid.rows>1&&f.grid.fill==="column"},{android:w.android},{ios:w.ios},{"css-mode":f.cssMode},{centered:f.cssMode&&f.centeredSlides},{"watch-progress":f.watchSlidesProgress}],f.containerModifierClass);a.push(...E),x.classList.add(...a),e.emitContainerClasses()}function removeClasses(){const e=this,{el:a,classNames:f}=e;!a||typeof a=="string"||(a.classList.remove(...f),e.emitContainerClasses())}var classes={addClasses,removeClasses};function checkOverflow(){const e=this,{isLocked:a,params:f}=e,{slidesOffsetBefore:_}=f;if(_){const x=e.slides.length-1,w=e.slidesGrid[x]+e.slidesSizesGrid[x]+_*2;e.isLocked=e.size>w}else e.isLocked=e.snapGrid.length===1;f.allowSlideNext===!0&&(e.allowSlideNext=!e.isLocked),f.allowSlidePrev===!0&&(e.allowSlidePrev=!e.isLocked),a&&a!==e.isLocked&&(e.isEnd=!1),a!==e.isLocked&&e.emit(e.isLocked?"lock":"unlock")}var checkOverflow$1={checkOverflow},defaults={init:!0,direction:"horizontal",oneWayMovement:!1,swiperElementNodeName:"SWIPER-CONTAINER",touchEventsTarget:"wrapper",initialSlide:0,speed:300,cssMode:!1,updateOnWindowResize:!0,resizeObserver:!0,nested:!1,createElements:!1,eventsPrefix:"swiper",enabled:!0,focusableElements:"input, select, option, textarea, button, video, label",width:null,height:null,preventInteractionOnTransition:!1,userAgent:null,url:null,edgeSwipeDetection:!1,edgeSwipeThreshold:20,autoHeight:!1,setWrapperSize:!1,virtualTranslate:!1,effect:"slide",breakpoints:void 0,breakpointsBase:"window",spaceBetween:0,slidesPerView:1,slidesPerGroup:1,slidesPerGroupSkip:0,slidesPerGroupAuto:!1,centeredSlides:!1,centeredSlidesBounds:!1,slidesOffsetBefore:0,slidesOffsetAfter:0,normalizeSlideIndex:!0,centerInsufficientSlides:!1,snapToSlideEdge:!1,watchOverflow:!0,roundLengths:!1,touchRatio:1,touchAngle:45,simulateTouch:!0,shortSwipes:!0,longSwipes:!0,longSwipesRatio:.5,longSwipesMs:300,followFinger:!0,allowTouchMove:!0,threshold:5,touchMoveStopPropagation:!1,touchStartPreventDefault:!0,touchStartForcePreventDefault:!1,touchReleaseOnEdges:!1,uniqueNavElements:!0,resistance:!0,resistanceRatio:.85,watchSlidesProgress:!1,grabCursor:!1,preventClicks:!0,preventClicksPropagation:!0,slideToClickedSlide:!1,loop:!1,loopAddBlankSlides:!0,loopAdditionalSlides:0,loopPreventsSliding:!0,rewind:!1,allowSlidePrev:!0,allowSlideNext:!0,swipeHandler:null,noSwiping:!0,noSwipingClass:"swiper-no-swiping",noSwipingSelector:null,passiveListeners:!0,maxBackfaceHiddenSlides:10,containerModifierClass:"swiper-",slideClass:"swiper-slide",slideBlankClass:"swiper-slide-blank",slideActiveClass:"swiper-slide-active",slideVisibleClass:"swiper-slide-visible",slideFullyVisibleClass:"swiper-slide-fully-visible",slideNextClass:"swiper-slide-next",slidePrevClass:"swiper-slide-prev",wrapperClass:"swiper-wrapper",lazyPreloaderClass:"swiper-lazy-preloader",lazyPreloadPrevNext:0,runCallbacksOnInit:!0,_emitClasses:!1};function moduleExtendParams(e,a){return function(_={}){const x=Object.keys(_)[0],w=_[x];if(typeof w!="object"||w===null){extend$1(a,_);return}if(e[x]===!0&&(e[x]={enabled:!0}),x==="navigation"&&e[x]&&e[x].enabled&&!e[x].prevEl&&!e[x].nextEl&&(e[x].auto=!0),["pagination","scrollbar"].indexOf(x)>=0&&e[x]&&e[x].enabled&&!e[x].el&&(e[x].auto=!0),!(x in e&&"enabled"in w)){extend$1(a,_);return}typeof e[x]=="object"&&!("enabled"in e[x])&&(e[x].enabled=!0),e[x]||(e[x]={enabled:!1}),extend$1(a,_)}}const prototypes={eventsEmitter,update,translate,transition,slide,loop,grabCursor,events:events$1,breakpoints,checkOverflow:checkOverflow$1,classes},extendedDefaults={};let Swiper$1=class ie{constructor(...a){let f,_;a.length===1&&a[0].constructor&&Object.prototype.toString.call(a[0]).slice(8,-1)==="Object"?_=a[0]:[f,_]=a,_||(_={}),_=extend$1({},_),f&&!_.el&&(_.el=f);const x=getDocument();if(_.el&&typeof _.el=="string"&&x.querySelectorAll(_.el).length>1){const C=[];return x.querySelectorAll(_.el).forEach(M=>{const B=extend$1({},_,{el:M});C.push(new ie(B))}),C}const w=this;w.__swiper__=!0,w.support=getSupport(),w.device=getDevice({userAgent:_.userAgent}),w.browser=getBrowser(),w.eventsListeners={},w.eventsAnyListeners=[],w.modules=[...w.__modules__],_.modules&&Array.isArray(_.modules)&&_.modules.forEach(C=>{typeof C=="function"&&w.modules.indexOf(C)<0&&w.modules.push(C)});const E={};w.modules.forEach(C=>{C({params:_,swiper:w,extendParams:moduleExtendParams(_,E),on:w.on.bind(w),once:w.once.bind(w),off:w.off.bind(w),emit:w.emit.bind(w)})});const P=extend$1({},defaults,E);return w.params=extend$1({},P,extendedDefaults,_),w.originalParams=extend$1({},w.params),w.passedParams=extend$1({},_),w.params&&w.params.on&&Object.keys(w.params.on).forEach(C=>{w.on(C,w.params.on[C])}),w.params&&w.params.onAny&&w.onAny(w.params.onAny),Object.assign(w,{enabled:w.params.enabled,el:f,classNames:[],slides:[],slidesGrid:[],snapGrid:[],slidesSizesGrid:[],isHorizontal(){return w.params.direction==="horizontal"},isVertical(){return w.params.direction==="vertical"},activeIndex:0,realIndex:0,isBeginning:!0,isEnd:!1,translate:0,previousTranslate:0,progress:0,velocity:0,animating:!1,cssOverflowAdjustment(){return Math.trunc(this.translate/2**23)*2**23},allowSlideNext:w.params.allowSlideNext,allowSlidePrev:w.params.allowSlidePrev,touchEventsData:{isTouched:void 0,isMoved:void 0,allowTouchCallbacks:void 0,touchStartTime:void 0,isScrolling:void 0,currentTranslate:void 0,startTranslate:void 0,allowThresholdMove:void 0,focusableElements:w.params.focusableElements,lastClickTime:0,clickTimeout:void 0,velocities:[],allowMomentumBounce:void 0,startMoving:void 0,pointerId:null,touchId:null},allowClick:!0,allowTouchMove:w.params.allowTouchMove,touches:{startX:0,startY:0,currentX:0,currentY:0,diff:0},imagesToLoad:[],imagesLoaded:0}),w.emit("_swiper"),w.params.init&&w.init(),w}getDirectionLabel(a){return this.isHorizontal()?a:{width:"height","margin-top":"margin-left","margin-bottom ":"margin-right","margin-left":"margin-top","margin-right":"margin-bottom","padding-left":"padding-top","padding-right":"padding-bottom",marginRight:"marginBottom"}[a]}getSlideIndex(a){const{slidesEl:f,params:_}=this,x=elementChildren(f,`.${_.slideClass}, swiper-slide`),w=elementIndex(x[0]);return elementIndex(a)-w}getSlideIndexByData(a){return this.getSlideIndex(this.slides.find(f=>f.getAttribute("data-swiper-slide-index")*1===a))}getSlideIndexWhenGrid(a){return this.grid&&this.params.grid&&this.params.grid.rows>1&&(this.params.grid.fill==="column"?a=Math.floor(a/this.params.grid.rows):this.params.grid.fill==="row"&&(a=a%Math.ceil(this.slides.length/this.params.grid.rows))),a}recalcSlides(){const a=this,{slidesEl:f,params:_}=a;a.slides=elementChildren(f,`.${_.slideClass}, swiper-slide`)}enable(){const a=this;a.enabled||(a.enabled=!0,a.params.grabCursor&&a.setGrabCursor(),a.emit("enable"))}disable(){const a=this;a.enabled&&(a.enabled=!1,a.params.grabCursor&&a.unsetGrabCursor(),a.emit("disable"))}setProgress(a,f){const _=this;a=Math.min(Math.max(a,0),1);const x=_.minTranslate(),E=(_.maxTranslate()-x)*a+x;_.translateTo(E,typeof f>"u"?0:f),_.updateActiveIndex(),_.updateSlidesClasses()}emitContainerClasses(){const a=this;if(!a.params._emitClasses||!a.el)return;const f=a.el.className.split(" ").filter(_=>_.indexOf("swiper")===0||_.indexOf(a.params.containerModifierClass)===0);a.emit("_containerClasses",f.join(" "))}getSlideClasses(a){const f=this;return f.destroyed?"":a.className.split(" ").filter(_=>_.indexOf("swiper-slide")===0||_.indexOf(f.params.slideClass)===0).join(" ")}emitSlidesClasses(){const a=this;if(!a.params._emitClasses||!a.el)return;const f=[];a.slides.forEach(_=>{const x=a.getSlideClasses(_);f.push({slideEl:_,classNames:x}),a.emit("_slideClass",_,x)}),a.emit("_slideClasses",f)}slidesPerViewDynamic(a="current",f=!1){const _=this,{params:x,slides:w,slidesGrid:E,slidesSizesGrid:P,size:C,activeIndex:M}=_;let B=1;if(typeof x.slidesPerView=="number")return x.slidesPerView;if(x.centeredSlides){let z=w[M]?Math.ceil(w[M].swiperSlideSize):0,Y;for(let J=M+1;J<w.length;J+=1)w[J]&&!Y&&(z+=Math.ceil(w[J].swiperSlideSize),B+=1,z>C&&(Y=!0));for(let J=M-1;J>=0;J-=1)w[J]&&!Y&&(z+=w[J].swiperSlideSize,B+=1,z>C&&(Y=!0))}else if(a==="current")for(let z=M+1;z<w.length;z+=1)(f?E[z]+P[z]-E[M]<C:E[z]-E[M]<C)&&(B+=1);else for(let z=M-1;z>=0;z-=1)E[M]-E[z]<C&&(B+=1);return B}update(){const a=this;if(!a||a.destroyed)return;const{snapGrid:f,params:_}=a;_.breakpoints&&a.setBreakpoint(),[...a.el.querySelectorAll('[loading="lazy"]')].forEach(E=>{E.complete&&processLazyPreloader(a,E)}),a.updateSize(),a.updateSlides(),a.updateProgress(),a.updateSlidesClasses();function x(){const E=a.rtlTranslate?a.translate*-1:a.translate,P=Math.min(Math.max(E,a.maxTranslate()),a.minTranslate());a.setTranslate(P),a.updateActiveIndex(),a.updateSlidesClasses()}let w;if(_.freeMode&&_.freeMode.enabled&&!_.cssMode)x(),_.autoHeight&&a.updateAutoHeight();else{if((_.slidesPerView==="auto"||_.slidesPerView>1)&&a.isEnd&&!_.centeredSlides){const E=a.virtual&&_.virtual.enabled?a.virtual.slides:a.slides;w=a.slideTo(E.length-1,0,!1,!0)}else w=a.slideTo(a.activeIndex,0,!1,!0);w||x()}_.watchOverflow&&f!==a.snapGrid&&a.checkOverflow(),a.emit("update")}changeDirection(a,f=!0){const _=this,x=_.params.direction;return a||(a=x==="horizontal"?"vertical":"horizontal"),a===x||a!=="horizontal"&&a!=="vertical"||(_.el.classList.remove(`${_.params.containerModifierClass}${x}`),_.el.classList.add(`${_.params.containerModifierClass}${a}`),_.emitContainerClasses(),_.params.direction=a,_.slides.forEach(w=>{a==="vertical"?w.style.width="":w.style.height=""}),_.emit("changeDirection"),f&&_.update()),_}changeLanguageDirection(a){const f=this;f.rtl&&a==="rtl"||!f.rtl&&a==="ltr"||(f.rtl=a==="rtl",f.rtlTranslate=f.params.direction==="horizontal"&&f.rtl,f.rtl?(f.el.classList.add(`${f.params.containerModifierClass}rtl`),f.el.dir="rtl"):(f.el.classList.remove(`${f.params.containerModifierClass}rtl`),f.el.dir="ltr"),f.update())}mount(a){const f=this;if(f.mounted)return!0;let _=a||f.params.el;if(typeof _=="string"&&(_=document.querySelector(_)),!_)return!1;_.swiper=f,_.parentNode&&_.parentNode.host&&_.parentNode.host.nodeName===f.params.swiperElementNodeName.toUpperCase()&&(f.isElement=!0);const x=()=>`.${(f.params.wrapperClass||"").trim().split(" ").join(".")}`;let E=_&&_.shadowRoot&&_.shadowRoot.querySelector?_.shadowRoot.querySelector(x()):elementChildren(_,x())[0];return!E&&f.params.createElements&&(E=createElement("div",f.params.wrapperClass),_.append(E),elementChildren(_,`.${f.params.slideClass}`).forEach(P=>{E.append(P)})),Object.assign(f,{el:_,wrapperEl:E,slidesEl:f.isElement&&!_.parentNode.host.slideSlots?_.parentNode.host:E,hostEl:f.isElement?_.parentNode.host:_,mounted:!0,rtl:_.dir.toLowerCase()==="rtl"||elementStyle(_,"direction")==="rtl",rtlTranslate:f.params.direction==="horizontal"&&(_.dir.toLowerCase()==="rtl"||elementStyle(_,"direction")==="rtl"),wrongRTL:elementStyle(E,"display")==="-webkit-box"}),!0}init(a){const f=this;if(f.initialized||f.mount(a)===!1)return f;f.emit("beforeInit"),f.params.breakpoints&&f.setBreakpoint(),f.addClasses(),f.updateSize(),f.updateSlides(),f.params.watchOverflow&&f.checkOverflow(),f.params.grabCursor&&f.enabled&&f.setGrabCursor(),f.params.loop&&f.virtual&&f.params.virtual.enabled?f.slideTo(f.params.initialSlide+f.virtual.slidesBefore,0,f.params.runCallbacksOnInit,!1,!0):f.slideTo(f.params.initialSlide,0,f.params.runCallbacksOnInit,!1,!0),f.params.loop&&f.loopCreate(void 0,!0),f.attachEvents();const x=[...f.el.querySelectorAll('[loading="lazy"]')];return f.isElement&&x.push(...f.hostEl.querySelectorAll('[loading="lazy"]')),x.forEach(w=>{w.complete?processLazyPreloader(f,w):w.addEventListener("load",E=>{processLazyPreloader(f,E.target)})}),preload(f),f.initialized=!0,preload(f),f.emit("init"),f.emit("afterInit"),f}destroy(a=!0,f=!0){const _=this,{params:x,el:w,wrapperEl:E,slides:P}=_;return typeof _.params>"u"||_.destroyed||(_.emit("beforeDestroy"),_.initialized=!1,_.detachEvents(),x.loop&&_.loopDestroy(),f&&(_.removeClasses(),w&&typeof w!="string"&&w.removeAttribute("style"),E&&E.removeAttribute("style"),P&&P.length&&P.forEach(C=>{C.classList.remove(x.slideVisibleClass,x.slideFullyVisibleClass,x.slideActiveClass,x.slideNextClass,x.slidePrevClass),C.removeAttribute("style"),C.removeAttribute("data-swiper-slide-index")})),_.emit("destroy"),Object.keys(_.eventsListeners).forEach(C=>{_.off(C)}),a!==!1&&(_.el&&typeof _.el!="string"&&(_.el.swiper=null),deleteProps(_)),_.destroyed=!0),null}static extendDefaults(a){extend$1(extendedDefaults,a)}static get extendedDefaults(){return extendedDefaults}static get defaults(){return defaults}static installModule(a){ie.prototype.__modules__||(ie.prototype.__modules__=[]);const f=ie.prototype.__modules__;typeof a=="function"&&f.indexOf(a)<0&&f.push(a)}static use(a){return Array.isArray(a)?(a.forEach(f=>ie.installModule(f)),ie):(ie.installModule(a),ie)}};Object.keys(prototypes).forEach(e=>{Object.keys(prototypes[e]).forEach(a=>{Swiper$1.prototype[a]=prototypes[e][a]})});Swiper$1.use([Resize,Observer]);const paramsList=["eventsPrefix","injectStyles","injectStylesUrls","modules","init","_direction","oneWayMovement","swiperElementNodeName","touchEventsTarget","initialSlide","_speed","cssMode","updateOnWindowResize","resizeObserver","nested","focusableElements","_enabled","_width","_height","preventInteractionOnTransition","userAgent","url","_edgeSwipeDetection","_edgeSwipeThreshold","_freeMode","_autoHeight","setWrapperSize","virtualTranslate","_effect","breakpoints","breakpointsBase","_spaceBetween","_slidesPerView","maxBackfaceHiddenSlides","_grid","_slidesPerGroup","_slidesPerGroupSkip","_slidesPerGroupAuto","_centeredSlides","_centeredSlidesBounds","_slidesOffsetBefore","_slidesOffsetAfter","normalizeSlideIndex","_centerInsufficientSlides","_snapToSlideEdge","_watchOverflow","roundLengths","touchRatio","touchAngle","simulateTouch","_shortSwipes","_longSwipes","longSwipesRatio","longSwipesMs","_followFinger","allowTouchMove","_threshold","touchMoveStopPropagation","touchStartPreventDefault","touchStartForcePreventDefault","touchReleaseOnEdges","uniqueNavElements","_resistance","_resistanceRatio","_watchSlidesProgress","_grabCursor","preventClicks","preventClicksPropagation","_slideToClickedSlide","_loop","loopAdditionalSlides","loopAddBlankSlides","loopPreventsSliding","_rewind","_allowSlidePrev","_allowSlideNext","_swipeHandler","_noSwiping","noSwipingClass","noSwipingSelector","passiveListeners","containerModifierClass","slideClass","slideActiveClass","slideVisibleClass","slideFullyVisibleClass","slideNextClass","slidePrevClass","slideBlankClass","wrapperClass","lazyPreloaderClass","lazyPreloadPrevNext","runCallbacksOnInit","observer","observeParents","observeSlideChildren","a11y","_autoplay","_controller","coverflowEffect","cubeEffect","fadeEffect","flipEffect","creativeEffect","cardsEffect","hashNavigation","history","keyboard","mousewheel","_navigation","_pagination","parallax","_scrollbar","_thumbs","virtual","zoom","control"];function isObject(e){return typeof e=="object"&&e!==null&&e.constructor&&Object.prototype.toString.call(e).slice(8,-1)==="Object"&&!e.__swiper__}function extend(e,a){const f=["__proto__","constructor","prototype"];Object.keys(a).filter(_=>f.indexOf(_)<0).forEach(_=>{typeof e[_]>"u"?e[_]=a[_]:isObject(a[_])&&isObject(e[_])&&Object.keys(a[_]).length>0?a[_].__swiper__?e[_]=a[_]:extend(e[_],a[_]):e[_]=a[_]})}function needsNavigation(e={}){return e.navigation&&typeof e.navigation.nextEl>"u"&&typeof e.navigation.prevEl>"u"}function needsPagination(e={}){return e.pagination&&typeof e.pagination.el>"u"}function needsScrollbar(e={}){return e.scrollbar&&typeof e.scrollbar.el>"u"}function uniqueClasses(e=""){const a=e.split(" ").map(_=>_.trim()).filter(_=>!!_),f=[];return a.forEach(_=>{f.indexOf(_)<0&&f.push(_)}),f.join(" ")}function wrapperClass(e=""){return e?e.includes("swiper-wrapper")?e:`swiper-wrapper ${e}`:"swiper-wrapper"}function updateSwiper({swiper:e,slides:a,passedParams:f,changedParams:_,nextEl:x,prevEl:w,scrollbarEl:E,paginationEl:P}){const C=_.filter(sn=>sn!=="children"&&sn!=="direction"&&sn!=="wrapperClass"),{params:M,pagination:B,navigation:z,scrollbar:Y,virtual:J,thumbs:X}=e;let en,dn,pn,an,un,fn,mn,Rn;_.includes("thumbs")&&f.thumbs&&f.thumbs.swiper&&!f.thumbs.swiper.destroyed&&M.thumbs&&(!M.thumbs.swiper||M.thumbs.swiper.destroyed)&&(en=!0),_.includes("controller")&&f.controller&&f.controller.control&&M.controller&&!M.controller.control&&(dn=!0),_.includes("pagination")&&f.pagination&&(f.pagination.el||P)&&(M.pagination||M.pagination===!1)&&B&&!B.el&&(pn=!0),_.includes("scrollbar")&&f.scrollbar&&(f.scrollbar.el||E)&&(M.scrollbar||M.scrollbar===!1)&&Y&&!Y.el&&(an=!0),_.includes("navigation")&&f.navigation&&(f.navigation.prevEl||w)&&(f.navigation.nextEl||x)&&(M.navigation||M.navigation===!1)&&z&&!z.prevEl&&!z.nextEl&&(un=!0);const An=sn=>{e[sn]&&(e[sn].destroy(),sn==="navigation"?(e.isElement&&(e[sn].prevEl.remove(),e[sn].nextEl.remove()),M[sn].prevEl=void 0,M[sn].nextEl=void 0,e[sn].prevEl=void 0,e[sn].nextEl=void 0):(e.isElement&&e[sn].el.remove(),M[sn].el=void 0,e[sn].el=void 0))};_.includes("loop")&&e.isElement&&(M.loop&&!f.loop?fn=!0:!M.loop&&f.loop?mn=!0:Rn=!0),C.forEach(sn=>{if(isObject(M[sn])&&isObject(f[sn]))Object.assign(M[sn],f[sn]),(sn==="navigation"||sn==="pagination"||sn==="scrollbar")&&"enabled"in f[sn]&&!f[sn].enabled&&An(sn);else{const wn=f[sn];(wn===!0||wn===!1)&&(sn==="navigation"||sn==="pagination"||sn==="scrollbar")?wn===!1&&An(sn):M[sn]=f[sn]}}),C.includes("controller")&&!dn&&e.controller&&e.controller.control&&M.controller&&M.controller.control&&(e.controller.control=M.controller.control),_.includes("children")&&a&&J&&M.virtual.enabled?(J.slides=a,J.update(!0)):_.includes("virtual")&&J&&M.virtual.enabled&&(a&&(J.slides=a),J.update(!0)),_.includes("children")&&a&&M.loop&&(Rn=!0),en&&X.init()&&X.update(!0),dn&&(e.controller.control=M.controller.control),pn&&(e.isElement&&(!P||typeof P=="string")&&(P=document.createElement("div"),P.classList.add("swiper-pagination"),P.part.add("pagination"),e.el.appendChild(P)),P&&(M.pagination.el=P),B.init(),B.render(),B.update()),an&&(e.isElement&&(!E||typeof E=="string")&&(E=document.createElement("div"),E.classList.add("swiper-scrollbar"),E.part.add("scrollbar"),e.el.appendChild(E)),E&&(M.scrollbar.el=E),Y.init(),Y.updateSize(),Y.setTranslate()),un&&(e.isElement&&((!x||typeof x=="string")&&(x=document.createElement("div"),x.classList.add("swiper-button-next"),setInnerHTML(x,e.navigation.arrowSvg),x.part.add("button-next"),e.el.appendChild(x)),(!w||typeof w=="string")&&(w=document.createElement("div"),w.classList.add("swiper-button-prev"),setInnerHTML(w,e.navigation.arrowSvg),w.part.add("button-prev"),e.el.appendChild(w))),x&&(M.navigation.nextEl=x),w&&(M.navigation.prevEl=w),z.init(),z.update()),_.includes("allowSlideNext")&&(e.allowSlideNext=f.allowSlideNext),_.includes("allowSlidePrev")&&(e.allowSlidePrev=f.allowSlidePrev),_.includes("direction")&&e.changeDirection(f.direction,!1),(fn||Rn)&&e.loopDestroy(),(mn||Rn)&&e.loopCreate(),e.update()}function getParams(e={},a=!0){const f={on:{}},_={},x={};extend(f,defaults),f._emitClasses=!0,f.init=!1;const w={},E=paramsList.map(C=>C.replace(/_/,"")),P=Object.assign({},e);return Object.keys(P).forEach(C=>{typeof e[C]>"u"||(E.indexOf(C)>=0?isObject(e[C])?(f[C]={},x[C]={},extend(f[C],e[C]),extend(x[C],e[C])):(f[C]=e[C],x[C]=e[C]):C.search(/on[A-Z]/)===0&&typeof e[C]=="function"?a?_[`${C[2].toLowerCase()}${C.substr(3)}`]=e[C]:f.on[`${C[2].toLowerCase()}${C.substr(3)}`]=e[C]:w[C]=e[C])}),["navigation","pagination","scrollbar"].forEach(C=>{f[C]===!0&&(f[C]={}),f[C]===!1&&delete f[C]}),{params:f,passedParams:x,rest:w,events:_}}function mountSwiper({el:e,nextEl:a,prevEl:f,paginationEl:_,scrollbarEl:x,swiper:w},E){needsNavigation(E)&&a&&f&&(w.params.navigation.nextEl=a,w.originalParams.navigation.nextEl=a,w.params.navigation.prevEl=f,w.originalParams.navigation.prevEl=f),needsPagination(E)&&_&&(w.params.pagination.el=_,w.originalParams.pagination.el=_),needsScrollbar(E)&&x&&(w.params.scrollbar.el=x,w.originalParams.scrollbar.el=x),w.init(e)}function getChangedParams(e,a,f,_,x){const w=[];if(!a)return w;const E=C=>{w.indexOf(C)<0&&w.push(C)};if(f&&_){const C=_.map(x),M=f.map(x);C.join("")!==M.join("")&&E("children"),_.length!==f.length&&E("children")}return paramsList.filter(C=>C[0]==="_").map(C=>C.replace(/_/,"")).forEach(C=>{if(C in e&&C in a)if(isObject(e[C])&&isObject(a[C])){const M=Object.keys(e[C]),B=Object.keys(a[C]);M.length!==B.length?E(C):(M.forEach(z=>{e[C][z]!==a[C][z]&&E(C)}),B.forEach(z=>{e[C][z]!==a[C][z]&&E(C)}))}else e[C]!==a[C]&&E(C)}),w}const updateOnVirtualData=e=>{!e||e.destroyed||!e.params.virtual||e.params.virtual&&!e.params.virtual.enabled||(e.updateSlides(),e.updateProgress(),e.updateSlidesClasses(),e.emit("_virtualUpdated"),e.parallax&&e.params.parallax&&e.params.parallax.enabled&&e.parallax.setTranslate())};function getChildren(e={},a,f){const _=[],x={"container-start":[],"container-end":[],"wrapper-start":[],"wrapper-end":[]},w=(E,P)=>{Array.isArray(E)&&E.forEach(C=>{const M=typeof C.type=="symbol";P==="default"&&(P="container-end"),M&&C.children?w(C.children,P):C.type&&(C.type.name==="SwiperSlide"||C.type.name==="AsyncComponentWrapper")||C.componentOptions&&C.componentOptions.tag==="SwiperSlide"?_.push(C):x[P]&&x[P].push(C)})};return Object.keys(e).forEach(E=>{if(typeof e[E]!="function")return;const P=e[E]();w(P,E)}),f.value=a.value,a.value=_,{slides:_,slots:x}}function renderVirtual(e,a,f){if(!f)return null;const _=B=>{let z=B;return B<0?z=a.length+B:z>=a.length&&(z=z-a.length),z},x=e.value.isHorizontal()?{[e.value.rtlTranslate?"right":"left"]:`${f.offset}px`}:{top:`${f.offset}px`},{from:w,to:E}=f,P=e.value.params.loop?-a.length:0,C=e.value.params.loop?a.length*2:a.length,M=[];for(let B=P;B<C;B+=1)B>=w&&B<=E&&M.length<a.length&&M.push(a[_(B)]);return M.map(B=>{if(B.props||(B.props={}),B.props.style||(B.props.style={}),B.props.swiperRef=e,B.props.style=x,B.type)return h(B.type,{...B.props},B.children);if(B.componentOptions)return h(B.componentOptions.Ctor,{...B.props},B.componentOptions.children)})}const Swiper={name:"Swiper",props:{tag:{type:String,default:"div"},wrapperTag:{type:String,default:"div"},modules:{type:Array,default:void 0},init:{type:Boolean,default:void 0},direction:{type:String,default:void 0},oneWayMovement:{type:Boolean,default:void 0},swiperElementNodeName:{type:String,default:"SWIPER-CONTAINER"},touchEventsTarget:{type:String,default:void 0},initialSlide:{type:Number,default:void 0},speed:{type:Number,default:void 0},cssMode:{type:Boolean,default:void 0},updateOnWindowResize:{type:Boolean,default:void 0},resizeObserver:{type:Boolean,default:void 0},nested:{type:Boolean,default:void 0},focusableElements:{type:String,default:void 0},width:{type:Number,default:void 0},height:{type:Number,default:void 0},preventInteractionOnTransition:{type:Boolean,default:void 0},userAgent:{type:String,default:void 0},url:{type:String,default:void 0},edgeSwipeDetection:{type:[Boolean,String],default:void 0},edgeSwipeThreshold:{type:Number,default:void 0},autoHeight:{type:Boolean,default:void 0},setWrapperSize:{type:Boolean,default:void 0},virtualTranslate:{type:Boolean,default:void 0},effect:{type:String,default:void 0},breakpoints:{type:Object,default:void 0},breakpointsBase:{type:String,default:void 0},spaceBetween:{type:[Number,String],default:void 0},slidesPerView:{type:[Number,String],default:void 0},maxBackfaceHiddenSlides:{type:Number,default:void 0},slidesPerGroup:{type:Number,default:void 0},slidesPerGroupSkip:{type:Number,default:void 0},slidesPerGroupAuto:{type:Boolean,default:void 0},centeredSlides:{type:Boolean,default:void 0},centeredSlidesBounds:{type:Boolean,default:void 0},slidesOffsetBefore:{type:Number,default:void 0},slidesOffsetAfter:{type:Number,default:void 0},normalizeSlideIndex:{type:Boolean,default:void 0},centerInsufficientSlides:{type:Boolean,default:void 0},watchOverflow:{type:Boolean,default:void 0},roundLengths:{type:Boolean,default:void 0},touchRatio:{type:Number,default:void 0},touchAngle:{type:Number,default:void 0},simulateTouch:{type:Boolean,default:void 0},shortSwipes:{type:Boolean,default:void 0},longSwipes:{type:Boolean,default:void 0},longSwipesRatio:{type:Number,default:void 0},longSwipesMs:{type:Number,default:void 0},followFinger:{type:Boolean,default:void 0},allowTouchMove:{type:Boolean,default:void 0},threshold:{type:Number,default:void 0},touchMoveStopPropagation:{type:Boolean,default:void 0},touchStartPreventDefault:{type:Boolean,default:void 0},touchStartForcePreventDefault:{type:Boolean,default:void 0},touchReleaseOnEdges:{type:Boolean,default:void 0},uniqueNavElements:{type:Boolean,default:void 0},resistance:{type:Boolean,default:void 0},resistanceRatio:{type:Number,default:void 0},watchSlidesProgress:{type:Boolean,default:void 0},grabCursor:{type:Boolean,default:void 0},preventClicks:{type:Boolean,default:void 0},preventClicksPropagation:{type:Boolean,default:void 0},slideToClickedSlide:{type:Boolean,default:void 0},loop:{type:Boolean,default:void 0},loopedSlides:{type:Number,default:void 0},loopPreventsSliding:{type:Boolean,default:void 0},loopAdditionalSlides:{type:Number,default:void 0},loopAddBlankSlides:{type:Boolean,default:void 0},rewind:{type:Boolean,default:void 0},allowSlidePrev:{type:Boolean,default:void 0},allowSlideNext:{type:Boolean,default:void 0},swipeHandler:{type:Boolean,default:void 0},noSwiping:{type:Boolean,default:void 0},noSwipingClass:{type:String,default:void 0},noSwipingSelector:{type:String,default:void 0},passiveListeners:{type:Boolean,default:void 0},containerModifierClass:{type:String,default:void 0},slideClass:{type:String,default:void 0},slideActiveClass:{type:String,default:void 0},slideVisibleClass:{type:String,default:void 0},slideFullyVisibleClass:{type:String,default:void 0},slideBlankClass:{type:String,default:void 0},slideNextClass:{type:String,default:void 0},slidePrevClass:{type:String,default:void 0},wrapperClass:{type:String,default:void 0},lazyPreloaderClass:{type:String,default:void 0},lazyPreloadPrevNext:{type:Number,default:void 0},runCallbacksOnInit:{type:Boolean,default:void 0},observer:{type:Boolean,default:void 0},observeParents:{type:Boolean,default:void 0},observeSlideChildren:{type:Boolean,default:void 0},a11y:{type:[Boolean,Object],default:void 0},autoplay:{type:[Boolean,Object],default:void 0},controller:{type:Object,default:void 0},coverflowEffect:{type:Object,default:void 0},cubeEffect:{type:Object,default:void 0},fadeEffect:{type:Object,default:void 0},flipEffect:{type:Object,default:void 0},creativeEffect:{type:Object,default:void 0},cardsEffect:{type:Object,default:void 0},hashNavigation:{type:[Boolean,Object],default:void 0},history:{type:[Boolean,Object],default:void 0},keyboard:{type:[Boolean,Object],default:void 0},mousewheel:{type:[Boolean,Object],default:void 0},navigation:{type:[Boolean,Object],default:void 0},pagination:{type:[Boolean,Object],default:void 0},parallax:{type:[Boolean,Object],default:void 0},scrollbar:{type:[Boolean,Object],default:void 0},thumbs:{type:Object,default:void 0},virtual:{type:[Boolean,Object],default:void 0},zoom:{type:[Boolean,Object],default:void 0},grid:{type:[Object],default:void 0},freeMode:{type:[Boolean,Object],default:void 0},enabled:{type:Boolean,default:void 0}},emits:["_beforeBreakpoint","_containerClasses","_slideClass","_slideClasses","_swiper","_freeModeNoMomentumRelease","_virtualUpdated","activeIndexChange","afterInit","autoplay","autoplayStart","autoplayStop","autoplayPause","autoplayResume","autoplayTimeLeft","beforeDestroy","beforeInit","beforeLoopFix","beforeResize","beforeSlideChangeStart","beforeTransitionStart","breakpoint","changeDirection","click","disable","doubleTap","doubleClick","destroy","enable","fromEdge","hashChange","hashSet","init","keyPress","lock","loopFix","momentumBounce","navigationHide","navigationShow","navigationPrev","navigationNext","observerUpdate","orientationchange","paginationHide","paginationRender","paginationShow","paginationUpdate","progress","reachBeginning","reachEnd","realIndexChange","resize","scroll","scrollbarDragEnd","scrollbarDragMove","scrollbarDragStart","setTransition","setTranslate","slidesUpdated","slideChange","slideChangeTransitionEnd","slideChangeTransitionStart","slideNextTransitionEnd","slideNextTransitionStart","slidePrevTransitionEnd","slidePrevTransitionStart","slideResetTransitionStart","slideResetTransitionEnd","sliderMove","sliderFirstMove","slidesLengthChange","slidesGridLengthChange","snapGridLengthChange","snapIndexChange","swiper","tap","toEdge","touchEnd","touchMove","touchMoveOpposite","touchStart","transitionEnd","transitionStart","unlock","update","virtualUpdate","zoomChange"],setup(e,{slots:a,emit:f}){const{tag:_,wrapperTag:x}=e,w=ref("swiper"),E=ref(null),P=ref(!1),C=ref(!1),M=ref(null),B=ref(null),z=ref(null),Y={value:[]},J={value:[]},X=ref(null),en=ref(null),dn=ref(null),pn=ref(null),{params:an,passedParams:un}=getParams(e,!1);getChildren(a,Y,J),z.value=un,J.value=Y.value;const fn=()=>{getChildren(a,Y,J),P.value=!0};an.onAny=(An,...sn)=>{f(An,...sn)},Object.assign(an.on,{_beforeBreakpoint:fn,_containerClasses(An,sn){w.value=sn}});const mn={...an};if(delete mn.wrapperClass,B.value=new Swiper$1(mn),B.value.virtual&&B.value.params.virtual.enabled){B.value.virtual.slides=Y.value;const An={cache:!1,slides:Y.value,renderExternal:sn=>{E.value=sn},renderExternalUpdate:!1};extend(B.value.params.virtual,An),extend(B.value.originalParams.virtual,An)}onUpdated(()=>{!C.value&&B.value&&(B.value.emitSlidesClasses(),C.value=!0);const{passedParams:An}=getParams(e,!1),sn=getChangedParams(An,z.value,Y.value,J.value,wn=>wn.props&&wn.props.key);z.value=An,(sn.length||P.value)&&B.value&&!B.value.destroyed&&updateSwiper({swiper:B.value,slides:Y.value,passedParams:An,changedParams:sn,nextEl:X.value,prevEl:en.value,scrollbarEl:pn.value,paginationEl:dn.value}),P.value=!1}),provide("swiper",B),watch(E,()=>{nextTick$1(()=>{updateOnVirtualData(B.value)})}),onMounted(()=>{M.value&&(mountSwiper({el:M.value,nextEl:X.value,prevEl:en.value,paginationEl:dn.value,scrollbarEl:pn.value,swiper:B.value},an),f("swiper",B.value))}),onBeforeUnmount(()=>{B.value&&!B.value.destroyed&&B.value.destroy(!0,!1)});function Rn(An){return an.virtual?renderVirtual(B,An,E.value):(An.forEach((sn,wn)=>{sn.props||(sn.props={}),sn.props.swiperRef=B,sn.props.swiperSlideIndex=wn}),An)}return()=>{const{slides:An,slots:sn}=getChildren(a,Y,J);return h(_,{ref:M,class:uniqueClasses(w.value)},[sn["container-start"],h(x,{class:wrapperClass(an.wrapperClass)},[sn["wrapper-start"],Rn(An),sn["wrapper-end"]]),needsNavigation(e)&&[h("div",{ref:en,class:"swiper-button-prev"}),h("div",{ref:X,class:"swiper-button-next"})],needsScrollbar(e)&&h("div",{ref:pn,class:"swiper-scrollbar"}),needsPagination(e)&&h("div",{ref:dn,class:"swiper-pagination"}),sn["container-end"]])}}},SwiperSlide={name:"SwiperSlide",props:{tag:{type:String,default:"div"},swiperRef:{type:Object,required:!1},swiperSlideIndex:{type:Number,default:void 0,required:!1},zoom:{type:Boolean,default:void 0,required:!1},lazy:{type:Boolean,default:!1,required:!1},virtualIndex:{type:[String,Number],default:void 0}},setup(e,{slots:a}){let f=!1;const{swiperRef:_}=e,x=ref(null),w=ref("swiper-slide"),E=ref(!1);function P(B,z,Y){z===x.value&&(w.value=Y)}onMounted(()=>{!_||!_.value||(_.value.on("_slideClass",P),f=!0)}),onBeforeUpdate(()=>{f||!_||!_.value||(_.value.on("_slideClass",P),f=!0)}),onUpdated(()=>{!x.value||!_||!_.value||(typeof e.swiperSlideIndex<"u"&&(x.value.swiperSlideIndex=e.swiperSlideIndex),_.value.destroyed&&w.value!=="swiper-slide"&&(w.value="swiper-slide"))}),onBeforeUnmount(()=>{!_||!_.value||_.value.off("_slideClass",P)});const C=computed(()=>({isActive:w.value.indexOf("swiper-slide-active")>=0,isVisible:w.value.indexOf("swiper-slide-visible")>=0,isPrev:w.value.indexOf("swiper-slide-prev")>=0,isNext:w.value.indexOf("swiper-slide-next")>=0}));provide("swiperSlide",C);const M=()=>{E.value=!0};return()=>h(e.tag,{class:uniqueClasses(`${w.value}`),ref:x,"data-swiper-slide-index":typeof e.virtualIndex>"u"&&_&&_.value&&_.value.params.loop?e.swiperSlideIndex:e.virtualIndex,onLoadCapture:M},e.zoom?h("div",{class:"swiper-zoom-container","data-swiper-zoom":typeof e.zoom=="number"?e.zoom:void 0},[a.default&&a.default(C.value),e.lazy&&!E.value&&h("div",{class:"swiper-lazy-preloader",onVnodeMounted:B=>{B.el&&(B.el.lazyPreloaderManaged=!0)}})]):[a.default&&a.default(C.value),e.lazy&&!E.value&&h("div",{class:"swiper-lazy-preloader",onVnodeMounted:B=>{B.el&&(B.el.lazyPreloaderManaged=!0)}})])}};function Autoplay({swiper:e,extendParams:a,on:f,emit:_,params:x}){e.autoplay={running:!1,paused:!1,timeLeft:0},a({autoplay:{enabled:!1,delay:3e3,waitForTransition:!0,disableOnInteraction:!1,stopOnLastSlide:!1,reverseDirection:!1,pauseOnMouseEnter:!1}});let w,E,P=x&&x.autoplay?x.autoplay.delay:3e3,C=x&&x.autoplay?x.autoplay.delay:3e3,M,B=new Date().getTime(),z,Y,J,X,en,dn;function pn(Mn){!e||e.destroyed||!e.wrapperEl||Mn.target===e.wrapperEl&&(e.wrapperEl.removeEventListener("transitionend",pn),!(dn||Mn.detail&&Mn.detail.bySwiperTouchMove)&&wn())}const an=()=>{if(e.destroyed||!e.autoplay.running)return;e.autoplay.paused?z=!0:z&&(C=M,z=!1);const Mn=e.autoplay.paused?M:B+C-new Date().getTime();e.autoplay.timeLeft=Mn,_("autoplayTimeLeft",Mn,Mn/P),E=requestAnimationFrame(()=>{an()})},un=()=>{let Mn;return e.virtual&&e.params.virtual.enabled?Mn=e.slides.find(Gn=>Gn.classList.contains("swiper-slide-active")):Mn=e.slides[e.activeIndex],Mn?parseInt(Mn.getAttribute("data-swiper-autoplay"),10):void 0},fn=()=>{let Mn=e.params.autoplay.delay;const _n=un();return!Number.isNaN(_n)&&_n>0&&(Mn=_n),Mn},mn=Mn=>{if(e.destroyed||!e.autoplay.running)return;cancelAnimationFrame(E),an();let _n=Mn;typeof _n>"u"&&(_n=fn(),P=_n,C=_n),M=_n;const Gn=e.params.speed,Xn=()=>{!e||e.destroyed||(e.params.autoplay.reverseDirection?!e.isBeginning||e.params.loop||e.params.rewind?(e.slidePrev(Gn,!0,!0),_("autoplay")):e.params.autoplay.stopOnLastSlide||(e.slideTo(e.slides.length-1,Gn,!0,!0),_("autoplay")):!e.isEnd||e.params.loop||e.params.rewind?(e.slideNext(Gn,!0,!0),_("autoplay")):e.params.autoplay.stopOnLastSlide||(e.slideTo(0,Gn,!0,!0),_("autoplay")),e.params.cssMode&&(B=new Date().getTime(),requestAnimationFrame(()=>{mn()})))};return _n>0?(clearTimeout(w),w=setTimeout(()=>{Xn()},_n)):requestAnimationFrame(()=>{Xn()}),_n},Rn=()=>{B=new Date().getTime(),e.autoplay.running=!0,mn(),_("autoplayStart")},An=()=>{e.autoplay.running=!1,clearTimeout(w),cancelAnimationFrame(E),_("autoplayStop")},sn=(Mn,_n)=>{if(e.destroyed||!e.autoplay.running)return;clearTimeout(w),Mn||(en=!0);const Gn=()=>{_("autoplayPause"),e.params.autoplay.waitForTransition?e.wrapperEl.addEventListener("transitionend",pn):wn()};if(e.autoplay.paused=!0,_n){Gn();return}M=(M||e.params.autoplay.delay)-(new Date().getTime()-B),!(e.isEnd&&M<0&&!e.params.loop)&&(M<0&&(M=0),Gn())},wn=()=>{e.isEnd&&M<0&&!e.params.loop||e.destroyed||!e.autoplay.running||(B=new Date().getTime(),en?(en=!1,mn(M)):mn(),e.autoplay.paused=!1,_("autoplayResume"))},Tn=()=>{if(e.destroyed||!e.autoplay.running)return;const Mn=getDocument();Mn.visibilityState==="hidden"&&(en=!0,sn(!0)),Mn.visibilityState==="visible"&&wn()},gn=Mn=>{Mn.pointerType==="mouse"&&(en=!0,dn=!0,!(e.animating||e.autoplay.paused)&&sn(!0))},cn=Mn=>{Mn.pointerType==="mouse"&&(dn=!1,e.autoplay.paused&&wn())},On=()=>{e.params.autoplay.pauseOnMouseEnter&&(e.el.addEventListener("pointerenter",gn),e.el.addEventListener("pointerleave",cn))},En=()=>{e.el&&typeof e.el!="string"&&(e.el.removeEventListener("pointerenter",gn),e.el.removeEventListener("pointerleave",cn))},Ln=()=>{getDocument().addEventListener("visibilitychange",Tn)},qn=()=>{getDocument().removeEventListener("visibilitychange",Tn)};f("init",()=>{e.params.autoplay.enabled&&(On(),Ln(),Rn())}),f("destroy",()=>{En(),qn(),e.autoplay.running&&An()}),f("_freeModeStaticRelease",()=>{(J||en)&&wn()}),f("_freeModeNoMomentumRelease",()=>{e.params.autoplay.disableOnInteraction?An():sn(!0,!0)}),f("beforeTransitionStart",(Mn,_n,Gn)=>{e.destroyed||!e.autoplay.running||(Gn||!e.params.autoplay.disableOnInteraction?sn(!0,!0):An())}),f("sliderFirstMove",()=>{if(!(e.destroyed||!e.autoplay.running)){if(e.params.autoplay.disableOnInteraction){An();return}Y=!0,J=!1,en=!1,X=setTimeout(()=>{en=!0,J=!0,sn(!0)},200)}}),f("touchEnd",()=>{if(!(e.destroyed||!e.autoplay.running||!Y)){if(clearTimeout(X),clearTimeout(w),e.params.autoplay.disableOnInteraction){J=!1,Y=!1;return}J&&e.params.cssMode&&wn(),J=!1,Y=!1}}),f("slideChange",()=>{e.destroyed||!e.autoplay.running||e.autoplay.paused&&(M=fn(),P=fn())}),Object.assign(e.autoplay,{start:Rn,stop:An,pause:sn,resume:wn})}function effectInit(e){const{effect:a,swiper:f,on:_,setTranslate:x,setTransition:w,overwriteParams:E,perspective:P,recreateShadows:C,getEffectParams:M}=e;_("beforeInit",()=>{if(f.params.effect!==a)return;f.classNames.push(`${f.params.containerModifierClass}${a}`),P&&P()&&f.classNames.push(`${f.params.containerModifierClass}3d`);const z=E?E():{};Object.assign(f.params,z),Object.assign(f.originalParams,z)}),_("setTranslate _virtualUpdated",()=>{f.params.effect===a&&x()}),_("setTransition",(z,Y)=>{f.params.effect===a&&w(Y)}),_("transitionEnd",()=>{if(f.params.effect===a&&C){if(!M||!M().slideShadows)return;f.slides.forEach(z=>{z.querySelectorAll(".swiper-slide-shadow-top, .swiper-slide-shadow-right, .swiper-slide-shadow-bottom, .swiper-slide-shadow-left").forEach(Y=>Y.remove())}),C()}});let B;_("virtualUpdate",()=>{f.params.effect===a&&(f.slides.length||(B=!0),requestAnimationFrame(()=>{B&&f.slides&&f.slides.length&&(x(),B=!1)}))})}function effectTarget(e,a){const f=getSlideTransformEl(a);return f!==a&&(f.style.backfaceVisibility="hidden",f.style["-webkit-backface-visibility"]="hidden"),f}function effectVirtualTransitionEnd({swiper:e,duration:a,transformElements:f,allSlides:_}){const{activeIndex:x}=e;if(e.params.virtualTranslate&&a!==0){let w=!1,E;E=f,E.forEach(P=>{elementTransitionEnd(P,()=>{if(w||!e||e.destroyed)return;w=!0,e.animating=!1;const C=new window.CustomEvent("transitionend",{bubbles:!0,cancelable:!0});e.wrapperEl.dispatchEvent(C)})})}}function EffectFade({swiper:e,extendParams:a,on:f}){a({fadeEffect:{crossFade:!1}}),effectInit({effect:"fade",swiper:e,on:f,setTranslate:()=>{const{slides:w}=e,E=e.params.fadeEffect;for(let P=0;P<w.length;P+=1){const C=e.slides[P];let B=-C.swiperSlideOffset;e.params.virtualTranslate||(B-=e.translate);let z=0;e.isHorizontal()||(z=B,B=0);const Y=e.params.fadeEffect.crossFade?Math.max(1-Math.abs(C.progress),0):1+Math.min(Math.max(C.progress,-1),0),J=effectTarget(E,C);J.style.opacity=Y,J.style.transform=`translate3d(${B}px, ${z}px, 0px)`}},setTransition:w=>{const E=e.slides.map(P=>getSlideTransformEl(P));E.forEach(P=>{P.style.transitionDuration=`${w}ms`}),effectVirtualTransitionEnd({swiper:e,duration:w,transformElements:E,allSlides:!0})},overwriteParams:()=>({slidesPerView:1,slidesPerGroup:1,watchSlidesProgress:!0,spaceBetween:0,virtualTranslate:!e.params.cssMode})})}const _hoisted_1={class:"hidden lg:block absolute bottom-0 z-10"},_hoisted_2={class:"flex items-center m-5"},_hoisted_3={class:"pl-4"},_hoisted_4={class:"w-32 mt-1"},_hoisted_5={class:"mt-1"},_sfc_main$1={__name:"BlogCarousel",setup(e){const a=useRoute(),f=[Autoplay,EffectFade],_=ref(!1);return watch(()=>a.name,x=>{x==="about"?_.value=!0:_.value=!1},{immediate:!0}),(x,w)=>{const E=resolveComponent("router-link");return openBlock(),createBlock(unref(Swiper),{effect:"fade",modules:f,speed:2500,autoplay:{delay:5e3},class:"relative h-75 overflow-hidden"},{default:withCtx(()=>[w[8]||(w[8]=createBaseVNode("div",{class:"absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-1 w-full"},[createBaseVNode("div",{class:"text-center"},[createBaseVNode("p",{class:"font-bold text-xl md:text-3xl text-white text-shadow-md"},"Code, Learn, Grow"),createBaseVNode("div",{class:"mx-auto w-20 h-1 bg-emerald-700 rounded shadow-md my-1"}),createBaseVNode("p",{class:"text-sm sm:text-lg text-white text-shadow-md"},"Every line of code is a step forward")])],-1)),createBaseVNode("div",_hoisted_1,[createBaseVNode("div",_hoisted_2,[_.value?(openBlock(),createBlock(E,{key:0,to:"/",class:"overlay-list group relative block w-26 h-26 rounded-full overflow-hidden border-3 border-white"},{default:withCtx(()=>[...w[0]||(w[0]=[createBaseVNode("img",{class:"scale-600 -translate-y-10",src:_imports_0,alt:"黃俊傑的個人大頭照"},null,-1)])]),_:1})):(openBlock(),createBlock(E,{key:1,to:"/about",class:"overlay-about group relative block w-26 h-26 rounded-full overflow-hidden border-3 border-white"},{default:withCtx(()=>[...w[1]||(w[1]=[createBaseVNode("img",{class:"scale-600 -translate-y-10",src:_imports_0,alt:"黃俊傑的個人大頭照"},null,-1)])]),_:1})),createBaseVNode("div",_hoisted_3,[w[4]||(w[4]=createBaseVNode("h3",{class:"text-white text-2xl text-shadow-lg text-nowrap"},[createTextVNode("黃俊傑 "),createBaseVNode("span",{class:"text-white text-xs text-shadow-lg text-nowrap"},"(Jack Huang)")],-1)),createBaseVNode("ul",_hoisted_4,[createBaseVNode("li",_hoisted_5,[createVNode(E,{to:"/project",class:"group relative overflow-hidden btn-fill-slide block text-sm bg-white/80 text-center py-1 px-8 rounded hover:text-white z-10"},{default:withCtx(()=>[...w[2]||(w[2]=[createTextVNode("作品集 ",-1)])]),_:1})]),w[3]||(w[3]=createBaseVNode("ul",{class:"flex justify-between mt-1"},[createBaseVNode("li",{class:"mt-1"},[createBaseVNode("a",{class:"group relative overflow-hidden btn-fill-slide block text-sm bg-white/80 text-center w-7 rounded hover:text-white z-10",href:"https://line.me/ti/p/yTrfJgiVIC",target:"_blank"},[createBaseVNode("img",{src:_imports_1,alt:"黃俊傑的個人Line頁面"})])]),createBaseVNode("li",{class:"mt-1"},[createBaseVNode("a",{class:"group relative overflow-hidden btn-fill-slide block text-sm bg-white/80 text-center w-7 rounded hover:text-white z-10",href:"https://github.com/jack842248?tab=repositories",target:"_blank"},[createBaseVNode("img",{src:_imports_2,alt:"黃俊傑的個人Github頁面"})])]),createBaseVNode("li",{class:"mt-1"},[createBaseVNode("a",{class:"group relative overflow-hidden btn-fill-slide block text-sm bg-white/80 text-center w-7 rounded hover:text-white z-10",href:"https://codepen.io/jack842248/pens/popular",target:"_blank"},[createBaseVNode("img",{src:_imports_3,alt:"黃俊傑的個人Codepen頁面"})])]),createBaseVNode("li",{class:"mt-1"},[createBaseVNode("a",{class:"group relative overflow-hidden btn-fill-slide block text-sm bg-white/80 text-center w-7 rounded hover:text-white z-10",href:"https://www.instagram.com/jack842248/",target:"_blank"},[createBaseVNode("img",{src:_imports_4,alt:"黃俊傑的個人Instagram頁面"})])])],-1))])])])]),createVNode(unref(SwiperSlide),null,{default:withCtx(()=>[...w[5]||(w[5]=[createBaseVNode("img",{src:_imports_5,alt:"星空照"},null,-1)])]),_:1}),createVNode(unref(SwiperSlide),null,{default:withCtx(()=>[...w[6]||(w[6]=[createBaseVNode("img",{src:_imports_6,alt:"特寫葉子水滴照"},null,-1)])]),_:1}),createVNode(unref(SwiperSlide),null,{default:withCtx(()=>[...w[7]||(w[7]=[createBaseVNode("img",{src:_imports_7,alt:"絢藍星空照"},null,-1)])]),_:1})]),_:1})}}},_sfc_main={__name:"App",setup(e){const a=useRoute(),f=ref(!1),_=()=>{f.value=!f.value};watch(()=>a.fullPath,()=>{a.name!=="list"&&(f.value=!1)});const x=window.matchMedia("(min-width: 1024px)"),w=E=>{E.matches&&(f.value=!1)};return onMounted(()=>{x.addEventListener("change",w)}),onBeforeUnmount(()=>{x.removeEventListener("change",w)}),(E,P)=>{const C=resolveComponent("router-view");return openBlock(),createElementBlock(Fragment,null,[createBaseVNode("header",null,[createVNode(_sfc_main$3),unref(a).meta.showCarousel?(openBlock(),createBlock(_sfc_main$1,{key:0})):createCommentVNode("",!0)]),createBaseVNode("main",{class:normalizeClass(unref(a).meta.showSidebar?"sticky top-0":"relative")},[unref(a).meta.showSidebar?(openBlock(),createElementBlock("button",{key:0,onClick:P[0]||(P[0]=M=>_()),type:"button",class:"lg:hidden absolute bg-emerald-700 text-neutral-100 text-nen -top-8 p-1 px-2 z-1"},[f.value?(openBlock(),createBlock(unref(render$1),{key:1,class:"size-6"})):(openBlock(),createBlock(unref(render),{key:0,class:"size-6"}))])):createCommentVNode("",!0),unref(a).meta.showSidebar?(openBlock(),createBlock(_sfc_main$2,{key:1,onShowResults:P[1]||(P[1]=M=>f.value=!1),class:normalizeClass({show:f.value})},null,8,["class"])):createCommentVNode("",!0),createVNode(C,{class:normalizeClass(f.value?"hidden":"")},{default:withCtx(({Component:M})=>[createVNode(Transition,{name:"fade",mode:"out-in"},{default:withCtx(()=>[(openBlock(),createBlock(resolveDynamicComponent(M),{key:unref(a).fullPath}))]),_:2},1024)]),_:1},8,["class"])],2)],64)}}};var aos$1={exports:{}},aos=aos$1.exports,hasRequiredAos;function requireAos(){return hasRequiredAos||(hasRequiredAos=1,(function(e,a){(function(f,_){e.exports=_()})(aos,function(){return(function(f){function _(w){if(x[w])return x[w].exports;var E=x[w]={exports:{},id:w,loaded:!1};return f[w].call(E.exports,E,E.exports,_),E.loaded=!0,E.exports}var x={};return _.m=f,_.c=x,_.p="dist/",_(0)})([function(f,_,x){function w(En){return En&&En.__esModule?En:{default:En}}var E=Object.assign||function(En){for(var Ln=1;Ln<arguments.length;Ln++){var qn=arguments[Ln];for(var Mn in qn)Object.prototype.hasOwnProperty.call(qn,Mn)&&(En[Mn]=qn[Mn])}return En},P=x(1),C=(w(P),x(6)),M=w(C),B=x(7),z=w(B),Y=x(8),J=w(Y),X=x(9),en=w(X),dn=x(10),pn=w(dn),an=x(11),un=w(an),fn=x(14),mn=w(fn),Rn=[],An=!1,sn={offset:120,delay:0,easing:"ease",duration:400,disable:!1,once:!1,startEvent:"DOMContentLoaded",throttleDelay:99,debounceDelay:50,disableMutationObserver:!1},wn=function(){var En=arguments.length>0&&arguments[0]!==void 0&&arguments[0];if(En&&(An=!0),An)return Rn=(0,un.default)(Rn,sn),(0,pn.default)(Rn,sn.once),Rn},Tn=function(){Rn=(0,mn.default)(),wn()},gn=function(){Rn.forEach(function(En,Ln){En.node.removeAttribute("data-aos"),En.node.removeAttribute("data-aos-easing"),En.node.removeAttribute("data-aos-duration"),En.node.removeAttribute("data-aos-delay")})},cn=function(En){return En===!0||En==="mobile"&&en.default.mobile()||En==="phone"&&en.default.phone()||En==="tablet"&&en.default.tablet()||typeof En=="function"&&En()===!0},On=function(En){sn=E(sn,En),Rn=(0,mn.default)();var Ln=document.all&&!window.atob;return cn(sn.disable)||Ln?gn():(sn.disableMutationObserver||J.default.isSupported()||(console.info(`
+`&&(z.content=z.content.slice(1))),x(z,J),(J.sections===!0||typeof J.section=="function")&&a(z,J.section),z}return M.engines=w,M.stringify=function(z,Y,J){return typeof z=="string"&&(z=M(z,J)),_(z,Y,J)},M.read=function(z,Y){const J=e.readFileSync(z,"utf8"),X=M(J,Y);return X.path=z,X},M.test=function(z,Y){return C.startsWith(z,f(Y).delimiters[0])},M.language=function(z,Y){const X=f(Y).delimiters[0];M.test(z)&&(z=z.slice(X.length));const en=z.slice(0,z.search(/\r?\n/));return{raw:en,name:en?en.trim():""}},M.cache={},M.clearCache=function(){M.cache={}},grayMatter=M,grayMatter}var grayMatterExports=requireGrayMatter();const matter=getDefaultExportFromCjs(grayMatterExports);let cachedPosts;function getBlogPosts(){if(cachedPosts)return cachedPosts;const e=Object.assign({"./posts/Axios 打 API 後 Token 存 cookie 範例.md":__vite_glob_0_0,"./posts/Bootstrap4 實作元件.md":__vite_glob_0_1,"./posts/CSS Media Screen.md":__vite_glob_0_2,"./posts/CSS 元件樣式.md":__vite_glob_0_3,"./posts/CSS 基本樣式.md":__vite_glob_0_4,"./posts/Chrome 瀏覽器的內建截圖方法.md":__vite_glob_0_5,"./posts/Component 元件.md":__vite_glob_0_6,"./posts/Figma 使用教學.md":__vite_glob_0_7,"./posts/Flexbox 彈性盒子.md":__vite_glob_0_8,"./posts/Fontawesome.md":__vite_glob_0_9,"./posts/Google Maps API.md":__vite_glob_0_10,"./posts/Gulp 壓縮圖片並優化.md":__vite_glob_0_11,"./posts/Gulp 安裝並建立 bootstrap 開發環境.md":__vite_glob_0_12,"./posts/Gulp 將 css 樣式加上前綴增加瀏覽器兼容性.md":__vite_glob_0_13,"./posts/Gulp 將 javascript 整合成穩定版本.md":__vite_glob_0_14,"./posts/Gulp 將 scss 自動編譯成 css.md":__vite_glob_0_15,"./posts/Gulp 將引入的 js 套件合併成一個檔案.md":__vite_glob_0_16,"./posts/Gulp 生成程式碼 map 以利除錯編譯.md":__vite_glob_0_17,"./posts/Gulp 網頁模版 Nunjucks.md":__vite_glob_0_18,"./posts/Gulp 自動刪除上一次的編譯結果.md":__vite_glob_0_19,"./posts/Gulp 開啟本地端伺服器瀏覽網站.md":__vite_glob_0_20,"./posts/HTML 標籤大全.md":__vite_glob_0_21,"./posts/Hugo Blog 建立成功.md":__vite_glob_0_22,"./posts/JS 核心篇(1)：認識 JavaScript.md":__vite_glob_0_23,"./posts/JS 核心篇(10)：物件.md":__vite_glob_0_24,"./posts/JS 核心篇(11)：傳純值與傳參考特性.md":__vite_glob_0_25,"./posts/JS 核心篇(12)：淺層拷貝與深層拷貝.md":__vite_glob_0_26,"./posts/JS 核心篇(13)：陣列.md":__vite_glob_0_27,"./posts/JS 核心篇(14)：JSON.md":__vite_glob_0_28,"./posts/JS 核心篇(15)：函式.md":__vite_glob_0_29,"./posts/JS 核心篇(16)：參數.md":__vite_glob_0_30,"./posts/JS 核心篇(17)：閉包.md":__vite_glob_0_31,"./posts/JS 核心篇(18)：this 的呼叫方式.md":__vite_glob_0_32,"./posts/JS 核心篇(19)：嚴格模式.md":__vite_glob_0_33,"./posts/JS 核心篇(2)：陳述式與表達式.md":__vite_glob_0_34,"./posts/JS 核心篇(20)：原型.md":__vite_glob_0_35,"./posts/JS 核心篇(21)：自定義原型.md":__vite_glob_0_36,"./posts/JS 核心篇(22)：物件屬性.md":__vite_glob_0_37,"./posts/JS 核心篇(23)：物件鎖定機制.md":__vite_glob_0_38,"./posts/JS 核心篇(24)：存取器.md":__vite_glob_0_39,"./posts/JS 核心篇(25)：宣告變數三劍客.md":__vite_glob_0_40,"./posts/JS 核心篇(26)：箭頭函式.md":__vite_glob_0_41,"./posts/JS 核心篇(27)：箭頭函式的實戰運用.md":__vite_glob_0_42,"./posts/JS 核心篇(28)：樣板字面值.md":__vite_glob_0_43,"./posts/JS 核心篇(29)：Promise.md":__vite_glob_0_44,"./posts/JS 核心篇(3)：ASI 自動插入分號.md":__vite_glob_0_45,"./posts/JS 核心篇(30)：Async.md":__vite_glob_0_46,"./posts/JS 核心篇(31)：Class.md":__vite_glob_0_47,"./posts/JS 核心篇(4)：原始型別與物件型別.md":__vite_glob_0_48,"./posts/JS 核心篇(5)：運算子.md":__vite_glob_0_49,"./posts/JS 核心篇(6)：運算子的優先序.md":__vite_glob_0_50,"./posts/JS 核心篇(7)：運算子的相等性.md":__vite_glob_0_51,"./posts/JS 核心篇(8)：邏輯運算子.md":__vite_glob_0_52,"./posts/JS 核心篇(9)：真值與假值.md":__vite_glob_0_53,"./posts/JSON Server 模擬串接 API.md":__vite_glob_0_54,"./posts/JavaScript 縮寫.md":__vite_glob_0_55,"./posts/Javascript 監聽事件總整理.md":__vite_glob_0_56,"./posts/Lightbox2 燈箱效果.md":__vite_glob_0_57,"./posts/Mac 檔案加密方法.md":__vite_glob_0_58,"./posts/Mac 網頁動態效果消失.md":__vite_glob_0_59,"./posts/Markdown 語法與 HTML 的對照.md":__vite_glob_0_60,"./posts/Object 處理方法.md":__vite_glob_0_61,"./posts/Photoshop 常用快捷鍵.md":__vite_glob_0_62,"./posts/Pinia 狀態管理工具.md":__vite_glob_0_63,"./posts/React 課程(1)：開始使用 React.md":__vite_glob_0_64,"./posts/React 課程(10)：巢狀元件.md":__vite_glob_0_65,"./posts/React 課程(11)：拆分元件.md":__vite_glob_0_66,"./posts/React 課程(12)：拆分版型元件.md":__vite_glob_0_67,"./posts/React 課程(13)：更新 useState 資料狀態.md":__vite_glob_0_68,"./posts/React 課程(14)：將 useState 資料 props 給元件.md":__vite_glob_0_69,"./posts/React 課程(15)：用 useEffect 控制非同步事件.md":__vite_glob_0_70,"./posts/React 課程(16)：setState 更新舊值.md":__vite_glob_0_71,"./posts/React 課程(17)：製作 unsplash 圖片搜尋.md":__vite_glob_0_72,"./posts/React 課程(18)：在 React 使用 BoostrapModal.md":__vite_glob_0_73,"./posts/React 課程(19)：完整製作 unsplash 圖片搜尋.md":__vite_glob_0_74,"./posts/React 課程(2)：JSX 大括弧規則.md":__vite_glob_0_75,"./posts/React 課程(20)：綁定表單.md":__vite_glob_0_76,"./posts/React 課程(21)：監聽表單事件.md":__vite_glob_0_77,"./posts/React 課程(22)：ReactHookForm 綁定表單.md":__vite_glob_0_78,"./posts/React 課程(23)：ReactHookForm 驗證回饋.md":__vite_glob_0_79,"./posts/React 課程(24)：ReactHookForm 元件化.md":__vite_glob_0_80,"./posts/React 課程(25)：useMemo.md":__vite_glob_0_81,"./posts/React 課程(26)：使用 memo 和 useCallback 保護子元件.md":__vite_glob_0_82,"./posts/React 課程(27)：useLayoutEffect.md":__vite_glob_0_83,"./posts/React 課程(28)：自定義 Hook.md":__vite_glob_0_84,"./posts/React 課程(29)：useDebounce 延遲作用.md":__vite_glob_0_85,"./posts/React 課程(3)：JSX 標籤屬性規則.md":__vite_glob_0_86,"./posts/React 課程(30)：useContext 跨元件資料.md":__vite_glob_0_87,"./posts/React 課程(31)：useReducer 進行狀態管理.md":__vite_glob_0_88,"./posts/React 課程(32)：用 state 管理所有狀態.md":__vite_glob_0_89,"./posts/React 課程(33)：建立 React 專案.md":__vite_glob_0_90,"./posts/React 課程(34)：載入 axios 套件.md":__vite_glob_0_91,"./posts/React 課程(35)：導入 bootstrap.md":__vite_glob_0_92,"./posts/React 課程(36)：設置環境變數.md":__vite_glob_0_93,"./posts/React 課程(37)：實作跨元件傳遞資料.md":__vite_glob_0_94,"./posts/React 課程(38)：加入 Router.md":__vite_glob_0_95,"./posts/React 課程(39)：巢狀路由的建立.md":__vite_glob_0_96,"./posts/React 課程(4)：理解 JSX 運作.md":__vite_glob_0_97,"./posts/React 課程(40)：傳送 Outlet 內容給子頁面.md":__vite_glob_0_98,"./posts/React 課程(5)：解構.md":__vite_glob_0_99,"./posts/React 課程(6)：用 map 列印資料在 JSX.md":__vite_glob_0_100,"./posts/React 課程(7)：用 axios 寫 API.md":__vite_glob_0_101,"./posts/React 課程(8)：ES 模組.md":__vite_glob_0_102,"./posts/React 課程(9)：props 給元件.md":__vite_glob_0_103,"./posts/Sass 快速編譯 + 變數使用.md":__vite_glob_0_104,"./posts/Skrollr 頁面滾動效果.md":__vite_glob_0_105,"./posts/Swiper 輪播效果.md":__vite_glob_0_106,"./posts/Template 模板.md":__vite_glob_0_107,"./posts/UIUX 核心觀念.md":__vite_glob_0_108,"./posts/VSCode 技巧 + 實用套件.md":__vite_glob_0_109,"./posts/Vite + Vue3 + Tailwind4.1 環境.md":__vite_glob_0_110,"./posts/Vue 元件的切換與插槽.md":__vite_glob_0_111,"./posts/Vue 元件的建立與傳值.md":__vite_glob_0_112,"./posts/Vue 切換應用方法.md":__vite_glob_0_113,"./posts/Vue 的 Devtools 安裝.md":__vite_glob_0_114,"./posts/Vue 的 Table 排序(Bootstrap 版).md":__vite_glob_0_115,"./posts/Vue 的 Todolist(Bootstrap 版).md":__vite_glob_0_116,"./posts/Vue 的 Todolist(精簡版).md":__vite_glob_0_117,"./posts/Vue 進階應用方法.md":__vite_glob_0_118,"./posts/Vue2 課程(1)：認識 Vue.md":__vite_glob_0_119,"./posts/Vue2 課程(10)：修飾符總整理.md":__vite_glob_0_120,"./posts/Vue2 課程(2)：Vue 模板語法.md":__vite_glob_0_121,"./posts/Vue2 課程(3)：v-for 列印資料.md":__vite_glob_0_122,"./posts/Vue2 課程(4)：v-on 綁定事件.md":__vite_glob_0_123,"./posts/Vue2 課程(5)：v-model 綁定表單.md":__vite_glob_0_124,"./posts/Vue2 課程(6)：v-bind 動態切換屬性.md":__vite_glob_0_125,"./posts/Vue2 課程(7)：Computed 自動計算.md":__vite_glob_0_126,"./posts/Vue2 課程(8)：Watch 監控資料.md":__vite_glob_0_127,"./posts/Vue2 課程(9)：元件化.md":__vite_glob_0_128,"./posts/Vue3 + Font Awesome 7 使用方法.md":__vite_glob_0_129,"./posts/Vue3 + Swiper 輪播.md":__vite_glob_0_130,"./posts/Vue3 + 將網站部署到 GitHub Pages.md":__vite_glob_0_131,"./posts/Vue3 emit 資料由內傳外.md":__vite_glob_0_132,"./posts/Vue3 props 資料由外傳內.md":__vite_glob_0_133,"./posts/Webpack 基本環境建置並渲染出畫面.md":__vite_glob_0_134,"./posts/Webpack 編譯 SCSS 並優化 + 導入 Bootstrap.md":__vite_glob_0_135,"./posts/Webpack 自動轉譯 JS 版本 + 全域引用 jQuery.md":__vite_glob_0_136,"./posts/Webpack 複製檔案 + 自動壓縮圖片.md":__vite_glob_0_137,"./posts/Webpack 開發環境設置 + SourceMap 生成.md":__vite_glob_0_138,"./posts/emit 資料由內傳外.md":__vite_glob_0_139,"./posts/html 樣式綁定.md":__vite_glob_0_140,"./posts/input 表單常用修飾符.md":__vite_glob_0_141,"./posts/jQuery 判斷式.md":__vite_glob_0_142,"./posts/jQuery 加入聲音效果.md":__vite_glob_0_143,"./posts/jQuery 實作數量選擇器.md":__vite_glob_0_144,"./posts/jQuery 實作滾動頁面頁籤變換.md":__vite_glob_0_145,"./posts/jQuery 實作點擊錨點滑動至該區塊.md":__vite_glob_0_146,"./posts/jQuery 抓取滑鼠事件.md":__vite_glob_0_147,"./posts/jQuery 抓取鍵盤事件.md":__vite_glob_0_148,"./posts/jQuery 用 JS + CSS 實作常用元件.md":__vite_glob_0_149,"./posts/jQuery 處理物件與陣列.md":__vite_glob_0_150,"./posts/jQuery 處理陣列.md":__vite_glob_0_151,"./posts/jQuery 點擊事件 + 依層級抓取元素.md":__vite_glob_0_152,"./posts/jQuery 點擊事件 + 依順序抓取元素.md":__vite_glob_0_153,"./posts/jQuery 點擊事件 + 動態效果.md":__vite_glob_0_154,"./posts/jQuery 點擊事件 + 抓取元素位置.md":__vite_glob_0_155,"./posts/jQuery 點擊事件 + 抓取元素尺寸.md":__vite_glob_0_156,"./posts/jQuery 點擊事件 + 改變標籤.md":__vite_glob_0_157,"./posts/jQuery 點擊事件 + 顯示或隱藏.md":__vite_glob_0_158,"./posts/keyframes 關鍵影格.md":__vite_glob_0_159,"./posts/mitt 跨元件傳資料.md":__vite_glob_0_160,"./posts/promise 非同步觀念.md":__vite_glob_0_161,"./posts/props 資料由外傳內.md":__vite_glob_0_162,"./posts/ref 操作 DOM 元素.md":__vite_glob_0_163,"./posts/ref 與 reactive 差別.md":__vite_glob_0_164,"./posts/slot 元件插槽.md":__vite_glob_0_165,"./posts/this 的指向.md":__vite_glob_0_166,"./posts/v-bind 屬性綁定.md":__vite_glob_0_167,"./posts/v-for 呈現多筆資料.md":__vite_glob_0_168,"./posts/v-if 選擇性顯示.md":__vite_glob_0_169,"./posts/v-model 修飾符.md":__vite_glob_0_170,"./posts/v-model 雙向綁定.md":__vite_glob_0_171,"./posts/v-on 使用者事件.md":__vite_glob_0_172,"./posts/v-on 修飾符.md":__vite_glob_0_173,"./posts/v-text 顯示資料.md":__vite_glob_0_174,"./posts/使用 Devtools 找出 api 資料.md":__vite_glob_0_175,"./posts/使用 axios 串接 api.md":__vite_glob_0_176,"./posts/使用 lozad.js 實作圖片延遲載入.md":__vite_glob_0_177,"./posts/使用 setup 與 defineProps 傳值.md":__vite_glob_0_178,"./posts/判斷式 if、else、switch.md":__vite_glob_0_179,"./posts/利用 nvm 來控制 node 版本.md":__vite_glob_0_180,"./posts/各種操作 Array 方法.md":__vite_glob_0_181,"./posts/合成兩張不同的臉.md":__vite_glob_0_182,"./posts/在 VSCode 輸入指令直接將網站部署到 GitHub Pages 上.md":__vite_glob_0_183,"./posts/實作：alert 彈跳視窗.md":__vite_glob_0_184,"./posts/實作：新增或編輯資料.md":__vite_glob_0_185,"./posts/實作：點擊商品加入購物車.md":__vite_glob_0_186,"./posts/將 A 物件融入到 B 背景裡.md":__vite_glob_0_187,"./posts/將 Hugo 上傳到 GitHub.md":__vite_glob_0_188,"./posts/將 Hugo 添加 Disqus 評論功能.md":__vite_glob_0_189,"./posts/將 PHP 專案運行起來.md":__vite_glob_0_190,"./posts/將資料暫存在瀏覽器的 localStorage 裡.md":__vite_glob_0_191,"./posts/將透明玻璃去背.md":__vite_glob_0_192,"./posts/嵌入 Google 地圖.md":__vite_glob_0_193,"./posts/嵌入 Youtube 影片.md":__vite_glob_0_194,"./posts/嵌入字體方法.md":__vite_glob_0_195,"./posts/建立 Hugo 部落格.md":__vite_glob_0_196,"./posts/從舊 GA4 升級為新 GA4.md":__vite_glob_0_197,"./posts/把色版調整回來.md":__vite_glob_0_198,"./posts/搞清楚 Route 與 Router 分別在做什麼.md":__vite_glob_0_199,"./posts/操作 BOM 瀏覽器物件.md":__vite_glob_0_200,"./posts/攝影必學三要素：光圈、快門、ISO.md":__vite_glob_0_201,"./posts/最終 Gulp 完整 final 版.md":__vite_glob_0_202,"./posts/混合圖層的應用.md":__vite_glob_0_203,"./posts/瀏覽器搜尋與快取技巧.md":__vite_glob_0_204,"./posts/物件傳參考特性.md":__vite_glob_0_205,"./posts/用 computed 進行搜尋過濾.md":__vite_glob_0_206,"./posts/用 computed 進行計算處理.md":__vite_glob_0_207,"./posts/用 watch 監聽 data 資料.md":__vite_glob_0_208,"./posts/用傳統 for 迴圈列印資料.md":__vite_glob_0_209,"./posts/用原生 Javascript 抓取 DOM 元素方法.md":__vite_glob_0_210,"./posts/用原生 Javascript 改變 DOM 樣式和內容.md":__vite_glob_0_211,"./posts/發送 AJAX 請求.md":__vite_glob_0_212,"./posts/給設計師的印刷懶人包.md":__vite_glob_0_213,"./posts/網站架設基本概念.md":__vite_glob_0_214,"./posts/網頁排版技巧：footer 置底方法.md":__vite_glob_0_215,"./posts/網頁相關大小事.md":__vite_glob_0_216,"./posts/製作 Vue3 音樂播放按鈕.md":__vite_glob_0_217,"./posts/解決 Mac 無法存取隨身碟.md":__vite_glob_0_218,"./posts/設定 Router 轉址到指定頁面.md":__vite_glob_0_219,"./posts/認識 Chrome 開發者工具.md":__vite_glob_0_220,"./posts/認識 GitHub 版本控制.md":__vite_glob_0_221,"./posts/讓 Google 搜尋引擎找到自己的網站.md":__vite_glob_0_222,"./posts/進入 Bluehost 的主機.md":__vite_glob_0_223,"./posts/運行 ES 模組.md":__vite_glob_0_224,"./posts/開始使用 Vue3.md":__vite_glob_0_225,"./posts/關注點分離實作.md":__vite_glob_0_226,"./posts/陣列：reduce 加總.md":__vite_glob_0_227,"./posts/靈活運用 Mac 快捷鍵.md":__vite_glob_0_228,"./posts/驗證表單.md":__vite_glob_0_229}),a=Object.keys(e).map(x=>{const w=e[x].default,{data:E,content:P}=matter(w),C=E.date instanceof Date?E.date.toISOString().split("T")[0]:E.date,B=P.replace(/```[\s\S]*?```/g,"").replace(/<[^>]*>/g,"").replace(/[#*`-]/g,"").replace(/\n/g," ").trim().slice(0,150)+"...";return{id:x.split("/").pop().replace(".md",""),title:E.title,date:C,content:B,tags:E.tags,cover:E.cover||"img-cover-bootstrap.png"}});a.sort((x,w)=>new Date(w.date)-new Date(x.date));const f=new Map;for(const x of a)for(const w of x.tags)f.has(w)||f.set(w,[]),f.get(w).push(x.id);const _=Array.from(f,([x,w])=>({name:x,posts:w,count:w.length})).sort((x,w)=>x.name.localeCompare(w.name));return cachedPosts={postData:a,tagsData:_},cachedPosts}const _hoisted_1$1={class:"grow"},_hoisted_2$1={class:"flex flex-col gap-1 min-w-0"},_hoisted_3$1={class:"group-hover:pl-2 transition-all"},_hoisted_4$1={class:"group-hover:bg-emerald-700 group-hover:text-white flex justify-center items-center text-sm text-neutral-500 bg-neutral-100 rounded px-2 transition-all"},_hoisted_5$1=["id"],_hoisted_6={class:"min-h-0 text-sm text-neutral-500"},_hoisted_7={class:"flex flex-col gap-1"},_sfc_main$2={__name:"BlogSidebar",emits:["showResults"],setup(e){const a=ref(null),f=new ResizeObserver(([C])=>{const M=C.borderBoxSize[0].blockSize;C.target.style.setProperty("--sidebar-height",`${M}px`)});onMounted(()=>f.observe(a.value,{box:"border-box"})),onBeforeUnmount(()=>f.disconnect());const{tagsData:_}=getBlogPosts(),x=useRoute(),w=useRouter(),E=computed(()=>x.query.tag);function P(C){w.push({name:"list",params:{id:1},query:E.value===C?{}:{tag:C}})}return(C,M)=>{const B=resolveComponent("Router-link");return openBlock(),createElementBlock("aside",{ref_key:"sidebar",ref:a,class:"flex px-3 py-5 mb-3 max-lg:not-[.show]:p-0 max-lg:not-[.show]:mb-0"},[M[2]||(M[2]=createBaseVNode("div",{class:"w-1 h-4 rounded bg-emerald-700 shrink-0 m-1 mr-2"},null,-1)),createBaseVNode("div",_hoisted_1$1,[M[1]||(M[1]=createBaseVNode("div",{class:"text-neutral-900 font-medium mb-5"},"Categories",-1)),createBaseVNode("nav",null,[createBaseVNode("ul",_hoisted_2$1,[(openBlock(!0),createElementBlock(Fragment,null,renderList(unref(_),(z,Y)=>(openBlock(),createElementBlock("li",{key:z.name,class:"mb-1"},[(openBlock(),createBlock(unref(N$1),{key:E.value===z.name,"default-open":E.value===z.name,as:"div"},{default:withCtx(()=>[createVNode(unref(Q$1),{class:normalizeClass(["group flex justify-between w-full text-neutral-800 hover:text-emerald-700 py-1",{"font-semibold text-emerald-700":E.value===z.name}]),"aria-controls":`category-${Y}`,onClick:J=>P(z.name)},{default:withCtx(()=>[createBaseVNode("span",_hoisted_3$1,toDisplayString(z.name),1),createBaseVNode("span",_hoisted_4$1,toDisplayString(z.count),1)]),_:2},1032,["class","aria-controls","onClick"])]),_:2},1032,["default-open"])),createVNode(Transition,{"enter-active-class":"transition-[grid-template-rows,opacity] duration-300 ease-out","enter-from-class":"grid-rows-[0fr] opacity-0","enter-to-class":"grid-rows-[1fr] opacity-100","leave-active-class":"transition-[grid-template-rows,opacity] duration-200 ease-in","leave-from-class":"grid-rows-[1fr] opacity-100","leave-to-class":"grid-rows-[0fr] opacity-0"},{default:withCtx(()=>[withDirectives(createBaseVNode("div",{id:`category-${Y}`,class:"grid overflow-hidden"},[createBaseVNode("div",_hoisted_6,[createBaseVNode("button",{type:"button",class:"lg:hidden py-2 text-emerald-700",onClick:M[0]||(M[0]=J=>C.$emit("showResults"))}," 查看此分類文章 "),createBaseVNode("ul",_hoisted_7,[(openBlock(!0),createElementBlock(Fragment,null,renderList(z.posts,J=>(openBlock(),createElementBlock("li",{key:J,class:"border-b border-b-neutral-300"},[createVNode(B,{to:{name:"post",query:{tag:z.name},params:{id:J}},class:normalizeClass(["block py-2",unref(x).name==="post"&&unref(x).params.id===J?"text-emerald-700":"hover:text-emerald-700"])},{default:withCtx(()=>[createTextVNode(toDisplayString(J),1)]),_:2},1032,["to","class"])]))),128))])])],8,_hoisted_5$1),[[vShow,E.value===z.name]])]),_:2},1024)]))),128))])])])],512)}}},_imports_5="/images/banner1.jpg",_imports_6="/images/banner2.jpg",_imports_7="/images/banner4.jpg";function isObject$2(e){return e!==null&&typeof e=="object"&&"constructor"in e&&e.constructor===Object}function extend$2(e={},a={}){const f=["__proto__","constructor","prototype"];Object.keys(a).filter(_=>f.indexOf(_)<0).forEach(_=>{typeof e[_]>"u"?e[_]=a[_]:isObject$2(a[_])&&isObject$2(e[_])&&Object.keys(a[_]).length>0&&extend$2(e[_],a[_])})}const ssrDocument={body:{},addEventListener(){},removeEventListener(){},activeElement:{blur(){},nodeName:""},querySelector(){return null},querySelectorAll(){return[]},getElementById(){return null},createEvent(){return{initEvent(){}}},createElement(){return{children:[],childNodes:[],style:{},setAttribute(){},getElementsByTagName(){return[]}}},createElementNS(){return{}},importNode(){return null},location:{hash:"",host:"",hostname:"",href:"",origin:"",pathname:"",protocol:"",search:""}};function getDocument(){const e=typeof document<"u"?document:{};return extend$2(e,ssrDocument),e}const ssrWindow={document:ssrDocument,navigator:{userAgent:""},location:{hash:"",host:"",hostname:"",href:"",origin:"",pathname:"",protocol:"",search:""},history:{replaceState(){},pushState(){},go(){},back(){}},CustomEvent:function e(){return this},addEventListener(){},removeEventListener(){},getComputedStyle(){return{getPropertyValue(){return""}}},Image(){},Date(){},screen:{},setTimeout(){},clearTimeout(){},matchMedia(){return{}},requestAnimationFrame(e){return typeof setTimeout>"u"?(e(),null):setTimeout(e,0)},cancelAnimationFrame(e){typeof setTimeout>"u"||clearTimeout(e)}};function getWindow(){const e=typeof window<"u"?window:{};return extend$2(e,ssrWindow),e}function classesToTokens(e=""){return e.trim().split(" ").filter(a=>!!a.trim())}function deleteProps(e){const a=e;Object.keys(a).forEach(f=>{try{a[f]=null}catch{}try{delete a[f]}catch{}})}function nextTick(e,a=0){return setTimeout(e,a)}function now(){return Date.now()}function getComputedStyle$1(e){const a=getWindow();let f;return a.getComputedStyle&&(f=a.getComputedStyle(e,null)),!f&&e.currentStyle&&(f=e.currentStyle),f||(f=e.style),f}function getTranslate(e,a="x"){const f=getWindow();let _,x,w;const E=getComputedStyle$1(e);return f.WebKitCSSMatrix?(x=E.transform||E.webkitTransform,x.split(",").length>6&&(x=x.split(", ").map(P=>P.replace(",",".")).join(", ")),w=new f.WebKitCSSMatrix(x==="none"?"":x)):(w=E.MozTransform||E.OTransform||E.MsTransform||E.msTransform||E.transform||E.getPropertyValue("transform").replace("translate(","matrix(1, 0, 0, 1,"),_=w.toString().split(",")),a==="x"&&(f.WebKitCSSMatrix?x=w.m41:_.length===16?x=parseFloat(_[12]):x=parseFloat(_[4])),a==="y"&&(f.WebKitCSSMatrix?x=w.m42:_.length===16?x=parseFloat(_[13]):x=parseFloat(_[5])),x||0}function isObject$1(e){return typeof e=="object"&&e!==null&&e.constructor&&Object.prototype.toString.call(e).slice(8,-1)==="Object"}function isNode(e){return typeof window<"u"&&typeof window.HTMLElement<"u"?e instanceof HTMLElement:e&&(e.nodeType===1||e.nodeType===11)}function extend$1(...e){const a=Object(e[0]);for(let f=1;f<e.length;f+=1){const _=e[f];if(_!=null&&!isNode(_)){const x=Object.keys(Object(_)).filter(w=>w!=="__proto__"&&w!=="constructor"&&w!=="prototype");for(let w=0,E=x.length;w<E;w+=1){const P=x[w],C=Object.getOwnPropertyDescriptor(_,P);C!==void 0&&C.enumerable&&(isObject$1(a[P])&&isObject$1(_[P])?_[P].__swiper__?a[P]=_[P]:extend$1(a[P],_[P]):!isObject$1(a[P])&&isObject$1(_[P])?(a[P]={},_[P].__swiper__?a[P]=_[P]:extend$1(a[P],_[P])):a[P]=_[P])}}}return a}function setCSSProperty(e,a,f){e.style.setProperty(a,f)}function animateCSSModeScroll({swiper:e,targetPosition:a,side:f}){const _=getWindow(),x=-e.translate;let w=null,E;const P=e.params.speed;e.wrapperEl.style.scrollSnapType="none",_.cancelAnimationFrame(e.cssModeFrameID);const C=a>x?"next":"prev",M=(z,Y)=>C==="next"&&z>=Y||C==="prev"&&z<=Y,B=()=>{E=new Date().getTime(),w===null&&(w=E);const z=Math.max(Math.min((E-w)/P,1),0),Y=.5-Math.cos(z*Math.PI)/2;let J=x+Y*(a-x);if(M(J,a)&&(J=a),e.wrapperEl.scrollTo({[f]:J}),M(J,a)){e.wrapperEl.style.overflow="hidden",e.wrapperEl.style.scrollSnapType="",setTimeout(()=>{e.wrapperEl.style.overflow="",e.wrapperEl.scrollTo({[f]:J})}),_.cancelAnimationFrame(e.cssModeFrameID);return}e.cssModeFrameID=_.requestAnimationFrame(B)};B()}function getSlideTransformEl(e){return e.querySelector(".swiper-slide-transform")||e.shadowRoot&&e.shadowRoot.querySelector(".swiper-slide-transform")||e}function elementChildren(e,a=""){const f=getWindow(),_=[...e.children];return f.HTMLSlotElement&&e instanceof HTMLSlotElement&&_.push(...e.assignedElements()),a?_.filter(x=>x.matches(a)):_}function elementIsChildOfSlot(e,a){const f=[a];for(;f.length>0;){const _=f.shift();if(e===_)return!0;f.push(..._.children,..._.shadowRoot?_.shadowRoot.children:[],..._.assignedElements?_.assignedElements():[])}}function elementIsChildOf(e,a){const f=getWindow();let _=a.contains(e);return!_&&f.HTMLSlotElement&&a instanceof HTMLSlotElement&&(_=[...a.assignedElements()].includes(e),_||(_=elementIsChildOfSlot(e,a))),_}function showWarning(e){try{console.warn(e);return}catch{}}function createElement(e,a=[]){const f=document.createElement(e);return f.classList.add(...Array.isArray(a)?a:classesToTokens(a)),f}function elementPrevAll(e,a){const f=[];for(;e.previousElementSibling;){const _=e.previousElementSibling;a?_.matches(a)&&f.push(_):f.push(_),e=_}return f}function elementNextAll(e,a){const f=[];for(;e.nextElementSibling;){const _=e.nextElementSibling;a?_.matches(a)&&f.push(_):f.push(_),e=_}return f}function elementStyle(e,a){return getWindow().getComputedStyle(e,null).getPropertyValue(a)}function elementIndex(e){let a=e,f;if(a){for(f=0;(a=a.previousSibling)!==null;)a.nodeType===1&&(f+=1);return f}}function elementParents(e,a){const f=[];let _=e.parentElement;for(;_;)a?_.matches(a)&&f.push(_):f.push(_),_=_.parentElement;return f}function elementTransitionEnd(e,a){function f(_){_.target===e&&(a.call(e,_),e.removeEventListener("transitionend",f))}a&&e.addEventListener("transitionend",f)}function elementOuterSize(e,a,f){const _=getWindow();return e[a==="width"?"offsetWidth":"offsetHeight"]+parseFloat(_.getComputedStyle(e,null).getPropertyValue(a==="width"?"margin-right":"margin-top"))+parseFloat(_.getComputedStyle(e,null).getPropertyValue(a==="width"?"margin-left":"margin-bottom"))}function makeElementsArray(e){return(Array.isArray(e)?e:[e]).filter(a=>!!a)}function getRotateFix(e){return a=>Math.abs(a)>0&&e.browser&&e.browser.need3dFix&&Math.abs(a)%90===0?a+.001:a}function setInnerHTML(e,a=""){typeof trustedTypes<"u"?e.innerHTML=trustedTypes.createPolicy("html",{createHTML:f=>f}).createHTML(a):e.innerHTML=a}let support;function calcSupport(){const e=getWindow(),a=getDocument();return{smoothScroll:a.documentElement&&a.documentElement.style&&"scrollBehavior"in a.documentElement.style,touch:!!("ontouchstart"in e||e.DocumentTouch&&a instanceof e.DocumentTouch)}}function getSupport(){return support||(support=calcSupport()),support}let deviceCached;function calcDevice({userAgent:e}={}){const a=getSupport(),f=getWindow(),_=f.navigator.platform,x=e||f.navigator.userAgent,w={ios:!1,android:!1},E=f.screen.width,P=f.screen.height,C=x.match(/(Android);?[\s\/]+([\d.]+)?/);let M=x.match(/(iPad)(?!\1).*OS\s([\d_]+)/);const B=x.match(/(iPod)(.*OS\s([\d_]+))?/),z=!M&&x.match(/(iPhone\sOS|iOS)\s([\d_]+)/),Y=_==="Win32";let J=_==="MacIntel";const X=["1024x1366","1366x1024","834x1194","1194x834","834x1112","1112x834","768x1024","1024x768","820x1180","1180x820","810x1080","1080x810"];return!M&&J&&a.touch&&X.indexOf(`${E}x${P}`)>=0&&(M=x.match(/(Version)\/([\d.]+)/),M||(M=[0,1,"13_0_0"]),J=!1),C&&!Y&&(w.os="android",w.android=!0),(M||z||B)&&(w.os="ios",w.ios=!0),w}function getDevice(e={}){return deviceCached||(deviceCached=calcDevice(e)),deviceCached}let browser;function calcBrowser(){const e=getWindow(),a=getDevice();let f=!1;function _(){const P=e.navigator.userAgent.toLowerCase();return P.indexOf("safari")>=0&&P.indexOf("chrome")<0&&P.indexOf("android")<0}if(_()){const P=String(e.navigator.userAgent);if(P.includes("Version/")){const[C,M]=P.split("Version/")[1].split(" ")[0].split(".").map(B=>Number(B));f=C<16||C===16&&M<2}}const x=/(iPhone|iPod|iPad).*AppleWebKit(?!.*Safari)/i.test(e.navigator.userAgent),w=_(),E=w||x&&a.ios;return{isSafari:f||w,needPerspectiveFix:f,need3dFix:E,isWebView:x}}function getBrowser(){return browser||(browser=calcBrowser()),browser}function Resize({swiper:e,on:a,emit:f}){const _=getWindow();let x=null,w=null;const E=()=>{!e||e.destroyed||!e.initialized||(f("beforeResize"),f("resize"))},P=()=>{!e||e.destroyed||!e.initialized||(x=new ResizeObserver(B=>{w=_.requestAnimationFrame(()=>{const{width:z,height:Y}=e;let J=z,X=Y;B.forEach(({contentBoxSize:en,contentRect:dn,target:pn})=>{pn&&pn!==e.el||(J=dn?dn.width:(en[0]||en).inlineSize,X=dn?dn.height:(en[0]||en).blockSize)}),(J!==z||X!==Y)&&E()})}),x.observe(e.el))},C=()=>{w&&_.cancelAnimationFrame(w),x&&x.unobserve&&e.el&&(x.unobserve(e.el),x=null)},M=()=>{!e||e.destroyed||!e.initialized||f("orientationchange")};a("init",()=>{if(e.params.resizeObserver&&typeof _.ResizeObserver<"u"){P();return}_.addEventListener("resize",E),_.addEventListener("orientationchange",M)}),a("destroy",()=>{C(),_.removeEventListener("resize",E),_.removeEventListener("orientationchange",M)})}function Observer({swiper:e,extendParams:a,on:f,emit:_}){const x=[],w=getWindow(),E=(M,B={})=>{const z=w.MutationObserver||w.WebkitMutationObserver,Y=new z(J=>{if(e.__preventObserver__)return;if(J.length===1){_("observerUpdate",J[0]);return}const X=function(){_("observerUpdate",J[0])};w.requestAnimationFrame?w.requestAnimationFrame(X):w.setTimeout(X,0)});Y.observe(M,{attributes:typeof B.attributes>"u"?!0:B.attributes,childList:e.isElement||(typeof B.childList>"u"?!0:B).childList,characterData:typeof B.characterData>"u"?!0:B.characterData}),x.push(Y)},P=()=>{if(e.params.observer){if(e.params.observeParents){const M=elementParents(e.hostEl);for(let B=0;B<M.length;B+=1)E(M[B])}E(e.hostEl,{childList:e.params.observeSlideChildren}),E(e.wrapperEl,{attributes:!1})}},C=()=>{x.forEach(M=>{M.disconnect()}),x.splice(0,x.length)};a({observer:!1,observeParents:!1,observeSlideChildren:!1}),f("init",P),f("destroy",C)}var eventsEmitter={on(e,a,f){const _=this;if(!_.eventsListeners||_.destroyed||typeof a!="function")return _;const x=f?"unshift":"push";return e.split(" ").forEach(w=>{_.eventsListeners[w]||(_.eventsListeners[w]=[]),_.eventsListeners[w][x](a)}),_},once(e,a,f){const _=this;if(!_.eventsListeners||_.destroyed||typeof a!="function")return _;function x(...w){_.off(e,x),x.__emitterProxy&&delete x.__emitterProxy,a.apply(_,w)}return x.__emitterProxy=a,_.on(e,x,f)},onAny(e,a){const f=this;if(!f.eventsListeners||f.destroyed||typeof e!="function")return f;const _=a?"unshift":"push";return f.eventsAnyListeners.indexOf(e)<0&&f.eventsAnyListeners[_](e),f},offAny(e){const a=this;if(!a.eventsListeners||a.destroyed||!a.eventsAnyListeners)return a;const f=a.eventsAnyListeners.indexOf(e);return f>=0&&a.eventsAnyListeners.splice(f,1),a},off(e,a){const f=this;return!f.eventsListeners||f.destroyed||!f.eventsListeners||e.split(" ").forEach(_=>{typeof a>"u"?f.eventsListeners[_]=[]:f.eventsListeners[_]&&f.eventsListeners[_].forEach((x,w)=>{(x===a||x.__emitterProxy&&x.__emitterProxy===a)&&f.eventsListeners[_].splice(w,1)})}),f},emit(...e){const a=this;if(!a.eventsListeners||a.destroyed||!a.eventsListeners)return a;let f,_,x;return typeof e[0]=="string"||Array.isArray(e[0])?(f=e[0],_=e.slice(1,e.length),x=a):(f=e[0].events,_=e[0].data,x=e[0].context||a),_.unshift(x),(Array.isArray(f)?f:f.split(" ")).forEach(E=>{a.eventsAnyListeners&&a.eventsAnyListeners.length&&a.eventsAnyListeners.forEach(P=>{P.apply(x,[E,..._])}),a.eventsListeners&&a.eventsListeners[E]&&a.eventsListeners[E].forEach(P=>{P.apply(x,_)})}),a}};function updateSize(){const e=this;let a,f;const _=e.el;typeof e.params.width<"u"&&e.params.width!==null?a=e.params.width:a=_.clientWidth,typeof e.params.height<"u"&&e.params.height!==null?f=e.params.height:f=_.clientHeight,!(a===0&&e.isHorizontal()||f===0&&e.isVertical())&&(a=a-parseInt(elementStyle(_,"padding-left")||0,10)-parseInt(elementStyle(_,"padding-right")||0,10),f=f-parseInt(elementStyle(_,"padding-top")||0,10)-parseInt(elementStyle(_,"padding-bottom")||0,10),Number.isNaN(a)&&(a=0),Number.isNaN(f)&&(f=0),Object.assign(e,{width:a,height:f,size:e.isHorizontal()?a:f}))}function updateSlides(){const e=this;function a(Tn,_n){return parseFloat(Tn.getPropertyValue(e.getDirectionLabel(_n))||0)}const f=e.params,{wrapperEl:_,slidesEl:x,rtlTranslate:w,wrongRTL:E}=e,P=e.virtual&&f.virtual.enabled,C=P?e.virtual.slides.length:e.slides.length,M=elementChildren(x,`.${e.params.slideClass}, swiper-slide`),B=P?e.virtual.slides.length:M.length;let z=[];const Y=[],J=[];let X=f.slidesOffsetBefore;typeof X=="function"&&(X=f.slidesOffsetBefore.call(e));let en=f.slidesOffsetAfter;typeof en=="function"&&(en=f.slidesOffsetAfter.call(e));const dn=e.snapGrid.length,pn=e.slidesGrid.length,an=e.size-X-en;let un=f.spaceBetween,fn=-X,mn=0,Rn=0;if(typeof an>"u")return;typeof un=="string"&&un.indexOf("%")>=0?un=parseFloat(un.replace("%",""))/100*an:typeof un=="string"&&(un=parseFloat(un)),e.virtualSize=-un-X-en,M.forEach(Tn=>{w?Tn.style.marginLeft="":Tn.style.marginRight="",Tn.style.marginBottom="",Tn.style.marginTop=""}),f.centeredSlides&&f.cssMode&&(setCSSProperty(_,"--swiper-centered-offset-before",""),setCSSProperty(_,"--swiper-centered-offset-after","")),f.cssMode&&(setCSSProperty(_,"--swiper-slides-offset-before",`${X}px`),setCSSProperty(_,"--swiper-slides-offset-after",`${en}px`));const An=f.grid&&f.grid.rows>1&&e.grid;An?e.grid.initSlides(M):e.grid&&e.grid.unsetSlides();let sn;const wn=f.slidesPerView==="auto"&&f.breakpoints&&Object.keys(f.breakpoints).filter(Tn=>typeof f.breakpoints[Tn].slidesPerView<"u").length>0;for(let Tn=0;Tn<B;Tn+=1){sn=0;const _n=M[Tn];if(!(_n&&(An&&e.grid.updateSlide(Tn,_n,M),elementStyle(_n,"display")==="none"))){if(P&&f.slidesPerView==="auto")f.virtual.slidesPerViewAutoSlideSize&&(sn=f.virtual.slidesPerViewAutoSlideSize),sn&&_n&&(f.roundLengths&&(sn=Math.floor(sn)),_n.style[e.getDirectionLabel("width")]=`${sn}px`);else if(f.slidesPerView==="auto"){wn&&(_n.style[e.getDirectionLabel("width")]="");const cn=getComputedStyle(_n),On=_n.style.transform,En=_n.style.webkitTransform;if(On&&(_n.style.transform="none"),En&&(_n.style.webkitTransform="none"),f.roundLengths)sn=e.isHorizontal()?elementOuterSize(_n,"width"):elementOuterSize(_n,"height");else{const Ln=a(cn,"width"),qn=a(cn,"padding-left"),Mn=a(cn,"padding-right"),gn=a(cn,"margin-left"),Gn=a(cn,"margin-right"),Xn=cn.getPropertyValue("box-sizing");if(Xn&&Xn==="border-box")sn=Ln+gn+Gn;else{const{clientWidth:Un,offsetWidth:Yn}=_n;sn=Ln+qn+Mn+gn+Gn+(Yn-Un)}}On&&(_n.style.transform=On),En&&(_n.style.webkitTransform=En),f.roundLengths&&(sn=Math.floor(sn))}else sn=(an-(f.slidesPerView-1)*un)/f.slidesPerView,f.roundLengths&&(sn=Math.floor(sn)),_n&&(_n.style[e.getDirectionLabel("width")]=`${sn}px`);_n&&(_n.swiperSlideSize=sn),J.push(sn),f.centeredSlides?(fn=fn+sn/2+mn/2+un,mn===0&&Tn!==0&&(fn=fn-an/2-un),Tn===0&&(fn=fn-an/2-un),Math.abs(fn)<1/1e3&&(fn=0),f.roundLengths&&(fn=Math.floor(fn)),Rn%f.slidesPerGroup===0&&z.push(fn),Y.push(fn)):(f.roundLengths&&(fn=Math.floor(fn)),(Rn-Math.min(e.params.slidesPerGroupSkip,Rn))%e.params.slidesPerGroup===0&&z.push(fn),Y.push(fn),fn=fn+sn+un),e.virtualSize+=sn+un,mn=sn,Rn+=1}}if(e.virtualSize=Math.max(e.virtualSize,an)+en,w&&E&&(f.effect==="slide"||f.effect==="coverflow")&&(_.style.width=`${e.virtualSize+un}px`),f.setWrapperSize&&(_.style[e.getDirectionLabel("width")]=`${e.virtualSize+un}px`),An&&e.grid.updateWrapperSize(sn,z),!f.centeredSlides){const Tn=f.slidesPerView!=="auto"&&f.slidesPerView%1!==0,_n=f.snapToSlideEdge&&!f.loop&&(f.slidesPerView==="auto"||Tn);let cn=z.length;if(_n){let En;if(f.slidesPerView==="auto"){En=1;let Ln=0;for(let qn=J.length-1;qn>=0&&(Ln+=J[qn]+(qn<J.length-1?un:0),Ln<=an);qn-=1)En=J.length-qn}else En=Math.floor(f.slidesPerView);cn=Math.max(B-En,0)}const On=[];for(let En=0;En<z.length;En+=1){let Ln=z[En];f.roundLengths&&(Ln=Math.floor(Ln)),_n?En<=cn&&On.push(Ln):z[En]<=e.virtualSize-an&&On.push(Ln)}z=On,Math.floor(e.virtualSize-an)-Math.floor(z[z.length-1])>1&&(_n||z.push(e.virtualSize-an))}if(P&&f.loop){const Tn=J[0]+un;if(f.slidesPerGroup>1){const _n=Math.ceil((e.virtual.slidesBefore+e.virtual.slidesAfter)/f.slidesPerGroup),cn=Tn*f.slidesPerGroup;for(let On=0;On<_n;On+=1)z.push(z[z.length-1]+cn)}for(let _n=0;_n<e.virtual.slidesBefore+e.virtual.slidesAfter;_n+=1)f.slidesPerGroup===1&&z.push(z[z.length-1]+Tn),Y.push(Y[Y.length-1]+Tn),e.virtualSize+=Tn}if(z.length===0&&(z=[0]),un!==0){const Tn=e.isHorizontal()&&w?"marginLeft":e.getDirectionLabel("marginRight");M.filter((_n,cn)=>!f.cssMode||f.loop?!0:cn!==M.length-1).forEach(_n=>{_n.style[Tn]=`${un}px`})}if(f.centeredSlides&&f.centeredSlidesBounds){let Tn=0;J.forEach(cn=>{Tn+=cn+(un||0)}),Tn-=un;const _n=Tn>an?Tn-an:0;z=z.map(cn=>cn<=0?-X:cn>_n?_n+en:cn)}if(f.centerInsufficientSlides){let Tn=0;if(J.forEach(_n=>{Tn+=_n+(un||0)}),Tn-=un,Tn<an){const _n=(an-Tn)/2;z.forEach((cn,On)=>{z[On]=cn-_n}),Y.forEach((cn,On)=>{Y[On]=cn+_n})}}if(Object.assign(e,{slides:M,snapGrid:z,slidesGrid:Y,slidesSizesGrid:J}),f.centeredSlides&&f.cssMode&&!f.centeredSlidesBounds){setCSSProperty(_,"--swiper-centered-offset-before",`${-z[0]}px`),setCSSProperty(_,"--swiper-centered-offset-after",`${e.size/2-J[J.length-1]/2}px`);const Tn=-e.snapGrid[0],_n=-e.slidesGrid[0];e.snapGrid=e.snapGrid.map(cn=>cn+Tn),e.slidesGrid=e.slidesGrid.map(cn=>cn+_n)}if(B!==C&&e.emit("slidesLengthChange"),z.length!==dn&&(e.params.watchOverflow&&e.checkOverflow(),e.emit("snapGridLengthChange")),Y.length!==pn&&e.emit("slidesGridLengthChange"),f.watchSlidesProgress&&e.updateSlidesOffset(),e.emit("slidesUpdated"),!P&&!f.cssMode&&(f.effect==="slide"||f.effect==="fade")){const Tn=`${f.containerModifierClass}backface-hidden`,_n=e.el.classList.contains(Tn);B<=f.maxBackfaceHiddenSlides?_n||e.el.classList.add(Tn):_n&&e.el.classList.remove(Tn)}}function updateAutoHeight(e){const a=this,f=[],_=a.virtual&&a.params.virtual.enabled;let x=0,w;typeof e=="number"?a.setTransition(e):e===!0&&a.setTransition(a.params.speed);const E=P=>_?a.slides[a.getSlideIndexByData(P)]:a.slides[P];if(a.params.slidesPerView!=="auto"&&a.params.slidesPerView>1)if(a.params.centeredSlides)(a.visibleSlides||[]).forEach(P=>{f.push(P)});else for(w=0;w<Math.ceil(a.params.slidesPerView);w+=1){const P=a.activeIndex+w;if(P>a.slides.length&&!_)break;f.push(E(P))}else f.push(E(a.activeIndex));for(w=0;w<f.length;w+=1)if(typeof f[w]<"u"){const P=f[w].offsetHeight;x=P>x?P:x}(x||x===0)&&(a.wrapperEl.style.height=`${x}px`)}function updateSlidesOffset(){const e=this,a=e.slides,f=e.isElement?e.isHorizontal()?e.wrapperEl.offsetLeft:e.wrapperEl.offsetTop:0;for(let _=0;_<a.length;_+=1)a[_].swiperSlideOffset=(e.isHorizontal()?a[_].offsetLeft:a[_].offsetTop)-f-e.cssOverflowAdjustment()}const toggleSlideClasses$1=(e,a,f)=>{a&&!e.classList.contains(f)?e.classList.add(f):!a&&e.classList.contains(f)&&e.classList.remove(f)};function updateSlidesProgress(e=this&&this.translate||0){const a=this,f=a.params,{slides:_,rtlTranslate:x,snapGrid:w}=a;if(_.length===0)return;typeof _[0].swiperSlideOffset>"u"&&a.updateSlidesOffset();let E=-e;x&&(E=e),a.visibleSlidesIndexes=[],a.visibleSlides=[];let P=f.spaceBetween;typeof P=="string"&&P.indexOf("%")>=0?P=parseFloat(P.replace("%",""))/100*a.size:typeof P=="string"&&(P=parseFloat(P));for(let C=0;C<_.length;C+=1){const M=_[C];let B=M.swiperSlideOffset;f.cssMode&&f.centeredSlides&&(B-=_[0].swiperSlideOffset);const z=(E+(f.centeredSlides?a.minTranslate():0)-B)/(M.swiperSlideSize+P),Y=(E-w[0]+(f.centeredSlides?a.minTranslate():0)-B)/(M.swiperSlideSize+P),J=-(E-B),X=J+a.slidesSizesGrid[C],en=J>=0&&J<=a.size-a.slidesSizesGrid[C],dn=J>=0&&J<a.size-1||X>1&&X<=a.size||J<=0&&X>=a.size;dn&&(a.visibleSlides.push(M),a.visibleSlidesIndexes.push(C)),toggleSlideClasses$1(M,dn,f.slideVisibleClass),toggleSlideClasses$1(M,en,f.slideFullyVisibleClass),M.progress=x?-z:z,M.originalProgress=x?-Y:Y}}function updateProgress(e){const a=this;if(typeof e>"u"){const B=a.rtlTranslate?-1:1;e=a&&a.translate&&a.translate*B||0}const f=a.params,_=a.maxTranslate()-a.minTranslate();let{progress:x,isBeginning:w,isEnd:E,progressLoop:P}=a;const C=w,M=E;if(_===0)x=0,w=!0,E=!0;else{x=(e-a.minTranslate())/_;const B=Math.abs(e-a.minTranslate())<1,z=Math.abs(e-a.maxTranslate())<1;w=B||x<=0,E=z||x>=1,B&&(x=0),z&&(x=1)}if(f.loop){const B=a.getSlideIndexByData(0),z=a.getSlideIndexByData(a.slides.length-1),Y=a.slidesGrid[B],J=a.slidesGrid[z],X=a.slidesGrid[a.slidesGrid.length-1],en=Math.abs(e);en>=Y?P=(en-Y)/X:P=(en+X-J)/X,P>1&&(P-=1)}Object.assign(a,{progress:x,progressLoop:P,isBeginning:w,isEnd:E}),(f.watchSlidesProgress||f.centeredSlides&&f.autoHeight)&&a.updateSlidesProgress(e),w&&!C&&a.emit("reachBeginning toEdge"),E&&!M&&a.emit("reachEnd toEdge"),(C&&!w||M&&!E)&&a.emit("fromEdge"),a.emit("progress",x)}const toggleSlideClasses=(e,a,f)=>{a&&!e.classList.contains(f)?e.classList.add(f):!a&&e.classList.contains(f)&&e.classList.remove(f)};function updateSlidesClasses(){const e=this,{slides:a,params:f,slidesEl:_,activeIndex:x}=e,w=e.virtual&&f.virtual.enabled,E=e.grid&&f.grid&&f.grid.rows>1,P=z=>elementChildren(_,`.${f.slideClass}${z}, swiper-slide${z}`)[0];let C,M,B;if(w)if(f.loop){let z=x-e.virtual.slidesBefore;z<0&&(z=e.virtual.slides.length+z),z>=e.virtual.slides.length&&(z-=e.virtual.slides.length),C=P(`[data-swiper-slide-index="${z}"]`)}else C=P(`[data-swiper-slide-index="${x}"]`);else E?(C=a.find(z=>z.column===x),B=a.find(z=>z.column===x+1),M=a.find(z=>z.column===x-1)):C=a[x];C&&(E||(B=elementNextAll(C,`.${f.slideClass}, swiper-slide`)[0],f.loop&&!B&&(B=a[0]),M=elementPrevAll(C,`.${f.slideClass}, swiper-slide`)[0],f.loop&&!M===0&&(M=a[a.length-1]))),a.forEach(z=>{toggleSlideClasses(z,z===C,f.slideActiveClass),toggleSlideClasses(z,z===B,f.slideNextClass),toggleSlideClasses(z,z===M,f.slidePrevClass)}),e.emitSlidesClasses()}const processLazyPreloader=(e,a)=>{if(!e||e.destroyed||!e.params)return;const f=()=>e.isElement?"swiper-slide":`.${e.params.slideClass}`,_=a.closest(f());if(_){let x=_.querySelector(`.${e.params.lazyPreloaderClass}`);!x&&e.isElement&&(_.shadowRoot?x=_.shadowRoot.querySelector(`.${e.params.lazyPreloaderClass}`):requestAnimationFrame(()=>{_.shadowRoot&&(x=_.shadowRoot.querySelector(`.${e.params.lazyPreloaderClass}`),x&&!x.lazyPreloaderManaged&&x.remove())})),x&&!x.lazyPreloaderManaged&&x.remove()}},unlazy=(e,a)=>{if(!e.slides[a])return;const f=e.slides[a].querySelector('[loading="lazy"]');f&&f.removeAttribute("loading")},preload=e=>{if(!e||e.destroyed||!e.params)return;let a=e.params.lazyPreloadPrevNext;const f=e.slides.length;if(!f||!a||a<0)return;a=Math.min(a,f);const _=e.params.slidesPerView==="auto"?e.slidesPerViewDynamic():Math.ceil(e.params.slidesPerView),x=e.activeIndex;if(e.params.grid&&e.params.grid.rows>1){const E=x,P=[E-a];P.push(...Array.from({length:a}).map((C,M)=>E+_+M)),e.slides.forEach((C,M)=>{P.includes(C.column)&&unlazy(e,M)});return}const w=x+_-1;if(e.params.rewind||e.params.loop)for(let E=x-a;E<=w+a;E+=1){const P=(E%f+f)%f;(P<x||P>w)&&unlazy(e,P)}else for(let E=Math.max(x-a,0);E<=Math.min(w+a,f-1);E+=1)E!==x&&(E>w||E<x)&&unlazy(e,E)};function getActiveIndexByTranslate(e){const{slidesGrid:a,params:f}=e,_=e.rtlTranslate?e.translate:-e.translate;let x;for(let w=0;w<a.length;w+=1)typeof a[w+1]<"u"?_>=a[w]&&_<a[w+1]-(a[w+1]-a[w])/2?x=w:_>=a[w]&&_<a[w+1]&&(x=w+1):_>=a[w]&&(x=w);return f.normalizeSlideIndex&&(x<0||typeof x>"u")&&(x=0),x}function updateActiveIndex(e){const a=this,f=a.rtlTranslate?a.translate:-a.translate,{snapGrid:_,params:x,activeIndex:w,realIndex:E,snapIndex:P}=a;let C=e,M;const B=J=>{let X=J-a.virtual.slidesBefore;return X<0&&(X=a.virtual.slides.length+X),X>=a.virtual.slides.length&&(X-=a.virtual.slides.length),X};if(typeof C>"u"&&(C=getActiveIndexByTranslate(a)),_.indexOf(f)>=0)M=_.indexOf(f);else{const J=Math.min(x.slidesPerGroupSkip,C);M=J+Math.floor((C-J)/x.slidesPerGroup)}if(M>=_.length&&(M=_.length-1),C===w&&!a.params.loop){M!==P&&(a.snapIndex=M,a.emit("snapIndexChange"));return}if(C===w&&a.params.loop&&a.virtual&&a.params.virtual.enabled){a.realIndex=B(C);return}const z=a.grid&&x.grid&&x.grid.rows>1;let Y;if(a.virtual&&x.virtual.enabled)x.loop?Y=B(C):Y=C;else if(z){const J=a.slides.find(en=>en.column===C);let X=parseInt(J.getAttribute("data-swiper-slide-index"),10);Number.isNaN(X)&&(X=Math.max(a.slides.indexOf(J),0)),Y=Math.floor(X/x.grid.rows)}else if(a.slides[C]){const J=a.slides[C].getAttribute("data-swiper-slide-index");J?Y=parseInt(J,10):Y=C}else Y=C;Object.assign(a,{previousSnapIndex:P,snapIndex:M,previousRealIndex:E,realIndex:Y,previousIndex:w,activeIndex:C}),a.initialized&&preload(a),a.emit("activeIndexChange"),a.emit("snapIndexChange"),(a.initialized||a.params.runCallbacksOnInit)&&(E!==Y&&a.emit("realIndexChange"),a.emit("slideChange"))}function updateClickedSlide(e,a){const f=this,_=f.params;let x=e.closest(`.${_.slideClass}, swiper-slide`);!x&&f.isElement&&a&&a.length>1&&a.includes(e)&&[...a.slice(a.indexOf(e)+1,a.length)].forEach(P=>{!x&&P.matches&&P.matches(`.${_.slideClass}, swiper-slide`)&&(x=P)});let w=!1,E;if(x){for(let P=0;P<f.slides.length;P+=1)if(f.slides[P]===x){w=!0,E=P;break}}if(x&&w)f.clickedSlide=x,f.virtual&&f.params.virtual.enabled?f.clickedIndex=parseInt(x.getAttribute("data-swiper-slide-index"),10):f.clickedIndex=E;else{f.clickedSlide=void 0,f.clickedIndex=void 0;return}_.slideToClickedSlide&&f.clickedIndex!==void 0&&f.clickedIndex!==f.activeIndex&&f.slideToClickedSlide()}var update={updateSize,updateSlides,updateAutoHeight,updateSlidesOffset,updateSlidesProgress,updateProgress,updateSlidesClasses,updateActiveIndex,updateClickedSlide};function getSwiperTranslate(e=this.isHorizontal()?"x":"y"){const a=this,{params:f,rtlTranslate:_,translate:x,wrapperEl:w}=a;if(f.virtualTranslate)return _?-x:x;if(f.cssMode)return x;let E=getTranslate(w,e);return E+=a.cssOverflowAdjustment(),_&&(E=-E),E||0}function setTranslate(e,a){const f=this,{rtlTranslate:_,params:x,wrapperEl:w,progress:E}=f;let P=0,C=0;const M=0;f.isHorizontal()?P=_?-e:e:C=e,x.roundLengths&&(P=Math.floor(P),C=Math.floor(C)),f.previousTranslate=f.translate,f.translate=f.isHorizontal()?P:C,x.cssMode?w[f.isHorizontal()?"scrollLeft":"scrollTop"]=f.isHorizontal()?-P:-C:x.virtualTranslate||(f.isHorizontal()?P-=f.cssOverflowAdjustment():C-=f.cssOverflowAdjustment(),w.style.transform=`translate3d(${P}px, ${C}px, ${M}px)`);let B;const z=f.maxTranslate()-f.minTranslate();z===0?B=0:B=(e-f.minTranslate())/z,B!==E&&f.updateProgress(e),f.emit("setTranslate",f.translate,a)}function minTranslate(){return-this.snapGrid[0]}function maxTranslate(){return-this.snapGrid[this.snapGrid.length-1]}function translateTo(e=0,a=this.params.speed,f=!0,_=!0,x){const w=this,{params:E,wrapperEl:P}=w;if(w.animating&&E.preventInteractionOnTransition)return!1;const C=w.minTranslate(),M=w.maxTranslate();let B;if(_&&e>C?B=C:_&&e<M?B=M:B=e,w.updateProgress(B),E.cssMode){const z=w.isHorizontal();if(a===0)P[z?"scrollLeft":"scrollTop"]=-B;else{if(!w.support.smoothScroll)return animateCSSModeScroll({swiper:w,targetPosition:-B,side:z?"left":"top"}),!0;P.scrollTo({[z?"left":"top"]:-B,behavior:"smooth"})}return!0}return a===0?(w.setTransition(0),w.setTranslate(B),f&&(w.emit("beforeTransitionStart",a,x),w.emit("transitionEnd"))):(w.setTransition(a),w.setTranslate(B),f&&(w.emit("beforeTransitionStart",a,x),w.emit("transitionStart")),w.animating||(w.animating=!0,w.onTranslateToWrapperTransitionEnd||(w.onTranslateToWrapperTransitionEnd=function(Y){!w||w.destroyed||Y.target===this&&(w.wrapperEl.removeEventListener("transitionend",w.onTranslateToWrapperTransitionEnd),w.onTranslateToWrapperTransitionEnd=null,delete w.onTranslateToWrapperTransitionEnd,w.animating=!1,f&&w.emit("transitionEnd"))}),w.wrapperEl.addEventListener("transitionend",w.onTranslateToWrapperTransitionEnd))),!0}var translate={getTranslate:getSwiperTranslate,setTranslate,minTranslate,maxTranslate,translateTo};function setTransition(e,a){const f=this;f.params.cssMode||(f.wrapperEl.style.transitionDuration=`${e}ms`,f.wrapperEl.style.transitionDelay=e===0?"0ms":""),f.emit("setTransition",e,a)}function transitionEmit({swiper:e,runCallbacks:a,direction:f,step:_}){const{activeIndex:x,previousIndex:w}=e;let E=f;E||(x>w?E="next":x<w?E="prev":E="reset"),e.emit(`transition${_}`),a&&E==="reset"?e.emit(`slideResetTransition${_}`):a&&x!==w&&(e.emit(`slideChangeTransition${_}`),E==="next"?e.emit(`slideNextTransition${_}`):e.emit(`slidePrevTransition${_}`))}function transitionStart(e=!0,a){const f=this,{params:_}=f;_.cssMode||(_.autoHeight&&f.updateAutoHeight(),transitionEmit({swiper:f,runCallbacks:e,direction:a,step:"Start"}))}function transitionEnd(e=!0,a){const f=this,{params:_}=f;f.animating=!1,!_.cssMode&&(f.setTransition(0),transitionEmit({swiper:f,runCallbacks:e,direction:a,step:"End"}))}var transition={setTransition,transitionStart,transitionEnd};function slideTo(e=0,a,f=!0,_,x){typeof e=="string"&&(e=parseInt(e,10));const w=this;let E=e;E<0&&(E=0);const{params:P,snapGrid:C,slidesGrid:M,previousIndex:B,activeIndex:z,rtlTranslate:Y,wrapperEl:J,enabled:X}=w;if(!X&&!_&&!x||w.destroyed||w.animating&&P.preventInteractionOnTransition)return!1;typeof a>"u"&&(a=w.params.speed);const en=Math.min(w.params.slidesPerGroupSkip,E);let dn=en+Math.floor((E-en)/w.params.slidesPerGroup);dn>=C.length&&(dn=C.length-1);const pn=-C[dn];if(P.normalizeSlideIndex)for(let An=0;An<M.length;An+=1){const sn=-Math.floor(pn*100),wn=Math.floor(M[An]*100),Tn=Math.floor(M[An+1]*100);typeof M[An+1]<"u"?sn>=wn&&sn<Tn-(Tn-wn)/2?E=An:sn>=wn&&sn<Tn&&(E=An+1):sn>=wn&&(E=An)}if(w.initialized&&E!==z&&(!w.allowSlideNext&&(Y?pn>w.translate&&pn>w.minTranslate():pn<w.translate&&pn<w.minTranslate())||!w.allowSlidePrev&&pn>w.translate&&pn>w.maxTranslate()&&(z||0)!==E))return!1;E!==(B||0)&&f&&w.emit("beforeSlideChangeStart"),w.updateProgress(pn);let an;E>z?an="next":E<z?an="prev":an="reset";const un=w.virtual&&w.params.virtual.enabled;if(!(un&&x)&&(Y&&-pn===w.translate||!Y&&pn===w.translate))return w.updateActiveIndex(E),P.autoHeight&&w.updateAutoHeight(),w.updateSlidesClasses(),P.effect!=="slide"&&w.setTranslate(pn),an!=="reset"&&(w.transitionStart(f,an),w.transitionEnd(f,an)),!1;if(P.cssMode){const An=w.isHorizontal(),sn=Y?pn:-pn;if(a===0)un&&(w.wrapperEl.style.scrollSnapType="none",w._immediateVirtual=!0),un&&!w._cssModeVirtualInitialSet&&w.params.initialSlide>0?(w._cssModeVirtualInitialSet=!0,requestAnimationFrame(()=>{J[An?"scrollLeft":"scrollTop"]=sn})):J[An?"scrollLeft":"scrollTop"]=sn,un&&requestAnimationFrame(()=>{w.wrapperEl.style.scrollSnapType="",w._immediateVirtual=!1});else{if(!w.support.smoothScroll)return animateCSSModeScroll({swiper:w,targetPosition:sn,side:An?"left":"top"}),!0;J.scrollTo({[An?"left":"top"]:sn,behavior:"smooth"})}return!0}const Rn=getBrowser().isSafari;return un&&!x&&Rn&&w.isElement&&w.virtual.update(!1,!1,E),w.setTransition(a),w.setTranslate(pn),w.updateActiveIndex(E),w.updateSlidesClasses(),w.emit("beforeTransitionStart",a,_),w.transitionStart(f,an),a===0?w.transitionEnd(f,an):w.animating||(w.animating=!0,w.onSlideToWrapperTransitionEnd||(w.onSlideToWrapperTransitionEnd=function(sn){!w||w.destroyed||sn.target===this&&(w.wrapperEl.removeEventListener("transitionend",w.onSlideToWrapperTransitionEnd),w.onSlideToWrapperTransitionEnd=null,delete w.onSlideToWrapperTransitionEnd,w.transitionEnd(f,an))}),w.wrapperEl.addEventListener("transitionend",w.onSlideToWrapperTransitionEnd)),!0}function slideToLoop(e=0,a,f=!0,_){typeof e=="string"&&(e=parseInt(e,10));const x=this;if(x.destroyed)return;typeof a>"u"&&(a=x.params.speed);const w=x.grid&&x.params.grid&&x.params.grid.rows>1;let E=e;if(x.params.loop)if(x.virtual&&x.params.virtual.enabled)E=E+x.virtual.slidesBefore;else{let P;if(w){const en=E*x.params.grid.rows;P=x.slides.find(dn=>dn.getAttribute("data-swiper-slide-index")*1===en).column}else P=x.getSlideIndexByData(E);const C=w?Math.ceil(x.slides.length/x.params.grid.rows):x.slides.length,{centeredSlides:M,slidesOffsetBefore:B,slidesOffsetAfter:z}=x.params,Y=M||!!B||!!z;let J=x.params.slidesPerView;J==="auto"?J=x.slidesPerViewDynamic():(J=Math.ceil(parseFloat(x.params.slidesPerView,10)),Y&&J%2===0&&(J=J+1));let X=C-P<J;if(Y&&(X=X||P<Math.ceil(J/2)),_&&Y&&x.params.slidesPerView!=="auto"&&!w&&(X=!1),X){const en=Y?P<x.activeIndex?"prev":"next":P-x.activeIndex-1<x.params.slidesPerView?"next":"prev";x.loopFix({direction:en,slideTo:!0,activeSlideIndex:en==="next"?P+1:P-C+1,slideRealIndex:en==="next"?x.realIndex:void 0})}if(w){const en=E*x.params.grid.rows;E=x.slides.find(dn=>dn.getAttribute("data-swiper-slide-index")*1===en).column}else E=x.getSlideIndexByData(E)}return requestAnimationFrame(()=>{x.slideTo(E,a,f,_)}),x}function slideNext(e,a=!0,f){const _=this,{enabled:x,params:w,animating:E}=_;if(!x||_.destroyed)return _;typeof e>"u"&&(e=_.params.speed);let P=w.slidesPerGroup;w.slidesPerView==="auto"&&w.slidesPerGroup===1&&w.slidesPerGroupAuto&&(P=Math.max(_.slidesPerViewDynamic("current",!0),1));const C=_.activeIndex<w.slidesPerGroupSkip?1:P,M=_.virtual&&w.virtual.enabled;if(w.loop){if(E&&!M&&w.loopPreventsSliding)return!1;if(_.loopFix({direction:"next"}),_._clientLeft=_.wrapperEl.clientLeft,_.activeIndex===_.slides.length-1&&w.cssMode)return requestAnimationFrame(()=>{_.slideTo(_.activeIndex+C,e,a,f)}),!0}return w.rewind&&_.isEnd?_.slideTo(0,e,a,f):_.slideTo(_.activeIndex+C,e,a,f)}function slidePrev(e,a=!0,f){const _=this,{params:x,snapGrid:w,slidesGrid:E,rtlTranslate:P,enabled:C,animating:M}=_;if(!C||_.destroyed)return _;typeof e>"u"&&(e=_.params.speed);const B=_.virtual&&x.virtual.enabled;if(x.loop){if(M&&!B&&x.loopPreventsSliding)return!1;_.loopFix({direction:"prev"}),_._clientLeft=_.wrapperEl.clientLeft}const z=P?_.translate:-_.translate;function Y(an){return an<0?-Math.floor(Math.abs(an)):Math.floor(an)}const J=Y(z),X=w.map(an=>Y(an)),en=x.freeMode&&x.freeMode.enabled;let dn=w[X.indexOf(J)-1];if(typeof dn>"u"&&(x.cssMode||en)){let an;w.forEach((un,fn)=>{J>=un&&(an=fn)}),typeof an<"u"&&(dn=en?w[an]:w[an>0?an-1:an])}let pn=0;if(typeof dn<"u"&&(pn=E.indexOf(dn),pn<0&&(pn=_.activeIndex-1),x.slidesPerView==="auto"&&x.slidesPerGroup===1&&x.slidesPerGroupAuto&&(pn=pn-_.slidesPerViewDynamic("previous",!0)+1,pn=Math.max(pn,0))),x.rewind&&_.isBeginning){const an=_.params.virtual&&_.params.virtual.enabled&&_.virtual?_.virtual.slides.length-1:_.slides.length-1;return _.slideTo(an,e,a,f)}else if(x.loop&&_.activeIndex===0&&x.cssMode)return requestAnimationFrame(()=>{_.slideTo(pn,e,a,f)}),!0;return _.slideTo(pn,e,a,f)}function slideReset(e,a=!0,f){const _=this;if(!_.destroyed)return typeof e>"u"&&(e=_.params.speed),_.slideTo(_.activeIndex,e,a,f)}function slideToClosest(e,a=!0,f,_=.5){const x=this;if(x.destroyed)return;typeof e>"u"&&(e=x.params.speed);let w=x.activeIndex;const E=Math.min(x.params.slidesPerGroupSkip,w),P=E+Math.floor((w-E)/x.params.slidesPerGroup),C=x.rtlTranslate?x.translate:-x.translate;if(C>=x.snapGrid[P]){const M=x.snapGrid[P],B=x.snapGrid[P+1];C-M>(B-M)*_&&(w+=x.params.slidesPerGroup)}else{const M=x.snapGrid[P-1],B=x.snapGrid[P];C-M<=(B-M)*_&&(w-=x.params.slidesPerGroup)}return w=Math.max(w,0),w=Math.min(w,x.slidesGrid.length-1),x.slideTo(w,e,a,f)}function slideToClickedSlide(){const e=this;if(e.destroyed)return;const{params:a,slidesEl:f}=e,_=a.slidesPerView==="auto"?e.slidesPerViewDynamic():a.slidesPerView;let x=e.getSlideIndexWhenGrid(e.clickedIndex),w;const E=e.isElement?"swiper-slide":`.${a.slideClass}`,P=e.grid&&e.params.grid&&e.params.grid.rows>1;if(a.loop){if(e.animating)return;w=parseInt(e.clickedSlide.getAttribute("data-swiper-slide-index"),10),a.centeredSlides?e.slideToLoop(w):x>(P?(e.slides.length-_)/2-(e.params.grid.rows-1):e.slides.length-_)?(e.loopFix(),x=e.getSlideIndex(elementChildren(f,`${E}[data-swiper-slide-index="${w}"]`)[0]),nextTick(()=>{e.slideTo(x)})):e.slideTo(x)}else e.slideTo(x)}var slide={slideTo,slideToLoop,slideNext,slidePrev,slideReset,slideToClosest,slideToClickedSlide};function loopCreate(e,a){const f=this,{params:_,slidesEl:x}=f;if(!_.loop||f.virtual&&f.params.virtual.enabled)return;const w=()=>{elementChildren(x,`.${_.slideClass}, swiper-slide`).forEach((X,en)=>{X.setAttribute("data-swiper-slide-index",en)})},E=()=>{const J=elementChildren(x,`.${_.slideBlankClass}`);J.forEach(X=>{X.remove()}),J.length>0&&(f.recalcSlides(),f.updateSlides())},P=f.grid&&_.grid&&_.grid.rows>1;_.loopAddBlankSlides&&(_.slidesPerGroup>1||P)&&E();const C=_.slidesPerGroup*(P?_.grid.rows:1),M=f.slides.length%C!==0,B=P&&f.slides.length%_.grid.rows!==0,z=J=>{for(let X=0;X<J;X+=1){const en=f.isElement?createElement("swiper-slide",[_.slideBlankClass]):createElement("div",[_.slideClass,_.slideBlankClass]);f.slidesEl.append(en)}};if(M){if(_.loopAddBlankSlides){const J=C-f.slides.length%C;z(J),f.recalcSlides(),f.updateSlides()}else showWarning("Swiper Loop Warning: The number of slides is not even to slidesPerGroup, loop mode may not function properly. You need to add more slides (or make duplicates, or empty slides)");w()}else if(B){if(_.loopAddBlankSlides){const J=_.grid.rows-f.slides.length%_.grid.rows;z(J),f.recalcSlides(),f.updateSlides()}else showWarning("Swiper Loop Warning: The number of slides is not even to grid.rows, loop mode may not function properly. You need to add more slides (or make duplicates, or empty slides)");w()}else w();const Y=_.centeredSlides||!!_.slidesOffsetBefore||!!_.slidesOffsetAfter;f.loopFix({slideRealIndex:e,direction:Y?void 0:"next",initial:a})}function loopFix({slideRealIndex:e,slideTo:a=!0,direction:f,setTranslate:_,activeSlideIndex:x,initial:w,byController:E,byMousewheel:P}={}){const C=this;if(!C.params.loop)return;C.emit("beforeLoopFix");const{slides:M,allowSlidePrev:B,allowSlideNext:z,slidesEl:Y,params:J}=C,{centeredSlides:X,slidesOffsetBefore:en,slidesOffsetAfter:dn,initialSlide:pn}=J,an=X||!!en||!!dn;if(C.allowSlidePrev=!0,C.allowSlideNext=!0,C.virtual&&J.virtual.enabled){a&&(!an&&C.snapIndex===0?C.slideTo(C.virtual.slides.length,0,!1,!0):an&&C.snapIndex<J.slidesPerView?C.slideTo(C.virtual.slides.length+C.snapIndex,0,!1,!0):C.snapIndex===C.snapGrid.length-1&&C.slideTo(C.virtual.slidesBefore,0,!1,!0)),C.allowSlidePrev=B,C.allowSlideNext=z,C.emit("loopFix");return}let un=J.slidesPerView;un==="auto"?un=C.slidesPerViewDynamic():(un=Math.ceil(parseFloat(J.slidesPerView,10)),an&&un%2===0&&(un=un+1));const fn=J.slidesPerGroupAuto?un:J.slidesPerGroup;let mn=an?Math.max(fn,Math.ceil(un/2)):fn;mn%fn!==0&&(mn+=fn-mn%fn),mn+=J.loopAdditionalSlides,C.loopedSlides=mn;const Rn=C.grid&&J.grid&&J.grid.rows>1;M.length<un+mn||C.params.effect==="cards"&&M.length<un+mn*2?showWarning("Swiper Loop Warning: The number of slides is not enough for loop mode, it will be disabled or not function properly. You need to add more slides (or make duplicates) or lower the values of slidesPerView and slidesPerGroup parameters"):Rn&&J.grid.fill==="row"&&showWarning("Swiper Loop Warning: Loop mode is not compatible with grid.fill = `row`");const An=[],sn=[],wn=Rn?Math.ceil(M.length/J.grid.rows):M.length,Tn=w&&wn-pn<un&&!an;let _n=Tn?pn:C.activeIndex;typeof x>"u"?x=C.getSlideIndex(M.find(gn=>gn.classList.contains(J.slideActiveClass))):_n=x;const cn=f==="next"||!f,On=f==="prev"||!f;let En=0,Ln=0;const Mn=(Rn?M[x].column:x)+(an&&typeof _>"u"?-un/2+.5:0);if(Mn<mn){En=Math.max(mn-Mn,fn);for(let gn=0;gn<mn-Mn;gn+=1){const Gn=gn-Math.floor(gn/wn)*wn;if(Rn){const Xn=wn-Gn-1;for(let Un=M.length-1;Un>=0;Un-=1)M[Un].column===Xn&&An.push(Un)}else An.push(wn-Gn-1)}}else if(Mn+un>wn-mn){Ln=Math.max(Mn-(wn-mn*2),fn),Tn&&(Ln=Math.max(Ln,un-wn+pn+1));for(let gn=0;gn<Ln;gn+=1){const Gn=gn-Math.floor(gn/wn)*wn;Rn?M.forEach((Xn,Un)=>{Xn.column===Gn&&sn.push(Un)}):sn.push(Gn)}}if(C.__preventObserver__=!0,requestAnimationFrame(()=>{C.__preventObserver__=!1}),C.params.effect==="cards"&&M.length<un+mn*2&&(sn.includes(x)&&sn.splice(sn.indexOf(x),1),An.includes(x)&&An.splice(An.indexOf(x),1)),On&&An.forEach(gn=>{M[gn].swiperLoopMoveDOM=!0,Y.prepend(M[gn]),M[gn].swiperLoopMoveDOM=!1}),cn&&sn.forEach(gn=>{M[gn].swiperLoopMoveDOM=!0,Y.append(M[gn]),M[gn].swiperLoopMoveDOM=!1}),C.recalcSlides(),J.slidesPerView==="auto"?C.updateSlides():Rn&&(An.length>0&&On||sn.length>0&&cn)&&C.slides.forEach((gn,Gn)=>{C.grid.updateSlide(Gn,gn,C.slides)}),J.watchSlidesProgress&&C.updateSlidesOffset(),a){if(An.length>0&&On){if(typeof e>"u"){const gn=C.slidesGrid[_n],Xn=C.slidesGrid[_n+En]-gn;P?C.setTranslate(C.translate-Xn):(C.slideTo(_n+Math.ceil(En),0,!1,!0),_&&(C.touchEventsData.startTranslate=C.touchEventsData.startTranslate-Xn,C.touchEventsData.currentTranslate=C.touchEventsData.currentTranslate-Xn))}else if(_){const gn=Rn?An.length/J.grid.rows:An.length;C.slideTo(C.activeIndex+gn,0,!1,!0),C.touchEventsData.currentTranslate=C.translate}}else if(sn.length>0&&cn)if(typeof e>"u"){const gn=C.slidesGrid[_n],Xn=C.slidesGrid[_n-Ln]-gn;P?C.setTranslate(C.translate-Xn):(C.slideTo(_n-Ln,0,!1,!0),_&&(C.touchEventsData.startTranslate=C.touchEventsData.startTranslate-Xn,C.touchEventsData.currentTranslate=C.touchEventsData.currentTranslate-Xn))}else{const gn=Rn?sn.length/J.grid.rows:sn.length;C.slideTo(C.activeIndex-gn,0,!1,!0)}}if(C.allowSlidePrev=B,C.allowSlideNext=z,C.controller&&C.controller.control&&!E){const gn={slideRealIndex:e,direction:f,setTranslate:_,activeSlideIndex:x,byController:!0};Array.isArray(C.controller.control)?C.controller.control.forEach(Gn=>{!Gn.destroyed&&Gn.params.loop&&Gn.loopFix({...gn,slideTo:Gn.params.slidesPerView===J.slidesPerView?a:!1})}):C.controller.control instanceof C.constructor&&C.controller.control.params.loop&&C.controller.control.loopFix({...gn,slideTo:C.controller.control.params.slidesPerView===J.slidesPerView?a:!1})}C.emit("loopFix")}function loopDestroy(){const e=this,{params:a,slidesEl:f}=e;if(!a.loop||!f||e.virtual&&e.params.virtual.enabled)return;e.recalcSlides();const _=[];e.slides.forEach(x=>{const w=typeof x.swiperSlideIndex>"u"?x.getAttribute("data-swiper-slide-index")*1:x.swiperSlideIndex;_[w]=x}),e.slides.forEach(x=>{x.removeAttribute("data-swiper-slide-index")}),_.forEach(x=>{f.append(x)}),e.recalcSlides(),e.slideTo(e.realIndex,0)}var loop={loopCreate,loopFix,loopDestroy};function setGrabCursor(e){const a=this;if(!a.params.simulateTouch||a.params.watchOverflow&&a.isLocked||a.params.cssMode)return;const f=a.params.touchEventsTarget==="container"?a.el:a.wrapperEl;a.isElement&&(a.__preventObserver__=!0),f.style.cursor="move",f.style.cursor=e?"grabbing":"grab",a.isElement&&requestAnimationFrame(()=>{a.__preventObserver__=!1})}function unsetGrabCursor(){const e=this;e.params.watchOverflow&&e.isLocked||e.params.cssMode||(e.isElement&&(e.__preventObserver__=!0),e[e.params.touchEventsTarget==="container"?"el":"wrapperEl"].style.cursor="",e.isElement&&requestAnimationFrame(()=>{e.__preventObserver__=!1}))}var grabCursor={setGrabCursor,unsetGrabCursor};function closestElement(e,a=this){function f(_){if(!_||_===getDocument()||_===getWindow())return null;_.assignedSlot&&(_=_.assignedSlot);const x=_.closest(e);return!x&&!_.getRootNode?null:x||f(_.getRootNode().host)}return f(a)}function preventEdgeSwipe(e,a,f){const _=getWindow(),{params:x}=e,w=x.edgeSwipeDetection,E=x.edgeSwipeThreshold;return w&&(f<=E||f>=_.innerWidth-E)?w==="prevent"?(a.preventDefault(),!0):!1:!0}function onTouchStart(e){const a=this,f=getDocument();let _=e;_.originalEvent&&(_=_.originalEvent);const x=a.touchEventsData;if(_.type==="pointerdown"){if(x.pointerId!==null&&x.pointerId!==_.pointerId)return;x.pointerId=_.pointerId}else _.type==="touchstart"&&_.targetTouches.length===1&&(x.touchId=_.targetTouches[0].identifier);if(_.type==="touchstart"){preventEdgeSwipe(a,_,_.targetTouches[0].pageX);return}const{params:w,touches:E,enabled:P}=a;if(!P||!w.simulateTouch&&_.pointerType==="mouse"||a.animating&&w.preventInteractionOnTransition)return;!a.animating&&w.cssMode&&w.loop&&a.loopFix();let C=_.target;if(w.touchEventsTarget==="wrapper"&&!elementIsChildOf(C,a.wrapperEl)||"which"in _&&_.which===3||"button"in _&&_.button>0||x.isTouched&&x.isMoved)return;const M=!!w.noSwipingClass&&w.noSwipingClass!=="",B=_.composedPath?_.composedPath():_.path;M&&_.target&&_.target.shadowRoot&&B&&(C=B[0]);const z=w.noSwipingSelector?w.noSwipingSelector:`.${w.noSwipingClass}`,Y=!!(_.target&&_.target.shadowRoot);if(w.noSwiping&&(Y?closestElement(z,C):C.closest(z))){a.allowClick=!0;return}if(w.swipeHandler&&!C.closest(w.swipeHandler))return;E.currentX=_.pageX,E.currentY=_.pageY;const J=E.currentX,X=E.currentY;if(!preventEdgeSwipe(a,_,J))return;Object.assign(x,{isTouched:!0,isMoved:!1,allowTouchCallbacks:!0,isScrolling:void 0,startMoving:void 0}),E.startX=J,E.startY=X,x.touchStartTime=now(),a.allowClick=!0,a.updateSize(),a.swipeDirection=void 0,w.threshold>0&&(x.allowThresholdMove=!1);let en=!0;C.matches(x.focusableElements)&&(en=!1,C.nodeName==="SELECT"&&(x.isTouched=!1)),f.activeElement&&f.activeElement.matches(x.focusableElements)&&f.activeElement!==C&&(_.pointerType==="mouse"||_.pointerType!=="mouse"&&!C.matches(x.focusableElements))&&f.activeElement.blur();const dn=en&&a.allowTouchMove&&w.touchStartPreventDefault;(w.touchStartForcePreventDefault||dn)&&!C.isContentEditable&&_.preventDefault(),w.freeMode&&w.freeMode.enabled&&a.freeMode&&a.animating&&!w.cssMode&&a.freeMode.onTouchStart(),a.emit("touchStart",_)}function onTouchMove(e){const a=getDocument(),f=this,_=f.touchEventsData,{params:x,touches:w,rtlTranslate:E,enabled:P}=f;if(!P||!x.simulateTouch&&e.pointerType==="mouse")return;let C=e;if(C.originalEvent&&(C=C.originalEvent),C.type==="pointermove"&&(_.touchId!==null||C.pointerId!==_.pointerId))return;let M;if(C.type==="touchmove"){if(M=[...C.changedTouches].find(mn=>mn.identifier===_.touchId),!M||M.identifier!==_.touchId)return}else M=C;if(!_.isTouched){_.startMoving&&_.isScrolling&&f.emit("touchMoveOpposite",C);return}const B=M.pageX,z=M.pageY;if(C.preventedByNestedSwiper){w.startX=B,w.startY=z;return}if(!f.allowTouchMove){C.target.matches(_.focusableElements)||(f.allowClick=!1),_.isTouched&&(Object.assign(w,{startX:B,startY:z,currentX:B,currentY:z}),_.touchStartTime=now());return}if(x.touchReleaseOnEdges&&!x.loop)if(f.isVertical()){if(z<w.startY&&f.translate<=f.maxTranslate()||z>w.startY&&f.translate>=f.minTranslate()){_.isTouched=!1,_.isMoved=!1;return}}else{if(E&&(B>w.startX&&-f.translate<=f.maxTranslate()||B<w.startX&&-f.translate>=f.minTranslate()))return;if(!E&&(B<w.startX&&f.translate<=f.maxTranslate()||B>w.startX&&f.translate>=f.minTranslate()))return}if(a.activeElement&&a.activeElement.matches(_.focusableElements)&&a.activeElement!==C.target&&C.pointerType!=="mouse"&&a.activeElement.blur(),a.activeElement&&C.target===a.activeElement&&C.target.matches(_.focusableElements)){_.isMoved=!0,f.allowClick=!1;return}_.allowTouchCallbacks&&f.emit("touchMove",C),w.previousX=w.currentX,w.previousY=w.currentY,w.currentX=B,w.currentY=z;const Y=w.currentX-w.startX,J=w.currentY-w.startY;if(f.params.threshold&&Math.sqrt(Y**2+J**2)<f.params.threshold)return;if(typeof _.isScrolling>"u"){let mn;f.isHorizontal()&&w.currentY===w.startY||f.isVertical()&&w.currentX===w.startX?_.isScrolling=!1:Y*Y+J*J>=25&&(mn=Math.atan2(Math.abs(J),Math.abs(Y))*180/Math.PI,_.isScrolling=f.isHorizontal()?mn>x.touchAngle:90-mn>x.touchAngle)}if(_.isScrolling&&f.emit("touchMoveOpposite",C),typeof _.startMoving>"u"&&(w.currentX!==w.startX||w.currentY!==w.startY)&&(_.startMoving=!0),_.isScrolling||C.type==="touchmove"&&_.preventTouchMoveFromPointerMove){_.isTouched=!1;return}if(!_.startMoving)return;f.allowClick=!1,!x.cssMode&&C.cancelable&&C.preventDefault(),x.touchMoveStopPropagation&&!x.nested&&C.stopPropagation();let X=f.isHorizontal()?Y:J,en=f.isHorizontal()?w.currentX-w.previousX:w.currentY-w.previousY;x.oneWayMovement&&(X=Math.abs(X)*(E?1:-1),en=Math.abs(en)*(E?1:-1)),w.diff=X,X*=x.touchRatio,E&&(X=-X,en=-en);const dn=f.touchesDirection;f.swipeDirection=X>0?"prev":"next",f.touchesDirection=en>0?"prev":"next";const pn=f.params.loop&&!x.cssMode,an=f.touchesDirection==="next"&&f.allowSlideNext||f.touchesDirection==="prev"&&f.allowSlidePrev;if(!_.isMoved){if(pn&&an&&f.loopFix({direction:f.swipeDirection}),_.startTranslate=f.getTranslate(),f.setTransition(0),f.animating){const mn=new window.CustomEvent("transitionend",{bubbles:!0,cancelable:!0,detail:{bySwiperTouchMove:!0}});f.wrapperEl.dispatchEvent(mn)}_.allowMomentumBounce=!1,x.grabCursor&&(f.allowSlideNext===!0||f.allowSlidePrev===!0)&&f.setGrabCursor(!0),f.emit("sliderFirstMove",C)}if(new Date().getTime(),x._loopSwapReset!==!1&&_.isMoved&&_.allowThresholdMove&&dn!==f.touchesDirection&&pn&&an&&Math.abs(X)>=1){Object.assign(w,{startX:B,startY:z,currentX:B,currentY:z,startTranslate:_.currentTranslate}),_.loopSwapReset=!0,_.startTranslate=_.currentTranslate;return}f.emit("sliderMove",C),_.isMoved=!0,_.currentTranslate=X+_.startTranslate;let un=!0,fn=x.resistanceRatio;if(x.touchReleaseOnEdges&&(fn=0),X>0?(pn&&an&&_.allowThresholdMove&&_.currentTranslate>(x.centeredSlides?f.minTranslate()-f.slidesSizesGrid[f.activeIndex+1]-(x.slidesPerView!=="auto"&&f.slides.length-x.slidesPerView>=2?f.slidesSizesGrid[f.activeIndex+1]+f.params.spaceBetween:0)-f.params.spaceBetween:f.minTranslate())&&f.loopFix({direction:"prev",setTranslate:!0,activeSlideIndex:0}),_.currentTranslate>f.minTranslate()&&(un=!1,x.resistance&&(_.currentTranslate=f.minTranslate()-1+(-f.minTranslate()+_.startTranslate+X)**fn))):X<0&&(pn&&an&&_.allowThresholdMove&&_.currentTranslate<(x.centeredSlides?f.maxTranslate()+f.slidesSizesGrid[f.slidesSizesGrid.length-1]+f.params.spaceBetween+(x.slidesPerView!=="auto"&&f.slides.length-x.slidesPerView>=2?f.slidesSizesGrid[f.slidesSizesGrid.length-1]+f.params.spaceBetween:0):f.maxTranslate())&&f.loopFix({direction:"next",setTranslate:!0,activeSlideIndex:f.slides.length-(x.slidesPerView==="auto"?f.slidesPerViewDynamic():Math.ceil(parseFloat(x.slidesPerView,10)))}),_.currentTranslate<f.maxTranslate()&&(un=!1,x.resistance&&(_.currentTranslate=f.maxTranslate()+1-(f.maxTranslate()-_.startTranslate-X)**fn))),un&&(C.preventedByNestedSwiper=!0),!f.allowSlideNext&&f.swipeDirection==="next"&&_.currentTranslate<_.startTranslate&&(_.currentTranslate=_.startTranslate),!f.allowSlidePrev&&f.swipeDirection==="prev"&&_.currentTranslate>_.startTranslate&&(_.currentTranslate=_.startTranslate),!f.allowSlidePrev&&!f.allowSlideNext&&(_.currentTranslate=_.startTranslate),x.threshold>0)if(Math.abs(X)>x.threshold||_.allowThresholdMove){if(!_.allowThresholdMove){_.allowThresholdMove=!0,w.startX=w.currentX,w.startY=w.currentY,_.currentTranslate=_.startTranslate,w.diff=f.isHorizontal()?w.currentX-w.startX:w.currentY-w.startY;return}}else{_.currentTranslate=_.startTranslate;return}!x.followFinger||x.cssMode||((x.freeMode&&x.freeMode.enabled&&f.freeMode||x.watchSlidesProgress)&&(f.updateActiveIndex(),f.updateSlidesClasses()),x.freeMode&&x.freeMode.enabled&&f.freeMode&&f.freeMode.onTouchMove(),f.updateProgress(_.currentTranslate),f.setTranslate(_.currentTranslate))}function onTouchEnd(e){const a=this,f=a.touchEventsData;let _=e;_.originalEvent&&(_=_.originalEvent);let x;if(_.type==="touchend"||_.type==="touchcancel"){if(x=[..._.changedTouches].find(mn=>mn.identifier===f.touchId),!x||x.identifier!==f.touchId)return}else{if(f.touchId!==null||_.pointerId!==f.pointerId)return;x=_}if(["pointercancel","pointerout","pointerleave","contextmenu"].includes(_.type)&&!(["pointercancel","contextmenu"].includes(_.type)&&(a.browser.isSafari||a.browser.isWebView)))return;f.pointerId=null,f.touchId=null;const{params:E,touches:P,rtlTranslate:C,slidesGrid:M,enabled:B}=a;if(!B||!E.simulateTouch&&_.pointerType==="mouse")return;if(f.allowTouchCallbacks&&a.emit("touchEnd",_),f.allowTouchCallbacks=!1,!f.isTouched){f.isMoved&&E.grabCursor&&a.setGrabCursor(!1),f.isMoved=!1,f.startMoving=!1;return}E.grabCursor&&f.isMoved&&f.isTouched&&(a.allowSlideNext===!0||a.allowSlidePrev===!0)&&a.setGrabCursor(!1);const z=now(),Y=z-f.touchStartTime;if(a.allowClick){const mn=_.path||_.composedPath&&_.composedPath();a.updateClickedSlide(mn&&mn[0]||_.target,mn),a.emit("tap click",_),Y<300&&z-f.lastClickTime<300&&a.emit("doubleTap doubleClick",_)}if(f.lastClickTime=now(),nextTick(()=>{a.destroyed||(a.allowClick=!0)}),!f.isTouched||!f.isMoved||!a.swipeDirection||P.diff===0&&!f.loopSwapReset||f.currentTranslate===f.startTranslate&&!f.loopSwapReset){f.isTouched=!1,f.isMoved=!1,f.startMoving=!1;return}f.isTouched=!1,f.isMoved=!1,f.startMoving=!1;let J;if(E.followFinger?J=C?a.translate:-a.translate:J=-f.currentTranslate,E.cssMode)return;if(E.freeMode&&E.freeMode.enabled){a.freeMode.onTouchEnd({currentPos:J});return}const X=J>=-a.maxTranslate()&&!a.params.loop;let en=0,dn=a.slidesSizesGrid[0];for(let mn=0;mn<M.length;mn+=mn<E.slidesPerGroupSkip?1:E.slidesPerGroup){const Rn=mn<E.slidesPerGroupSkip-1?1:E.slidesPerGroup;typeof M[mn+Rn]<"u"?(X||J>=M[mn]&&J<M[mn+Rn])&&(en=mn,dn=M[mn+Rn]-M[mn]):(X||J>=M[mn])&&(en=mn,dn=M[M.length-1]-M[M.length-2])}let pn=null,an=null;E.rewind&&(a.isBeginning?an=E.virtual&&E.virtual.enabled&&a.virtual?a.virtual.slides.length-1:a.slides.length-1:a.isEnd&&(pn=0));const un=(J-M[en])/dn,fn=en<E.slidesPerGroupSkip-1?1:E.slidesPerGroup;if(Y>E.longSwipesMs){if(!E.longSwipes){a.slideTo(a.activeIndex);return}a.swipeDirection==="next"&&(un>=E.longSwipesRatio?a.slideTo(E.rewind&&a.isEnd?pn:en+fn):a.slideTo(en)),a.swipeDirection==="prev"&&(un>1-E.longSwipesRatio?a.slideTo(en+fn):an!==null&&un<0&&Math.abs(un)>E.longSwipesRatio?a.slideTo(an):a.slideTo(en))}else{if(!E.shortSwipes){a.slideTo(a.activeIndex);return}a.navigation&&(_.target===a.navigation.nextEl||_.target===a.navigation.prevEl)?_.target===a.navigation.nextEl?a.slideTo(en+fn):a.slideTo(en):(a.swipeDirection==="next"&&a.slideTo(pn!==null?pn:en+fn),a.swipeDirection==="prev"&&a.slideTo(an!==null?an:en))}}function onResize(){const e=this,{params:a,el:f}=e;if(f&&f.offsetWidth===0)return;a.breakpoints&&e.setBreakpoint();const{allowSlideNext:_,allowSlidePrev:x,snapGrid:w}=e,E=e.virtual&&e.params.virtual.enabled;e.allowSlideNext=!0,e.allowSlidePrev=!0,e.updateSize(),e.updateSlides(),e.updateSlidesClasses();const P=E&&a.loop;(a.slidesPerView==="auto"||a.slidesPerView>1)&&e.isEnd&&!e.isBeginning&&!e.params.centeredSlides&&!P?e.slideTo(e.slides.length-1,0,!1,!0):e.params.loop&&!E?e.slideToLoop(e.realIndex,0,!1,!0):e.slideTo(e.activeIndex,0,!1,!0),e.autoplay&&e.autoplay.running&&e.autoplay.paused&&(clearTimeout(e.autoplay.resizeTimeout),e.autoplay.resizeTimeout=setTimeout(()=>{e.autoplay&&e.autoplay.running&&e.autoplay.paused&&e.autoplay.resume()},500)),e.allowSlidePrev=x,e.allowSlideNext=_,e.params.watchOverflow&&w!==e.snapGrid&&e.checkOverflow()}function onClick(e){const a=this;a.enabled&&(a.allowClick||(a.params.preventClicks&&e.preventDefault(),a.params.preventClicksPropagation&&a.animating&&(e.stopPropagation(),e.stopImmediatePropagation())))}function onScroll(){const e=this,{wrapperEl:a,rtlTranslate:f,enabled:_}=e;if(!_)return;e.previousTranslate=e.translate,e.isHorizontal()?e.translate=-a.scrollLeft:e.translate=-a.scrollTop,e.translate===0&&(e.translate=0),e.updateActiveIndex(),e.updateSlidesClasses();let x;const w=e.maxTranslate()-e.minTranslate();w===0?x=0:x=(e.translate-e.minTranslate())/w,x!==e.progress&&e.updateProgress(f?-e.translate:e.translate),e.emit("setTranslate",e.translate,!1)}function onLoad(e){const a=this;processLazyPreloader(a,e.target),!(a.params.cssMode||a.params.slidesPerView!=="auto"&&!a.params.autoHeight)&&a.update()}function onDocumentTouchStart(){const e=this;e.documentTouchHandlerProceeded||(e.documentTouchHandlerProceeded=!0,e.params.touchReleaseOnEdges&&(e.el.style.touchAction="auto"))}const events=(e,a)=>{const f=getDocument(),{params:_,el:x,wrapperEl:w,device:E}=e,P=!!_.nested,C=a==="on"?"addEventListener":"removeEventListener",M=a;!x||typeof x=="string"||(f[C]("touchstart",e.onDocumentTouchStart,{passive:!1,capture:P}),x[C]("touchstart",e.onTouchStart,{passive:!1}),x[C]("pointerdown",e.onTouchStart,{passive:!1}),f[C]("touchmove",e.onTouchMove,{passive:!1,capture:P}),f[C]("pointermove",e.onTouchMove,{passive:!1,capture:P}),f[C]("touchend",e.onTouchEnd,{passive:!0}),f[C]("pointerup",e.onTouchEnd,{passive:!0}),f[C]("pointercancel",e.onTouchEnd,{passive:!0}),f[C]("touchcancel",e.onTouchEnd,{passive:!0}),f[C]("pointerout",e.onTouchEnd,{passive:!0}),f[C]("pointerleave",e.onTouchEnd,{passive:!0}),f[C]("contextmenu",e.onTouchEnd,{passive:!0}),(_.preventClicks||_.preventClicksPropagation)&&x[C]("click",e.onClick,!0),_.cssMode&&w[C]("scroll",e.onScroll),_.updateOnWindowResize?e[M](E.ios||E.android?"resize orientationchange observerUpdate":"resize observerUpdate",onResize,!0):e[M]("observerUpdate",onResize,!0),x[C]("load",e.onLoad,{capture:!0}))};function attachEvents(){const e=this,{params:a}=e;e.onTouchStart=onTouchStart.bind(e),e.onTouchMove=onTouchMove.bind(e),e.onTouchEnd=onTouchEnd.bind(e),e.onDocumentTouchStart=onDocumentTouchStart.bind(e),a.cssMode&&(e.onScroll=onScroll.bind(e)),e.onClick=onClick.bind(e),e.onLoad=onLoad.bind(e),events(e,"on")}function detachEvents(){events(this,"off")}var events$1={attachEvents,detachEvents};const isGridEnabled=(e,a)=>e.grid&&a.grid&&a.grid.rows>1;function setBreakpoint(){const e=this,{realIndex:a,initialized:f,params:_,el:x}=e,w=_.breakpoints;if(!w||w&&Object.keys(w).length===0)return;const E=getDocument(),P=_.breakpointsBase==="window"||!_.breakpointsBase?_.breakpointsBase:"container",C=["window","container"].includes(_.breakpointsBase)||!_.breakpointsBase?e.el:E.querySelector(_.breakpointsBase),M=e.getBreakpoint(w,P,C);if(!M||e.currentBreakpoint===M)return;const z=(M in w?w[M]:void 0)||e.originalParams,Y=isGridEnabled(e,_),J=isGridEnabled(e,z),X=e.params.grabCursor,en=z.grabCursor,dn=_.enabled;Y&&!J?(x.classList.remove(`${_.containerModifierClass}grid`,`${_.containerModifierClass}grid-column`),e.emitContainerClasses()):!Y&&J&&(x.classList.add(`${_.containerModifierClass}grid`),(z.grid.fill&&z.grid.fill==="column"||!z.grid.fill&&_.grid.fill==="column")&&x.classList.add(`${_.containerModifierClass}grid-column`),e.emitContainerClasses()),X&&!en?e.unsetGrabCursor():!X&&en&&e.setGrabCursor(),["navigation","pagination","scrollbar"].forEach(Rn=>{if(typeof z[Rn]>"u")return;const An=_[Rn]&&_[Rn].enabled,sn=z[Rn]&&z[Rn].enabled;An&&!sn&&e[Rn].disable(),!An&&sn&&e[Rn].enable()});const pn=z.direction&&z.direction!==_.direction,an=_.loop&&(z.slidesPerView!==_.slidesPerView||pn),un=_.loop;pn&&f&&e.changeDirection(),extend$1(e.params,z);const fn=e.params.enabled,mn=e.params.loop;Object.assign(e,{allowTouchMove:e.params.allowTouchMove,allowSlideNext:e.params.allowSlideNext,allowSlidePrev:e.params.allowSlidePrev}),dn&&!fn?e.disable():!dn&&fn&&e.enable(),e.currentBreakpoint=M,e.emit("_beforeBreakpoint",z),f&&(an?(e.loopDestroy(),e.loopCreate(a),e.updateSlides()):!un&&mn?(e.loopCreate(a),e.updateSlides()):un&&!mn&&e.loopDestroy()),e.emit("breakpoint",z)}function getBreakpoint(e,a="window",f){if(!e||a==="container"&&!f)return;let _=!1;const x=getWindow(),w=a==="window"?x.innerHeight:f.clientHeight,E=Object.keys(e).map(P=>{if(typeof P=="string"&&P.indexOf("@")===0){const C=parseFloat(P.substr(1));return{value:w*C,point:P}}return{value:P,point:P}});E.sort((P,C)=>parseInt(P.value,10)-parseInt(C.value,10));for(let P=0;P<E.length;P+=1){const{point:C,value:M}=E[P];a==="window"?x.matchMedia(`(min-width: ${M}px)`).matches&&(_=C):M<=f.clientWidth&&(_=C)}return _||"max"}var breakpoints={setBreakpoint,getBreakpoint};function prepareClasses(e,a){const f=[];return e.forEach(_=>{typeof _=="object"?Object.keys(_).forEach(x=>{_[x]&&f.push(a+x)}):typeof _=="string"&&f.push(a+_)}),f}function addClasses(){const e=this,{classNames:a,params:f,rtl:_,el:x,device:w}=e,E=prepareClasses(["initialized",f.direction,{"free-mode":e.params.freeMode&&f.freeMode.enabled},{autoheight:f.autoHeight},{rtl:_},{grid:f.grid&&f.grid.rows>1},{"grid-column":f.grid&&f.grid.rows>1&&f.grid.fill==="column"},{android:w.android},{ios:w.ios},{"css-mode":f.cssMode},{centered:f.cssMode&&f.centeredSlides},{"watch-progress":f.watchSlidesProgress}],f.containerModifierClass);a.push(...E),x.classList.add(...a),e.emitContainerClasses()}function removeClasses(){const e=this,{el:a,classNames:f}=e;!a||typeof a=="string"||(a.classList.remove(...f),e.emitContainerClasses())}var classes={addClasses,removeClasses};function checkOverflow(){const e=this,{isLocked:a,params:f}=e,{slidesOffsetBefore:_}=f;if(_){const x=e.slides.length-1,w=e.slidesGrid[x]+e.slidesSizesGrid[x]+_*2;e.isLocked=e.size>w}else e.isLocked=e.snapGrid.length===1;f.allowSlideNext===!0&&(e.allowSlideNext=!e.isLocked),f.allowSlidePrev===!0&&(e.allowSlidePrev=!e.isLocked),a&&a!==e.isLocked&&(e.isEnd=!1),a!==e.isLocked&&e.emit(e.isLocked?"lock":"unlock")}var checkOverflow$1={checkOverflow},defaults={init:!0,direction:"horizontal",oneWayMovement:!1,swiperElementNodeName:"SWIPER-CONTAINER",touchEventsTarget:"wrapper",initialSlide:0,speed:300,cssMode:!1,updateOnWindowResize:!0,resizeObserver:!0,nested:!1,createElements:!1,eventsPrefix:"swiper",enabled:!0,focusableElements:"input, select, option, textarea, button, video, label",width:null,height:null,preventInteractionOnTransition:!1,userAgent:null,url:null,edgeSwipeDetection:!1,edgeSwipeThreshold:20,autoHeight:!1,setWrapperSize:!1,virtualTranslate:!1,effect:"slide",breakpoints:void 0,breakpointsBase:"window",spaceBetween:0,slidesPerView:1,slidesPerGroup:1,slidesPerGroupSkip:0,slidesPerGroupAuto:!1,centeredSlides:!1,centeredSlidesBounds:!1,slidesOffsetBefore:0,slidesOffsetAfter:0,normalizeSlideIndex:!0,centerInsufficientSlides:!1,snapToSlideEdge:!1,watchOverflow:!0,roundLengths:!1,touchRatio:1,touchAngle:45,simulateTouch:!0,shortSwipes:!0,longSwipes:!0,longSwipesRatio:.5,longSwipesMs:300,followFinger:!0,allowTouchMove:!0,threshold:5,touchMoveStopPropagation:!1,touchStartPreventDefault:!0,touchStartForcePreventDefault:!1,touchReleaseOnEdges:!1,uniqueNavElements:!0,resistance:!0,resistanceRatio:.85,watchSlidesProgress:!1,grabCursor:!1,preventClicks:!0,preventClicksPropagation:!0,slideToClickedSlide:!1,loop:!1,loopAddBlankSlides:!0,loopAdditionalSlides:0,loopPreventsSliding:!0,rewind:!1,allowSlidePrev:!0,allowSlideNext:!0,swipeHandler:null,noSwiping:!0,noSwipingClass:"swiper-no-swiping",noSwipingSelector:null,passiveListeners:!0,maxBackfaceHiddenSlides:10,containerModifierClass:"swiper-",slideClass:"swiper-slide",slideBlankClass:"swiper-slide-blank",slideActiveClass:"swiper-slide-active",slideVisibleClass:"swiper-slide-visible",slideFullyVisibleClass:"swiper-slide-fully-visible",slideNextClass:"swiper-slide-next",slidePrevClass:"swiper-slide-prev",wrapperClass:"swiper-wrapper",lazyPreloaderClass:"swiper-lazy-preloader",lazyPreloadPrevNext:0,runCallbacksOnInit:!0,_emitClasses:!1};function moduleExtendParams(e,a){return function(_={}){const x=Object.keys(_)[0],w=_[x];if(typeof w!="object"||w===null){extend$1(a,_);return}if(e[x]===!0&&(e[x]={enabled:!0}),x==="navigation"&&e[x]&&e[x].enabled&&!e[x].prevEl&&!e[x].nextEl&&(e[x].auto=!0),["pagination","scrollbar"].indexOf(x)>=0&&e[x]&&e[x].enabled&&!e[x].el&&(e[x].auto=!0),!(x in e&&"enabled"in w)){extend$1(a,_);return}typeof e[x]=="object"&&!("enabled"in e[x])&&(e[x].enabled=!0),e[x]||(e[x]={enabled:!1}),extend$1(a,_)}}const prototypes={eventsEmitter,update,translate,transition,slide,loop,grabCursor,events:events$1,breakpoints,checkOverflow:checkOverflow$1,classes},extendedDefaults={};let Swiper$1=class ie{constructor(...a){let f,_;a.length===1&&a[0].constructor&&Object.prototype.toString.call(a[0]).slice(8,-1)==="Object"?_=a[0]:[f,_]=a,_||(_={}),_=extend$1({},_),f&&!_.el&&(_.el=f);const x=getDocument();if(_.el&&typeof _.el=="string"&&x.querySelectorAll(_.el).length>1){const C=[];return x.querySelectorAll(_.el).forEach(M=>{const B=extend$1({},_,{el:M});C.push(new ie(B))}),C}const w=this;w.__swiper__=!0,w.support=getSupport(),w.device=getDevice({userAgent:_.userAgent}),w.browser=getBrowser(),w.eventsListeners={},w.eventsAnyListeners=[],w.modules=[...w.__modules__],_.modules&&Array.isArray(_.modules)&&_.modules.forEach(C=>{typeof C=="function"&&w.modules.indexOf(C)<0&&w.modules.push(C)});const E={};w.modules.forEach(C=>{C({params:_,swiper:w,extendParams:moduleExtendParams(_,E),on:w.on.bind(w),once:w.once.bind(w),off:w.off.bind(w),emit:w.emit.bind(w)})});const P=extend$1({},defaults,E);return w.params=extend$1({},P,extendedDefaults,_),w.originalParams=extend$1({},w.params),w.passedParams=extend$1({},_),w.params&&w.params.on&&Object.keys(w.params.on).forEach(C=>{w.on(C,w.params.on[C])}),w.params&&w.params.onAny&&w.onAny(w.params.onAny),Object.assign(w,{enabled:w.params.enabled,el:f,classNames:[],slides:[],slidesGrid:[],snapGrid:[],slidesSizesGrid:[],isHorizontal(){return w.params.direction==="horizontal"},isVertical(){return w.params.direction==="vertical"},activeIndex:0,realIndex:0,isBeginning:!0,isEnd:!1,translate:0,previousTranslate:0,progress:0,velocity:0,animating:!1,cssOverflowAdjustment(){return Math.trunc(this.translate/2**23)*2**23},allowSlideNext:w.params.allowSlideNext,allowSlidePrev:w.params.allowSlidePrev,touchEventsData:{isTouched:void 0,isMoved:void 0,allowTouchCallbacks:void 0,touchStartTime:void 0,isScrolling:void 0,currentTranslate:void 0,startTranslate:void 0,allowThresholdMove:void 0,focusableElements:w.params.focusableElements,lastClickTime:0,clickTimeout:void 0,velocities:[],allowMomentumBounce:void 0,startMoving:void 0,pointerId:null,touchId:null},allowClick:!0,allowTouchMove:w.params.allowTouchMove,touches:{startX:0,startY:0,currentX:0,currentY:0,diff:0},imagesToLoad:[],imagesLoaded:0}),w.emit("_swiper"),w.params.init&&w.init(),w}getDirectionLabel(a){return this.isHorizontal()?a:{width:"height","margin-top":"margin-left","margin-bottom ":"margin-right","margin-left":"margin-top","margin-right":"margin-bottom","padding-left":"padding-top","padding-right":"padding-bottom",marginRight:"marginBottom"}[a]}getSlideIndex(a){const{slidesEl:f,params:_}=this,x=elementChildren(f,`.${_.slideClass}, swiper-slide`),w=elementIndex(x[0]);return elementIndex(a)-w}getSlideIndexByData(a){return this.getSlideIndex(this.slides.find(f=>f.getAttribute("data-swiper-slide-index")*1===a))}getSlideIndexWhenGrid(a){return this.grid&&this.params.grid&&this.params.grid.rows>1&&(this.params.grid.fill==="column"?a=Math.floor(a/this.params.grid.rows):this.params.grid.fill==="row"&&(a=a%Math.ceil(this.slides.length/this.params.grid.rows))),a}recalcSlides(){const a=this,{slidesEl:f,params:_}=a;a.slides=elementChildren(f,`.${_.slideClass}, swiper-slide`)}enable(){const a=this;a.enabled||(a.enabled=!0,a.params.grabCursor&&a.setGrabCursor(),a.emit("enable"))}disable(){const a=this;a.enabled&&(a.enabled=!1,a.params.grabCursor&&a.unsetGrabCursor(),a.emit("disable"))}setProgress(a,f){const _=this;a=Math.min(Math.max(a,0),1);const x=_.minTranslate(),E=(_.maxTranslate()-x)*a+x;_.translateTo(E,typeof f>"u"?0:f),_.updateActiveIndex(),_.updateSlidesClasses()}emitContainerClasses(){const a=this;if(!a.params._emitClasses||!a.el)return;const f=a.el.className.split(" ").filter(_=>_.indexOf("swiper")===0||_.indexOf(a.params.containerModifierClass)===0);a.emit("_containerClasses",f.join(" "))}getSlideClasses(a){const f=this;return f.destroyed?"":a.className.split(" ").filter(_=>_.indexOf("swiper-slide")===0||_.indexOf(f.params.slideClass)===0).join(" ")}emitSlidesClasses(){const a=this;if(!a.params._emitClasses||!a.el)return;const f=[];a.slides.forEach(_=>{const x=a.getSlideClasses(_);f.push({slideEl:_,classNames:x}),a.emit("_slideClass",_,x)}),a.emit("_slideClasses",f)}slidesPerViewDynamic(a="current",f=!1){const _=this,{params:x,slides:w,slidesGrid:E,slidesSizesGrid:P,size:C,activeIndex:M}=_;let B=1;if(typeof x.slidesPerView=="number")return x.slidesPerView;if(x.centeredSlides){let z=w[M]?Math.ceil(w[M].swiperSlideSize):0,Y;for(let J=M+1;J<w.length;J+=1)w[J]&&!Y&&(z+=Math.ceil(w[J].swiperSlideSize),B+=1,z>C&&(Y=!0));for(let J=M-1;J>=0;J-=1)w[J]&&!Y&&(z+=w[J].swiperSlideSize,B+=1,z>C&&(Y=!0))}else if(a==="current")for(let z=M+1;z<w.length;z+=1)(f?E[z]+P[z]-E[M]<C:E[z]-E[M]<C)&&(B+=1);else for(let z=M-1;z>=0;z-=1)E[M]-E[z]<C&&(B+=1);return B}update(){const a=this;if(!a||a.destroyed)return;const{snapGrid:f,params:_}=a;_.breakpoints&&a.setBreakpoint(),[...a.el.querySelectorAll('[loading="lazy"]')].forEach(E=>{E.complete&&processLazyPreloader(a,E)}),a.updateSize(),a.updateSlides(),a.updateProgress(),a.updateSlidesClasses();function x(){const E=a.rtlTranslate?a.translate*-1:a.translate,P=Math.min(Math.max(E,a.maxTranslate()),a.minTranslate());a.setTranslate(P),a.updateActiveIndex(),a.updateSlidesClasses()}let w;if(_.freeMode&&_.freeMode.enabled&&!_.cssMode)x(),_.autoHeight&&a.updateAutoHeight();else{if((_.slidesPerView==="auto"||_.slidesPerView>1)&&a.isEnd&&!_.centeredSlides){const E=a.virtual&&_.virtual.enabled?a.virtual.slides:a.slides;w=a.slideTo(E.length-1,0,!1,!0)}else w=a.slideTo(a.activeIndex,0,!1,!0);w||x()}_.watchOverflow&&f!==a.snapGrid&&a.checkOverflow(),a.emit("update")}changeDirection(a,f=!0){const _=this,x=_.params.direction;return a||(a=x==="horizontal"?"vertical":"horizontal"),a===x||a!=="horizontal"&&a!=="vertical"||(_.el.classList.remove(`${_.params.containerModifierClass}${x}`),_.el.classList.add(`${_.params.containerModifierClass}${a}`),_.emitContainerClasses(),_.params.direction=a,_.slides.forEach(w=>{a==="vertical"?w.style.width="":w.style.height=""}),_.emit("changeDirection"),f&&_.update()),_}changeLanguageDirection(a){const f=this;f.rtl&&a==="rtl"||!f.rtl&&a==="ltr"||(f.rtl=a==="rtl",f.rtlTranslate=f.params.direction==="horizontal"&&f.rtl,f.rtl?(f.el.classList.add(`${f.params.containerModifierClass}rtl`),f.el.dir="rtl"):(f.el.classList.remove(`${f.params.containerModifierClass}rtl`),f.el.dir="ltr"),f.update())}mount(a){const f=this;if(f.mounted)return!0;let _=a||f.params.el;if(typeof _=="string"&&(_=document.querySelector(_)),!_)return!1;_.swiper=f,_.parentNode&&_.parentNode.host&&_.parentNode.host.nodeName===f.params.swiperElementNodeName.toUpperCase()&&(f.isElement=!0);const x=()=>`.${(f.params.wrapperClass||"").trim().split(" ").join(".")}`;let E=_&&_.shadowRoot&&_.shadowRoot.querySelector?_.shadowRoot.querySelector(x()):elementChildren(_,x())[0];return!E&&f.params.createElements&&(E=createElement("div",f.params.wrapperClass),_.append(E),elementChildren(_,`.${f.params.slideClass}`).forEach(P=>{E.append(P)})),Object.assign(f,{el:_,wrapperEl:E,slidesEl:f.isElement&&!_.parentNode.host.slideSlots?_.parentNode.host:E,hostEl:f.isElement?_.parentNode.host:_,mounted:!0,rtl:_.dir.toLowerCase()==="rtl"||elementStyle(_,"direction")==="rtl",rtlTranslate:f.params.direction==="horizontal"&&(_.dir.toLowerCase()==="rtl"||elementStyle(_,"direction")==="rtl"),wrongRTL:elementStyle(E,"display")==="-webkit-box"}),!0}init(a){const f=this;if(f.initialized||f.mount(a)===!1)return f;f.emit("beforeInit"),f.params.breakpoints&&f.setBreakpoint(),f.addClasses(),f.updateSize(),f.updateSlides(),f.params.watchOverflow&&f.checkOverflow(),f.params.grabCursor&&f.enabled&&f.setGrabCursor(),f.params.loop&&f.virtual&&f.params.virtual.enabled?f.slideTo(f.params.initialSlide+f.virtual.slidesBefore,0,f.params.runCallbacksOnInit,!1,!0):f.slideTo(f.params.initialSlide,0,f.params.runCallbacksOnInit,!1,!0),f.params.loop&&f.loopCreate(void 0,!0),f.attachEvents();const x=[...f.el.querySelectorAll('[loading="lazy"]')];return f.isElement&&x.push(...f.hostEl.querySelectorAll('[loading="lazy"]')),x.forEach(w=>{w.complete?processLazyPreloader(f,w):w.addEventListener("load",E=>{processLazyPreloader(f,E.target)})}),preload(f),f.initialized=!0,preload(f),f.emit("init"),f.emit("afterInit"),f}destroy(a=!0,f=!0){const _=this,{params:x,el:w,wrapperEl:E,slides:P}=_;return typeof _.params>"u"||_.destroyed||(_.emit("beforeDestroy"),_.initialized=!1,_.detachEvents(),x.loop&&_.loopDestroy(),f&&(_.removeClasses(),w&&typeof w!="string"&&w.removeAttribute("style"),E&&E.removeAttribute("style"),P&&P.length&&P.forEach(C=>{C.classList.remove(x.slideVisibleClass,x.slideFullyVisibleClass,x.slideActiveClass,x.slideNextClass,x.slidePrevClass),C.removeAttribute("style"),C.removeAttribute("data-swiper-slide-index")})),_.emit("destroy"),Object.keys(_.eventsListeners).forEach(C=>{_.off(C)}),a!==!1&&(_.el&&typeof _.el!="string"&&(_.el.swiper=null),deleteProps(_)),_.destroyed=!0),null}static extendDefaults(a){extend$1(extendedDefaults,a)}static get extendedDefaults(){return extendedDefaults}static get defaults(){return defaults}static installModule(a){ie.prototype.__modules__||(ie.prototype.__modules__=[]);const f=ie.prototype.__modules__;typeof a=="function"&&f.indexOf(a)<0&&f.push(a)}static use(a){return Array.isArray(a)?(a.forEach(f=>ie.installModule(f)),ie):(ie.installModule(a),ie)}};Object.keys(prototypes).forEach(e=>{Object.keys(prototypes[e]).forEach(a=>{Swiper$1.prototype[a]=prototypes[e][a]})});Swiper$1.use([Resize,Observer]);const paramsList=["eventsPrefix","injectStyles","injectStylesUrls","modules","init","_direction","oneWayMovement","swiperElementNodeName","touchEventsTarget","initialSlide","_speed","cssMode","updateOnWindowResize","resizeObserver","nested","focusableElements","_enabled","_width","_height","preventInteractionOnTransition","userAgent","url","_edgeSwipeDetection","_edgeSwipeThreshold","_freeMode","_autoHeight","setWrapperSize","virtualTranslate","_effect","breakpoints","breakpointsBase","_spaceBetween","_slidesPerView","maxBackfaceHiddenSlides","_grid","_slidesPerGroup","_slidesPerGroupSkip","_slidesPerGroupAuto","_centeredSlides","_centeredSlidesBounds","_slidesOffsetBefore","_slidesOffsetAfter","normalizeSlideIndex","_centerInsufficientSlides","_snapToSlideEdge","_watchOverflow","roundLengths","touchRatio","touchAngle","simulateTouch","_shortSwipes","_longSwipes","longSwipesRatio","longSwipesMs","_followFinger","allowTouchMove","_threshold","touchMoveStopPropagation","touchStartPreventDefault","touchStartForcePreventDefault","touchReleaseOnEdges","uniqueNavElements","_resistance","_resistanceRatio","_watchSlidesProgress","_grabCursor","preventClicks","preventClicksPropagation","_slideToClickedSlide","_loop","loopAdditionalSlides","loopAddBlankSlides","loopPreventsSliding","_rewind","_allowSlidePrev","_allowSlideNext","_swipeHandler","_noSwiping","noSwipingClass","noSwipingSelector","passiveListeners","containerModifierClass","slideClass","slideActiveClass","slideVisibleClass","slideFullyVisibleClass","slideNextClass","slidePrevClass","slideBlankClass","wrapperClass","lazyPreloaderClass","lazyPreloadPrevNext","runCallbacksOnInit","observer","observeParents","observeSlideChildren","a11y","_autoplay","_controller","coverflowEffect","cubeEffect","fadeEffect","flipEffect","creativeEffect","cardsEffect","hashNavigation","history","keyboard","mousewheel","_navigation","_pagination","parallax","_scrollbar","_thumbs","virtual","zoom","control"];function isObject(e){return typeof e=="object"&&e!==null&&e.constructor&&Object.prototype.toString.call(e).slice(8,-1)==="Object"&&!e.__swiper__}function extend(e,a){const f=["__proto__","constructor","prototype"];Object.keys(a).filter(_=>f.indexOf(_)<0).forEach(_=>{typeof e[_]>"u"?e[_]=a[_]:isObject(a[_])&&isObject(e[_])&&Object.keys(a[_]).length>0?a[_].__swiper__?e[_]=a[_]:extend(e[_],a[_]):e[_]=a[_]})}function needsNavigation(e={}){return e.navigation&&typeof e.navigation.nextEl>"u"&&typeof e.navigation.prevEl>"u"}function needsPagination(e={}){return e.pagination&&typeof e.pagination.el>"u"}function needsScrollbar(e={}){return e.scrollbar&&typeof e.scrollbar.el>"u"}function uniqueClasses(e=""){const a=e.split(" ").map(_=>_.trim()).filter(_=>!!_),f=[];return a.forEach(_=>{f.indexOf(_)<0&&f.push(_)}),f.join(" ")}function wrapperClass(e=""){return e?e.includes("swiper-wrapper")?e:`swiper-wrapper ${e}`:"swiper-wrapper"}function updateSwiper({swiper:e,slides:a,passedParams:f,changedParams:_,nextEl:x,prevEl:w,scrollbarEl:E,paginationEl:P}){const C=_.filter(sn=>sn!=="children"&&sn!=="direction"&&sn!=="wrapperClass"),{params:M,pagination:B,navigation:z,scrollbar:Y,virtual:J,thumbs:X}=e;let en,dn,pn,an,un,fn,mn,Rn;_.includes("thumbs")&&f.thumbs&&f.thumbs.swiper&&!f.thumbs.swiper.destroyed&&M.thumbs&&(!M.thumbs.swiper||M.thumbs.swiper.destroyed)&&(en=!0),_.includes("controller")&&f.controller&&f.controller.control&&M.controller&&!M.controller.control&&(dn=!0),_.includes("pagination")&&f.pagination&&(f.pagination.el||P)&&(M.pagination||M.pagination===!1)&&B&&!B.el&&(pn=!0),_.includes("scrollbar")&&f.scrollbar&&(f.scrollbar.el||E)&&(M.scrollbar||M.scrollbar===!1)&&Y&&!Y.el&&(an=!0),_.includes("navigation")&&f.navigation&&(f.navigation.prevEl||w)&&(f.navigation.nextEl||x)&&(M.navigation||M.navigation===!1)&&z&&!z.prevEl&&!z.nextEl&&(un=!0);const An=sn=>{e[sn]&&(e[sn].destroy(),sn==="navigation"?(e.isElement&&(e[sn].prevEl.remove(),e[sn].nextEl.remove()),M[sn].prevEl=void 0,M[sn].nextEl=void 0,e[sn].prevEl=void 0,e[sn].nextEl=void 0):(e.isElement&&e[sn].el.remove(),M[sn].el=void 0,e[sn].el=void 0))};_.includes("loop")&&e.isElement&&(M.loop&&!f.loop?fn=!0:!M.loop&&f.loop?mn=!0:Rn=!0),C.forEach(sn=>{if(isObject(M[sn])&&isObject(f[sn]))Object.assign(M[sn],f[sn]),(sn==="navigation"||sn==="pagination"||sn==="scrollbar")&&"enabled"in f[sn]&&!f[sn].enabled&&An(sn);else{const wn=f[sn];(wn===!0||wn===!1)&&(sn==="navigation"||sn==="pagination"||sn==="scrollbar")?wn===!1&&An(sn):M[sn]=f[sn]}}),C.includes("controller")&&!dn&&e.controller&&e.controller.control&&M.controller&&M.controller.control&&(e.controller.control=M.controller.control),_.includes("children")&&a&&J&&M.virtual.enabled?(J.slides=a,J.update(!0)):_.includes("virtual")&&J&&M.virtual.enabled&&(a&&(J.slides=a),J.update(!0)),_.includes("children")&&a&&M.loop&&(Rn=!0),en&&X.init()&&X.update(!0),dn&&(e.controller.control=M.controller.control),pn&&(e.isElement&&(!P||typeof P=="string")&&(P=document.createElement("div"),P.classList.add("swiper-pagination"),P.part.add("pagination"),e.el.appendChild(P)),P&&(M.pagination.el=P),B.init(),B.render(),B.update()),an&&(e.isElement&&(!E||typeof E=="string")&&(E=document.createElement("div"),E.classList.add("swiper-scrollbar"),E.part.add("scrollbar"),e.el.appendChild(E)),E&&(M.scrollbar.el=E),Y.init(),Y.updateSize(),Y.setTranslate()),un&&(e.isElement&&((!x||typeof x=="string")&&(x=document.createElement("div"),x.classList.add("swiper-button-next"),setInnerHTML(x,e.navigation.arrowSvg),x.part.add("button-next"),e.el.appendChild(x)),(!w||typeof w=="string")&&(w=document.createElement("div"),w.classList.add("swiper-button-prev"),setInnerHTML(w,e.navigation.arrowSvg),w.part.add("button-prev"),e.el.appendChild(w))),x&&(M.navigation.nextEl=x),w&&(M.navigation.prevEl=w),z.init(),z.update()),_.includes("allowSlideNext")&&(e.allowSlideNext=f.allowSlideNext),_.includes("allowSlidePrev")&&(e.allowSlidePrev=f.allowSlidePrev),_.includes("direction")&&e.changeDirection(f.direction,!1),(fn||Rn)&&e.loopDestroy(),(mn||Rn)&&e.loopCreate(),e.update()}function getParams(e={},a=!0){const f={on:{}},_={},x={};extend(f,defaults),f._emitClasses=!0,f.init=!1;const w={},E=paramsList.map(C=>C.replace(/_/,"")),P=Object.assign({},e);return Object.keys(P).forEach(C=>{typeof e[C]>"u"||(E.indexOf(C)>=0?isObject(e[C])?(f[C]={},x[C]={},extend(f[C],e[C]),extend(x[C],e[C])):(f[C]=e[C],x[C]=e[C]):C.search(/on[A-Z]/)===0&&typeof e[C]=="function"?a?_[`${C[2].toLowerCase()}${C.substr(3)}`]=e[C]:f.on[`${C[2].toLowerCase()}${C.substr(3)}`]=e[C]:w[C]=e[C])}),["navigation","pagination","scrollbar"].forEach(C=>{f[C]===!0&&(f[C]={}),f[C]===!1&&delete f[C]}),{params:f,passedParams:x,rest:w,events:_}}function mountSwiper({el:e,nextEl:a,prevEl:f,paginationEl:_,scrollbarEl:x,swiper:w},E){needsNavigation(E)&&a&&f&&(w.params.navigation.nextEl=a,w.originalParams.navigation.nextEl=a,w.params.navigation.prevEl=f,w.originalParams.navigation.prevEl=f),needsPagination(E)&&_&&(w.params.pagination.el=_,w.originalParams.pagination.el=_),needsScrollbar(E)&&x&&(w.params.scrollbar.el=x,w.originalParams.scrollbar.el=x),w.init(e)}function getChangedParams(e,a,f,_,x){const w=[];if(!a)return w;const E=C=>{w.indexOf(C)<0&&w.push(C)};if(f&&_){const C=_.map(x),M=f.map(x);C.join("")!==M.join("")&&E("children"),_.length!==f.length&&E("children")}return paramsList.filter(C=>C[0]==="_").map(C=>C.replace(/_/,"")).forEach(C=>{if(C in e&&C in a)if(isObject(e[C])&&isObject(a[C])){const M=Object.keys(e[C]),B=Object.keys(a[C]);M.length!==B.length?E(C):(M.forEach(z=>{e[C][z]!==a[C][z]&&E(C)}),B.forEach(z=>{e[C][z]!==a[C][z]&&E(C)}))}else e[C]!==a[C]&&E(C)}),w}const updateOnVirtualData=e=>{!e||e.destroyed||!e.params.virtual||e.params.virtual&&!e.params.virtual.enabled||(e.updateSlides(),e.updateProgress(),e.updateSlidesClasses(),e.emit("_virtualUpdated"),e.parallax&&e.params.parallax&&e.params.parallax.enabled&&e.parallax.setTranslate())};function getChildren(e={},a,f){const _=[],x={"container-start":[],"container-end":[],"wrapper-start":[],"wrapper-end":[]},w=(E,P)=>{Array.isArray(E)&&E.forEach(C=>{const M=typeof C.type=="symbol";P==="default"&&(P="container-end"),M&&C.children?w(C.children,P):C.type&&(C.type.name==="SwiperSlide"||C.type.name==="AsyncComponentWrapper")||C.componentOptions&&C.componentOptions.tag==="SwiperSlide"?_.push(C):x[P]&&x[P].push(C)})};return Object.keys(e).forEach(E=>{if(typeof e[E]!="function")return;const P=e[E]();w(P,E)}),f.value=a.value,a.value=_,{slides:_,slots:x}}function renderVirtual(e,a,f){if(!f)return null;const _=B=>{let z=B;return B<0?z=a.length+B:z>=a.length&&(z=z-a.length),z},x=e.value.isHorizontal()?{[e.value.rtlTranslate?"right":"left"]:`${f.offset}px`}:{top:`${f.offset}px`},{from:w,to:E}=f,P=e.value.params.loop?-a.length:0,C=e.value.params.loop?a.length*2:a.length,M=[];for(let B=P;B<C;B+=1)B>=w&&B<=E&&M.length<a.length&&M.push(a[_(B)]);return M.map(B=>{if(B.props||(B.props={}),B.props.style||(B.props.style={}),B.props.swiperRef=e,B.props.style=x,B.type)return h(B.type,{...B.props},B.children);if(B.componentOptions)return h(B.componentOptions.Ctor,{...B.props},B.componentOptions.children)})}const Swiper={name:"Swiper",props:{tag:{type:String,default:"div"},wrapperTag:{type:String,default:"div"},modules:{type:Array,default:void 0},init:{type:Boolean,default:void 0},direction:{type:String,default:void 0},oneWayMovement:{type:Boolean,default:void 0},swiperElementNodeName:{type:String,default:"SWIPER-CONTAINER"},touchEventsTarget:{type:String,default:void 0},initialSlide:{type:Number,default:void 0},speed:{type:Number,default:void 0},cssMode:{type:Boolean,default:void 0},updateOnWindowResize:{type:Boolean,default:void 0},resizeObserver:{type:Boolean,default:void 0},nested:{type:Boolean,default:void 0},focusableElements:{type:String,default:void 0},width:{type:Number,default:void 0},height:{type:Number,default:void 0},preventInteractionOnTransition:{type:Boolean,default:void 0},userAgent:{type:String,default:void 0},url:{type:String,default:void 0},edgeSwipeDetection:{type:[Boolean,String],default:void 0},edgeSwipeThreshold:{type:Number,default:void 0},autoHeight:{type:Boolean,default:void 0},setWrapperSize:{type:Boolean,default:void 0},virtualTranslate:{type:Boolean,default:void 0},effect:{type:String,default:void 0},breakpoints:{type:Object,default:void 0},breakpointsBase:{type:String,default:void 0},spaceBetween:{type:[Number,String],default:void 0},slidesPerView:{type:[Number,String],default:void 0},maxBackfaceHiddenSlides:{type:Number,default:void 0},slidesPerGroup:{type:Number,default:void 0},slidesPerGroupSkip:{type:Number,default:void 0},slidesPerGroupAuto:{type:Boolean,default:void 0},centeredSlides:{type:Boolean,default:void 0},centeredSlidesBounds:{type:Boolean,default:void 0},slidesOffsetBefore:{type:Number,default:void 0},slidesOffsetAfter:{type:Number,default:void 0},normalizeSlideIndex:{type:Boolean,default:void 0},centerInsufficientSlides:{type:Boolean,default:void 0},watchOverflow:{type:Boolean,default:void 0},roundLengths:{type:Boolean,default:void 0},touchRatio:{type:Number,default:void 0},touchAngle:{type:Number,default:void 0},simulateTouch:{type:Boolean,default:void 0},shortSwipes:{type:Boolean,default:void 0},longSwipes:{type:Boolean,default:void 0},longSwipesRatio:{type:Number,default:void 0},longSwipesMs:{type:Number,default:void 0},followFinger:{type:Boolean,default:void 0},allowTouchMove:{type:Boolean,default:void 0},threshold:{type:Number,default:void 0},touchMoveStopPropagation:{type:Boolean,default:void 0},touchStartPreventDefault:{type:Boolean,default:void 0},touchStartForcePreventDefault:{type:Boolean,default:void 0},touchReleaseOnEdges:{type:Boolean,default:void 0},uniqueNavElements:{type:Boolean,default:void 0},resistance:{type:Boolean,default:void 0},resistanceRatio:{type:Number,default:void 0},watchSlidesProgress:{type:Boolean,default:void 0},grabCursor:{type:Boolean,default:void 0},preventClicks:{type:Boolean,default:void 0},preventClicksPropagation:{type:Boolean,default:void 0},slideToClickedSlide:{type:Boolean,default:void 0},loop:{type:Boolean,default:void 0},loopedSlides:{type:Number,default:void 0},loopPreventsSliding:{type:Boolean,default:void 0},loopAdditionalSlides:{type:Number,default:void 0},loopAddBlankSlides:{type:Boolean,default:void 0},rewind:{type:Boolean,default:void 0},allowSlidePrev:{type:Boolean,default:void 0},allowSlideNext:{type:Boolean,default:void 0},swipeHandler:{type:Boolean,default:void 0},noSwiping:{type:Boolean,default:void 0},noSwipingClass:{type:String,default:void 0},noSwipingSelector:{type:String,default:void 0},passiveListeners:{type:Boolean,default:void 0},containerModifierClass:{type:String,default:void 0},slideClass:{type:String,default:void 0},slideActiveClass:{type:String,default:void 0},slideVisibleClass:{type:String,default:void 0},slideFullyVisibleClass:{type:String,default:void 0},slideBlankClass:{type:String,default:void 0},slideNextClass:{type:String,default:void 0},slidePrevClass:{type:String,default:void 0},wrapperClass:{type:String,default:void 0},lazyPreloaderClass:{type:String,default:void 0},lazyPreloadPrevNext:{type:Number,default:void 0},runCallbacksOnInit:{type:Boolean,default:void 0},observer:{type:Boolean,default:void 0},observeParents:{type:Boolean,default:void 0},observeSlideChildren:{type:Boolean,default:void 0},a11y:{type:[Boolean,Object],default:void 0},autoplay:{type:[Boolean,Object],default:void 0},controller:{type:Object,default:void 0},coverflowEffect:{type:Object,default:void 0},cubeEffect:{type:Object,default:void 0},fadeEffect:{type:Object,default:void 0},flipEffect:{type:Object,default:void 0},creativeEffect:{type:Object,default:void 0},cardsEffect:{type:Object,default:void 0},hashNavigation:{type:[Boolean,Object],default:void 0},history:{type:[Boolean,Object],default:void 0},keyboard:{type:[Boolean,Object],default:void 0},mousewheel:{type:[Boolean,Object],default:void 0},navigation:{type:[Boolean,Object],default:void 0},pagination:{type:[Boolean,Object],default:void 0},parallax:{type:[Boolean,Object],default:void 0},scrollbar:{type:[Boolean,Object],default:void 0},thumbs:{type:Object,default:void 0},virtual:{type:[Boolean,Object],default:void 0},zoom:{type:[Boolean,Object],default:void 0},grid:{type:[Object],default:void 0},freeMode:{type:[Boolean,Object],default:void 0},enabled:{type:Boolean,default:void 0}},emits:["_beforeBreakpoint","_containerClasses","_slideClass","_slideClasses","_swiper","_freeModeNoMomentumRelease","_virtualUpdated","activeIndexChange","afterInit","autoplay","autoplayStart","autoplayStop","autoplayPause","autoplayResume","autoplayTimeLeft","beforeDestroy","beforeInit","beforeLoopFix","beforeResize","beforeSlideChangeStart","beforeTransitionStart","breakpoint","changeDirection","click","disable","doubleTap","doubleClick","destroy","enable","fromEdge","hashChange","hashSet","init","keyPress","lock","loopFix","momentumBounce","navigationHide","navigationShow","navigationPrev","navigationNext","observerUpdate","orientationchange","paginationHide","paginationRender","paginationShow","paginationUpdate","progress","reachBeginning","reachEnd","realIndexChange","resize","scroll","scrollbarDragEnd","scrollbarDragMove","scrollbarDragStart","setTransition","setTranslate","slidesUpdated","slideChange","slideChangeTransitionEnd","slideChangeTransitionStart","slideNextTransitionEnd","slideNextTransitionStart","slidePrevTransitionEnd","slidePrevTransitionStart","slideResetTransitionStart","slideResetTransitionEnd","sliderMove","sliderFirstMove","slidesLengthChange","slidesGridLengthChange","snapGridLengthChange","snapIndexChange","swiper","tap","toEdge","touchEnd","touchMove","touchMoveOpposite","touchStart","transitionEnd","transitionStart","unlock","update","virtualUpdate","zoomChange"],setup(e,{slots:a,emit:f}){const{tag:_,wrapperTag:x}=e,w=ref("swiper"),E=ref(null),P=ref(!1),C=ref(!1),M=ref(null),B=ref(null),z=ref(null),Y={value:[]},J={value:[]},X=ref(null),en=ref(null),dn=ref(null),pn=ref(null),{params:an,passedParams:un}=getParams(e,!1);getChildren(a,Y,J),z.value=un,J.value=Y.value;const fn=()=>{getChildren(a,Y,J),P.value=!0};an.onAny=(An,...sn)=>{f(An,...sn)},Object.assign(an.on,{_beforeBreakpoint:fn,_containerClasses(An,sn){w.value=sn}});const mn={...an};if(delete mn.wrapperClass,B.value=new Swiper$1(mn),B.value.virtual&&B.value.params.virtual.enabled){B.value.virtual.slides=Y.value;const An={cache:!1,slides:Y.value,renderExternal:sn=>{E.value=sn},renderExternalUpdate:!1};extend(B.value.params.virtual,An),extend(B.value.originalParams.virtual,An)}onUpdated(()=>{!C.value&&B.value&&(B.value.emitSlidesClasses(),C.value=!0);const{passedParams:An}=getParams(e,!1),sn=getChangedParams(An,z.value,Y.value,J.value,wn=>wn.props&&wn.props.key);z.value=An,(sn.length||P.value)&&B.value&&!B.value.destroyed&&updateSwiper({swiper:B.value,slides:Y.value,passedParams:An,changedParams:sn,nextEl:X.value,prevEl:en.value,scrollbarEl:pn.value,paginationEl:dn.value}),P.value=!1}),provide("swiper",B),watch(E,()=>{nextTick$1(()=>{updateOnVirtualData(B.value)})}),onMounted(()=>{M.value&&(mountSwiper({el:M.value,nextEl:X.value,prevEl:en.value,paginationEl:dn.value,scrollbarEl:pn.value,swiper:B.value},an),f("swiper",B.value))}),onBeforeUnmount(()=>{B.value&&!B.value.destroyed&&B.value.destroy(!0,!1)});function Rn(An){return an.virtual?renderVirtual(B,An,E.value):(An.forEach((sn,wn)=>{sn.props||(sn.props={}),sn.props.swiperRef=B,sn.props.swiperSlideIndex=wn}),An)}return()=>{const{slides:An,slots:sn}=getChildren(a,Y,J);return h(_,{ref:M,class:uniqueClasses(w.value)},[sn["container-start"],h(x,{class:wrapperClass(an.wrapperClass)},[sn["wrapper-start"],Rn(An),sn["wrapper-end"]]),needsNavigation(e)&&[h("div",{ref:en,class:"swiper-button-prev"}),h("div",{ref:X,class:"swiper-button-next"})],needsScrollbar(e)&&h("div",{ref:pn,class:"swiper-scrollbar"}),needsPagination(e)&&h("div",{ref:dn,class:"swiper-pagination"}),sn["container-end"]])}}},SwiperSlide={name:"SwiperSlide",props:{tag:{type:String,default:"div"},swiperRef:{type:Object,required:!1},swiperSlideIndex:{type:Number,default:void 0,required:!1},zoom:{type:Boolean,default:void 0,required:!1},lazy:{type:Boolean,default:!1,required:!1},virtualIndex:{type:[String,Number],default:void 0}},setup(e,{slots:a}){let f=!1;const{swiperRef:_}=e,x=ref(null),w=ref("swiper-slide"),E=ref(!1);function P(B,z,Y){z===x.value&&(w.value=Y)}onMounted(()=>{!_||!_.value||(_.value.on("_slideClass",P),f=!0)}),onBeforeUpdate(()=>{f||!_||!_.value||(_.value.on("_slideClass",P),f=!0)}),onUpdated(()=>{!x.value||!_||!_.value||(typeof e.swiperSlideIndex<"u"&&(x.value.swiperSlideIndex=e.swiperSlideIndex),_.value.destroyed&&w.value!=="swiper-slide"&&(w.value="swiper-slide"))}),onBeforeUnmount(()=>{!_||!_.value||_.value.off("_slideClass",P)});const C=computed(()=>({isActive:w.value.indexOf("swiper-slide-active")>=0,isVisible:w.value.indexOf("swiper-slide-visible")>=0,isPrev:w.value.indexOf("swiper-slide-prev")>=0,isNext:w.value.indexOf("swiper-slide-next")>=0}));provide("swiperSlide",C);const M=()=>{E.value=!0};return()=>h(e.tag,{class:uniqueClasses(`${w.value}`),ref:x,"data-swiper-slide-index":typeof e.virtualIndex>"u"&&_&&_.value&&_.value.params.loop?e.swiperSlideIndex:e.virtualIndex,onLoadCapture:M},e.zoom?h("div",{class:"swiper-zoom-container","data-swiper-zoom":typeof e.zoom=="number"?e.zoom:void 0},[a.default&&a.default(C.value),e.lazy&&!E.value&&h("div",{class:"swiper-lazy-preloader",onVnodeMounted:B=>{B.el&&(B.el.lazyPreloaderManaged=!0)}})]):[a.default&&a.default(C.value),e.lazy&&!E.value&&h("div",{class:"swiper-lazy-preloader",onVnodeMounted:B=>{B.el&&(B.el.lazyPreloaderManaged=!0)}})])}};function Autoplay({swiper:e,extendParams:a,on:f,emit:_,params:x}){e.autoplay={running:!1,paused:!1,timeLeft:0},a({autoplay:{enabled:!1,delay:3e3,waitForTransition:!0,disableOnInteraction:!1,stopOnLastSlide:!1,reverseDirection:!1,pauseOnMouseEnter:!1}});let w,E,P=x&&x.autoplay?x.autoplay.delay:3e3,C=x&&x.autoplay?x.autoplay.delay:3e3,M,B=new Date().getTime(),z,Y,J,X,en,dn;function pn(Mn){!e||e.destroyed||!e.wrapperEl||Mn.target===e.wrapperEl&&(e.wrapperEl.removeEventListener("transitionend",pn),!(dn||Mn.detail&&Mn.detail.bySwiperTouchMove)&&wn())}const an=()=>{if(e.destroyed||!e.autoplay.running)return;e.autoplay.paused?z=!0:z&&(C=M,z=!1);const Mn=e.autoplay.paused?M:B+C-new Date().getTime();e.autoplay.timeLeft=Mn,_("autoplayTimeLeft",Mn,Mn/P),E=requestAnimationFrame(()=>{an()})},un=()=>{let Mn;return e.virtual&&e.params.virtual.enabled?Mn=e.slides.find(Gn=>Gn.classList.contains("swiper-slide-active")):Mn=e.slides[e.activeIndex],Mn?parseInt(Mn.getAttribute("data-swiper-autoplay"),10):void 0},fn=()=>{let Mn=e.params.autoplay.delay;const gn=un();return!Number.isNaN(gn)&&gn>0&&(Mn=gn),Mn},mn=Mn=>{if(e.destroyed||!e.autoplay.running)return;cancelAnimationFrame(E),an();let gn=Mn;typeof gn>"u"&&(gn=fn(),P=gn,C=gn),M=gn;const Gn=e.params.speed,Xn=()=>{!e||e.destroyed||(e.params.autoplay.reverseDirection?!e.isBeginning||e.params.loop||e.params.rewind?(e.slidePrev(Gn,!0,!0),_("autoplay")):e.params.autoplay.stopOnLastSlide||(e.slideTo(e.slides.length-1,Gn,!0,!0),_("autoplay")):!e.isEnd||e.params.loop||e.params.rewind?(e.slideNext(Gn,!0,!0),_("autoplay")):e.params.autoplay.stopOnLastSlide||(e.slideTo(0,Gn,!0,!0),_("autoplay")),e.params.cssMode&&(B=new Date().getTime(),requestAnimationFrame(()=>{mn()})))};return gn>0?(clearTimeout(w),w=setTimeout(()=>{Xn()},gn)):requestAnimationFrame(()=>{Xn()}),gn},Rn=()=>{B=new Date().getTime(),e.autoplay.running=!0,mn(),_("autoplayStart")},An=()=>{e.autoplay.running=!1,clearTimeout(w),cancelAnimationFrame(E),_("autoplayStop")},sn=(Mn,gn)=>{if(e.destroyed||!e.autoplay.running)return;clearTimeout(w),Mn||(en=!0);const Gn=()=>{_("autoplayPause"),e.params.autoplay.waitForTransition?e.wrapperEl.addEventListener("transitionend",pn):wn()};if(e.autoplay.paused=!0,gn){Gn();return}M=(M||e.params.autoplay.delay)-(new Date().getTime()-B),!(e.isEnd&&M<0&&!e.params.loop)&&(M<0&&(M=0),Gn())},wn=()=>{e.isEnd&&M<0&&!e.params.loop||e.destroyed||!e.autoplay.running||(B=new Date().getTime(),en?(en=!1,mn(M)):mn(),e.autoplay.paused=!1,_("autoplayResume"))},Tn=()=>{if(e.destroyed||!e.autoplay.running)return;const Mn=getDocument();Mn.visibilityState==="hidden"&&(en=!0,sn(!0)),Mn.visibilityState==="visible"&&wn()},_n=Mn=>{Mn.pointerType==="mouse"&&(en=!0,dn=!0,!(e.animating||e.autoplay.paused)&&sn(!0))},cn=Mn=>{Mn.pointerType==="mouse"&&(dn=!1,e.autoplay.paused&&wn())},On=()=>{e.params.autoplay.pauseOnMouseEnter&&(e.el.addEventListener("pointerenter",_n),e.el.addEventListener("pointerleave",cn))},En=()=>{e.el&&typeof e.el!="string"&&(e.el.removeEventListener("pointerenter",_n),e.el.removeEventListener("pointerleave",cn))},Ln=()=>{getDocument().addEventListener("visibilitychange",Tn)},qn=()=>{getDocument().removeEventListener("visibilitychange",Tn)};f("init",()=>{e.params.autoplay.enabled&&(On(),Ln(),Rn())}),f("destroy",()=>{En(),qn(),e.autoplay.running&&An()}),f("_freeModeStaticRelease",()=>{(J||en)&&wn()}),f("_freeModeNoMomentumRelease",()=>{e.params.autoplay.disableOnInteraction?An():sn(!0,!0)}),f("beforeTransitionStart",(Mn,gn,Gn)=>{e.destroyed||!e.autoplay.running||(Gn||!e.params.autoplay.disableOnInteraction?sn(!0,!0):An())}),f("sliderFirstMove",()=>{if(!(e.destroyed||!e.autoplay.running)){if(e.params.autoplay.disableOnInteraction){An();return}Y=!0,J=!1,en=!1,X=setTimeout(()=>{en=!0,J=!0,sn(!0)},200)}}),f("touchEnd",()=>{if(!(e.destroyed||!e.autoplay.running||!Y)){if(clearTimeout(X),clearTimeout(w),e.params.autoplay.disableOnInteraction){J=!1,Y=!1;return}J&&e.params.cssMode&&wn(),J=!1,Y=!1}}),f("slideChange",()=>{e.destroyed||!e.autoplay.running||e.autoplay.paused&&(M=fn(),P=fn())}),Object.assign(e.autoplay,{start:Rn,stop:An,pause:sn,resume:wn})}function effectInit(e){const{effect:a,swiper:f,on:_,setTranslate:x,setTransition:w,overwriteParams:E,perspective:P,recreateShadows:C,getEffectParams:M}=e;_("beforeInit",()=>{if(f.params.effect!==a)return;f.classNames.push(`${f.params.containerModifierClass}${a}`),P&&P()&&f.classNames.push(`${f.params.containerModifierClass}3d`);const z=E?E():{};Object.assign(f.params,z),Object.assign(f.originalParams,z)}),_("setTranslate _virtualUpdated",()=>{f.params.effect===a&&x()}),_("setTransition",(z,Y)=>{f.params.effect===a&&w(Y)}),_("transitionEnd",()=>{if(f.params.effect===a&&C){if(!M||!M().slideShadows)return;f.slides.forEach(z=>{z.querySelectorAll(".swiper-slide-shadow-top, .swiper-slide-shadow-right, .swiper-slide-shadow-bottom, .swiper-slide-shadow-left").forEach(Y=>Y.remove())}),C()}});let B;_("virtualUpdate",()=>{f.params.effect===a&&(f.slides.length||(B=!0),requestAnimationFrame(()=>{B&&f.slides&&f.slides.length&&(x(),B=!1)}))})}function effectTarget(e,a){const f=getSlideTransformEl(a);return f!==a&&(f.style.backfaceVisibility="hidden",f.style["-webkit-backface-visibility"]="hidden"),f}function effectVirtualTransitionEnd({swiper:e,duration:a,transformElements:f,allSlides:_}){const{activeIndex:x}=e;if(e.params.virtualTranslate&&a!==0){let w=!1,E;E=f,E.forEach(P=>{elementTransitionEnd(P,()=>{if(w||!e||e.destroyed)return;w=!0,e.animating=!1;const C=new window.CustomEvent("transitionend",{bubbles:!0,cancelable:!0});e.wrapperEl.dispatchEvent(C)})})}}function EffectFade({swiper:e,extendParams:a,on:f}){a({fadeEffect:{crossFade:!1}}),effectInit({effect:"fade",swiper:e,on:f,setTranslate:()=>{const{slides:w}=e,E=e.params.fadeEffect;for(let P=0;P<w.length;P+=1){const C=e.slides[P];let B=-C.swiperSlideOffset;e.params.virtualTranslate||(B-=e.translate);let z=0;e.isHorizontal()||(z=B,B=0);const Y=e.params.fadeEffect.crossFade?Math.max(1-Math.abs(C.progress),0):1+Math.min(Math.max(C.progress,-1),0),J=effectTarget(E,C);J.style.opacity=Y,J.style.transform=`translate3d(${B}px, ${z}px, 0px)`}},setTransition:w=>{const E=e.slides.map(P=>getSlideTransformEl(P));E.forEach(P=>{P.style.transitionDuration=`${w}ms`}),effectVirtualTransitionEnd({swiper:e,duration:w,transformElements:E,allSlides:!0})},overwriteParams:()=>({slidesPerView:1,slidesPerGroup:1,watchSlidesProgress:!0,spaceBetween:0,virtualTranslate:!e.params.cssMode})})}const _hoisted_1={class:"hidden lg:block absolute bottom-0 z-10"},_hoisted_2={class:"flex items-center m-5"},_hoisted_3={class:"pl-4"},_hoisted_4={class:"w-32 mt-1"},_hoisted_5={class:"mt-1"},_sfc_main$1={__name:"BlogCarousel",setup(e){const a=useRoute(),f=[Autoplay,EffectFade],_=ref(!1);return watch(()=>a.name,x=>{x==="about"?_.value=!0:_.value=!1},{immediate:!0}),(x,w)=>{const E=resolveComponent("router-link");return openBlock(),createBlock(unref(Swiper),{effect:"fade",modules:f,speed:2500,autoplay:{delay:5e3},class:"relative h-75 overflow-hidden"},{default:withCtx(()=>[w[8]||(w[8]=createBaseVNode("div",{class:"absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-1 w-full"},[createBaseVNode("div",{class:"text-center"},[createBaseVNode("p",{class:"font-bold text-xl md:text-3xl text-white text-shadow-md"},"Code, Learn, Grow"),createBaseVNode("div",{class:"mx-auto w-20 h-1 bg-emerald-700 rounded shadow-md my-1"}),createBaseVNode("p",{class:"text-sm sm:text-lg text-white text-shadow-md"},"Every line of code is a step forward")])],-1)),createBaseVNode("div",_hoisted_1,[createBaseVNode("div",_hoisted_2,[_.value?(openBlock(),createBlock(E,{key:0,to:"/",class:"overlay-list group relative block w-26 h-26 rounded-full overflow-hidden border-3 border-white"},{default:withCtx(()=>[...w[0]||(w[0]=[createBaseVNode("img",{class:"scale-600 -translate-y-10",src:_imports_0,alt:"黃俊傑的個人大頭照"},null,-1)])]),_:1})):(openBlock(),createBlock(E,{key:1,to:"/about",class:"overlay-about group relative block w-26 h-26 rounded-full overflow-hidden border-3 border-white"},{default:withCtx(()=>[...w[1]||(w[1]=[createBaseVNode("img",{class:"scale-600 -translate-y-10",src:_imports_0,alt:"黃俊傑的個人大頭照"},null,-1)])]),_:1})),createBaseVNode("div",_hoisted_3,[w[4]||(w[4]=createBaseVNode("h3",{class:"text-white text-2xl text-shadow-lg text-nowrap"},[createTextVNode("黃俊傑 "),createBaseVNode("span",{class:"text-white text-xs text-shadow-lg text-nowrap"},"(Jack Huang)")],-1)),createBaseVNode("ul",_hoisted_4,[createBaseVNode("li",_hoisted_5,[createVNode(E,{to:"/project",class:"group relative overflow-hidden btn-fill-slide block text-sm bg-white/80 text-center py-1 px-8 rounded hover:text-white z-10"},{default:withCtx(()=>[...w[2]||(w[2]=[createTextVNode("作品集 ",-1)])]),_:1})]),w[3]||(w[3]=createBaseVNode("ul",{class:"flex justify-between mt-1"},[createBaseVNode("li",{class:"mt-1"},[createBaseVNode("a",{class:"group relative overflow-hidden btn-fill-slide block text-sm bg-white/80 text-center w-7 rounded hover:text-white z-10",href:"https://line.me/ti/p/yTrfJgiVIC",target:"_blank"},[createBaseVNode("img",{src:_imports_1,alt:"黃俊傑的個人Line頁面"})])]),createBaseVNode("li",{class:"mt-1"},[createBaseVNode("a",{class:"group relative overflow-hidden btn-fill-slide block text-sm bg-white/80 text-center w-7 rounded hover:text-white z-10",href:"https://github.com/jack842248?tab=repositories",target:"_blank"},[createBaseVNode("img",{src:_imports_2,alt:"黃俊傑的個人Github頁面"})])]),createBaseVNode("li",{class:"mt-1"},[createBaseVNode("a",{class:"group relative overflow-hidden btn-fill-slide block text-sm bg-white/80 text-center w-7 rounded hover:text-white z-10",href:"https://codepen.io/jack842248/pens/popular",target:"_blank"},[createBaseVNode("img",{src:_imports_3,alt:"黃俊傑的個人Codepen頁面"})])]),createBaseVNode("li",{class:"mt-1"},[createBaseVNode("a",{class:"group relative overflow-hidden btn-fill-slide block text-sm bg-white/80 text-center w-7 rounded hover:text-white z-10",href:"https://www.instagram.com/jack842248/",target:"_blank"},[createBaseVNode("img",{src:_imports_4,alt:"黃俊傑的個人Instagram頁面"})])])],-1))])])])]),createVNode(unref(SwiperSlide),null,{default:withCtx(()=>[...w[5]||(w[5]=[createBaseVNode("img",{src:_imports_5,alt:"星空照"},null,-1)])]),_:1}),createVNode(unref(SwiperSlide),null,{default:withCtx(()=>[...w[6]||(w[6]=[createBaseVNode("img",{src:_imports_6,alt:"特寫葉子水滴照"},null,-1)])]),_:1}),createVNode(unref(SwiperSlide),null,{default:withCtx(()=>[...w[7]||(w[7]=[createBaseVNode("img",{src:_imports_7,alt:"絢藍星空照"},null,-1)])]),_:1})]),_:1})}}},_sfc_main={__name:"App",setup(e){const a=useRoute(),f=ref(!1),_=()=>{f.value=!f.value};watch(()=>a.fullPath,()=>{a.name!=="list"&&(f.value=!1)});const x=window.matchMedia("(min-width: 1024px)"),w=E=>{E.matches&&(f.value=!1)};return onMounted(()=>{x.addEventListener("change",w)}),onBeforeUnmount(()=>{x.removeEventListener("change",w)}),(E,P)=>{const C=resolveComponent("router-view");return openBlock(),createElementBlock(Fragment,null,[createBaseVNode("header",null,[createVNode(_sfc_main$3),unref(a).meta.showCarousel?(openBlock(),createBlock(_sfc_main$1,{key:0})):createCommentVNode("",!0)]),createBaseVNode("main",{class:normalizeClass(unref(a).meta.showSidebar?"sticky top-0":"relative")},[unref(a).meta.showSidebar?(openBlock(),createElementBlock("button",{key:0,onClick:P[0]||(P[0]=M=>_()),type:"button",class:"lg:hidden absolute bg-emerald-700 text-neutral-100 text-nen -top-8 p-1 px-2 z-1"},[f.value?(openBlock(),createBlock(unref(render$1),{key:1,class:"size-6"})):(openBlock(),createBlock(unref(render),{key:0,class:"size-6"}))])):createCommentVNode("",!0),unref(a).meta.showSidebar?(openBlock(),createBlock(_sfc_main$2,{key:1,onShowResults:P[1]||(P[1]=M=>f.value=!1),class:normalizeClass({show:f.value})},null,8,["class"])):createCommentVNode("",!0),createVNode(C,{class:normalizeClass(f.value?"hidden":"")},{default:withCtx(({Component:M})=>[createVNode(Transition,{name:"fade",mode:"out-in"},{default:withCtx(()=>[(openBlock(),createBlock(resolveDynamicComponent(M),{key:unref(a).fullPath}))]),_:2},1024)]),_:1},8,["class"])],2)],64)}}};var aos$1={exports:{}},aos=aos$1.exports,hasRequiredAos;function requireAos(){return hasRequiredAos||(hasRequiredAos=1,(function(e,a){(function(f,_){e.exports=_()})(aos,function(){return(function(f){function _(w){if(x[w])return x[w].exports;var E=x[w]={exports:{},id:w,loaded:!1};return f[w].call(E.exports,E,E.exports,_),E.loaded=!0,E.exports}var x={};return _.m=f,_.c=x,_.p="dist/",_(0)})([function(f,_,x){function w(En){return En&&En.__esModule?En:{default:En}}var E=Object.assign||function(En){for(var Ln=1;Ln<arguments.length;Ln++){var qn=arguments[Ln];for(var Mn in qn)Object.prototype.hasOwnProperty.call(qn,Mn)&&(En[Mn]=qn[Mn])}return En},P=x(1),C=(w(P),x(6)),M=w(C),B=x(7),z=w(B),Y=x(8),J=w(Y),X=x(9),en=w(X),dn=x(10),pn=w(dn),an=x(11),un=w(an),fn=x(14),mn=w(fn),Rn=[],An=!1,sn={offset:120,delay:0,easing:"ease",duration:400,disable:!1,once:!1,startEvent:"DOMContentLoaded",throttleDelay:99,debounceDelay:50,disableMutationObserver:!1},wn=function(){var En=arguments.length>0&&arguments[0]!==void 0&&arguments[0];if(En&&(An=!0),An)return Rn=(0,un.default)(Rn,sn),(0,pn.default)(Rn,sn.once),Rn},Tn=function(){Rn=(0,mn.default)(),wn()},_n=function(){Rn.forEach(function(En,Ln){En.node.removeAttribute("data-aos"),En.node.removeAttribute("data-aos-easing"),En.node.removeAttribute("data-aos-duration"),En.node.removeAttribute("data-aos-delay")})},cn=function(En){return En===!0||En==="mobile"&&en.default.mobile()||En==="phone"&&en.default.phone()||En==="tablet"&&en.default.tablet()||typeof En=="function"&&En()===!0},On=function(En){sn=E(sn,En),Rn=(0,mn.default)();var Ln=document.all&&!window.atob;return cn(sn.disable)||Ln?_n():(sn.disableMutationObserver||J.default.isSupported()||(console.info(`
       aos: MutationObserver is not supported on this browser,
       code mutations observing has been disabled.
       You may have to call "refreshHard()" by yourself.
-    `),sn.disableMutationObserver=!0),document.querySelector("body").setAttribute("data-aos-easing",sn.easing),document.querySelector("body").setAttribute("data-aos-duration",sn.duration),document.querySelector("body").setAttribute("data-aos-delay",sn.delay),sn.startEvent==="DOMContentLoaded"&&["complete","interactive"].indexOf(document.readyState)>-1?wn(!0):sn.startEvent==="load"?window.addEventListener(sn.startEvent,function(){wn(!0)}):document.addEventListener(sn.startEvent,function(){wn(!0)}),window.addEventListener("resize",(0,z.default)(wn,sn.debounceDelay,!0)),window.addEventListener("orientationchange",(0,z.default)(wn,sn.debounceDelay,!0)),window.addEventListener("scroll",(0,M.default)(function(){(0,pn.default)(Rn,sn.once)},sn.throttleDelay)),sn.disableMutationObserver||J.default.ready("[data-aos]",Tn),Rn)};f.exports={init:On,refresh:wn,refreshHard:Tn}},function(f,_){},,,,,function(f,_){(function(x){function w(cn,On,En){function Ln(rn){var yn=te,kn=Kn;return te=Kn=void 0,Hn=rn,vn=cn.apply(kn,yn)}function qn(rn){return Hn=rn,Nn=setTimeout(Gn,On),Wn?Ln(rn):vn}function Mn(rn){var yn=rn-Dn,kn=rn-Hn,Sn=On-yn;return nn?Tn(Sn,ne-kn):Sn}function _n(rn){var yn=rn-Dn,kn=rn-Hn;return Dn===void 0||yn>=On||yn<0||nn&&kn>=ne}function Gn(){var rn=gn();return _n(rn)?Xn(rn):void(Nn=setTimeout(Gn,Mn(rn)))}function Xn(rn){return Nn=void 0,tn&&te?Ln(rn):(te=Kn=void 0,vn)}function Un(){Nn!==void 0&&clearTimeout(Nn),Hn=0,te=Dn=Kn=Nn=void 0}function Yn(){return Nn===void 0?vn:Xn(gn())}function Zn(){var rn=gn(),yn=_n(rn);if(te=arguments,Kn=this,Dn=rn,yn){if(Nn===void 0)return qn(Dn);if(nn)return Nn=setTimeout(Gn,On),Ln(Dn)}return Nn===void 0&&(Nn=setTimeout(Gn,On)),vn}var te,Kn,ne,vn,Nn,Dn,Hn=0,Wn=!1,nn=!1,tn=!0;if(typeof cn!="function")throw new TypeError(Y);return On=B(On)||0,P(En)&&(Wn=!!En.leading,nn="maxWait"in En,ne=nn?wn(B(En.maxWait)||0,On):ne,tn="trailing"in En?!!En.trailing:tn),Zn.cancel=Un,Zn.flush=Yn,Zn}function E(cn,On,En){var Ln=!0,qn=!0;if(typeof cn!="function")throw new TypeError(Y);return P(En)&&(Ln="leading"in En?!!En.leading:Ln,qn="trailing"in En?!!En.trailing:qn),w(cn,On,{leading:Ln,maxWait:On,trailing:qn})}function P(cn){var On=typeof cn>"u"?"undefined":z(cn);return!!cn&&(On=="object"||On=="function")}function C(cn){return!!cn&&(typeof cn>"u"?"undefined":z(cn))=="object"}function M(cn){return(typeof cn>"u"?"undefined":z(cn))=="symbol"||C(cn)&&sn.call(cn)==X}function B(cn){if(typeof cn=="number")return cn;if(M(cn))return J;if(P(cn)){var On=typeof cn.valueOf=="function"?cn.valueOf():cn;cn=P(On)?On+"":On}if(typeof cn!="string")return cn===0?cn:+cn;cn=cn.replace(en,"");var En=pn.test(cn);return En||an.test(cn)?un(cn.slice(2),En?2:8):dn.test(cn)?J:+cn}var z=typeof Symbol=="function"&&typeof Symbol.iterator=="symbol"?function(cn){return typeof cn}:function(cn){return cn&&typeof Symbol=="function"&&cn.constructor===Symbol&&cn!==Symbol.prototype?"symbol":typeof cn},Y="Expected a function",J=NaN,X="[object Symbol]",en=/^\s+|\s+$/g,dn=/^[-+]0x[0-9a-f]+$/i,pn=/^0b[01]+$/i,an=/^0o[0-7]+$/i,un=parseInt,fn=(typeof x>"u"?"undefined":z(x))=="object"&&x&&x.Object===Object&&x,mn=(typeof self>"u"?"undefined":z(self))=="object"&&self&&self.Object===Object&&self,Rn=fn||mn||Function("return this")(),An=Object.prototype,sn=An.toString,wn=Math.max,Tn=Math.min,gn=function(){return Rn.Date.now()};f.exports=E}).call(_,(function(){return this})())},function(f,_){(function(x){function w(gn,cn,On){function En(tn){var rn=Zn,yn=te;return Zn=te=void 0,Dn=tn,ne=gn.apply(yn,rn)}function Ln(tn){return Dn=tn,vn=setTimeout(_n,cn),Hn?En(tn):ne}function qn(tn){var rn=tn-Nn,yn=tn-Dn,kn=cn-rn;return Wn?wn(kn,Kn-yn):kn}function Mn(tn){var rn=tn-Nn,yn=tn-Dn;return Nn===void 0||rn>=cn||rn<0||Wn&&yn>=Kn}function _n(){var tn=Tn();return Mn(tn)?Gn(tn):void(vn=setTimeout(_n,qn(tn)))}function Gn(tn){return vn=void 0,nn&&Zn?En(tn):(Zn=te=void 0,ne)}function Xn(){vn!==void 0&&clearTimeout(vn),Dn=0,Zn=Nn=te=vn=void 0}function Un(){return vn===void 0?ne:Gn(Tn())}function Yn(){var tn=Tn(),rn=Mn(tn);if(Zn=arguments,te=this,Nn=tn,rn){if(vn===void 0)return Ln(Nn);if(Wn)return vn=setTimeout(_n,cn),En(Nn)}return vn===void 0&&(vn=setTimeout(_n,cn)),ne}var Zn,te,Kn,ne,vn,Nn,Dn=0,Hn=!1,Wn=!1,nn=!0;if(typeof gn!="function")throw new TypeError(z);return cn=M(cn)||0,E(On)&&(Hn=!!On.leading,Wn="maxWait"in On,Kn=Wn?sn(M(On.maxWait)||0,cn):Kn,nn="trailing"in On?!!On.trailing:nn),Yn.cancel=Xn,Yn.flush=Un,Yn}function E(gn){var cn=typeof gn>"u"?"undefined":B(gn);return!!gn&&(cn=="object"||cn=="function")}function P(gn){return!!gn&&(typeof gn>"u"?"undefined":B(gn))=="object"}function C(gn){return(typeof gn>"u"?"undefined":B(gn))=="symbol"||P(gn)&&An.call(gn)==J}function M(gn){if(typeof gn=="number")return gn;if(C(gn))return Y;if(E(gn)){var cn=typeof gn.valueOf=="function"?gn.valueOf():gn;gn=E(cn)?cn+"":cn}if(typeof gn!="string")return gn===0?gn:+gn;gn=gn.replace(X,"");var On=dn.test(gn);return On||pn.test(gn)?an(gn.slice(2),On?2:8):en.test(gn)?Y:+gn}var B=typeof Symbol=="function"&&typeof Symbol.iterator=="symbol"?function(gn){return typeof gn}:function(gn){return gn&&typeof Symbol=="function"&&gn.constructor===Symbol&&gn!==Symbol.prototype?"symbol":typeof gn},z="Expected a function",Y=NaN,J="[object Symbol]",X=/^\s+|\s+$/g,en=/^[-+]0x[0-9a-f]+$/i,dn=/^0b[01]+$/i,pn=/^0o[0-7]+$/i,an=parseInt,un=(typeof x>"u"?"undefined":B(x))=="object"&&x&&x.Object===Object&&x,fn=(typeof self>"u"?"undefined":B(self))=="object"&&self&&self.Object===Object&&self,mn=un||fn||Function("return this")(),Rn=Object.prototype,An=Rn.toString,sn=Math.max,wn=Math.min,Tn=function(){return mn.Date.now()};f.exports=w}).call(_,(function(){return this})())},function(f,_){function x(B){var z=void 0,Y=void 0;for(z=0;z<B.length;z+=1)if(Y=B[z],Y.dataset&&Y.dataset.aos||Y.children&&x(Y.children))return!0;return!1}function w(){return window.MutationObserver||window.WebKitMutationObserver||window.MozMutationObserver}function E(){return!!w()}function P(B,z){var Y=window.document,J=w(),X=new J(C);M=z,X.observe(Y.documentElement,{childList:!0,subtree:!0,removedNodes:!0})}function C(B){B&&B.forEach(function(z){var Y=Array.prototype.slice.call(z.addedNodes),J=Array.prototype.slice.call(z.removedNodes),X=Y.concat(J);if(x(X))return M()})}Object.defineProperty(_,"__esModule",{value:!0});var M=function(){};_.default={isSupported:E,ready:P}},function(f,_){function x(Y,J){if(!(Y instanceof J))throw new TypeError("Cannot call a class as a function")}function w(){return navigator.userAgent||navigator.vendor||window.opera||""}Object.defineProperty(_,"__esModule",{value:!0});var E=(function(){function Y(J,X){for(var en=0;en<X.length;en++){var dn=X[en];dn.enumerable=dn.enumerable||!1,dn.configurable=!0,"value"in dn&&(dn.writable=!0),Object.defineProperty(J,dn.key,dn)}}return function(J,X,en){return X&&Y(J.prototype,X),en&&Y(J,en),J}})(),P=/(android|bb\d+|meego).+mobile|avantgo|bada\/|blackberry|blazer|compal|elaine|fennec|hiptop|iemobile|ip(hone|od)|iris|kindle|lge |maemo|midp|mmp|mobile.+firefox|netfront|opera m(ob|in)i|palm( os)?|phone|p(ixi|re)\/|plucker|pocket|psp|series(4|6)0|symbian|treo|up\.(browser|link)|vodafone|wap|windows ce|xda|xiino/i,C=/1207|6310|6590|3gso|4thp|50[1-6]i|770s|802s|a wa|abac|ac(er|oo|s\-)|ai(ko|rn)|al(av|ca|co)|amoi|an(ex|ny|yw)|aptu|ar(ch|go)|as(te|us)|attw|au(di|\-m|r |s )|avan|be(ck|ll|nq)|bi(lb|rd)|bl(ac|az)|br(e|v)w|bumb|bw\-(n|u)|c55\/|capi|ccwa|cdm\-|cell|chtm|cldc|cmd\-|co(mp|nd)|craw|da(it|ll|ng)|dbte|dc\-s|devi|dica|dmob|do(c|p)o|ds(12|\-d)|el(49|ai)|em(l2|ul)|er(ic|k0)|esl8|ez([4-7]0|os|wa|ze)|fetc|fly(\-|_)|g1 u|g560|gene|gf\-5|g\-mo|go(\.w|od)|gr(ad|un)|haie|hcit|hd\-(m|p|t)|hei\-|hi(pt|ta)|hp( i|ip)|hs\-c|ht(c(\-| |_|a|g|p|s|t)|tp)|hu(aw|tc)|i\-(20|go|ma)|i230|iac( |\-|\/)|ibro|idea|ig01|ikom|im1k|inno|ipaq|iris|ja(t|v)a|jbro|jemu|jigs|kddi|keji|kgt( |\/)|klon|kpt |kwc\-|kyo(c|k)|le(no|xi)|lg( g|\/(k|l|u)|50|54|\-[a-w])|libw|lynx|m1\-w|m3ga|m50\/|ma(te|ui|xo)|mc(01|21|ca)|m\-cr|me(rc|ri)|mi(o8|oa|ts)|mmef|mo(01|02|bi|de|do|t(\-| |o|v)|zz)|mt(50|p1|v )|mwbp|mywa|n10[0-2]|n20[2-3]|n30(0|2)|n50(0|2|5)|n7(0(0|1)|10)|ne((c|m)\-|on|tf|wf|wg|wt)|nok(6|i)|nzph|o2im|op(ti|wv)|oran|owg1|p800|pan(a|d|t)|pdxg|pg(13|\-([1-8]|c))|phil|pire|pl(ay|uc)|pn\-2|po(ck|rt|se)|prox|psio|pt\-g|qa\-a|qc(07|12|21|32|60|\-[2-7]|i\-)|qtek|r380|r600|raks|rim9|ro(ve|zo)|s55\/|sa(ge|ma|mm|ms|ny|va)|sc(01|h\-|oo|p\-)|sdk\/|se(c(\-|0|1)|47|mc|nd|ri)|sgh\-|shar|sie(\-|m)|sk\-0|sl(45|id)|sm(al|ar|b3|it|t5)|so(ft|ny)|sp(01|h\-|v\-|v )|sy(01|mb)|t2(18|50)|t6(00|10|18)|ta(gt|lk)|tcl\-|tdg\-|tel(i|m)|tim\-|t\-mo|to(pl|sh)|ts(70|m\-|m3|m5)|tx\-9|up(\.b|g1|si)|utst|v400|v750|veri|vi(rg|te)|vk(40|5[0-3]|\-v)|vm40|voda|vulc|vx(52|53|60|61|70|80|81|83|85|98)|w3c(\-| )|webc|whit|wi(g |nc|nw)|wmlb|wonu|x700|yas\-|your|zeto|zte\-/i,M=/(android|bb\d+|meego).+mobile|avantgo|bada\/|blackberry|blazer|compal|elaine|fennec|hiptop|iemobile|ip(hone|od)|iris|kindle|lge |maemo|midp|mmp|mobile.+firefox|netfront|opera m(ob|in)i|palm( os)?|phone|p(ixi|re)\/|plucker|pocket|psp|series(4|6)0|symbian|treo|up\.(browser|link)|vodafone|wap|windows ce|xda|xiino|android|ipad|playbook|silk/i,B=/1207|6310|6590|3gso|4thp|50[1-6]i|770s|802s|a wa|abac|ac(er|oo|s\-)|ai(ko|rn)|al(av|ca|co)|amoi|an(ex|ny|yw)|aptu|ar(ch|go)|as(te|us)|attw|au(di|\-m|r |s )|avan|be(ck|ll|nq)|bi(lb|rd)|bl(ac|az)|br(e|v)w|bumb|bw\-(n|u)|c55\/|capi|ccwa|cdm\-|cell|chtm|cldc|cmd\-|co(mp|nd)|craw|da(it|ll|ng)|dbte|dc\-s|devi|dica|dmob|do(c|p)o|ds(12|\-d)|el(49|ai)|em(l2|ul)|er(ic|k0)|esl8|ez([4-7]0|os|wa|ze)|fetc|fly(\-|_)|g1 u|g560|gene|gf\-5|g\-mo|go(\.w|od)|gr(ad|un)|haie|hcit|hd\-(m|p|t)|hei\-|hi(pt|ta)|hp( i|ip)|hs\-c|ht(c(\-| |_|a|g|p|s|t)|tp)|hu(aw|tc)|i\-(20|go|ma)|i230|iac( |\-|\/)|ibro|idea|ig01|ikom|im1k|inno|ipaq|iris|ja(t|v)a|jbro|jemu|jigs|kddi|keji|kgt( |\/)|klon|kpt |kwc\-|kyo(c|k)|le(no|xi)|lg( g|\/(k|l|u)|50|54|\-[a-w])|libw|lynx|m1\-w|m3ga|m50\/|ma(te|ui|xo)|mc(01|21|ca)|m\-cr|me(rc|ri)|mi(o8|oa|ts)|mmef|mo(01|02|bi|de|do|t(\-| |o|v)|zz)|mt(50|p1|v )|mwbp|mywa|n10[0-2]|n20[2-3]|n30(0|2)|n50(0|2|5)|n7(0(0|1)|10)|ne((c|m)\-|on|tf|wf|wg|wt)|nok(6|i)|nzph|o2im|op(ti|wv)|oran|owg1|p800|pan(a|d|t)|pdxg|pg(13|\-([1-8]|c))|phil|pire|pl(ay|uc)|pn\-2|po(ck|rt|se)|prox|psio|pt\-g|qa\-a|qc(07|12|21|32|60|\-[2-7]|i\-)|qtek|r380|r600|raks|rim9|ro(ve|zo)|s55\/|sa(ge|ma|mm|ms|ny|va)|sc(01|h\-|oo|p\-)|sdk\/|se(c(\-|0|1)|47|mc|nd|ri)|sgh\-|shar|sie(\-|m)|sk\-0|sl(45|id)|sm(al|ar|b3|it|t5)|so(ft|ny)|sp(01|h\-|v\-|v )|sy(01|mb)|t2(18|50)|t6(00|10|18)|ta(gt|lk)|tcl\-|tdg\-|tel(i|m)|tim\-|t\-mo|to(pl|sh)|ts(70|m\-|m3|m5)|tx\-9|up(\.b|g1|si)|utst|v400|v750|veri|vi(rg|te)|vk(40|5[0-3]|\-v)|vm40|voda|vulc|vx(52|53|60|61|70|80|81|83|85|98)|w3c(\-| )|webc|whit|wi(g |nc|nw)|wmlb|wonu|x700|yas\-|your|zeto|zte\-/i,z=(function(){function Y(){x(this,Y)}return E(Y,[{key:"phone",value:function(){var J=w();return!(!P.test(J)&&!C.test(J.substr(0,4)))}},{key:"mobile",value:function(){var J=w();return!(!M.test(J)&&!B.test(J.substr(0,4)))}},{key:"tablet",value:function(){return this.mobile()&&!this.phone()}}]),Y})();_.default=new z},function(f,_){Object.defineProperty(_,"__esModule",{value:!0});var x=function(E,P,C){var M=E.node.getAttribute("data-aos-once");P>E.position?E.node.classList.add("aos-animate"):typeof M<"u"&&(M==="false"||!C&&M!=="true")&&E.node.classList.remove("aos-animate")},w=function(E,P){var C=window.pageYOffset,M=window.innerHeight;E.forEach(function(B,z){x(B,M+C,P)})};_.default=w},function(f,_,x){function w(M){return M&&M.__esModule?M:{default:M}}Object.defineProperty(_,"__esModule",{value:!0});var E=x(12),P=w(E),C=function(M,B){return M.forEach(function(z,Y){z.node.classList.add("aos-init"),z.position=(0,P.default)(z.node,B.offset)}),M};_.default=C},function(f,_,x){function w(M){return M&&M.__esModule?M:{default:M}}Object.defineProperty(_,"__esModule",{value:!0});var E=x(13),P=w(E),C=function(M,B){var z=0,Y=0,J=window.innerHeight,X={offset:M.getAttribute("data-aos-offset"),anchor:M.getAttribute("data-aos-anchor"),anchorPlacement:M.getAttribute("data-aos-anchor-placement")};switch(X.offset&&!isNaN(X.offset)&&(Y=parseInt(X.offset)),X.anchor&&document.querySelectorAll(X.anchor)&&(M=document.querySelectorAll(X.anchor)[0]),z=(0,P.default)(M).top,X.anchorPlacement){case"top-bottom":break;case"center-bottom":z+=M.offsetHeight/2;break;case"bottom-bottom":z+=M.offsetHeight;break;case"top-center":z+=J/2;break;case"bottom-center":z+=J/2+M.offsetHeight;break;case"center-center":z+=J/2+M.offsetHeight/2;break;case"top-top":z+=J;break;case"bottom-top":z+=M.offsetHeight+J;break;case"center-top":z+=M.offsetHeight/2+J}return X.anchorPlacement||X.offset||isNaN(B)||(Y=B),z+Y};_.default=C},function(f,_){Object.defineProperty(_,"__esModule",{value:!0});var x=function(w){for(var E=0,P=0;w&&!isNaN(w.offsetLeft)&&!isNaN(w.offsetTop);)E+=w.offsetLeft-(w.tagName!="BODY"?w.scrollLeft:0),P+=w.offsetTop-(w.tagName!="BODY"?w.scrollTop:0),w=w.offsetParent;return{top:P,left:E}};_.default=x},function(f,_){Object.defineProperty(_,"__esModule",{value:!0});var x=function(w){return w=w||document.querySelectorAll("[data-aos]"),Array.prototype.map.call(w,function(E){return{node:E}})};_.default=x}])})})(aos$1)),aos$1.exports}var aosExports=requireAos();const AOS=getDefaultExportFromCjs(aosExports),scriptRel="modulepreload",assetsURL=function(e){return"/"+e},seen={},__vitePreload=function e(a,f,_){let x=Promise.resolve();if(f&&f.length>0){let C=function(M){return Promise.all(M.map(B=>Promise.resolve(B).then(z=>({status:"fulfilled",value:z}),z=>({status:"rejected",reason:z}))))};document.getElementsByTagName("link");const E=document.querySelector("meta[property=csp-nonce]"),P=E?.nonce||E?.getAttribute("nonce");x=C(f.map(M=>{if(M=assetsURL(M),M in seen)return;seen[M]=!0;const B=M.endsWith(".css"),z=B?'[rel="stylesheet"]':"";if(document.querySelector(`link[href="${M}"]${z}`))return;const Y=document.createElement("link");if(Y.rel=B?"stylesheet":scriptRel,B||(Y.as="script"),Y.crossOrigin="",Y.href=M,P&&Y.setAttribute("nonce",P),document.head.appendChild(Y),B)return new Promise((J,X)=>{Y.addEventListener("load",J),Y.addEventListener("error",()=>X(new Error(`Unable to preload CSS for ${M}`)))})}))}function w(E){const P=new Event("vite:preloadError",{cancelable:!0});if(P.payload=E,window.dispatchEvent(P),!P.defaultPrevented)throw E}return x.then(E=>{for(const P of E||[])P.status==="rejected"&&w(P.reason);return a().catch(w)})},router=createRouter({history:createWebHashHistory("/"),scrollBehavior(e,a,f){if(f)return f;if(e.name==="list"&&a.name==="list"&&e.query.tag===a.query.tag&&e.params.id!==a.params.id||e.name==="post")return{top:0,left:0}},routes:[{path:"/",redirect:"/list/1"},{path:"/list/:id",name:"list",component:()=>__vitePreload(()=>import("./BlogList-DFJZcve0.js"),[]),meta:{showSidebar:!0,showCarousel:!0}},{path:"/post/:id",name:"post",component:()=>__vitePreload(()=>import("./BlogPost-Bgm7CDWI.js"),__vite__mapDeps([0,1,2])),meta:{showSidebar:!0,showCarousel:!0}},{path:"/tags/:tag?",name:"tags",component:()=>__vitePreload(()=>import("./BlogTags-COFSvp7K.js"),[]),meta:{showSidebar:!1,showCarousel:!0}},{path:"/about",name:"about",component:()=>__vitePreload(()=>import("./AboutView-BBBdPc8I.js"),__vite__mapDeps([3,4])),meta:{showSidebar:!1,showCarousel:!0}},{path:"/login",name:"login",component:()=>__vitePreload(()=>import("./LoginView-wqqHc9sL.js"),[])},{path:"/project",name:"project",component:()=>__vitePreload(()=>import("./ProjectList-CMmWtakF.js"),__vite__mapDeps([5,1])),meta:{requiresAuth:!0,showSidebar:!1,showCarousel:!1},children:[{path:"",name:"project-overview",component:()=>__vitePreload(()=>import("./ProjectOverview-CzFZA8Zc.js"),__vite__mapDeps([6,4]))},{path:"yocue",name:"project-yocue",component:()=>__vitePreload(()=>import("./YocueProject-JY_P4oE4.js"),__vite__mapDeps([7,8,9,10]))},{path:"dprc",name:"project-dprc",component:()=>__vitePreload(()=>import("./DprcProject-DaKWjsfS.js"),__vite__mapDeps([11,8,9,10]))},{path:"tjcos",name:"project-tjcos",component:()=>__vitePreload(()=>import("./TjcosProject-D9aYgSrE.js"),__vite__mapDeps([12,8,9,10]))},{path:"king-shield",name:"project-king-shield",component:()=>__vitePreload(()=>import("./KingShieldProject-BRzdVFPR.js"),__vite__mapDeps([13,9,10]))},{path:"house579",name:"project-house579",component:()=>__vitePreload(()=>import("./House579Project-DgZ-2Cl2.js"),__vite__mapDeps([14,8,9,10]))},{path:"home-service",name:"project-home-service",component:()=>__vitePreload(()=>import("./HomeServiceProject-0Zb0-KNQ.js"),__vite__mapDeps([15,9,10]))},{path:"ciazhan",name:"project-ciazhan",component:()=>__vitePreload(()=>import("./CiazhanProject-Cft0XWHd.js"),__vite__mapDeps([16,8,10]))},{path:"kumon",name:"project-kumon",component:()=>__vitePreload(()=>import("./KumonProject-DlGSMDI2.js"),__vite__mapDeps([17,8,9,10]))},{path:"magic-abc",name:"project-magic-abc",component:()=>__vitePreload(()=>import("./MagicAbcProject-Coa8ioah.js"),__vite__mapDeps([18,10]))},{path:"cycac",name:"project-cycac",component:()=>__vitePreload(()=>import("./CycacProject-D7KDxcMp.js"),__vite__mapDeps([19,8,10]))},{path:"digital-travel",name:"project-digital-travel",component:()=>__vitePreload(()=>import("./DigitalTravelProject-BbuX5Fgc.js"),__vite__mapDeps([20,8,10]))},{path:"ikea",name:"project-ikea",component:()=>__vitePreload(()=>import("./IkeaProject-BHqzUOj_.js"),__vite__mapDeps([21,10]))}]}]});router.beforeEach((e,a,f)=>{e.meta.requiresAuth?localStorage.getItem("loggedIn")==="true"?f():f({name:"login"}):f()});window.Buffer=bufferExports.Buffer;const app=createApp(_sfc_main);app.use(createPinia());app.use(router);app.mount("#app");AOS.init({once:!0,duration:800});export{__vite_glob_0_200 as $,__vite_glob_0_225 as A,__vite_glob_0_224 as B,__vite_glob_0_223 as C,__vite_glob_0_222 as D,__vite_glob_0_221 as E,Fragment as F,__vite_glob_0_220 as G,__vite_glob_0_219 as H,__vite_glob_0_218 as I,__vite_glob_0_217 as J,__vite_glob_0_216 as K,__vite_glob_0_215 as L,__vite_glob_0_214 as M,__vite_glob_0_213 as N,__vite_glob_0_212 as O,__vite_glob_0_211 as P,__vite_glob_0_210 as Q,__vite_glob_0_209 as R,__vite_glob_0_208 as S,__vite_glob_0_207 as T,__vite_glob_0_206 as U,__vite_glob_0_205 as V,__vite_glob_0_204 as W,__vite_glob_0_203 as X,__vite_glob_0_202 as Y,__vite_glob_0_201 as Z,__vitePreload as _,createBaseVNode as a,__vite_glob_0_136 as a$,__vite_glob_0_199 as a0,__vite_glob_0_198 as a1,__vite_glob_0_197 as a2,__vite_glob_0_196 as a3,__vite_glob_0_195 as a4,__vite_glob_0_194 as a5,__vite_glob_0_193 as a6,__vite_glob_0_192 as a7,__vite_glob_0_191 as a8,__vite_glob_0_190 as a9,__vite_glob_0_163 as aA,__vite_glob_0_162 as aB,__vite_glob_0_161 as aC,__vite_glob_0_160 as aD,__vite_glob_0_159 as aE,__vite_glob_0_158 as aF,__vite_glob_0_157 as aG,__vite_glob_0_156 as aH,__vite_glob_0_155 as aI,__vite_glob_0_154 as aJ,__vite_glob_0_153 as aK,__vite_glob_0_152 as aL,__vite_glob_0_151 as aM,__vite_glob_0_150 as aN,__vite_glob_0_149 as aO,__vite_glob_0_148 as aP,__vite_glob_0_147 as aQ,__vite_glob_0_146 as aR,__vite_glob_0_145 as aS,__vite_glob_0_144 as aT,__vite_glob_0_143 as aU,__vite_glob_0_142 as aV,__vite_glob_0_141 as aW,__vite_glob_0_140 as aX,__vite_glob_0_139 as aY,__vite_glob_0_138 as aZ,__vite_glob_0_137 as a_,__vite_glob_0_189 as aa,__vite_glob_0_188 as ab,__vite_glob_0_187 as ac,__vite_glob_0_186 as ad,__vite_glob_0_185 as ae,__vite_glob_0_184 as af,__vite_glob_0_183 as ag,__vite_glob_0_182 as ah,__vite_glob_0_181 as ai,__vite_glob_0_180 as aj,__vite_glob_0_179 as ak,__vite_glob_0_178 as al,__vite_glob_0_177 as am,__vite_glob_0_176 as an,__vite_glob_0_175 as ao,__vite_glob_0_174 as ap,__vite_glob_0_173 as aq,__vite_glob_0_172 as ar,__vite_glob_0_171 as as,__vite_glob_0_170 as at,__vite_glob_0_169 as au,__vite_glob_0_168 as av,__vite_glob_0_167 as aw,__vite_glob_0_166 as ax,__vite_glob_0_165 as ay,__vite_glob_0_164 as az,computed as b,__vite_glob_0_72 as b$,__vite_glob_0_135 as b0,__vite_glob_0_134 as b1,__vite_glob_0_133 as b2,__vite_glob_0_132 as b3,__vite_glob_0_131 as b4,__vite_glob_0_130 as b5,__vite_glob_0_129 as b6,__vite_glob_0_128 as b7,__vite_glob_0_127 as b8,__vite_glob_0_126 as b9,__vite_glob_0_99 as bA,__vite_glob_0_98 as bB,__vite_glob_0_97 as bC,__vite_glob_0_96 as bD,__vite_glob_0_95 as bE,__vite_glob_0_94 as bF,__vite_glob_0_93 as bG,__vite_glob_0_92 as bH,__vite_glob_0_91 as bI,__vite_glob_0_90 as bJ,__vite_glob_0_89 as bK,__vite_glob_0_88 as bL,__vite_glob_0_87 as bM,__vite_glob_0_86 as bN,__vite_glob_0_85 as bO,__vite_glob_0_84 as bP,__vite_glob_0_83 as bQ,__vite_glob_0_82 as bR,__vite_glob_0_81 as bS,__vite_glob_0_80 as bT,__vite_glob_0_79 as bU,__vite_glob_0_78 as bV,__vite_glob_0_77 as bW,__vite_glob_0_76 as bX,__vite_glob_0_75 as bY,__vite_glob_0_74 as bZ,__vite_glob_0_73 as b_,__vite_glob_0_125 as ba,__vite_glob_0_124 as bb,__vite_glob_0_123 as bc,__vite_glob_0_122 as bd,__vite_glob_0_121 as be,__vite_glob_0_120 as bf,__vite_glob_0_119 as bg,__vite_glob_0_118 as bh,__vite_glob_0_117 as bi,__vite_glob_0_116 as bj,__vite_glob_0_115 as bk,__vite_glob_0_114 as bl,__vite_glob_0_113 as bm,__vite_glob_0_112 as bn,__vite_glob_0_111 as bo,__vite_glob_0_110 as bp,__vite_glob_0_109 as bq,__vite_glob_0_108 as br,__vite_glob_0_107 as bs,__vite_glob_0_106 as bt,__vite_glob_0_105 as bu,__vite_glob_0_104 as bv,__vite_glob_0_103 as bw,__vite_glob_0_102 as bx,__vite_glob_0_101 as by,__vite_glob_0_100 as bz,createElementBlock as c,__vite_glob_0_8 as c$,__vite_glob_0_71 as c0,__vite_glob_0_70 as c1,__vite_glob_0_69 as c2,__vite_glob_0_68 as c3,__vite_glob_0_67 as c4,__vite_glob_0_66 as c5,__vite_glob_0_65 as c6,__vite_glob_0_64 as c7,__vite_glob_0_63 as c8,__vite_glob_0_62 as c9,__vite_glob_0_35 as cA,__vite_glob_0_34 as cB,__vite_glob_0_33 as cC,__vite_glob_0_32 as cD,__vite_glob_0_31 as cE,__vite_glob_0_30 as cF,__vite_glob_0_29 as cG,__vite_glob_0_28 as cH,__vite_glob_0_27 as cI,__vite_glob_0_26 as cJ,__vite_glob_0_25 as cK,__vite_glob_0_24 as cL,__vite_glob_0_23 as cM,__vite_glob_0_22 as cN,__vite_glob_0_21 as cO,__vite_glob_0_20 as cP,__vite_glob_0_19 as cQ,__vite_glob_0_18 as cR,__vite_glob_0_17 as cS,__vite_glob_0_16 as cT,__vite_glob_0_15 as cU,__vite_glob_0_14 as cV,__vite_glob_0_13 as cW,__vite_glob_0_12 as cX,__vite_glob_0_11 as cY,__vite_glob_0_10 as cZ,__vite_glob_0_9 as c_,__vite_glob_0_61 as ca,__vite_glob_0_60 as cb,__vite_glob_0_59 as cc,__vite_glob_0_58 as cd,__vite_glob_0_57 as ce,__vite_glob_0_56 as cf,__vite_glob_0_55 as cg,__vite_glob_0_54 as ch,__vite_glob_0_53 as ci,__vite_glob_0_52 as cj,__vite_glob_0_51 as ck,__vite_glob_0_50 as cl,__vite_glob_0_49 as cm,__vite_glob_0_48 as cn,__vite_glob_0_47 as co,__vite_glob_0_46 as cp,__vite_glob_0_45 as cq,__vite_glob_0_44 as cr,__vite_glob_0_43 as cs,__vite_glob_0_42 as ct,__vite_glob_0_41 as cu,__vite_glob_0_40 as cv,__vite_glob_0_39 as cw,__vite_glob_0_38 as cx,__vite_glob_0_37 as cy,__vite_glob_0_36 as cz,createCommentVNode as d,__vite_glob_0_7 as d0,__vite_glob_0_6 as d1,__vite_glob_0_5 as d2,__vite_glob_0_4 as d3,__vite_glob_0_3 as d4,__vite_glob_0_2 as d5,__vite_glob_0_1 as d6,__vite_glob_0_0 as d7,render$1 as d8,useRouter as d9,effectInit as dA,getRotateFix as dB,effectTarget as dC,Q$1 as da,normalizeClass as db,Transition as dc,V as dd,N$1 as de,createStaticVNode as df,withModifiers as dg,withDirectives as dh,vModelText as di,Swiper as dj,SwiperSlide as dk,Autoplay as dl,onUnmounted as dm,elementChildren as dn,createElement as dp,makeElementsArray as dq,setInnerHTML as dr,elementParents as ds,elementOuterSize as dt,elementIndex as du,getDocument as dv,isObject$1 as dw,now as dx,elementTransitionEnd as dy,getSlideTransformEl as dz,createVNode as e,renderList as f,getBlogPosts as g,createTextVNode as h,createBlock as i,resolveDynamicComponent as j,unref as k,defineComponent as l,h as m,ref as n,openBlock as o,onMounted as p,matter as q,resolveComponent as r,shallowRef as s,toDisplayString as t,useRoute as u,__vite_glob_0_229 as v,withCtx as w,__vite_glob_0_228 as x,__vite_glob_0_227 as y,__vite_glob_0_226 as z};
+    `),sn.disableMutationObserver=!0),document.querySelector("body").setAttribute("data-aos-easing",sn.easing),document.querySelector("body").setAttribute("data-aos-duration",sn.duration),document.querySelector("body").setAttribute("data-aos-delay",sn.delay),sn.startEvent==="DOMContentLoaded"&&["complete","interactive"].indexOf(document.readyState)>-1?wn(!0):sn.startEvent==="load"?window.addEventListener(sn.startEvent,function(){wn(!0)}):document.addEventListener(sn.startEvent,function(){wn(!0)}),window.addEventListener("resize",(0,z.default)(wn,sn.debounceDelay,!0)),window.addEventListener("orientationchange",(0,z.default)(wn,sn.debounceDelay,!0)),window.addEventListener("scroll",(0,M.default)(function(){(0,pn.default)(Rn,sn.once)},sn.throttleDelay)),sn.disableMutationObserver||J.default.ready("[data-aos]",Tn),Rn)};f.exports={init:On,refresh:wn,refreshHard:Tn}},function(f,_){},,,,,function(f,_){(function(x){function w(cn,On,En){function Ln(rn){var yn=te,kn=Kn;return te=Kn=void 0,Hn=rn,vn=cn.apply(kn,yn)}function qn(rn){return Hn=rn,Nn=setTimeout(Gn,On),Wn?Ln(rn):vn}function Mn(rn){var yn=rn-Dn,kn=rn-Hn,Sn=On-yn;return nn?Tn(Sn,ne-kn):Sn}function gn(rn){var yn=rn-Dn,kn=rn-Hn;return Dn===void 0||yn>=On||yn<0||nn&&kn>=ne}function Gn(){var rn=_n();return gn(rn)?Xn(rn):void(Nn=setTimeout(Gn,Mn(rn)))}function Xn(rn){return Nn=void 0,tn&&te?Ln(rn):(te=Kn=void 0,vn)}function Un(){Nn!==void 0&&clearTimeout(Nn),Hn=0,te=Dn=Kn=Nn=void 0}function Yn(){return Nn===void 0?vn:Xn(_n())}function Zn(){var rn=_n(),yn=gn(rn);if(te=arguments,Kn=this,Dn=rn,yn){if(Nn===void 0)return qn(Dn);if(nn)return Nn=setTimeout(Gn,On),Ln(Dn)}return Nn===void 0&&(Nn=setTimeout(Gn,On)),vn}var te,Kn,ne,vn,Nn,Dn,Hn=0,Wn=!1,nn=!1,tn=!0;if(typeof cn!="function")throw new TypeError(Y);return On=B(On)||0,P(En)&&(Wn=!!En.leading,nn="maxWait"in En,ne=nn?wn(B(En.maxWait)||0,On):ne,tn="trailing"in En?!!En.trailing:tn),Zn.cancel=Un,Zn.flush=Yn,Zn}function E(cn,On,En){var Ln=!0,qn=!0;if(typeof cn!="function")throw new TypeError(Y);return P(En)&&(Ln="leading"in En?!!En.leading:Ln,qn="trailing"in En?!!En.trailing:qn),w(cn,On,{leading:Ln,maxWait:On,trailing:qn})}function P(cn){var On=typeof cn>"u"?"undefined":z(cn);return!!cn&&(On=="object"||On=="function")}function C(cn){return!!cn&&(typeof cn>"u"?"undefined":z(cn))=="object"}function M(cn){return(typeof cn>"u"?"undefined":z(cn))=="symbol"||C(cn)&&sn.call(cn)==X}function B(cn){if(typeof cn=="number")return cn;if(M(cn))return J;if(P(cn)){var On=typeof cn.valueOf=="function"?cn.valueOf():cn;cn=P(On)?On+"":On}if(typeof cn!="string")return cn===0?cn:+cn;cn=cn.replace(en,"");var En=pn.test(cn);return En||an.test(cn)?un(cn.slice(2),En?2:8):dn.test(cn)?J:+cn}var z=typeof Symbol=="function"&&typeof Symbol.iterator=="symbol"?function(cn){return typeof cn}:function(cn){return cn&&typeof Symbol=="function"&&cn.constructor===Symbol&&cn!==Symbol.prototype?"symbol":typeof cn},Y="Expected a function",J=NaN,X="[object Symbol]",en=/^\s+|\s+$/g,dn=/^[-+]0x[0-9a-f]+$/i,pn=/^0b[01]+$/i,an=/^0o[0-7]+$/i,un=parseInt,fn=(typeof x>"u"?"undefined":z(x))=="object"&&x&&x.Object===Object&&x,mn=(typeof self>"u"?"undefined":z(self))=="object"&&self&&self.Object===Object&&self,Rn=fn||mn||Function("return this")(),An=Object.prototype,sn=An.toString,wn=Math.max,Tn=Math.min,_n=function(){return Rn.Date.now()};f.exports=E}).call(_,(function(){return this})())},function(f,_){(function(x){function w(_n,cn,On){function En(tn){var rn=Zn,yn=te;return Zn=te=void 0,Dn=tn,ne=_n.apply(yn,rn)}function Ln(tn){return Dn=tn,vn=setTimeout(gn,cn),Hn?En(tn):ne}function qn(tn){var rn=tn-Nn,yn=tn-Dn,kn=cn-rn;return Wn?wn(kn,Kn-yn):kn}function Mn(tn){var rn=tn-Nn,yn=tn-Dn;return Nn===void 0||rn>=cn||rn<0||Wn&&yn>=Kn}function gn(){var tn=Tn();return Mn(tn)?Gn(tn):void(vn=setTimeout(gn,qn(tn)))}function Gn(tn){return vn=void 0,nn&&Zn?En(tn):(Zn=te=void 0,ne)}function Xn(){vn!==void 0&&clearTimeout(vn),Dn=0,Zn=Nn=te=vn=void 0}function Un(){return vn===void 0?ne:Gn(Tn())}function Yn(){var tn=Tn(),rn=Mn(tn);if(Zn=arguments,te=this,Nn=tn,rn){if(vn===void 0)return Ln(Nn);if(Wn)return vn=setTimeout(gn,cn),En(Nn)}return vn===void 0&&(vn=setTimeout(gn,cn)),ne}var Zn,te,Kn,ne,vn,Nn,Dn=0,Hn=!1,Wn=!1,nn=!0;if(typeof _n!="function")throw new TypeError(z);return cn=M(cn)||0,E(On)&&(Hn=!!On.leading,Wn="maxWait"in On,Kn=Wn?sn(M(On.maxWait)||0,cn):Kn,nn="trailing"in On?!!On.trailing:nn),Yn.cancel=Xn,Yn.flush=Un,Yn}function E(_n){var cn=typeof _n>"u"?"undefined":B(_n);return!!_n&&(cn=="object"||cn=="function")}function P(_n){return!!_n&&(typeof _n>"u"?"undefined":B(_n))=="object"}function C(_n){return(typeof _n>"u"?"undefined":B(_n))=="symbol"||P(_n)&&An.call(_n)==J}function M(_n){if(typeof _n=="number")return _n;if(C(_n))return Y;if(E(_n)){var cn=typeof _n.valueOf=="function"?_n.valueOf():_n;_n=E(cn)?cn+"":cn}if(typeof _n!="string")return _n===0?_n:+_n;_n=_n.replace(X,"");var On=dn.test(_n);return On||pn.test(_n)?an(_n.slice(2),On?2:8):en.test(_n)?Y:+_n}var B=typeof Symbol=="function"&&typeof Symbol.iterator=="symbol"?function(_n){return typeof _n}:function(_n){return _n&&typeof Symbol=="function"&&_n.constructor===Symbol&&_n!==Symbol.prototype?"symbol":typeof _n},z="Expected a function",Y=NaN,J="[object Symbol]",X=/^\s+|\s+$/g,en=/^[-+]0x[0-9a-f]+$/i,dn=/^0b[01]+$/i,pn=/^0o[0-7]+$/i,an=parseInt,un=(typeof x>"u"?"undefined":B(x))=="object"&&x&&x.Object===Object&&x,fn=(typeof self>"u"?"undefined":B(self))=="object"&&self&&self.Object===Object&&self,mn=un||fn||Function("return this")(),Rn=Object.prototype,An=Rn.toString,sn=Math.max,wn=Math.min,Tn=function(){return mn.Date.now()};f.exports=w}).call(_,(function(){return this})())},function(f,_){function x(B){var z=void 0,Y=void 0;for(z=0;z<B.length;z+=1)if(Y=B[z],Y.dataset&&Y.dataset.aos||Y.children&&x(Y.children))return!0;return!1}function w(){return window.MutationObserver||window.WebKitMutationObserver||window.MozMutationObserver}function E(){return!!w()}function P(B,z){var Y=window.document,J=w(),X=new J(C);M=z,X.observe(Y.documentElement,{childList:!0,subtree:!0,removedNodes:!0})}function C(B){B&&B.forEach(function(z){var Y=Array.prototype.slice.call(z.addedNodes),J=Array.prototype.slice.call(z.removedNodes),X=Y.concat(J);if(x(X))return M()})}Object.defineProperty(_,"__esModule",{value:!0});var M=function(){};_.default={isSupported:E,ready:P}},function(f,_){function x(Y,J){if(!(Y instanceof J))throw new TypeError("Cannot call a class as a function")}function w(){return navigator.userAgent||navigator.vendor||window.opera||""}Object.defineProperty(_,"__esModule",{value:!0});var E=(function(){function Y(J,X){for(var en=0;en<X.length;en++){var dn=X[en];dn.enumerable=dn.enumerable||!1,dn.configurable=!0,"value"in dn&&(dn.writable=!0),Object.defineProperty(J,dn.key,dn)}}return function(J,X,en){return X&&Y(J.prototype,X),en&&Y(J,en),J}})(),P=/(android|bb\d+|meego).+mobile|avantgo|bada\/|blackberry|blazer|compal|elaine|fennec|hiptop|iemobile|ip(hone|od)|iris|kindle|lge |maemo|midp|mmp|mobile.+firefox|netfront|opera m(ob|in)i|palm( os)?|phone|p(ixi|re)\/|plucker|pocket|psp|series(4|6)0|symbian|treo|up\.(browser|link)|vodafone|wap|windows ce|xda|xiino/i,C=/1207|6310|6590|3gso|4thp|50[1-6]i|770s|802s|a wa|abac|ac(er|oo|s\-)|ai(ko|rn)|al(av|ca|co)|amoi|an(ex|ny|yw)|aptu|ar(ch|go)|as(te|us)|attw|au(di|\-m|r |s )|avan|be(ck|ll|nq)|bi(lb|rd)|bl(ac|az)|br(e|v)w|bumb|bw\-(n|u)|c55\/|capi|ccwa|cdm\-|cell|chtm|cldc|cmd\-|co(mp|nd)|craw|da(it|ll|ng)|dbte|dc\-s|devi|dica|dmob|do(c|p)o|ds(12|\-d)|el(49|ai)|em(l2|ul)|er(ic|k0)|esl8|ez([4-7]0|os|wa|ze)|fetc|fly(\-|_)|g1 u|g560|gene|gf\-5|g\-mo|go(\.w|od)|gr(ad|un)|haie|hcit|hd\-(m|p|t)|hei\-|hi(pt|ta)|hp( i|ip)|hs\-c|ht(c(\-| |_|a|g|p|s|t)|tp)|hu(aw|tc)|i\-(20|go|ma)|i230|iac( |\-|\/)|ibro|idea|ig01|ikom|im1k|inno|ipaq|iris|ja(t|v)a|jbro|jemu|jigs|kddi|keji|kgt( |\/)|klon|kpt |kwc\-|kyo(c|k)|le(no|xi)|lg( g|\/(k|l|u)|50|54|\-[a-w])|libw|lynx|m1\-w|m3ga|m50\/|ma(te|ui|xo)|mc(01|21|ca)|m\-cr|me(rc|ri)|mi(o8|oa|ts)|mmef|mo(01|02|bi|de|do|t(\-| |o|v)|zz)|mt(50|p1|v )|mwbp|mywa|n10[0-2]|n20[2-3]|n30(0|2)|n50(0|2|5)|n7(0(0|1)|10)|ne((c|m)\-|on|tf|wf|wg|wt)|nok(6|i)|nzph|o2im|op(ti|wv)|oran|owg1|p800|pan(a|d|t)|pdxg|pg(13|\-([1-8]|c))|phil|pire|pl(ay|uc)|pn\-2|po(ck|rt|se)|prox|psio|pt\-g|qa\-a|qc(07|12|21|32|60|\-[2-7]|i\-)|qtek|r380|r600|raks|rim9|ro(ve|zo)|s55\/|sa(ge|ma|mm|ms|ny|va)|sc(01|h\-|oo|p\-)|sdk\/|se(c(\-|0|1)|47|mc|nd|ri)|sgh\-|shar|sie(\-|m)|sk\-0|sl(45|id)|sm(al|ar|b3|it|t5)|so(ft|ny)|sp(01|h\-|v\-|v )|sy(01|mb)|t2(18|50)|t6(00|10|18)|ta(gt|lk)|tcl\-|tdg\-|tel(i|m)|tim\-|t\-mo|to(pl|sh)|ts(70|m\-|m3|m5)|tx\-9|up(\.b|g1|si)|utst|v400|v750|veri|vi(rg|te)|vk(40|5[0-3]|\-v)|vm40|voda|vulc|vx(52|53|60|61|70|80|81|83|85|98)|w3c(\-| )|webc|whit|wi(g |nc|nw)|wmlb|wonu|x700|yas\-|your|zeto|zte\-/i,M=/(android|bb\d+|meego).+mobile|avantgo|bada\/|blackberry|blazer|compal|elaine|fennec|hiptop|iemobile|ip(hone|od)|iris|kindle|lge |maemo|midp|mmp|mobile.+firefox|netfront|opera m(ob|in)i|palm( os)?|phone|p(ixi|re)\/|plucker|pocket|psp|series(4|6)0|symbian|treo|up\.(browser|link)|vodafone|wap|windows ce|xda|xiino|android|ipad|playbook|silk/i,B=/1207|6310|6590|3gso|4thp|50[1-6]i|770s|802s|a wa|abac|ac(er|oo|s\-)|ai(ko|rn)|al(av|ca|co)|amoi|an(ex|ny|yw)|aptu|ar(ch|go)|as(te|us)|attw|au(di|\-m|r |s )|avan|be(ck|ll|nq)|bi(lb|rd)|bl(ac|az)|br(e|v)w|bumb|bw\-(n|u)|c55\/|capi|ccwa|cdm\-|cell|chtm|cldc|cmd\-|co(mp|nd)|craw|da(it|ll|ng)|dbte|dc\-s|devi|dica|dmob|do(c|p)o|ds(12|\-d)|el(49|ai)|em(l2|ul)|er(ic|k0)|esl8|ez([4-7]0|os|wa|ze)|fetc|fly(\-|_)|g1 u|g560|gene|gf\-5|g\-mo|go(\.w|od)|gr(ad|un)|haie|hcit|hd\-(m|p|t)|hei\-|hi(pt|ta)|hp( i|ip)|hs\-c|ht(c(\-| |_|a|g|p|s|t)|tp)|hu(aw|tc)|i\-(20|go|ma)|i230|iac( |\-|\/)|ibro|idea|ig01|ikom|im1k|inno|ipaq|iris|ja(t|v)a|jbro|jemu|jigs|kddi|keji|kgt( |\/)|klon|kpt |kwc\-|kyo(c|k)|le(no|xi)|lg( g|\/(k|l|u)|50|54|\-[a-w])|libw|lynx|m1\-w|m3ga|m50\/|ma(te|ui|xo)|mc(01|21|ca)|m\-cr|me(rc|ri)|mi(o8|oa|ts)|mmef|mo(01|02|bi|de|do|t(\-| |o|v)|zz)|mt(50|p1|v )|mwbp|mywa|n10[0-2]|n20[2-3]|n30(0|2)|n50(0|2|5)|n7(0(0|1)|10)|ne((c|m)\-|on|tf|wf|wg|wt)|nok(6|i)|nzph|o2im|op(ti|wv)|oran|owg1|p800|pan(a|d|t)|pdxg|pg(13|\-([1-8]|c))|phil|pire|pl(ay|uc)|pn\-2|po(ck|rt|se)|prox|psio|pt\-g|qa\-a|qc(07|12|21|32|60|\-[2-7]|i\-)|qtek|r380|r600|raks|rim9|ro(ve|zo)|s55\/|sa(ge|ma|mm|ms|ny|va)|sc(01|h\-|oo|p\-)|sdk\/|se(c(\-|0|1)|47|mc|nd|ri)|sgh\-|shar|sie(\-|m)|sk\-0|sl(45|id)|sm(al|ar|b3|it|t5)|so(ft|ny)|sp(01|h\-|v\-|v )|sy(01|mb)|t2(18|50)|t6(00|10|18)|ta(gt|lk)|tcl\-|tdg\-|tel(i|m)|tim\-|t\-mo|to(pl|sh)|ts(70|m\-|m3|m5)|tx\-9|up(\.b|g1|si)|utst|v400|v750|veri|vi(rg|te)|vk(40|5[0-3]|\-v)|vm40|voda|vulc|vx(52|53|60|61|70|80|81|83|85|98)|w3c(\-| )|webc|whit|wi(g |nc|nw)|wmlb|wonu|x700|yas\-|your|zeto|zte\-/i,z=(function(){function Y(){x(this,Y)}return E(Y,[{key:"phone",value:function(){var J=w();return!(!P.test(J)&&!C.test(J.substr(0,4)))}},{key:"mobile",value:function(){var J=w();return!(!M.test(J)&&!B.test(J.substr(0,4)))}},{key:"tablet",value:function(){return this.mobile()&&!this.phone()}}]),Y})();_.default=new z},function(f,_){Object.defineProperty(_,"__esModule",{value:!0});var x=function(E,P,C){var M=E.node.getAttribute("data-aos-once");P>E.position?E.node.classList.add("aos-animate"):typeof M<"u"&&(M==="false"||!C&&M!=="true")&&E.node.classList.remove("aos-animate")},w=function(E,P){var C=window.pageYOffset,M=window.innerHeight;E.forEach(function(B,z){x(B,M+C,P)})};_.default=w},function(f,_,x){function w(M){return M&&M.__esModule?M:{default:M}}Object.defineProperty(_,"__esModule",{value:!0});var E=x(12),P=w(E),C=function(M,B){return M.forEach(function(z,Y){z.node.classList.add("aos-init"),z.position=(0,P.default)(z.node,B.offset)}),M};_.default=C},function(f,_,x){function w(M){return M&&M.__esModule?M:{default:M}}Object.defineProperty(_,"__esModule",{value:!0});var E=x(13),P=w(E),C=function(M,B){var z=0,Y=0,J=window.innerHeight,X={offset:M.getAttribute("data-aos-offset"),anchor:M.getAttribute("data-aos-anchor"),anchorPlacement:M.getAttribute("data-aos-anchor-placement")};switch(X.offset&&!isNaN(X.offset)&&(Y=parseInt(X.offset)),X.anchor&&document.querySelectorAll(X.anchor)&&(M=document.querySelectorAll(X.anchor)[0]),z=(0,P.default)(M).top,X.anchorPlacement){case"top-bottom":break;case"center-bottom":z+=M.offsetHeight/2;break;case"bottom-bottom":z+=M.offsetHeight;break;case"top-center":z+=J/2;break;case"bottom-center":z+=J/2+M.offsetHeight;break;case"center-center":z+=J/2+M.offsetHeight/2;break;case"top-top":z+=J;break;case"bottom-top":z+=M.offsetHeight+J;break;case"center-top":z+=M.offsetHeight/2+J}return X.anchorPlacement||X.offset||isNaN(B)||(Y=B),z+Y};_.default=C},function(f,_){Object.defineProperty(_,"__esModule",{value:!0});var x=function(w){for(var E=0,P=0;w&&!isNaN(w.offsetLeft)&&!isNaN(w.offsetTop);)E+=w.offsetLeft-(w.tagName!="BODY"?w.scrollLeft:0),P+=w.offsetTop-(w.tagName!="BODY"?w.scrollTop:0),w=w.offsetParent;return{top:P,left:E}};_.default=x},function(f,_){Object.defineProperty(_,"__esModule",{value:!0});var x=function(w){return w=w||document.querySelectorAll("[data-aos]"),Array.prototype.map.call(w,function(E){return{node:E}})};_.default=x}])})})(aos$1)),aos$1.exports}var aosExports=requireAos();const AOS=getDefaultExportFromCjs(aosExports),scriptRel="modulepreload",assetsURL=function(e){return"/"+e},seen={},__vitePreload=function e(a,f,_){let x=Promise.resolve();if(f&&f.length>0){let C=function(M){return Promise.all(M.map(B=>Promise.resolve(B).then(z=>({status:"fulfilled",value:z}),z=>({status:"rejected",reason:z}))))};document.getElementsByTagName("link");const E=document.querySelector("meta[property=csp-nonce]"),P=E?.nonce||E?.getAttribute("nonce");x=C(f.map(M=>{if(M=assetsURL(M),M in seen)return;seen[M]=!0;const B=M.endsWith(".css"),z=B?'[rel="stylesheet"]':"";if(document.querySelector(`link[href="${M}"]${z}`))return;const Y=document.createElement("link");if(Y.rel=B?"stylesheet":scriptRel,B||(Y.as="script"),Y.crossOrigin="",Y.href=M,P&&Y.setAttribute("nonce",P),document.head.appendChild(Y),B)return new Promise((J,X)=>{Y.addEventListener("load",J),Y.addEventListener("error",()=>X(new Error(`Unable to preload CSS for ${M}`)))})}))}function w(E){const P=new Event("vite:preloadError",{cancelable:!0});if(P.payload=E,window.dispatchEvent(P),!P.defaultPrevented)throw E}return x.then(E=>{for(const P of E||[])P.status==="rejected"&&w(P.reason);return a().catch(w)})},router=createRouter({history:createWebHashHistory("/"),scrollBehavior(e,a,f){if(f)return f;if(e.name==="list"&&a.name==="list"&&e.query.tag===a.query.tag&&e.params.id!==a.params.id||e.name==="post")return{top:0,left:0}},routes:[{path:"/",redirect:"/list/1"},{path:"/list/:id",name:"list",component:()=>__vitePreload(()=>import("./BlogList-Byt1KVEf.js"),[]),meta:{showSidebar:!0,showCarousel:!0}},{path:"/post/:id",name:"post",component:()=>__vitePreload(()=>import("./BlogPost-DNMo3UMy.js"),__vite__mapDeps([0,1,2])),meta:{showSidebar:!0,showCarousel:!0}},{path:"/tags/:tag?",name:"tags",component:()=>__vitePreload(()=>import("./BlogTags-sfuH710B.js"),[]),meta:{showSidebar:!1,showCarousel:!0}},{path:"/about",name:"about",component:()=>__vitePreload(()=>import("./AboutView-Ct2Cf0uf.js"),__vite__mapDeps([3,4])),meta:{showSidebar:!1,showCarousel:!0}},{path:"/login",name:"login",component:()=>__vitePreload(()=>import("./LoginView-CZQolu9l.js"),[])},{path:"/project",name:"project",component:()=>__vitePreload(()=>import("./ProjectList-BrdCdcea.js"),__vite__mapDeps([5,1])),meta:{requiresAuth:!0,showSidebar:!1,showCarousel:!1},children:[{path:"",name:"project-overview",component:()=>__vitePreload(()=>import("./ProjectOverview-CS5gwySA.js"),__vite__mapDeps([6,4]))},{path:"yocue",name:"project-yocue",component:()=>__vitePreload(()=>import("./YocueProject-CWNhUuO9.js"),__vite__mapDeps([7,8,9,10]))},{path:"dprc",name:"project-dprc",component:()=>__vitePreload(()=>import("./DprcProject-BnX5BbH4.js"),__vite__mapDeps([11,8,9,10]))},{path:"tjcos",name:"project-tjcos",component:()=>__vitePreload(()=>import("./TjcosProject-K0ae1PMG.js"),__vite__mapDeps([12,8,9,10]))},{path:"king-shield",name:"project-king-shield",component:()=>__vitePreload(()=>import("./KingShieldProject-B8y54ulk.js"),__vite__mapDeps([13,9,10]))},{path:"house579",name:"project-house579",component:()=>__vitePreload(()=>import("./House579Project-ZNQAhKhm.js"),__vite__mapDeps([14,8,9,10]))},{path:"home-service",name:"project-home-service",component:()=>__vitePreload(()=>import("./HomeServiceProject-BiJvDHjo.js"),__vite__mapDeps([15,9,10]))},{path:"ciazhan",name:"project-ciazhan",component:()=>__vitePreload(()=>import("./CiazhanProject-CQMmHp8c.js"),__vite__mapDeps([16,8,10]))},{path:"kumon",name:"project-kumon",component:()=>__vitePreload(()=>import("./KumonProject-CR2aLe1r.js"),__vite__mapDeps([17,8,9,10]))},{path:"magic-abc",name:"project-magic-abc",component:()=>__vitePreload(()=>import("./MagicAbcProject-nc-AY4jM.js"),__vite__mapDeps([18,10]))},{path:"cycac",name:"project-cycac",component:()=>__vitePreload(()=>import("./CycacProject-M0uuwwb7.js"),__vite__mapDeps([19,8,10]))},{path:"digital-travel",name:"project-digital-travel",component:()=>__vitePreload(()=>import("./DigitalTravelProject-CVutvg5p.js"),__vite__mapDeps([20,8,10]))},{path:"ikea",name:"project-ikea",component:()=>__vitePreload(()=>import("./IkeaProject-C6kxh7A2.js"),__vite__mapDeps([21,10]))}]}]});router.beforeEach((e,a,f)=>{e.meta.requiresAuth?localStorage.getItem("loggedIn")==="true"?f():f({name:"login"}):f()});window.Buffer=bufferExports.Buffer;const app=createApp(_sfc_main);app.use(createPinia());app.use(router);app.mount("#app");AOS.init({once:!0,duration:800});export{__vite_glob_0_200 as $,__vite_glob_0_225 as A,__vite_glob_0_224 as B,__vite_glob_0_223 as C,__vite_glob_0_222 as D,__vite_glob_0_221 as E,Fragment as F,__vite_glob_0_220 as G,__vite_glob_0_219 as H,__vite_glob_0_218 as I,__vite_glob_0_217 as J,__vite_glob_0_216 as K,__vite_glob_0_215 as L,__vite_glob_0_214 as M,__vite_glob_0_213 as N,__vite_glob_0_212 as O,__vite_glob_0_211 as P,__vite_glob_0_210 as Q,__vite_glob_0_209 as R,__vite_glob_0_208 as S,__vite_glob_0_207 as T,__vite_glob_0_206 as U,__vite_glob_0_205 as V,__vite_glob_0_204 as W,__vite_glob_0_203 as X,__vite_glob_0_202 as Y,__vite_glob_0_201 as Z,__vitePreload as _,createBaseVNode as a,__vite_glob_0_136 as a$,__vite_glob_0_199 as a0,__vite_glob_0_198 as a1,__vite_glob_0_197 as a2,__vite_glob_0_196 as a3,__vite_glob_0_195 as a4,__vite_glob_0_194 as a5,__vite_glob_0_193 as a6,__vite_glob_0_192 as a7,__vite_glob_0_191 as a8,__vite_glob_0_190 as a9,__vite_glob_0_163 as aA,__vite_glob_0_162 as aB,__vite_glob_0_161 as aC,__vite_glob_0_160 as aD,__vite_glob_0_159 as aE,__vite_glob_0_158 as aF,__vite_glob_0_157 as aG,__vite_glob_0_156 as aH,__vite_glob_0_155 as aI,__vite_glob_0_154 as aJ,__vite_glob_0_153 as aK,__vite_glob_0_152 as aL,__vite_glob_0_151 as aM,__vite_glob_0_150 as aN,__vite_glob_0_149 as aO,__vite_glob_0_148 as aP,__vite_glob_0_147 as aQ,__vite_glob_0_146 as aR,__vite_glob_0_145 as aS,__vite_glob_0_144 as aT,__vite_glob_0_143 as aU,__vite_glob_0_142 as aV,__vite_glob_0_141 as aW,__vite_glob_0_140 as aX,__vite_glob_0_139 as aY,__vite_glob_0_138 as aZ,__vite_glob_0_137 as a_,__vite_glob_0_189 as aa,__vite_glob_0_188 as ab,__vite_glob_0_187 as ac,__vite_glob_0_186 as ad,__vite_glob_0_185 as ae,__vite_glob_0_184 as af,__vite_glob_0_183 as ag,__vite_glob_0_182 as ah,__vite_glob_0_181 as ai,__vite_glob_0_180 as aj,__vite_glob_0_179 as ak,__vite_glob_0_178 as al,__vite_glob_0_177 as am,__vite_glob_0_176 as an,__vite_glob_0_175 as ao,__vite_glob_0_174 as ap,__vite_glob_0_173 as aq,__vite_glob_0_172 as ar,__vite_glob_0_171 as as,__vite_glob_0_170 as at,__vite_glob_0_169 as au,__vite_glob_0_168 as av,__vite_glob_0_167 as aw,__vite_glob_0_166 as ax,__vite_glob_0_165 as ay,__vite_glob_0_164 as az,computed as b,__vite_glob_0_72 as b$,__vite_glob_0_135 as b0,__vite_glob_0_134 as b1,__vite_glob_0_133 as b2,__vite_glob_0_132 as b3,__vite_glob_0_131 as b4,__vite_glob_0_130 as b5,__vite_glob_0_129 as b6,__vite_glob_0_128 as b7,__vite_glob_0_127 as b8,__vite_glob_0_126 as b9,__vite_glob_0_99 as bA,__vite_glob_0_98 as bB,__vite_glob_0_97 as bC,__vite_glob_0_96 as bD,__vite_glob_0_95 as bE,__vite_glob_0_94 as bF,__vite_glob_0_93 as bG,__vite_glob_0_92 as bH,__vite_glob_0_91 as bI,__vite_glob_0_90 as bJ,__vite_glob_0_89 as bK,__vite_glob_0_88 as bL,__vite_glob_0_87 as bM,__vite_glob_0_86 as bN,__vite_glob_0_85 as bO,__vite_glob_0_84 as bP,__vite_glob_0_83 as bQ,__vite_glob_0_82 as bR,__vite_glob_0_81 as bS,__vite_glob_0_80 as bT,__vite_glob_0_79 as bU,__vite_glob_0_78 as bV,__vite_glob_0_77 as bW,__vite_glob_0_76 as bX,__vite_glob_0_75 as bY,__vite_glob_0_74 as bZ,__vite_glob_0_73 as b_,__vite_glob_0_125 as ba,__vite_glob_0_124 as bb,__vite_glob_0_123 as bc,__vite_glob_0_122 as bd,__vite_glob_0_121 as be,__vite_glob_0_120 as bf,__vite_glob_0_119 as bg,__vite_glob_0_118 as bh,__vite_glob_0_117 as bi,__vite_glob_0_116 as bj,__vite_glob_0_115 as bk,__vite_glob_0_114 as bl,__vite_glob_0_113 as bm,__vite_glob_0_112 as bn,__vite_glob_0_111 as bo,__vite_glob_0_110 as bp,__vite_glob_0_109 as bq,__vite_glob_0_108 as br,__vite_glob_0_107 as bs,__vite_glob_0_106 as bt,__vite_glob_0_105 as bu,__vite_glob_0_104 as bv,__vite_glob_0_103 as bw,__vite_glob_0_102 as bx,__vite_glob_0_101 as by,__vite_glob_0_100 as bz,createElementBlock as c,__vite_glob_0_8 as c$,__vite_glob_0_71 as c0,__vite_glob_0_70 as c1,__vite_glob_0_69 as c2,__vite_glob_0_68 as c3,__vite_glob_0_67 as c4,__vite_glob_0_66 as c5,__vite_glob_0_65 as c6,__vite_glob_0_64 as c7,__vite_glob_0_63 as c8,__vite_glob_0_62 as c9,__vite_glob_0_35 as cA,__vite_glob_0_34 as cB,__vite_glob_0_33 as cC,__vite_glob_0_32 as cD,__vite_glob_0_31 as cE,__vite_glob_0_30 as cF,__vite_glob_0_29 as cG,__vite_glob_0_28 as cH,__vite_glob_0_27 as cI,__vite_glob_0_26 as cJ,__vite_glob_0_25 as cK,__vite_glob_0_24 as cL,__vite_glob_0_23 as cM,__vite_glob_0_22 as cN,__vite_glob_0_21 as cO,__vite_glob_0_20 as cP,__vite_glob_0_19 as cQ,__vite_glob_0_18 as cR,__vite_glob_0_17 as cS,__vite_glob_0_16 as cT,__vite_glob_0_15 as cU,__vite_glob_0_14 as cV,__vite_glob_0_13 as cW,__vite_glob_0_12 as cX,__vite_glob_0_11 as cY,__vite_glob_0_10 as cZ,__vite_glob_0_9 as c_,__vite_glob_0_61 as ca,__vite_glob_0_60 as cb,__vite_glob_0_59 as cc,__vite_glob_0_58 as cd,__vite_glob_0_57 as ce,__vite_glob_0_56 as cf,__vite_glob_0_55 as cg,__vite_glob_0_54 as ch,__vite_glob_0_53 as ci,__vite_glob_0_52 as cj,__vite_glob_0_51 as ck,__vite_glob_0_50 as cl,__vite_glob_0_49 as cm,__vite_glob_0_48 as cn,__vite_glob_0_47 as co,__vite_glob_0_46 as cp,__vite_glob_0_45 as cq,__vite_glob_0_44 as cr,__vite_glob_0_43 as cs,__vite_glob_0_42 as ct,__vite_glob_0_41 as cu,__vite_glob_0_40 as cv,__vite_glob_0_39 as cw,__vite_glob_0_38 as cx,__vite_glob_0_37 as cy,__vite_glob_0_36 as cz,createCommentVNode as d,__vite_glob_0_7 as d0,__vite_glob_0_6 as d1,__vite_glob_0_5 as d2,__vite_glob_0_4 as d3,__vite_glob_0_3 as d4,__vite_glob_0_2 as d5,__vite_glob_0_1 as d6,__vite_glob_0_0 as d7,render$1 as d8,useRouter as d9,effectInit as dA,getRotateFix as dB,effectTarget as dC,Q$1 as da,normalizeClass as db,Transition as dc,V as dd,N$1 as de,createStaticVNode as df,withModifiers as dg,withDirectives as dh,vModelText as di,Swiper as dj,SwiperSlide as dk,Autoplay as dl,onUnmounted as dm,elementChildren as dn,createElement as dp,makeElementsArray as dq,setInnerHTML as dr,elementParents as ds,elementOuterSize as dt,elementIndex as du,getDocument as dv,isObject$1 as dw,now as dx,elementTransitionEnd as dy,getSlideTransformEl as dz,createVNode as e,renderList as f,getBlogPosts as g,createTextVNode as h,createBlock as i,resolveDynamicComponent as j,unref as k,defineComponent as l,h as m,ref as n,openBlock as o,onMounted as p,matter as q,resolveComponent as r,shallowRef as s,toDisplayString as t,useRoute as u,__vite_glob_0_229 as v,withCtx as w,__vite_glob_0_228 as x,__vite_glob_0_227 as y,__vite_glob_0_226 as z};
