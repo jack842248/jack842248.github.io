@@ -17,7 +17,7 @@
         @apply min-h-full flex flex-col;
     }
     main {
-        @apply relative flex flex-1;
+        @apply flex flex-1;
     }
     * {
         @apply font-work-sans;
@@ -48,10 +48,23 @@
         @apply cursor-pointer;
     }
     aside {
-        @apply sticky w-0 overflow-hidden top-0 left-0 shrink-0 -translate-x-full lg:w-60 lg:relative lg:translate-x-0 transition-all;
+        /* 長分類清單先隨頁面捲動，直到最後一項進入視窗。 */
+        top: min(0px, 100dvh - var(--sidebar-height, 0px));
+        @apply sticky self-start min-h-dvh w-0 overflow-hidden left-0 shrink-0 -translate-x-full lg:w-60 lg:translate-x-0 transition-[width,translate];
+    }
+    @media (max-height: 750px) {
+        aside {
+            min-height: min(480px, 100dvh);
+            @apply top-0 max-h-dvh overflow-y-auto;
+        }
+    }
+    @media (width < 64rem) {
+        aside:not(.show) {
+            @apply h-0 min-h-0;
+        }
     }
     aside.show {
-        @apply w-full shrink-0 translate-x-0 duration-500 transition-all;
+        @apply w-full shrink-0 translate-x-0 duration-500;
     }
 }
 
@@ -193,7 +206,9 @@
         height: 12px;
         border: 1px solid currentColor;
         border-radius: 2px;
-        box-shadow: -4px -4px 0 -1px #343b46, -4px -4px currentColor;
+        box-shadow:
+            -4px -4px 0 -1px #343b46,
+            -4px -4px currentColor;
         transform: translate(2px, 2px);
     }
     .markdown-body .copy-code:is(:hover, :focus-visible) {
@@ -214,13 +229,13 @@
         content: '✓';
         font-size: 18px;
     }
-    .markdown-body .copy-code[data-state="error"]::before {
+    .markdown-body .copy-code[data-state='error']::before {
         content: '!';
     }
-    .markdown-body .copy-code[data-state="success"] {
+    .markdown-body .copy-code[data-state='success'] {
         color: #6ee7b7;
     }
-    .markdown-body .copy-code[data-state="error"] {
+    .markdown-body .copy-code[data-state='error'] {
         color: #fda4af;
     }
     .markdown-body pre.shiki > code {

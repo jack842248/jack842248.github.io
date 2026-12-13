@@ -1,5 +1,5 @@
 <template>
-    <div class="flex px-3 py-5 mb-3">
+    <aside ref="sidebar" class="flex px-3 py-5 mb-3 max-lg:not-[.show]:p-0 max-lg:not-[.show]:mb-0">
         <div class="w-1 h-4 rounded bg-emerald-700 shrink-0 m-1 mr-2"></div>
         <div class="grow">
             <div class="text-neutral-900 font-medium mb-5">Categories</div>
@@ -55,14 +55,23 @@
                 </ul>
             </nav>
         </div>
-    </div>
+    </aside>
 </template>
 
 <script setup>
-import { ref, computed, onMounted } from 'vue'
+import { ref, computed, onMounted, onBeforeUnmount } from 'vue'
 import { useRoute } from 'vue-router';
 import matter from 'gray-matter'
 import { Disclosure, DisclosureButton, DisclosurePanel } from '@headlessui/vue';
+
+const sidebar = ref(null)
+const sidebarObserver = new ResizeObserver(([entry]) => {
+    const height = entry.borderBoxSize[0].blockSize
+    entry.target.style.setProperty('--sidebar-height', `${height}px`)
+})
+
+onMounted(() => sidebarObserver.observe(sidebar.value, { box: 'border-box' }))
+onBeforeUnmount(() => sidebarObserver.disconnect())
 
 //分類列表
 const tagsData = ref([]);

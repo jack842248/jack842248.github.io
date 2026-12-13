@@ -3,7 +3,7 @@
     <BlogNavbar></BlogNavbar>
     <BlogCarousel v-if="route.meta.showCarousel"></BlogCarousel>
   </header>
-  <main class="relative">
+  <main :class="route.meta.showSidebar ? 'sticky top-0' : 'relative'">
     <button
       v-if="route.meta.showSidebar"
       @click="toggleSidebar()"
@@ -18,11 +18,9 @@
         class="size-6">
       </ChevronDoubleLeftIcon>
     </button>
-    <aside
+    <BlogSidebar
       v-if="route.meta.showSidebar"
-      :class="sidebarOpen?'show':''">
-      <BlogSidebar class="sticky top-0 h-screen overflow-y-auto"></BlogSidebar>
-    </aside>
+      :class="{ show: sidebarOpen }" />
     <router-view
       :class="sidebarOpen?'hidden':''"
       v-slot="{ Component }">
