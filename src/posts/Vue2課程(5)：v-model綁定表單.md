@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-vue2.png"
 title: Vue2課程(5)：v-model綁定表單
 date: 2021-06-05
 tags: ["Vue2"]
+cover: "img-cover-vue2.png"
 ---
 ## v-model
 * 使用 **v-model** 可將表單與資料進行雙向綁定。

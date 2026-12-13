@@ -2,6 +2,7 @@
 title: jQuery用JS+CSS實作常用元件
 date: 2024-02-09
 tags: ["jQuery"]
+cover: 'img-cover-jquery.png'
 ---
 ## 漢堡選單
 ```html

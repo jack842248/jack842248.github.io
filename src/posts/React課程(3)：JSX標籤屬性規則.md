@@ -1,8 +1,8 @@
 ---
 title: React課程(3)：JSX標籤屬性規則
 date: 2026-06-03
-cover: "img-cover-react.png"
 tags: ["React"]
+cover: "img-cover-react.png"
 ---
 ## JSX標籤屬性規則
 * 「class」要改成「className」

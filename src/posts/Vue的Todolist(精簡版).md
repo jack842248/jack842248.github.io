@@ -2,6 +2,7 @@
 title: Vue的Todolist(精簡版)
 date: 2021-06-02
 tags: ["Vue2"]
+cover: 'img-cover-vue2.png'
 ---
 ## 取得輸入框裡的值，點擊按鈕，新增到清單上。
 1. 在 **data** 新增[newTodo]="空字串"，用 **v-model** 與 ***輸入框*** 綁定。

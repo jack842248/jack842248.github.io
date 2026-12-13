@@ -2,6 +2,7 @@
 title: JS核心篇(31)：Class
 date: 2021-03-31
 tags: ["JavaScript"]
+cover: 'img-cover-javascript.png'
 ---
 ## ES6 class與傳統建立原型比較
 ```js

@@ -1,8 +1,8 @@
 ---
 title: React課程(12)：拆分版型元件
 date: 2026-06-12
-cover: "img-cover-react.png"
 tags: ["React"]
+cover: "img-cover-react.png"
 ---
 ## 元件架構範例
 ```js

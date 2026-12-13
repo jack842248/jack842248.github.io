@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-gulp.png"
 title: Gulp自動刪除上一次的編譯結果
 date: 2023-08-18
 tags: ["Gulp"]
+cover: "img-cover-gulp.png"
 ---
 ## del
 1. 在專案中打開終端機安裝`del`套件(版本6.1.1)

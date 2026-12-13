@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-vue3.png"
 title: Axios打API後Token存cookie範例
 date: 2026-03-29
 tags: ["Vue3"]
+cover: "img-cover-vue3.png"
 ---
 ## 註冊
 ```vue

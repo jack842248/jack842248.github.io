@@ -1,8 +1,8 @@
 ---
 title: React課程(27)：useLayoutEffect
 date: 2026-06-27
-cover: "img-cover-react.png"
 tags: ["React"]
+cover: "img-cover-react.png"
 ---
 ## 了解 useLayoutEffect 的生命週期
 * 執行優先序：畫面渲染 --> useLayoutEffect --> useEffect

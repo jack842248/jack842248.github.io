@@ -6,51 +6,55 @@
             <nav>
                 <ul class="flex flex-col gap-1 min-w-0">
                     <li
-                        v-for="tag in tagsData"
+                        v-for="(tag, index) in tagsData"
                         :key="tag.name"
                         class="mb-1">
                         <Disclosure
+                            :key="activeTag === tag.name"
+                            :default-open="activeTag === tag.name"
                             as="div">
                             <DisclosureButton
                                 class="group flex justify-between w-full text-neutral-800 hover:text-emerald-700 py-1"
+                                :class="{ 'font-semibold text-emerald-700': activeTag === tag.name }"
+                                :aria-controls="`category-${index}`"
                                 @click="toggleTag(tag.name)">
                                 <span class="group-hover:pl-2 transition-all">{{ tag.name }}</span>
                                 <span class="group-hover:bg-emerald-700 group-hover:text-white flex justify-center items-center text-sm text-neutral-500 bg-neutral-100 rounded px-2 transition-all">{{ tag.count }}</span>
                             </DisclosureButton>
-                            <Transition
-                                enter-active-class="transition-[grid-template-rows] duration-300 ease-out"
-                                enter-from-class="grid-rows-[0fr]"
-                                enter-to-class="grid-rows-[1fr]"
-                                leave-active-class="transition-[grid-template-rows] duration-200 ease-in"
-                                leave-from-class="grid-rows-[1fr]"
-                                leave-to-class="grid-rows-[0fr]">
-                                <div v-if="activeTag === tag.name" class="grid overflow-hidden">
-                                    <div class="min-h-0">
-                                        <DisclosurePanel
-                                            static
-                                            class="text-sm text-neutral-500">
-                                            <ul class="flex flex-col gap-1">
-                                                <li
-                                                    v-for="post in tag.posts"
-                                                    :key="post"
-                                                    class="border-b border-b-neutral-300">
-                                                    <Router-link
-                                                        :to="{
-                                                            name: 'post',
-                                                            params: {
-                                                                id: post
-                                                            }
-                                                        }"
-                                                        class="block py-2"
-                                                        :class="currentRouteId === post?'text-emerald-700':'hover:text-emerald-700'">{{ post }}
-                                                    </Router-link>
-                                                </li>
-                                            </ul>
-                                        </DisclosurePanel>
-                                    </div>
-                                </div>
-                            </Transition>
                         </Disclosure>
+                        <Transition
+                            enter-active-class="transition-[grid-template-rows,opacity] duration-300 ease-out"
+                            enter-from-class="grid-rows-[0fr] opacity-0"
+                            enter-to-class="grid-rows-[1fr] opacity-100"
+                            leave-active-class="transition-[grid-template-rows,opacity] duration-200 ease-in"
+                            leave-from-class="grid-rows-[1fr] opacity-100"
+                            leave-to-class="grid-rows-[0fr] opacity-0">
+                            <div v-show="activeTag === tag.name" :id="`category-${index}`" class="grid overflow-hidden">
+                                <div class="min-h-0 text-sm text-neutral-500">
+                                    <button type="button" class="lg:hidden py-2 text-emerald-700" @click="$emit('showResults')">
+                                        查看此分類文章
+                                    </button>
+                                    <ul class="flex flex-col gap-1">
+                                        <li
+                                            v-for="post in tag.posts"
+                                            :key="post"
+                                            class="border-b border-b-neutral-300">
+                                            <Router-link
+                                                :to="{
+                                                    name: 'post',
+                                                    query: { tag: tag.name },
+                                                    params: {
+                                                        id: post
+                                                    }
+                                                }"
+                                                class="block py-2"
+                                                :class="route.name === 'post' && route.params.id === post?'text-emerald-700':'hover:text-emerald-700'">{{ post }}
+                                            </Router-link>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </Transition>
                     </li>
                 </ul>
             </nav>
@@ -60,9 +64,9 @@
 
 <script setup>
 import { ref, computed, onMounted, onBeforeUnmount } from 'vue'
-import { useRoute } from 'vue-router';
-import matter from 'gray-matter'
-import { Disclosure, DisclosureButton, DisclosurePanel } from '@headlessui/vue';
+import { useRoute, useRouter } from 'vue-router';
+import { getBlogPosts } from '@/blogPosts'
+import { Disclosure, DisclosureButton } from '@headlessui/vue';
 
 const sidebar = ref(null)
 const sidebarObserver = new ResizeObserver(([entry]) => {
@@ -73,87 +77,17 @@ const sidebarObserver = new ResizeObserver(([entry]) => {
 onMounted(() => sidebarObserver.observe(sidebar.value, { box: 'border-box' }))
 onBeforeUnmount(() => sidebarObserver.disconnect())
 
-//分類列表
-const tagsData = ref([]);
+defineEmits(['showResults'])
+const { tagsData } = getBlogPosts()
+const route = useRoute()
+const router = useRouter()
+const activeTag = computed(() => route.query.tag)
 
-//當前的路由id
-const route = useRoute();
-const currentRouteId = computed(()=>{
-    return Number(route.params.id)
-});
-
-//判斷點擊的是否已經展開，如果已經展開就收合
-const activeTag = ref(null)
-const toggleTag = (tag)=> {
-    if(activeTag.value === tag){
-        activeTag.value = null
-    }else{
-        activeTag.value = tag
-    }
+function toggleTag(tag) {
+    router.push({
+        name: 'list',
+        params: { id: 1 },
+        query: activeTag.value === tag ? {} : { tag },
+    })
 }
-
-onMounted(()=>{
-    //取得所有文章
-    const postFiles = import.meta.glob('../posts/*.md',{ eager: true ,query: 'raw'});
-    //資料轉換
-    const postData = Object.keys(postFiles).map((path)=>{
-        //取得所有文章內容
-        const rawContent = postFiles[path].default;
-        //區分資訊和內容
-        const { data, content } = matter(rawContent);
-        //將資訊日期格式化
-        const formattedDate = data.date instanceof Date
-        ? data.date.toISOString().split('T')[0]
-        : data.date;
-        //將內容只取純文字
-        const pureText = content
-            .replace(/```[\s\S]*?```/g, '')  // 去除程式碼區塊
-            .replace(/<[^>]*>/g, '')         // 去除 HTML 標籤
-            .replace(/[#*`-]/g, '')         // 去除 # * ` - 等符號
-            .replace(/\n/g, ' ')             // 換行轉空格
-            .trim();
-        //取內容前150字元
-        const sliceContent = pureText.slice(0,150) + '...';
-        return{
-            id: path.split('/').pop().replace('.md',''),
-            title: data.title,
-            date: formattedDate,
-            content: sliceContent,
-            tags: data.tags
-        }
-    })
-    
-    //統計文章數量
-    const tagCounts = {};
-    postData.forEach((post) => {
-        post.tags.forEach((tag) => {
-            if (tagCounts[tag] === undefined) {
-                tagCounts[tag] = 1;
-            } else {
-                tagCounts[tag] = tagCounts[tag] + 1;
-            }
-        });
-    });
-    const tagList = Object.entries(tagCounts)
-        .map(([name, count]) => ({ name, count }))
-        .sort((a, b) => a.name.localeCompare(b.name)
-    );
-    const tagMap = new Map(
-        tagList.map(tag => [
-            tag.name,
-            { ...tag, posts: [] }
-        ])
-    )
-    
-    postData.forEach(post => {
-        post.tags.forEach(tagName => {
-            const target = tagMap.get(tagName)
-            if (target) {
-                target.posts.push(post.id);
-                target.posts.sort((a, b) => new Date(b.date) - new Date(a.date));
-            }
-        })
-    })
-    tagsData.value = [...tagMap.values()]
-})
 </script>

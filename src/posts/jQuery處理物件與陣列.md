@@ -2,6 +2,7 @@
 title: jQuery處理物件與陣列
 date: 2024-02-04
 tags: ["jQuery"]
+cover: 'img-cover-jquery.png'
 ---
 ## 陣列資料格式
 ```js

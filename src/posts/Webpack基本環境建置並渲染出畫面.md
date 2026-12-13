@@ -2,6 +2,7 @@
 title: Webpack基本環境建置並渲染出畫面
 date: 2024-05-01
 tags: ["Webpack"]
+cover: 'img-cover-webpack.png'
 ---
 ## Webpack5 初步環境建置
 ### 1.安裝node.js

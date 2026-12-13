@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-vue3.png"
 title: 開始使用Vue3
 date: 2024-12-08
 tags: ["Vue3"]
+cover: "img-cover-vue3.png"
 ---
 ## 創建vue
 ```html

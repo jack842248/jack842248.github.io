@@ -2,6 +2,7 @@
 title: JS核心篇(8)：邏輯運算子
 date: 2021-03-08
 tags: ["JavaScript"]
+cover: 'img-cover-javascript.png'
 ---
 ## 邏輯運算子(&&、||、!) 
 

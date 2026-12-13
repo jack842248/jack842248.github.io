@@ -2,6 +2,7 @@
 title: JavaScript縮寫
 date: 2024-12-01
 tags: ["JavaScript"]
+cover: 'img-cover-javascript.png'
 ---
 ## 物件字面值(Object literals)
 ```js

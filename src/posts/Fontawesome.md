@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-css.png"
 title: Fontawesome
 date: 2022-04-09
 tags: ["CSS"]
+cover: "img-cover-css.png"
 ---
 ## Font Awesome 5
 1. 將`<head>`加入`<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">`

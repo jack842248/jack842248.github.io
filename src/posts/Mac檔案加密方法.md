@@ -2,6 +2,7 @@
 title: Mac檔案加密方法
 date: 2024-01-03
 tags: ["Mac"]
+cover: 'img-cover-mac.png'
 ---
 ## 將檔案加密方法
 1. 打開終端機：command ＋空白，輸入 terminal，enter 開啟 app

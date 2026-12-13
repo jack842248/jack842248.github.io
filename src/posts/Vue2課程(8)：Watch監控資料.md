@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-vue2.png"
 title: Vue2課程(8)：Watch監控資料
 date: 2021-06-08
 tags: ["Vue2"]
+cover: "img-cover-vue2.png"
 ---
 ## watch
 * 使用 **watch** 可監聽資料變化並執行動作。

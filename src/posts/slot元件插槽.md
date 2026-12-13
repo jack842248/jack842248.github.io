@@ -2,6 +2,7 @@
 title: slot元件插槽
 date: 2024-12-29
 tags: ["Vue3"]
+cover: 'img-cover-vue3.png'
 ---
 ## 卡片元件
 ```html

@@ -2,6 +2,7 @@
 title: jQuery點擊事件+改變標籤
 date: 2024-01-20
 tags: ["jQuery"]
+cover: 'img-cover-jquery.png'
 ---
 ## jQuery起手式
 ```js

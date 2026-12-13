@@ -1,8 +1,8 @@
 ---
 title: React課程(39)：巢狀路由的建立
 date: 2026-07-09
-cover: 'img-cover-react.png'
 tags: ['React']
+cover: 'img-cover-react.png'
 ---
 
 1. 建立相簿頁面 "Album" 以及 子頁面 "Photo"

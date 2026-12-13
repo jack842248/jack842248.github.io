@@ -1,8 +1,8 @@
 ---
 title: React課程(11)：拆分元件
 date: 2026-06-11
-cover: "img-cover-react.png"
 tags: ["React"]
+cover: "img-cover-react.png"
 ---
 ## 天氣預報範例
 * 前置：先利用axios取得location資料。

@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-css.png"
 title: CSS Media Screen
 date: 2022-04-08
 tags: ["CSS"]
+cover: "img-cover-css.png"
 ---
 ## 好的響應式體驗
 * 從PC版轉到手機版時，標題長度以及部份不必要內容可以適度隱藏

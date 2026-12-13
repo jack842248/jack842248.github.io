@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-vue3.png"
 title: v-bind屬性綁定
 date: 2024-12-13
 tags: ["Vue3"]
+cover: "img-cover-vue3.png"
 ---
 ## v-bind 圖片綁定
 ```html

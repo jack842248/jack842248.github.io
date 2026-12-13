@@ -1,8 +1,8 @@
 ---
 title: React課程(20)：綁定表單
 date: 2026-06-20
-cover: "img-cover-react.png"
 tags: ["React"]
+cover: "img-cover-react.png"
 ---
 ## input
 ```js

@@ -2,6 +2,7 @@
 title: Webpack複製檔案+自動壓縮圖片
 date: 2024-05-04
 tags: ["Webpack"]
+cover: 'img-cover-webpack.png'
 ---
 ## 單純複製檔案
 

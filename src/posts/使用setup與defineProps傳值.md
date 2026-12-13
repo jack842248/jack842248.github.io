@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-vue3.png"
 title: 使用setup與defineProps傳值
 date: 2026-01-18
 tags: ["Vue3"]
+cover: "img-cover-vue3.png"
 ---
 ## 關於setup
 ### vue2：

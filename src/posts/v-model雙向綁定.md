@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-vue3.png"
 title: v-model雙向綁定
 date: 2024-12-15
 tags: ["Vue3"]
+cover: "img-cover-vue3.png"
 ---
 ## 輸入框綁定
 ```html

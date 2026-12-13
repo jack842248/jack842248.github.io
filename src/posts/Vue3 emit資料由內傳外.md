@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-vue3.png"
 title: Vue3 emit資料由內傳外
 date: 2026-03-30
 tags: ["Vue3"]
+cover: "img-cover-vue3.png"
 ---
 ## 內層按鈕改變外層標題
 

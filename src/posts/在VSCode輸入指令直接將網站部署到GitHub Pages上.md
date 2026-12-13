@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-vue3.png"
 title: 在VSCode輸入指令直接將網站部署到GitHub Pages上
 date: 2026-01-19
 tags: ["Vue3","GitHub"]
+cover: "img-cover-vue3.png"
 ---
 ## 在Github建立新的Repository
 1. 建立`repository`時，網址為`帳號`/`專案名稱`

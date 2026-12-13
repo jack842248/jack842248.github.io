@@ -1,8 +1,8 @@
 ---
 title: React課程(1)：開始使用React
 date: 2026-06-01
-cover: "img-cover-react.png"
 tags: ["React"]
+cover: "img-cover-react.png"
 ---
 ## 步驟一
 * 在body尾端加上

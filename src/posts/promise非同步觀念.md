@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-vue3.png"
 title: promise非同步觀念
 date: 2024-12-05
 tags: ["Vue3"]
+cover: "img-cover-vue3.png"
 ---
 ## 非同步觀念
 ```js

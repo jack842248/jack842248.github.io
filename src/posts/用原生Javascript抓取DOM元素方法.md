@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-javascript.png"
 title: 用原生Javascript抓取DOM元素方法
 date: 2021-02-03
 tags: ["JavaScript"]
+cover: "img-cover-javascript.png"
 ---
 ## 取得DOM元素方法
 |方法|取得目標|回傳結果|

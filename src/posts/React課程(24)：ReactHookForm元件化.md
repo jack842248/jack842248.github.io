@@ -1,8 +1,8 @@
 ---
 title: React課程(24)：ReactHookForm元件化
 date: 2026-06-24
-cover: "img-cover-react.png"
 tags: ["React"]
+cover: "img-cover-react.png"
 ---
 ## ReactHookForm元件化
 ```js

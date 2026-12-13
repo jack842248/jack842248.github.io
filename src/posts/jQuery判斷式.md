@@ -2,6 +2,7 @@
 title: jQuery判斷式
 date: 2024-02-05
 tags: ["jQuery"]
+cover: 'img-cover-jquery.png'
 ---
 ## 多種判斷式
 ```html

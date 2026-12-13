@@ -1,8 +1,8 @@
 ---
 title: React課程(23)：ReactHookForm驗證回饋
 date: 2026-06-23
-cover: "img-cover-react.png"
 tags: ["React"]
+cover: "img-cover-react.png"
 ---
 ## ReactHookForm 搭配 BS5 做出驗證回饋效果
 * 使用 useForm 裡的 formState: { errors } 監控表單有無錯誤。

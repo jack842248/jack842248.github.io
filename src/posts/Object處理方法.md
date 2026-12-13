@@ -2,6 +2,7 @@
 title: Object處理方法
 date: 2026-01-23
 tags: ["JavaScript"]
+cover: 'img-cover-javascript.png'
 ---
 假設拿到的資料格式：
 ```js

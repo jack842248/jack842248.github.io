@@ -2,6 +2,7 @@
 title: 解決Mac無法存取隨身碟
 date: 2022-06-08
 tags: ["Mac"]
+cover: 'img-cover-mac.png'
 ---
 ## 解決Mac無法存取隨身碟
 1. 插入隨身碟，電腦讀取得到，卻無法將檔案拉進去？

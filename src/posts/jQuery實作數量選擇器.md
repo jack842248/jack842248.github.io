@@ -2,6 +2,7 @@
 title: jQuery實作數量選擇器
 date: 2024-02-06
 tags: ["jQuery"]
+cover: 'img-cover-jquery.png'
 ---
 ## 數量選擇器
 ```html

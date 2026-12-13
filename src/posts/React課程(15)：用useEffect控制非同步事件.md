@@ -1,8 +1,8 @@
 ---
 title: React課程(15)：用useEffect控制非同步事件
 date: 2026-06-15
-cover: "img-cover-react.png"
 tags: ["React"]
+cover: "img-cover-react.png"
 ---
 ## useState物件資料傳給子元件
 * 前置: 申請unsplash帳號，並取得api金鑰。

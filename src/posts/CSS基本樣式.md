@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-css.png"
 title: CSS基本樣式
 date: 2022-04-03
 tags: ["CSS"]
+cover: "img-cover-css.png"
 ---
 ## 樣式選擇器及權重
 |名稱|HTML標籤|class選擇器.|id選擇器#|style=""|!important|

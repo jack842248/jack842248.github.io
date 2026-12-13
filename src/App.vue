@@ -20,12 +20,13 @@
     </button>
     <BlogSidebar
       v-if="route.meta.showSidebar"
+      @show-results="sidebarOpen = false"
       :class="{ show: sidebarOpen }" />
     <router-view
       :class="sidebarOpen?'hidden':''"
       v-slot="{ Component }">
       <transition name="fade" mode="out-in">
-        <component :is="Component" :key="route.fullPath"/>
+        <component :is="Component" :key="route.name === 'list' ? route.name : route.fullPath"/>
       </transition>
     </router-view>
   </main>
@@ -52,7 +53,7 @@ const toggleSidebar = ()=> {
 watch(
   () => route.fullPath,
   () => {
-    sidebarOpen.value = false
+    if (route.name !== 'list') sidebarOpen.value = false
   }
 )
 

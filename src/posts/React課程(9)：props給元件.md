@@ -1,8 +1,8 @@
 ---
 title: React課程(9)：props給元件
 date: 2026-06-09
-cover: "img-cover-react.png"
 tags: ["React"]
+cover: "img-cover-react.png"
 ---
 ## 傳遞文字
 ```js

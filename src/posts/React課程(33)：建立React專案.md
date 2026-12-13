@@ -1,8 +1,8 @@
 ---
 title: React課程(33)：建立React專案
 date: 2026-07-03
-cover: "img-cover-react.png"
 tags: ["React"]
+cover: "img-cover-react.png"
 ---
 ## Create React App
 * 簡稱「CRA」

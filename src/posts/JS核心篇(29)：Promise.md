@@ -2,6 +2,7 @@
 title: JS核心篇(29)：Promise
 date: 2021-03-29
 tags: ["JavaScript"]
+cover: 'img-cover-javascript.png'
 ---
 ## Promise
 * 本身是一個物件，有自己的方法。

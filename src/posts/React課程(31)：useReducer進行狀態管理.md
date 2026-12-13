@@ -1,8 +1,8 @@
 ---
 title: React課程(31)：useReducer進行狀態管理
 date: 2026-07-01
-cover: "img-cover-react.png"
 tags: ["React"]
+cover: "img-cover-react.png"
 ---
 ## 在元件裡的數字加減
 ```js

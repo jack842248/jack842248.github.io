@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-javascript.png"
 title: 判斷式if、else、switch
 date: 2021-02-02
 tags: ["JavaScript"]
+cover: "img-cover-javascript.png"
 ---
 ## 運算子
 |運算子|口語化說明|

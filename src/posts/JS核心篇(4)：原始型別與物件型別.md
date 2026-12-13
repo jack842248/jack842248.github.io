@@ -2,6 +2,7 @@
 title: JS核心篇(4)：原始型別與物件型別
 date: 2021-03-04
 tags: ["JavaScript"]
+cover: 'img-cover-javascript.png'
 ---
 ## 原始型別(Primitive Data Type)
 |typeof|中文|說明|

@@ -2,6 +2,7 @@
 title: 各種操作Array方法
 date: 2021-02-23
 tags: ["JavaScript"]
+cover: 'img-cover-javascript.png'
 ---
 ## 新增陣列
 *  **.push** (要新增的東西)，新增到陣列最後方。

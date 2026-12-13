@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-gulp.png"
 title: Gulp將scss自動編譯成css
 date: 2023-08-12
 tags: ["Gulp"]
+cover: "img-cover-gulp.png"
 ---
 ## gulp-sass
 1. 在專案中打開終端機安裝`gulp-sass`和`sass`套件(版本@1.62.0)

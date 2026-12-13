@@ -2,6 +2,7 @@
 title: JS核心篇(30)：Async
 date: 2021-03-30
 tags: ["JavaScript"]
+cover: 'img-cover-javascript.png'
 ---
 ## fetch
 ```js

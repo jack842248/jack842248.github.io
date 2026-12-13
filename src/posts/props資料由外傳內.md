@@ -2,6 +2,7 @@
 title: props資料由外傳內
 date: 2024-12-26
 tags: ["Vue2"]
+cover: 'img-cover-vue2.png'
 ---
 ## 直接寫給子元件值
 1. 在子元件建立變數，並將這個變數寫在props(陣列)

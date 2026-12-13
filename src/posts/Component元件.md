@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-vue3.png"
 title: Component元件
 date: 2024-12-24
 tags: ["Vue3"]
+cover: "img-cover-vue3.png"
 ---
 ## 全域註冊元件(第一種寫法)
 ```html

@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-vue3.png"
 title: 用computed進行計算處理
 date: 2024-12-22
 tags: ["Vue3"]
+cover: "img-cover-vue3.png"
 ---
 ## getter、setter
 ```html

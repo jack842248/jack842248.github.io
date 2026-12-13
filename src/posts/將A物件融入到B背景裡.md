@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-photoshop.png"
 title: 將A物件融入到B背景裡
 date: 2022-04-19
 tags: ["Photoshop"]
+cover: "img-cover-photoshop.png"
 ---
 ## 符合顏色
 1. 將人物符合背景顏色。

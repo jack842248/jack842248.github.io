@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-vue3.png"
 title: mitt跨元件傳資料
 date: 2024-12-30
 tags: ["Vue3"]
+cover: "img-cover-vue3.png"
 ---
 ## 使用mitt套件
 1. 引入[mitt的CDN](https://unpkg.com/mitt/dist/mitt.umd.js)

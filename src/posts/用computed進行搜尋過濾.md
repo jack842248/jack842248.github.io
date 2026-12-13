@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-vue3.png"
 title: 用computed進行搜尋過濾
 date: 2024-12-21
 tags: ["Vue3"]
+cover: "img-cover-vue3.png"
 ---
 ## methods方法
 ```html

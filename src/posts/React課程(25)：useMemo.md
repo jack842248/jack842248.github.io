@@ -1,8 +1,8 @@
 ---
 title: React課程(25)：useMemo
 date: 2026-06-25
-cover: "img-cover-react.png"
 tags: ["React"]
+cover: "img-cover-react.png"
 ---
 ## useMemo
 * total 會因為資料更新而即時更新，因此也會馬上算出正確總價。

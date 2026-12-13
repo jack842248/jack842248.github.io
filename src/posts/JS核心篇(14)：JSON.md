@@ -2,6 +2,7 @@
 title: JS核心篇(14)：JSON
 date: 2021-03-14
 tags: ["JavaScript"]
+cover: 'img-cover-javascript.png'
 ---
 ## JSON(JavaScript Object Notation)
 * JSON是一種輕量級的資料格式，只有屬性，不支援函式或 **undefined** 。

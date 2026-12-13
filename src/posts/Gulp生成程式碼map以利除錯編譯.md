@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-gulp.png"
 title: Gulp生成程式碼map以利除錯編譯
 date: 2023-08-15
 tags: ["Gulp"]
+cover: "img-cover-gulp.png"
 ---
 ## gulp-sourcemaps
 1. 在專案中打開終端機安裝`gulp-sourcemaps`、`gulp-sass`、`sass`套件(版本@1.62.0)

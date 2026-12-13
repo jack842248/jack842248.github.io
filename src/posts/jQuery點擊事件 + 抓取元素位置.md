@@ -2,6 +2,7 @@
 title: jQuery點擊事件+抓取元素位置
 date: 2024-01-24
 tags: ["jQuery"]
+cover: 'img-cover-jquery.png'
 ---
 ## 抓取元素位置(position)
 ```html

@@ -2,6 +2,7 @@
 title: 靈活運用MAC快捷鍵
 date: 2023-02-17
 tags: ["Mac"]
+cover: 'img-cover-mac.png'
 ---
 ## 關於mac輸入法
 1. 在英文輸入法只能打出`半形`

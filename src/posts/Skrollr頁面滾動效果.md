@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-javascript.png"
 title: Skrollr頁面滾動效果
 date: 2024-01-10
 tags: ["JavaScript"]
+cover: "img-cover-javascript.png"
 ---
 ## 使用方式直接引入cdn
 1. 直接將套件以`cdn`方式引入

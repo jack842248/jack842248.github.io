@@ -2,6 +2,7 @@
 title: JS核心篇(6)：運算子的優先序
 date: 2021-03-06
 tags: ["JavaScript"]
+cover: 'img-cover-javascript.png'
 ---
 ## 運算子的對照表
 * [優先序查詢](https://developer.mozilla.org/zh-TW/docs/Web/JavaScript/Reference/Operators/Operator_precedence)

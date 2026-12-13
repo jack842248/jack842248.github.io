@@ -2,6 +2,7 @@
 title: jQuery處理陣列
 date: 2024-02-03
 tags: ["jQuery"]
+cover: 'img-cover-jquery.png'
 ---
 ## 陣列資料格式
 ```js

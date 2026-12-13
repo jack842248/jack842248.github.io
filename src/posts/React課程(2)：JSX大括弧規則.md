@@ -1,8 +1,8 @@
 ---
 title: React課程(2)：JSX大括弧規則
 date: 2026-06-02
-cover: "img-cover-react.png"
 tags: ["React"]
+cover: "img-cover-react.png"
 ---
 ## JSX大括弧撰寫規則
 * 只能寫「運算式」，不能寫「陳述式」。

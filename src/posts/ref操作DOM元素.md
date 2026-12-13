@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-vue3.png"
 title: ref操作DOM元素
 date: 2025-01-01
 tags: ["Vue3"]
+cover: "img-cover-vue3.png"
 ---
 ## 抓取DOM元素
 ```html

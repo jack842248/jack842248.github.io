@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-vue3.png"
 title: 實作：alert彈跳視窗
 date: 2024-12-28
 tags: ["Vue3"]
+cover: "img-cover-vue3.png"
 ---
 ## 彈跳視窗
 ```html

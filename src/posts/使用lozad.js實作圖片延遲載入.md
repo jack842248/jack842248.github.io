@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-javascript.png"
 title: 使用lozad.js實作圖片延遲載入
 date: 2024-01-09
 tags: ["JavaScript"]
+cover: "img-cover-javascript.png"
 ---
 ## 使用lozad.js套件
 1. 在`<head>`引入cdn

@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-vue3.png"
 title: Vue3+Swiper輪播
 date: 2026-02-03
 tags: ["Vue3"]
+cover: "img-cover-vue3.png"
 ---
 
 1.安裝swiper

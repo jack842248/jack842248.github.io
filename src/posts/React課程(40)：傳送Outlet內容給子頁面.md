@@ -1,8 +1,8 @@
 ---
 title: React課程(40)：傳送Outlet內容給子頁面
 date: 2026-07-10
-cover: 'img-cover-react.png'
 tags: ['React']
+cover: 'img-cover-react.png'
 ---
 
 1. 安裝 axios 套件

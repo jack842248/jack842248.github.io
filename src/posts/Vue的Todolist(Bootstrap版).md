@@ -2,6 +2,7 @@
 title: Vue的Todolist(Bootstrap版)
 date: 2021-06-03
 tags: ["Vue2","Bootstrap"]
+cover: 'img-cover-vue2.png'
 ---
 ## 建立完成的Bootstrap4初始版型
 ```html

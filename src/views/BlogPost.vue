@@ -4,7 +4,7 @@
             <div class="w-1 h-6 rounded bg-emerald-700 shrink-0 m-1 mr-2"></div>
             <h1 class="text-xl font-bold sm:text-2xl">{{ postInfo.title }}</h1>
             <Router-link
-                to="/"
+                :to="{ name: 'list', params: { id: route.query.page || 1 }, query: route.query.tag ? { tag: route.query.tag } : {} }"
                 class="group flex items-center text-neutral-600 bg-neutral-100 hover:bg-emerald-700 rounded p-2 ml-auto">
                 <ChevronDoubleLeftIcon class="size-4 group-hover:text-neutral-100"></ChevronDoubleLeftIcon>
                 <span class="text-xs group-hover:text-neutral-100">回列表</span>

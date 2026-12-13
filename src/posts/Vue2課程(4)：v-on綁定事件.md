@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-vue2.png"
 title: Vue2課程(4)：v-on綁定事件
 date: 2021-06-04
 tags: ["Vue2"]
+cover: "img-cover-vue2.png"
 ---
 ## v-on
 * 使用`v-on`可增加使用者事件，例如滑鼠點擊、按下鍵盤等，簡化寫法`@`。

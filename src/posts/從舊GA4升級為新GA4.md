@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-web.png"
 title: 從舊GA4升級為新GA4
 date: 2023-04-05
 tags: ["Web"]
+cover: "img-cover-web.png"
 ---
 ## 將Google Analytics升級成GA4
 1. 登入[Google Analytics](https://analytics.google.com/analytics/web)進入首頁畫面，點擊下方管理

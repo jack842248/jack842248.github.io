@@ -2,6 +2,7 @@
 title: Vue2課程(9)：元件化
 date: 2021-06-09
 tags: ["Vue2"]
+cover: 'img-cover-vue2.png'
 ---
 ## 元件化
 * 若沒有元件化時，點擊按鈕改變同一個資料。

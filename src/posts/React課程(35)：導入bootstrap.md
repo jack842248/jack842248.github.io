@@ -1,8 +1,8 @@
 ---
 title: React課程(35)：導入bootstrap
 date: 2026-07-05
-cover: "img-cover-react.png"
 tags: ["React"]
+cover: "img-cover-react.png"
 ---
 ## 安裝sass和bootstrap套件
 ```bash

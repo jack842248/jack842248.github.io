@@ -2,6 +2,7 @@
 title: jQuery點擊事件+動態效果
 date: 2024-01-22
 tags: ["jQuery"]
+cover: 'img-cover-jquery.png'
 ---
 ## animate用法介紹
 * $(selector).animate(properties, duration, easing, callback);

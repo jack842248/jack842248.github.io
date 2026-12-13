@@ -2,6 +2,7 @@
 title: jQuery點擊事件+顯示或隱藏
 date: 2024-01-21
 tags: ["jQuery"]
+cover: 'img-cover-jquery.png'
 ---
 ## 動態切換樣式語法表
 |動畫方式|顯示|隱藏|自動切換|

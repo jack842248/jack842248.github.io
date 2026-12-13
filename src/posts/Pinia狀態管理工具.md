@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-vue3.png"
 title: Pinia狀態管理工具
 date: 2026-03-31
 tags: ["Vue3"]
+cover: "img-cover-vue3.png"
 ---
 ## 環境起手式
 

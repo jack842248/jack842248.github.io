@@ -1,8 +1,8 @@
 ---
 title: React課程(6)：用map列印資料在JSX
 date: 2026-06-06
-cover: "img-cover-react.png"
 tags: ["React"]
+cover: "img-cover-react.png"
 ---
 ## 將資料用map迴圈渲染JSX
 * 迴圈的標籤必須帶上key={i}。

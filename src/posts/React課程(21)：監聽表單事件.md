@@ -1,8 +1,8 @@
 ---
 title: React課程(21)：監聽表單事件
 date: 2026-06-21
-cover: "img-cover-react.png"
 tags: ["React"]
+cover: "img-cover-react.png"
 ---
 ## 監聽Form表單送出事件
 ```js

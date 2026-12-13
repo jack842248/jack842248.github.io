@@ -2,6 +2,7 @@
 title: 攝影必學三要素：光圈、快門、ISO
 date: 2023-04-09
 tags: ["Design"]
+cover: 'img-cover-design.png'
 ---
 ## 光圈(Aperture)
 * 調整光圈葉片大小，控制從鏡頭進入的光量，如人的瞳孔

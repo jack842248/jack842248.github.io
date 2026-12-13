@@ -2,6 +2,7 @@
 title: jQuery加入聲音效果
 date: 2024-03-01
 tags: ["jQuery"]
+cover: 'img-cover-jquery.png'
 ---
 ## 音樂播放按鈕
 ```html

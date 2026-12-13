@@ -2,6 +2,7 @@
 title: Mac網頁動態效果消失
 date: 2023-08-10
 tags: ["Mac"]
+cover: 'img-cover-mac.png'
 ---
 ## 測試
 1. 到[animate.css](https://animate.style/)網站點擊右側選項，看看中間animate.css字樣是否有效果

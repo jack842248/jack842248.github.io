@@ -2,6 +2,7 @@
 title: Vue進階應用方法
 date: 2021-06-04
 tags: ["Vue2"]
+cover: 'img-cover-vue2.png'
 ---
 ## v-text模板語法
 * 可以插入 **運算子** 來呈現結果。(範例一)

@@ -1,8 +1,8 @@
 ---
 title: React課程(32)：用state管理所有狀態
 date: 2026-07-02
-cover: "img-cover-react.png"
 tags: ["React"]
+cover: "img-cover-react.png"
 ---
 ## 用state管理所有狀態
 ```js

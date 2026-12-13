@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-gulp.png"
 title: Gulp完整final版
 date: 2023-08-21
 tags: ["Gulp"]
+cover: "img-cover-gulp.png"
 ---
 ## gulp-nunjucks-render
 ```js

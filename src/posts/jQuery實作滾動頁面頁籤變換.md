@@ -2,6 +2,7 @@
 title: jQuery實作滾動頁面頁籤變換
 date: 2024-02-08
 tags: ["jQuery"]
+cover: 'img-cover-jquery.png'
 ---
 ## 實作滾動頁面頁籤變換
 ```html

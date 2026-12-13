@@ -1,8 +1,8 @@
 ---
 title: React課程(36)：設置環境變數
 date: 2026-07-06
-cover: "img-cover-react.png"
 tags: ["React"]
+cover: "img-cover-react.png"
 ---
 ## 設置環境變數
 * 執行 npm run start 會跑以下檔案。

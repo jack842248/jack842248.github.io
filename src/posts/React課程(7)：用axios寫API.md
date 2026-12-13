@@ -1,8 +1,8 @@
 ---
 title: React課程(7)：用axios寫API
 date: 2026-06-07
-cover: "img-cover-react.png"
 tags: ["React"]
+cover: "img-cover-react.png"
 ---
 ## 取得相同資料寫法
 * then.catch串接法

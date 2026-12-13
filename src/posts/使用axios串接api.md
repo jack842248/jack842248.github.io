@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-vue3.png"
 title: 使用axios串接api
 date: 2024-12-06
 tags: ["Vue3"]
+cover: "img-cover-vue3.png"
 ---
 ## axios
 * axios是promise的封裝套件

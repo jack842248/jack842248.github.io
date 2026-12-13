@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-vue2.png"
 title: Vue2課程(7)：Computed自動計算
 date: 2021-06-07
 tags: ["Vue2"]
+cover: "img-cover-vue2.png"
 ---
 ## computed
 * 使用 **computed** 可建立計算後的資料，有快取機制。

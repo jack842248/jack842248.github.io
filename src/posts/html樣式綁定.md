@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-vue3.png"
 title: html樣式綁定
 date: 2024-12-14
 tags: ["Vue3"]
+cover: "img-cover-vue3.png"
 ---
 ## 將樣式寫在style (行內寫法)
 ```html

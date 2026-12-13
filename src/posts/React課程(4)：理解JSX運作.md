@@ -1,8 +1,8 @@
 ---
 title: React課程(4)：理解JSX運作
 date: 2026-06-04
-cover: "img-cover-react.png"
 tags: ["React"]
+cover: "img-cover-react.png"
 ---
 ## JSX運作原理
 * [Babel](https://babeljs.io/)會自動將React轉換JSX。

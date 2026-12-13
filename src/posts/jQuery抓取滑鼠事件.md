@@ -2,6 +2,7 @@
 title: jQuery抓取滑鼠事件
 date: 2024-02-02
 tags: ["jQuery"]
+cover: 'img-cover-jquery.png'
 ---
 ## 滑鼠點擊事件
 ```html

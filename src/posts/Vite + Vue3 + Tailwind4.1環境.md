@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-vue3.png"
 title: Vite + Vue3 + Tailwind4.1環境
 date: 2026-03-25
 tags: ["Vue3"]
+cover: "img-cover-vue3.png"
 ---
 ## 建立vite專案
 1. 建立專案資料夾

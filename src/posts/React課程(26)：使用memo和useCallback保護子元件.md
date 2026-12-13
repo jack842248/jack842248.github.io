@@ -1,8 +1,8 @@
 ---
 title: React課程(26)：使用memo和useCallback保護子元件
 date: 2026-06-26
-cover: "img-cover-react.png"
 tags: ["React"]
+cover: "img-cover-react.png"
 ---
 * memo 保護子元件不被無關的父層參數給污染。
 * useCallback 讓在父層要傳給子元件的「方法」不污染到子元件。 

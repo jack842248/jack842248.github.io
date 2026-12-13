@@ -2,6 +2,7 @@
 title: jQuery點擊事件+抓取元素尺寸
 date: 2024-01-23
 tags: ["jQuery"]
+cover: 'img-cover-jquery.png'
 ---
 ## 抓取元素高度(content-box)
 |語法|說明|

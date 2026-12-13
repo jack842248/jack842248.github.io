@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-vue3.png"
 title: v-for呈現多筆資料
 date: 2024-12-11
 tags: ["Vue3"]
+cover: "img-cover-vue3.png"
 ---
 ## v-for + 陣列資料
 ```html

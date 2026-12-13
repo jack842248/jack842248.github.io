@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-gulp.png"
 title: Gulp將javascript整合成穩定版本
 date: 2023-08-13
 tags: ["Gulp"]
+cover: "img-cover-gulp.png"
 ---
 ## gulp-babel
 1. 在專案中打開終端機安裝`gulp-babel`、`@babel/core`、`@babel/preset-env`套件

@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-javascript.png"
 title: Swiper輪播效果
 date: 2023-04-23
 tags: ["JavaScript"]
+cover: "img-cover-javascript.png"
 ---
 ## swiper使用前準備
 1. 先到[swiper](https://swiperjs.com/swiper-api)找到CDN

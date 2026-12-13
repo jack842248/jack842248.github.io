@@ -1,8 +1,8 @@
 ---
 title: React課程(30)：useContext跨元件資料
 date: 2026-06-30
-cover: "img-cover-react.png"
 tags: ["React"]
+cover: "img-cover-react.png"
 ---
 ## 建立跨元件 Provider
 1. 引入React方法：createContext、useContext

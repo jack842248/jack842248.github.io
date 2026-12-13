@@ -1,8 +1,8 @@
 ---
 title: React課程(13)：useState資料狀態
 date: 2026-06-13
-cover: "img-cover-react.png"
 tags: ["React"]
+cover: "img-cover-react.png"
 ---
 ## 了解useState
 * useState是React裡的一個函式方法，會回傳一個陣列。

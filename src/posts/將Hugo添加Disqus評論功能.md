@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-hugo.png"
 title: 將Hugo添加Disqus評論功能
 date: 2023-04-04
 tags: ["Hugo"]
+cover: "img-cover-hugo.png"
 ---
 ## 將Hugo添加Disqus評論功能
 1. 進入[Disqus](https://blog.disqus.com/)頁面，點擊GET STARTD，登入或註冊

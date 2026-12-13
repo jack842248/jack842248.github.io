@@ -2,6 +2,7 @@
 title: 發送AJAX請求
 date: 2021-02-09
 tags: ["JavaScript"]
+cover: 'img-cover-javascript.png'
 ---
 ## 動態載入資料(AJAX)
 * 使用`new XMLHttpRequest`原型，來向伺服器發送請求。

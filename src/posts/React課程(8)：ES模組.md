@@ -1,8 +1,8 @@
 ---
 title: React課程(8)：ES模組
 date: 2026-06-08
-cover: "img-cover-react.png"
 tags: ["React"]
+cover: "img-cover-react.png"
 ---
 ## 預設模組
 * 每個檔案只能有一個預設匯出

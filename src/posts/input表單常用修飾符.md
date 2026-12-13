@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-vue3.png"
 title: input表單常用修飾符
 date: 2026-01-22
 tags: ["Vue3"]
+cover: "img-cover-vue3.png"
 ---
 ## 事件修飾符
 1. 當按鈕包覆在form底下又沒有定義`type`型別的時候預設會是`submit`

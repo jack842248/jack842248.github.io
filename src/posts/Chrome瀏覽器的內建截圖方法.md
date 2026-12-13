@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-web.png"
 title: Chrome瀏覽器的內建截圖方法
 date: 2024-01-04
 tags: ["Web"]
+cover: "img-cover-web.png"
 ---
 ## Chrome 網頁長截圖方法
 1. 打開 Chrome 到欲長截圖頁面，右鍵“檢查”，快捷鍵(option ＋ command ＋ I)

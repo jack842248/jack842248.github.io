@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-javascript.png"
 title: Lightbox2燈箱效果
 date: 2023-04-22
 tags: ["JavaScript"]
+cover: "img-cover-javascript.png"
 ---
 ## Lightbox2使用前準備
 1. 下載[lightbox2](https://github.com/lokesh/lightbox2)

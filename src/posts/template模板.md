@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-vue3.png"
 title: Template模板
 date: 2024-12-25
 tags: ["Vue3"]
+cover: "img-cover-vue3.png"
 ---
 ## 元件模板建立
 ```html

@@ -2,6 +2,7 @@
 title: jQuery點擊事件+依層級抓取元素
 date: 2024-01-26
 tags: ["jQuery"]
+cover: 'img-cover-jquery.png'
 ---
 ## 找父層元素(parent、parents)
 |語法|說明|

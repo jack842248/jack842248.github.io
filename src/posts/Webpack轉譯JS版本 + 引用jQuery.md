@@ -2,6 +2,7 @@
 title: Webpack自動轉譯JS版本+全域引用jQuery
 date: 2024-05-03
 tags: ["Webpack","jQuery"]
+cover: 'img-cover-webpack.png'
 ---
 ## 轉譯js
 

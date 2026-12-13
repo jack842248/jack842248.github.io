@@ -2,6 +2,7 @@
 title: JS核心篇(2)：陳述式與表達式
 date: 2021-03-02
 tags: ["JavaScript"]
+cover: 'img-cover-javascript.png'
 ---
 ## 陳述式(Statement)
 用於命令執行，**不會回傳結果**，不能賦值(=)到變數上。

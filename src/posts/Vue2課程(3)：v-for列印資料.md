@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-vue2.png"
 title: Vue2課程(3)：v-for列印資料
 date: 2021-06-03
 tags: ["Vue2"]
+cover: "img-cover-vue2.png"
 ---
 ## v-for
 * 使用 **v-for** 可用來迴圈渲染陣列或物件。

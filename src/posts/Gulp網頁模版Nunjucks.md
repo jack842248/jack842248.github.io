@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-gulp.png"
 title: Gulp網頁模版Nunjucks
 date: 2023-08-20
 tags: ["Gulp"]
+cover: "img-cover-gulp.png"
 ---
 ## gulp-nunjucks-render
 1. 在專案中打開終端機安裝`gulp-nunjucks-render`套件

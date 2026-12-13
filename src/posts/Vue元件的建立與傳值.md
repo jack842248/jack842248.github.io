@@ -2,6 +2,7 @@
 title: 元件的建立與傳值
 date: 2021-06-08
 tags: ["Vue2"]
+cover: 'img-cover-vue2.png'
 ---
 ## 元件(Component)
 * 元件資料是獨立運作，也可以重複使用。

@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-javascript.png"
 title: 用傳統for迴圈列印資料
 date: 2021-02-05
 tags: ["JavaScript"]
+cover: "img-cover-javascript.png"
 ---
 ## for基本用法介紹
 ```js

@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-web.png"
 title: 進入Bluehost的主機
 date: 2023-04-08
 tags: ["Web"]
+cover: "img-cover-web.png"
 ---
 ## 購買Bluehost主機並登入伺服器
 1. 到[FileZilla](https://filezilla-project.org/)官網下載軟體，選擇左邊(傳遞文件用)

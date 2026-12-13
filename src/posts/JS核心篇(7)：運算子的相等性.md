@@ -2,6 +2,7 @@
 title: JS核心篇(7)：運算子的相等性
 date: 2021-03-07
 tags: ["JavaScript"]
+cover: 'img-cover-javascript.png'
 ---
 ## 嚴格相等(Strict Equals)
 * 連續三個等號，**值** 和 **型別** 都要相同，才會成立。

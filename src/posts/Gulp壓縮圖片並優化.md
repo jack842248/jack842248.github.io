@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-gulp.png"
 title: Gulp壓縮圖片並優化
 date: 2023-08-19
 tags: ["Gulp"]
+cover: "img-cover-gulp.png"
 ---
 ## gulp-imagemin
 1. 在專案中打開終端機安裝`gulp-imagemin`套件(版本@7.1.0)

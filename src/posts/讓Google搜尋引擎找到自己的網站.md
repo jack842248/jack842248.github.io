@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-web.png"
 title: 讓Google搜尋引擎找到自己的網站
 date: 2023-04-06
 tags: ["Web"]
+cover: "img-cover-web.png"
 ---
 ## 檢測自己網站是否可被搜尋
 1. 手先到google搜尋引擎輸入`site:自己的網站`

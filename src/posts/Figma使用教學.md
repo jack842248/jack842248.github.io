@@ -2,6 +2,7 @@
 title: Figma使用教學
 date: 2023-04-25
 tags: ["Design"]
+cover: 'img-cover-design.png'
 ---
 ## 免費版figma
 * 團隊(不限)-專案(最多3個)-檔案(不限)

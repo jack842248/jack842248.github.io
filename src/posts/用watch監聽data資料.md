@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-vue3.png"
 title: 用watch監聽data資料
 date: 2024-12-23
 tags: ["Vue3"]
+cover: "img-cover-vue3.png"
 ---
 ## watch新舊值介紹
 ```html

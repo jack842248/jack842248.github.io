@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-vue2.png"
 title: Vue2課程(6)：v-bind動態切換屬性
 date: 2021-06-06
 tags: ["Vue2"]
+cover: "img-cover-vue2.png"
 ---
 ## v-bind
 * 使用`v-bind`可以動態載入屬性資料，縮寫：`:`。

@@ -2,6 +2,7 @@
 title: JS核心篇(3)：ASI自動插入分號
 date: 2021-03-03
 tags: ["JavaScript"]
+cover: 'img-cover-javascript.png'
 ---
 ## ASI（Automatic Semicolon Insertion）
 * 當語法需要分號但程式碼沒有寫時，JavaScript 會「在特定情況下」自動補上分號，讓程式可以正常執行。

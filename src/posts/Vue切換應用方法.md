@@ -2,6 +2,7 @@
 title: Vue切換應用方法
 date: 2021-06-05
 tags: ["Vue2"]
+cover: 'img-cover-vue2.png'
 ---
 ## radio(三項切換)
 *  **v-on** + **v-if** 方法。

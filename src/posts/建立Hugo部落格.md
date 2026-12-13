@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-hugo.png"
 title: 建立Hugo部落格
 date: 2023-04-02
 tags: ["Hugo"]
+cover: "img-cover-hugo.png"
 ---
 ## 首先需要先安裝Homebrew
 1. 按command+空白鍵打開搜尋，輸入terminal打開終端機

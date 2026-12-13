@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-vue3.png"
 title: Vue3 props資料由外傳內
 date: 2026-03-30
 tags: ["Vue3"]
+cover: "img-cover-vue3.png"
 ---
 ## 把卡片資料由外傳入內
 

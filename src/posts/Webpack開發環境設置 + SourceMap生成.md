@@ -2,6 +2,7 @@
 title: Webpack開發環境設置+SourceMap生成
 date: 2024-05-05
 tags: ["Webpack"]
+cover: 'img-cover-webpack.png'
 ---
 ## 開發環境設置
 

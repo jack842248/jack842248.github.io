@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-vue2.png"
 title: Vue2課程(2)：vue模板語法
 date: 2021-06-02
 tags: ["Vue2"]
+cover: "img-cover-vue2.png"
 ---
 ## v-text
 * 使用`v-text`可將資料裡的"文字"帶入<標籤>，簡化寫法 **{{}}**。

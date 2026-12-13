@@ -1,8 +1,8 @@
 ---
 title: React課程(18)：在React使用BoostrapModal
 date: 2026-06-18
-cover: "img-cover-react.png"
 tags: ["React"]
+cover: "img-cover-react.png"
 ---
 ## 使用Bootstrap5的Modal元件
 ```js

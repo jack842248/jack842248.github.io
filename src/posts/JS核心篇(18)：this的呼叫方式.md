@@ -2,6 +2,7 @@
 title: JS核心篇(18)：this的呼叫方式
 date: 2021-03-18
 tags: ["JavaScript"]
+cover: 'img-cover-javascript.png'
 ---
 ## this
 * 是一個關鍵字，當執行函式時自動產生，不需要宣告。

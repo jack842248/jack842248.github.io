@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-javascript.png"
 title: 操作BOM瀏覽器物件
 date: 2021-02-08
 tags: ["JavaScript"]
+cover: "img-cover-javascript.png"
 ---
 ## BOM(Browser Object Model)
 * 瀏覽器(window)提供的物件原型。

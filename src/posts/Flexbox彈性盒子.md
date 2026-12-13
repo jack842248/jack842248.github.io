@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-css.png"
 title: Flexbox彈性盒子
 date: 2022-04-06
 tags: ["CSS"]
+cover: "img-cover-css.png"
 ---
 ## flexbox排版
 * 外層flex，item寬度超出container也不會超出

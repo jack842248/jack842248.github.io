@@ -1,8 +1,8 @@
 ---
 title: React課程(34)：載入axios套件
 date: 2026-07-04
-cover: "img-cover-react.png"
 tags: ["React"]
+cover: "img-cover-react.png"
 ---
 ## 安裝axios套件
 ```bash

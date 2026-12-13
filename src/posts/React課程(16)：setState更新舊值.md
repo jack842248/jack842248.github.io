@@ -1,8 +1,8 @@
 ---
 title: React課程(16)：setState更新舊值
 date: 2026-06-16
-cover: "img-cover-react.png"
 tags: ["React"]
+cover: "img-cover-react.png"
 ---
 ## 合併陣列範例
 * 預期結果：將空陣列與新陣列合併。

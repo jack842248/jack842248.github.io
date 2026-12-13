@@ -2,6 +2,7 @@
 title: UIUX核心觀念
 date: 2023-04-24
 tags: ["Design"]
+cover: 'img-cover-design.png'
 ---
 ## 螢幕單位與解析度
 

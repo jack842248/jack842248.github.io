@@ -1,8 +1,8 @@
 ---
 title: React課程(14)：將useState資料props給元件
 date: 2026-06-14
-cover: "img-cover-react.png"
 tags: ["React"]
+cover: "img-cover-react.png"
 ---
 ## useState物件資料傳給子元件
 ```js

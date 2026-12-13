@@ -1,8 +1,8 @@
 ---
 title: React課程(22)：ReactHookForm綁定表單
 date: 2026-06-22
-cover: "img-cover-react.png"
 tags: ["React"]
+cover: "img-cover-react.png"
 ---
 ## 取得Form送出資料
 * 匯入react-hook-form套件。

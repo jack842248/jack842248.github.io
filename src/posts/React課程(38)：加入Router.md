@@ -1,8 +1,8 @@
 ---
 title: React課程(38)：加入Router
 date: 2026-07-08
-cover: 'img-cover-react.png'
 tags: ['React']
+cover: 'img-cover-react.png'
 ---
 
 1. 安裝套件

@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-vue3.png"
 title: v-text顯示資料
 date: 2024-12-10
 tags: ["Vue3"]
+cover: "img-cover-vue3.png"
 ---
 ## v-text
 ```html

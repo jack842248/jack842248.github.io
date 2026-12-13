@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-vue3.png"
 title: v-on修飾符
 date: 2024-12-18
 tags: ["Vue3"]
+cover: "img-cover-vue3.png"
 ---
 ## 指定鍵盤按鍵觸發事件
 ```html

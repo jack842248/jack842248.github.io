@@ -1,8 +1,8 @@
 ---
 title: React課程(10)：巢狀元件
 date: 2026-06-10
-cover: "img-cover-react.png"
 tags: ["React"]
+cover: "img-cover-react.png"
 ---
 ## 巢狀元件範例
 * 結構： App > card > PrimaryButton

@@ -1,5 +1,9 @@
 <template>
     <div class="grow border-l border-l-neutral-200">
+        <div v-if="activeTag" class="flex items-center justify-between border-b border-neutral-200 px-3 py-4">
+            <h2 class="font-medium">{{ activeTag }}（{{ postListData.length }} 篇）</h2>
+            <RouterLink to="/list/1" class="text-sm text-emerald-700">全部文章</RouterLink>
+        </div>
         <ul>
             <li v-for="post in postsList" :key="post.id">
                 <article class="flex p-3 py-5 border-b border-b-neutral-200">
@@ -19,6 +23,7 @@
                         <Router-link
                             :to="{
                                 name: 'post',
+                                query: activeTag ? { tag: activeTag, page: currentRouteId } : {},
                                 params: {
                                     id: post.id,
                                 },
@@ -50,7 +55,7 @@
                 </article>
             </li>
         </ul>
-        <nav>
+        <nav v-if="totalPage > 1">
             <ul
                 class="flex justify-center flex-wrap gap-1 py-5 text-neutral-500"
             >
@@ -59,6 +64,7 @@
                         v-if="currentRouteId > 1"
                         :to="{
                             name: 'list',
+                            query: route.query,
                             params: {
                                 id: currentRouteId - 1,
                             },
@@ -72,6 +78,7 @@
                     <Router-link
                         :to="{
                             name: 'list',
+                            query: route.query,
                             params: {
                                 id: page,
                             },
@@ -87,6 +94,7 @@
                         v-if="currentRouteId < totalPage"
                         :to="{
                             name: 'list',
+                            query: route.query,
                             params: {
                                 id: currentRouteId + 1,
                             },
@@ -102,12 +110,13 @@
 </template>
 
 <script setup>
-import { ref, computed, onMounted } from "vue";
+import { computed } from "vue";
 import { useRoute } from "vue-router";
-import matter from "gray-matter";
+import { getBlogPosts } from "@/blogPosts";
 import { ChevronLeftIcon, ChevronRightIcon } from "@heroicons/vue/20/solid";
 
 //取得當前route的id參數
+const { postData } = getBlogPosts()
 const route = useRoute();
 const currentRouteId = computed(() => {
     return Number(route.params.id);
@@ -116,7 +125,11 @@ const currentRouteId = computed(() => {
 //一頁文章顯示數量
 const pageSize = 5;
 //文章列表
-const postListData = ref([]);
+const activeTag = computed(() => route.query.tag);
+const postListData = computed(() => activeTag.value
+    ? postData.filter(post => post.tags.includes(activeTag.value))
+    : postData
+);
 const postsList = computed(() => {
     const startNum = (currentRouteId.value - 1) * pageSize;
     const endNum = currentRouteId.value * pageSize;
@@ -124,7 +137,7 @@ const postsList = computed(() => {
 });
 
 //頁碼總數量
-const totalPage = ref(null);
+const totalPage = computed(() => Math.ceil(postListData.value.length / pageSize));
 //頁碼顯示範圍
 const pagesList = computed(() => {
     return getNearbyRange(currentRouteId.value, 1, totalPage.value);
@@ -149,50 +162,4 @@ function getNearbyRange(current, min, max, size = 6) {
     return Array.from({ length: end - start + 1 }, (_, i) => start + i);
 }
 
-onMounted(() => {
-    //取得所有文章
-    const postFiles = import.meta.glob("../posts/*.md", {
-        eager: true,
-        query: "raw",
-    });
-    //資料轉換
-    const postData = Object.keys(postFiles).map((path) => {
-        //取得所有文章內容
-        const rawContent = postFiles[path].default;
-        //區分資訊和內容
-        const { data, content } = matter(rawContent);
-        //將資訊日期格式化
-        const formattedDate =
-            data.date instanceof Date
-                ? data.date.toISOString().split("T")[0]
-                : data.date;
-        //將內容只取純文字
-        const pureText = content
-            .replace(/```[\s\S]*?```/g, "") // 去除程式碼區塊
-            .replace(/<[^>]*>/g, "") // 去除 HTML 標籤
-            .replace(/[#*`-]/g, "") // 去除 # * ` - 等符號
-            .replace(/\n/g, " ") // 換行轉空格
-            .trim();
-        //取內容前150字元
-        const sliceContent = pureText.slice(0, 150) + "...";
-        return {
-            id: path.split("/").pop().replace(".md", ""),
-            title: data.title,
-            date: formattedDate,
-            content: sliceContent,
-            tags: data.tags,
-            cover: data.cover || 'img-cover-bootstrap.png',
-        };
-    });
-
-    //文章以日期最新排序
-    postData.sort((a, b) => {
-        return new Date(b.date) - new Date(a.date);
-    });
-
-    //計算頁籤數量
-    totalPage.value = Math.ceil(postData.length / pageSize);
-
-    postListData.value = postData;
-});
 </script>

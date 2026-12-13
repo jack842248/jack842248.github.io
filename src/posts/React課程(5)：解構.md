@@ -1,8 +1,8 @@
 ---
 title: React課程(5)：解構
 date: 2026-06-05
-cover: "img-cover-react.png"
 tags: ["React"]
+cover: "img-cover-react.png"
 ---
 ## 物件解構
 * 當物件裡的名稱與變數相同時，可簡化成解構寫法。

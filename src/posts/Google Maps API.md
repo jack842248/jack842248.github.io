@@ -2,6 +2,7 @@
 title: Google Maps API
 date: 2021-02-21
 tags: ["JavaScript"]
+cover: 'img-cover-javascript.png'
 ---
 ## 應用程式介面(Application Programming Interface)
 * 簡稱API。

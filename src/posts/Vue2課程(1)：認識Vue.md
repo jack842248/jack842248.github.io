@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-vue2.png"
 title: Vue2課程(1)：認識Vue
 date: 2021-06-01
 tags: ["Vue2"]
+cover: "img-cover-vue2.png"
 ---
 ## 認識Vue
 * Vue.js是以資料狀態操作畫面，偏向MVVM軟體設計模式。

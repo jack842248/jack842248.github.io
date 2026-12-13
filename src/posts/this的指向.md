@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-vue3.png"
 title: this的指向
 date: 2024-12-02
 tags: ["Vue3"]
+cover: "img-cover-vue3.png"
 ---
 ## 傳統函式this
 ```js

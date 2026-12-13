@@ -2,6 +2,7 @@
 title: JS核心篇(9)：真值與假值
 date: 2021-03-09
 tags: ["JavaScript"]
+cover: 'img-cover-javascript.png'
 ---
 ## 真值與假值對照表
 [對照表查詢](https://dorey.github.io/JavaScript-Equality-Table/)

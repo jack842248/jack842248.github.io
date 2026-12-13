@@ -2,6 +2,7 @@
 title: jQuery實作點擊錨點滑動至該區塊
 date: 2024-02-07
 tags: ["jQuery"]
+cover: 'img-cover-jquery.png'
 ---
 ## 點擊錨點滑動至該區塊
 ```html

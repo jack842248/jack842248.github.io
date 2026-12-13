@@ -2,6 +2,7 @@
 title: 元件的切換與插槽
 date: 2021-06-09
 tags: ["Vue2"]
+cover: 'img-cover-vue2.png'
 ---
 ## 動態切換元件
 * 使用 **v-if** 判斷。

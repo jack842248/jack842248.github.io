@@ -1,8 +1,8 @@
 ---
-cover: "img-cover-gulp.png"
 title: Gulp將引入的js套件合併成一個檔案
 date: 2023-08-16
 tags: ["Gulp"]
+cover: "img-cover-gulp.png"
 ---
 ## gulp-concat
 1. 在專案中打開終端機安裝`gulp-concat`、`jquery`、`bootstrap`套件(版本@4.6.2)

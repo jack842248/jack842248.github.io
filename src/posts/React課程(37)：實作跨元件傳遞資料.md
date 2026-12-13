@@ -1,8 +1,8 @@
 ---
 title: React課程(37)：實作跨元件傳遞資料
 date: 2026-07-07
-cover: "img-cover-react.png"
 tags: ["React"]
+cover: "img-cover-react.png"
 ---
 1. 建立store/store.js
 ```js

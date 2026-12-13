@@ -2,6 +2,7 @@
 title: jQuery點擊事件+依順序抓取元素
 date: 2024-01-25
 tags: ["jQuery"]
+cover: 'img-cover-jquery.png'
 ---
 ## 直接點擊並作用自己
 ```html

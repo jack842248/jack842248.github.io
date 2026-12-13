@@ -2,6 +2,7 @@
 title: JS核心篇(1)：認識JavaScript
 date: 2021-03-01
 tags: ['JavaScript']
+cover: 'img-cover-javascript.png'
 ---
 ## 直譯式語言(Interpreted Language)
 |例如|JavaScript、Python、PHP、Ruby、BASIC、LISP、Perl、R|

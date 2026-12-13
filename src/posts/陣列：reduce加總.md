@@ -2,6 +2,7 @@
 title: reduce加總
 date: 2026-03-27
 tags: ["JavaScript"]
+cover: 'img-cover-javascript.png'
 ---
 ## 基本語法
 
