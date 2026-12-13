@@ -22,20 +22,10 @@ export function getBlogPosts() {
             data.date instanceof Date
                 ? data.date.toISOString().split("T")[0]
                 : data.date;
-        //將內容只取純文字
-        const pureText = content
-            .replace(/```[\s\S]*?```/g, "") // 去除程式碼區塊
-            .replace(/<[^>]*>/g, "") // 去除 HTML 標籤
-            .replace(/[#*`-]/g, "") // 去除 # * ` - 等符號
-            .replace(/\n/g, " ") // 換行轉空格
-            .trim();
-        //取內容前150字元
-        const sliceContent = pureText.slice(0, 150) + "...";
         return {
             id: path.split("/").pop().replace(".md", ""),
             title: data.title,
             date: formattedDate,
-            content: sliceContent,
             markdown: content,
             series: parseSeries(data.title),
             tags: data.tags,

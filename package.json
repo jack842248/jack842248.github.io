@@ -19,6 +19,7 @@
     "gh-pages": "^6.3.0",
     "github-markdown-css": "^5.8.1",
     "gray-matter": "^4.0.3",
+    "markdown-it": "^14.1.0",
     "pinia": "^3.0.4",
     "prismjs": "^1.30.0",
     "shiki": "^3.21.0",

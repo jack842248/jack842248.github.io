@@ -50,7 +50,7 @@
                             >
                                 {{ post.date }}
                             </p>
-                            <p class="article-content">{{ post.content }}</p>
+                            <p v-if="post.excerpt" class="article-content">{{ post.excerpt }}</p>
                         </Router-link>
                         <Router-link
                             v-for="tag in post.tags"
@@ -100,6 +100,7 @@
 <script setup>
 import { computed, ref, onMounted } from "vue";
 import { useRoute, useRouter } from "vue-router";
+import { getPostExcerpt } from "@/postExcerpt";
 import { getBlogPosts } from "@/blogPosts";
 import { ChevronLeftIcon, ChevronRightIcon, MagnifyingGlassIcon } from "@heroicons/vue/20/solid";
 
@@ -136,7 +137,10 @@ const postListData = computed(() => {
 const postsList = computed(() => {
     const startNum = (currentRouteId.value - 1) * pageSize;
     const endNum = currentRouteId.value * pageSize;
-    return postListData.value.slice(startNum, endNum);
+    return postListData.value.slice(startNum, endNum).map(post => ({
+        ...post,
+        excerpt: getPostExcerpt(post.markdown),
+    }));
 });
 
 //頁碼總數量
