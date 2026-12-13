@@ -1,10 +1,24 @@
 <template>
     <div class="grow border-l border-l-neutral-200">
-        <div v-if="activeTag" class="flex items-center justify-between border-b border-neutral-200 px-3 py-4">
-            <h2 class="font-medium">{{ activeTag }}（{{ postListData.length }} 篇）</h2>
-            <RouterLink to="/list/1" class="text-sm text-emerald-700">全部文章</RouterLink>
+        <div class="flex min-h-14 items-center justify-between gap-3 border-b border-neutral-200 px-3 py-2">
+            <h2 class="shrink-0 font-medium">{{ activeTag || (query ? "搜尋結果" : "全部") }}（{{ postListData.length }} 篇）</h2>
+            <RouterLink v-if="activeTag" to="/list/1" class="text-sm text-emerald-700">全部文章</RouterLink>
+            <form v-else role="search" class="relative w-60 min-w-0" @submit.prevent="search()">
+                <input
+                    v-model="keyword"
+                    type="search"
+                    placeholder="搜尋標題或標籤"
+                    aria-label="搜尋標題或標籤"
+                    class="h-9 w-full rounded-lg border border-neutral-300 pl-3 pr-9 text-sm focus:outline-emerald-700"
+                    @input="!$event.target.value && query && search('')"
+                />
+                <button type="submit" aria-label="搜尋" class="absolute inset-y-0 right-0 px-2 text-emerald-700">
+                    <MagnifyingGlassIcon class="size-5" />
+                </button>
+            </form>
         </div>
-        <ul>
+        <p v-if="!postListData.length" class="px-3 py-5 text-neutral-500">找不到符合的文章</p>
+        <ul v-else>
             <li v-for="post in postsList" :key="post.id">
                 <article class="relative flex p-3 py-5 border-b border-b-neutral-200">
                     <div
@@ -89,10 +103,10 @@
 </template>
 
 <script setup>
-import { computed } from "vue";
-import { useRoute } from "vue-router";
+import { computed, ref } from "vue";
+import { useRoute, useRouter } from "vue-router";
 import { getBlogPosts } from "@/blogPosts";
-import { ChevronLeftIcon, ChevronRightIcon } from "@heroicons/vue/20/solid";
+import { ChevronLeftIcon, ChevronRightIcon, MagnifyingGlassIcon } from "@heroicons/vue/20/solid";
 
 //取得當前route的id參數
 const { postData } = getBlogPosts()
@@ -105,10 +119,24 @@ const currentRouteId = computed(() => {
 const pageSize = 5;
 //文章列表
 const activeTag = computed(() => route.query.tag);
-const postListData = computed(() => activeTag.value
-    ? postData.filter(post => post.tags.includes(activeTag.value))
-    : postData
-);
+const router = useRouter();
+const query = typeof route.query.q === "string" ? route.query.q.trim() : "";
+const keyword = ref(query);
+
+function search(value = keyword.value.trim()) {
+    router.push({ name: "list", params: { id: 1 }, query: value ? { q: value } : {} });
+}
+
+const postListData = computed(() => {
+    if (activeTag.value) return postData.filter(post => post.tags.includes(activeTag.value));
+    if (!query) return postData;
+
+    const term = query.toLowerCase();
+    return postData.filter(post =>
+        post.title.toLowerCase().includes(term) ||
+        post.tags.some(tag => tag.toLowerCase().includes(term))
+    );
+});
 const postsList = computed(() => {
     const startNum = (currentRouteId.value - 1) * pageSize;
     const endNum = currentRouteId.value * pageSize;
