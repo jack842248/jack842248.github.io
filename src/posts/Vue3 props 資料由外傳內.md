@@ -9,7 +9,7 @@ cover: "img-cover-vue3.png"
 * 口訣：前內後外
   * content 是內層接收名稱
   * cardData 是外層傳遞名稱
-* html屬性命名都是小駝峰
+* HTML屬性命名都是小駝峰
 ```vue
 //ProductsView.vue
 

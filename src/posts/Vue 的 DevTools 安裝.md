@@ -1,19 +1,19 @@
 ---
-title: Vue 的 Devtools 安裝
+title: Vue 的 DevTools 安裝
 date: 2021-06-10
 tags: ["Vue2"]
 cover: "img-cover-vue2.png"
 ---
-## 安裝Vue.js devtools開發者工具
-1. Vue.js devtools是一個Chrome擴充工具，[點擊前往網址](https://chrome.google.com/webstore/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)。
+## 安裝Vue.js DevTools開發者工具
+1. Vue.js DevTools是一個Chrome擴充工具，[點擊前往網址](https://chrome.google.com/webstore/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)。
 ![圖片](./images/VueDevtools安裝/VueDevtools安裝-1.png)
 
 -----------------------------------------------
-2. 要使用Vue.js devtools的前提是...，該網站引入的Vue.js版本必須"不是min版"。
+2. 要使用Vue.js DevTools的前提是...，該網站引入的Vue.js版本必須"不是min版"。
 ![圖片](./images/VueDevtools安裝/VueDevtools安裝-2.png)
 
 -----------------------------------------------
-3. 點選Chrome右上角"設定"(頭像右邊)→更多工具→擴充功能→找到"Vue.js devtools"，將"允許存許網址"開啟。
+3. 點選Chrome右上角"設定"(頭像右邊)→更多工具→擴充功能→找到"Vue.js DevTools"，將"允許存許網址"開啟。
 ![圖片](./images/VueDevtools安裝/VueDevtools安裝-3.png)
 
 -----------------------------------------------

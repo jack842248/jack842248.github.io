@@ -1,5 +1,5 @@
 ---
-title: React 課程(22)：ReactHookForm 綁定表單
+title: React 課程(22)：React Hook Form 綁定表單
 date: 2026-06-22
 tags: ["React"]
 cover: "img-cover-react.png"

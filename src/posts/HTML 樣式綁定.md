@@ -1,5 +1,5 @@
 ---
-title: html 樣式綁定
+title: HTML 樣式綁定
 date: 2024-12-14
 tags: ["Vue3"]
 cover: "img-cover-vue3.png"

@@ -48,7 +48,7 @@
                                                     }
                                                 }"
                                                 class="block py-2"
-                                                :class="route.name === 'post' && route.params.id === post?'text-emerald-700':'hover:text-emerald-700'">{{ post }}
+                                                :class="route.name === 'post' && route.params.id === post?'text-emerald-700':'hover:text-emerald-700'">{{ post.replaceAll('／', '/') }}
                                             </Router-link>
                                         </li>
                                     </ul>

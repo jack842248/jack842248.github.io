@@ -14,11 +14,11 @@ cover: "img-cover-hugo.png"
     3. 時間戳記
     4. SHA-1 雜湊值
 
-### Github Pages
+### GitHub Pages
 * 將 Repository 中的靜態網站檔案（HTML/CSS/JS）部署成可公開存取的網站
 
-### Github Desktop
-* Github Desktop將程式碼上傳到Github的應用程式
+### GitHub Desktop
+* GitHub Desktop將程式碼上傳到GitHub的應用程式
 
 ### 版本控制種類
 * 分散式版本控制(同時多位開發者)
@@ -36,10 +36,10 @@ cover: "img-cover-hugo.png"
 ## 創建GitHub
 1. 先到[GitHub](https://github.com/)官網創建帳號
     * Username等於帳號名稱(https://帳號名稱.github.io/)
-2. 下載[Github Desktop](https://desktop.github.com/)並登入帳號
-3. 在Github上創建Repository(資料夾)並Clone(複製)到本地端
-    * 使用Push指令(上傳Github)
-    * 使用Pull指令(將Github更新本地端)
+2. 下載[GitHub Desktop](https://desktop.github.com/)並登入帳號
+3. 在GitHub上創建Repository(資料夾)並Clone(複製)到本地端
+    * 使用Push指令(上傳GitHub)
+    * 使用Pull指令(將GitHub更新本地端)
 
 -----------------------------------------------
 4. 登入GitHub按左上角＋符號，點擊New repository
@@ -50,7 +50,7 @@ cover: "img-cover-hugo.png"
 ![圖片](./images/認識GitHub版本控制/認識GitHub版本控制-2.png)
 
 -----------------------------------------------
-6. 點選Set up in Desktop自動開啟Github Desktop
+6. 點選Set up in Desktop自動開啟GitHub Desktop
 ![圖片](./images/認識GitHub版本控制/認識GitHub版本控制-3.png)
 
 -----------------------------------------------
@@ -58,7 +58,7 @@ cover: "img-cover-hugo.png"
 ![圖片](./images/認識GitHub版本控制/認識GitHub版本控制-4.png)
 
 -----------------------------------------------
-8. 接著本地端資料夾就會與Github Desktop上的資料同步
+8. 接著本地端資料夾就會與GitHub Desktop上的資料同步
 ![圖片](./images/認識GitHub版本控制/認識GitHub版本控制-5.png)
 
 -----------------------------------------------
@@ -78,5 +78,5 @@ cover: "img-cover-hugo.png"
 ![圖片](./images/認識GitHub版本控制/認識GitHub版本控制-9.png)
 
 -----------------------------------------------
-13. 接著回到Github上即可看到上傳的文字檔
+13. 接著回到GitHub上即可看到上傳的文字檔
 ![圖片](./images/認識GitHub版本控制/認識GitHub版本控制-10.png)

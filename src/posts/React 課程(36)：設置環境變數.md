@@ -61,10 +61,10 @@ const API_BASE = REACT_APP_PATH;
 ```
 
 -----------------------------------------------
-## 部署至github pages
-1. 在 github 建立repo "react-cra"
+## 部署至GitHub pages
+1. 在 GitHub 建立repo "react-cra"
 
-2. 將 clone 指令貼到 vscode 專案的終端機
+2. 將 clone 指令貼到 VS Code 專案的終端機
 ```bash
 git remote add origin https://github.com/jack842248/react-cra.git
 git branch -M main
@@ -88,4 +88,4 @@ git push -u origin main
 
 6. 執行 npm run deploy 
 
-7. 回到 github 進入 "setting" 的 "pages" 查看部署網址
+7. 回到 GitHub 進入 "setting" 的 "pages" 查看部署網址

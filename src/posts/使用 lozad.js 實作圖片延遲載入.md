@@ -15,7 +15,7 @@ cover: "img-cover-javascript.png"
 ```html
 <img class="lozad" data-src="image.png" />
 ```
-3. 在js檔中：
+3. 在JS檔中：
 ```js
 const observer = lozad();
 observer.observe();
@@ -24,7 +24,7 @@ observer.observe();
 -----------------------------------------------
 ## script腳本載入async、defer
 ### async
-* 當瀏覽器遇到帶有async的`<script>`腳本會立即下載，並且在完成後立刻執行，同時不會中斷html渲染
+* 當瀏覽器遇到帶有async的`<script>`腳本會立即下載，並且在完成後立刻執行，同時不會中斷HTML渲染
 * 若有多個async的`<script>`腳本，順序不會由上往下依序執行，是依檔案大小、下載速度決定
 * 適合需要盡快執行，但不會影響渲染的腳本，同時下載可提高效能
 * 例如：Google Analytics、Twitter、Facebook(分析、廣告、第三方追蹤)
@@ -46,7 +46,7 @@ observer.observe();
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
 ```
 ### defer
-* 當瀏覽器遇到帶有defer的`<script>`會優先進行html渲染，同時異步下載，等待html渲染完成後才執行
+* 當瀏覽器遇到帶有defer的`<script>`會優先進行HTML渲染，同時異步下載，等待HTML渲染完成後才執行
 * 若有多個defer的`<script>`腳本，會由上往下依序執行
 * 適合需要解析後、不用立即執行的腳本
 * 例如：初始化腳本、監聽事件、修改頁面上的內容、Bootstrap.js

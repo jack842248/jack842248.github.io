@@ -4,7 +4,7 @@ date: 2023-04-25
 tags: ["Design"]
 cover: 'img-cover-design.png'
 ---
-## 免費版figma
+## 免費版Figma
 * 團隊(不限)-專案(最多3個)-檔案(不限)
 * 免費版本控制只保留30天
     * 方法一：匯出檔案再匯入

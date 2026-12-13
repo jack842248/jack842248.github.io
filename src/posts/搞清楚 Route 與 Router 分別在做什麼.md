@@ -5,7 +5,7 @@ tags: ["Vue2"]
 cover: 'img-cover-vue2.png'
 ---
 
-我們在vue要控制、變更或讀取路由的時候，就會需要安裝`vue-router`而其中又有兩種很類似的方法可操控
+我們在Vue要控制、變更或讀取路由的時候，就會需要安裝`vue-router`而其中又有兩種很類似的方法可操控
 ```js
 import { useRoute, useRouter } from 'vue-router';
 

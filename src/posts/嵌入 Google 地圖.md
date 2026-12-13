@@ -12,5 +12,5 @@ cover: "img-cover-html.png"
 |src|來源網址|
 |title|影片標題|
 |frameborder|iframe邊框|
-|allow|開啟youtube預設允許功能|
+|allow|開啟YouTube預設允許功能|
 |allowfullscreen|允許全螢幕播放(有添加就有這項功能，移除就無這項功能)|

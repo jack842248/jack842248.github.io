@@ -7,7 +7,7 @@ cover: "img-cover-hugo.png"
 ## 前言
 我所使用的Hugo主題是[beautiful hugo](https://themes.gohugo.io/beautifulhugo/)
 
-當初在建立時，是觀看hahow好學校的[Github免費架站術!輕鬆打造個人品牌](https://hahow.in/courses/5de8fec16117240026540b9c/main)這堂課程來完成的，非常適合像我這樣的初心者，裏頭也包含了創建`Github`、`Hugo`主題設定、`Markdown`語法撰寫的介紹與使用，有興趣的人也可以點擊連結參考看看。
+當初在建立時，是觀看hahow好學校的[GitHub免費架站術!輕鬆打造個人品牌](https://hahow.in/courses/5de8fec16117240026540b9c/main)這堂課程來完成的，非常適合像我這樣的初心者，裏頭也包含了創建`Github`、`Hugo`主題設定、`Markdown`語法撰寫的介紹與使用，有興趣的人也可以點擊連結參考看看。
 
 一開始在創建部落格時，我完全不知道該怎麼去調整`config.toml`設定檔，搜尋網路上有相關的文章也不多，所以我最後只好一項一項的去測試摸索。雖然每個Hugo主題的設定檔，都可能會有些微不同，但是其中還是會有些相同的設定值可做參考，所以我這邊就來分享關於我的主題設定檔，希望能給也想建立Hugo網站的人一點幫助，省下再去一項一項慢慢測試的時間。
 

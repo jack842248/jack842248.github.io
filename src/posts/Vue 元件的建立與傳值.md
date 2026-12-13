@@ -130,7 +130,7 @@ let app = new Vue({
   el: "#app"
 });
 ```
-### 元件的ajax資料
+### 元件的AJAX資料
 `因ajax載入與顯示有時間差，要在該元件上使用v-if來確保資料載入`
 ```html
 <div id="app">
@@ -244,7 +244,7 @@ let app = new Vue({
   }
 });
 ```
-### 使用props將ajax傳入元件
+### 使用props將AJAX傳入元件
 `因ajax載入與顯示有時間差，要在該標籤上使用v-if來確保資料載入`
 ```html
 <div id="app">

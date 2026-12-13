@@ -5,7 +5,7 @@ tags: ["Vue3"]
 cover: "img-cover-vue3.png"
 ---
 ## 關於setup
-### vue2：
+### Vue2：
 元件建立得時候在`setup()`宣告的資料，必須要`return`，才能讓`template`使用
 ```vue
 <script>
@@ -25,7 +25,7 @@ Vue.createApp({
 }).mount('#app');
 </script>
 ```
-### vue3：
+### Vue3：
 `<script setup>`是簡化寫法，他會自動把`setup()`內的資料，return出來
 ```vue
 <script setup>

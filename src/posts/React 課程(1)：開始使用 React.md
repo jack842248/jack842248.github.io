@@ -46,7 +46,7 @@ const App = () => {
 
 -----------------------------------------------
 ## 步驟五：綁定根標籤
-* 將react函式庫綁定根標籤(root)
+* 將React函式庫綁定根標籤(root)
 ```html
 <div id="root"></div>
 <script type="text/babel">

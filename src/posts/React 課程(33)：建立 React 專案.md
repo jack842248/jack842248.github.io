@@ -8,7 +8,7 @@ cover: "img-cover-react.png"
 * 簡稱「CRA」
 
 -----------------------------------------------
-* 建立react 
+* 建立React
 * create-react-app 專案名稱
 ```bash
 npx create-react-app my-app

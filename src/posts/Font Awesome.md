@@ -1,5 +1,5 @@
 ---
-title: Fontawesome
+title: Font Awesome
 date: 2022-04-09
 tags: ["CSS"]
 cover: "img-cover-css.png"
@@ -56,7 +56,7 @@ cover: "img-cover-css.png"
 ```
 
 -----------------------------------------------
-## 動態加入fontawesome
+## 動態加入Font Awesome
 ```html
 <a href="image/pic.jpg">圖片檔</a>
 <a href="image/file.doc">文件檔</a>

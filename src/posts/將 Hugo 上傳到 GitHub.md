@@ -4,8 +4,8 @@ date: 2023-04-03
 tags: ["Hugo"]
 cover: "img-cover-hugo.png"
 ---
-## 首先需要先安裝VScode
-1. 先到[VScode](https://code.visualstudio.com/)頁面下載應用程式，安裝並開啟
+## 首先需要先安裝VS Code
+1. 先到[VS Code](https://code.visualstudio.com/)頁面下載應用程式，安裝並開啟
 ![圖片](./images/將Hugo上傳到GitHub/將Hugo上傳到GitHub-1.png)
 
 -----------------------------------------------
@@ -17,7 +17,7 @@ cover: "img-cover-hugo.png"
 ![圖片](./images/將Hugo上傳到GitHub/將Hugo上傳到GitHub-3.png)
 
 -----------------------------------------------
-4. 若想修改VScode介面顏色，進入色彩佈景主題
+4. 若想修改VS Code介面顏色，進入色彩佈景主題
 ![圖片](./images/將Hugo上傳到GitHub/將Hugo上傳到GitHub-4.png)
 
 -----------------------------------------------
@@ -42,11 +42,11 @@ cover: "img-cover-hugo.png"
 ![圖片](./images/將Hugo上傳到GitHub/將Hugo上傳到GitHub-9.png)
 
 -----------------------------------------------
-3. 關閉chrome重新開啟，即可看到設置成功
+3. 關閉Chrome重新開啟，即可看到設置成功
 ![圖片](./images/將Hugo上傳到GitHub/將Hugo上傳到GitHub-10.png)
 
 -----------------------------------------------
-## 上傳到Github Pages
+## 上傳到GitHub Pages
 1. 對資料夾按右鍵，打開終端機
 ![圖片](./images/將Hugo上傳到GitHub/將Hugo上傳到GitHub-11.png)
 
@@ -59,19 +59,19 @@ cover: "img-cover-hugo.png"
 ![圖片](./images/將Hugo上傳到GitHub/將Hugo上傳到GitHub-13.png)
 
 -----------------------------------------------
-4. 將public的內容資料拉到Github複製的本地端資料夾內
+4. 將public的內容資料拉到GitHub複製的本地端資料夾內
 ![圖片](./images/將Hugo上傳到GitHub/將Hugo上傳到GitHub-14.png)
 
 -----------------------------------------------
-5. 打開Github Desktop建立commit
+5. 打開GitHub Desktop建立commit
 ![圖片](./images/將Hugo上傳到GitHub/將Hugo上傳到GitHub-15.png)
 
 -----------------------------------------------
-6. 將程式碼Push到Github
+6. 將程式碼Push到GitHub
 ![圖片](./images/將Hugo上傳到GitHub/將Hugo上傳到GitHub-16.png)
 
 -----------------------------------------------
-7. 到Github頁面的repository點選該專案，點選Add a README
+7. 到GitHub頁面的repository點選該專案，點選Add a README
 ![圖片](./images/將Hugo上傳到GitHub/將Hugo上傳到GitHub-17.png)
 
 -----------------------------------------------

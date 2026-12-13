@@ -1,5 +1,5 @@
 ---
-title: Gulp 將 scss 自動編譯成 css
+title: Gulp 將 SCSS 自動編譯成 CSS
 date: 2023-08-12
 tags: ["Gulp"]
 cover: "img-cover-gulp.png"
@@ -33,7 +33,7 @@ $ gulp sass
 ```
 
 -----------------------------------------------
-4. 執行結果會將src裡的scss編譯，生成到dist裡變成css
+4. 執行結果會將src裡的SCSS編譯，生成到dist裡變成CSS
 ```text
 project/
 ├── node_modules/
@@ -49,7 +49,7 @@ project/
 ```
 
 -----------------------------------------------
-5. 回到index.html引入css
+5. 回到index.html引入CSS
 ```html
 <head>
     <link rel="stylesheet" href="css/all.css">

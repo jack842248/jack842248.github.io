@@ -4,9 +4,9 @@ date: 2023-04-26
 tags: ["CSS"]
 cover: "img-cover-css.png"
 ---
-## SASS與SCSS與CSS差別
+## Sass與SCSS與CSS差別
 
-### css樣式寫法
+### CSS樣式寫法
 ```css
 .menu{
     display: flex;
@@ -50,7 +50,7 @@ SCSS 用大括號界定巢狀規則，用分號分隔宣告。Sass 的縮排語�
   @include greenCube;
 }
 ```
-### css編譯結果
+### CSS編譯結果
 ```css
 .box{
   width: 50px;
@@ -75,7 +75,7 @@ $color_green: #28DF99;
   background-color: $color_green;
 }
 ```
-### css編譯結果
+### CSS編譯結果
 ```css
 .box{
   width: 50px;
@@ -100,7 +100,7 @@ $color_green: #28DF99;
   @include greenCube(50px, 50px, #28DF99);
 }
 ```
-### css編譯結果
+### CSS編譯結果
 ```css
 .box{
   width: 50px;
@@ -131,7 +131,7 @@ $color_green: #28DF99;
   }
 }
 ```
-### css編譯結果
+### CSS編譯結果
 ```css
 .box{
   width: 50px;
@@ -163,7 +163,7 @@ src/
 │   └── all.scss
 └── index.html
 ```
-### @import的scss在編譯時會將變數連同帶走
+### @import的SCSS在編譯時會將變數連同帶走
 ```scss
 /*custom.scss*/
 $primary-color: blue;

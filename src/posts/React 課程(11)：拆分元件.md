@@ -5,7 +5,7 @@ tags: ["React"]
 cover: "img-cover-react.png"
 ---
 ## 天氣預報範例
-* 前置：先利用axios取得location資料。
+* 前置：先利用Axios取得location資料。
 ```js
 const App = () => {
     return (

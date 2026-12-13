@@ -1,10 +1,10 @@
 ---
-title: React 課程(35)：導入 bootstrap
+title: React 課程(35)：導入 Bootstrap
 date: 2026-07-05
 tags: ["React"]
 cover: "img-cover-react.png"
 ---
-## 安裝sass和bootstrap套件
+## 安裝Sass和Bootstrap套件
 ```bash
 npm i sass bootstrap
 ```
@@ -49,7 +49,7 @@ my-app/
 ```
 
 -----------------------------------------------
-* 引入bootstrap(因CRA專案整合關係，可刪除../node_modules)
+* 引入Bootstrap(因CRA專案整合關係，可刪除../node_modules)
 ```scss
 @import "bootstrap/scss/functions";
 

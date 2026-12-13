@@ -1,10 +1,10 @@
 ---
-title: React 課程(19)：完整製作 unsplash 圖片搜尋
+title: React 課程(19)：完整製作 Unsplash 圖片搜尋
 date: 2026-06-19
 tags: ["React"]
 cover: "img-cover-react.png"
 ---
-## 完整製作unsplash圖片搜尋
+## 完整製作Unsplash圖片搜尋
 ```js
 const { useState, useEffect, useRef } = React;
 const apiUrl = "https://api.unsplash.com/search/photos/?client_id="

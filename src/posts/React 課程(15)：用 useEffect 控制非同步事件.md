@@ -5,7 +5,7 @@ tags: ["React"]
 cover: "img-cover-react.png"
 ---
 ## useState物件資料傳給子元件
-* 前置: 申請unsplash帳號，並取得api金鑰。
+* 前置: 申請Unsplash帳號，並取得API金鑰。
 ```js
 const { useState, useEffect } = React;
 const apiUrl = "https://api.unsplash.com/search/photos/?client_id=";

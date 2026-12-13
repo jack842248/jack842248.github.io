@@ -5,7 +5,7 @@ tags: ['PHP']
 cover: 'img-cover-php.png'
 ---
 
-## 執行php專案
+## 執行PHP專案
 
 1. 打開git中laravel專案
 2. control＋`開啟終端機
@@ -15,7 +15,7 @@ cover: 'img-cover-php.png'
     - DB_USERNAME=root
     - DB_PASSWORD=a1234567
     - APP_URL=localhost
-5. 登入php(安裝在本機)
+5. 登入PHP(安裝在本機)
     - http://127.0.0.1/public/phpMyAdmin/
     - 帳號：root
     - 密碼：a1234567
@@ -31,7 +31,7 @@ cover: 'img-cover-php.png'
 
 ---
 
-## php專案結構
+## PHP專案結構
 
 ```text
 LaravelProject/
@@ -110,4 +110,4 @@ LaravelProject/
 - package.json：與 composer.json 類似，寫入 node 的相依套件（因為打包靜態資源需要）
 - phpunit.xml：PHPUnit 的預設設定檔
 - server.php：啟動 server 後會執行的文件檔
-- webpack.mix.js：webpack 設定文件，因為 Laravel 版本 5.4 後，全部使用 webpack 打包靜態資源
+- webpack.mix.js：Webpack 設定文件，因為 Laravel 版本 5.4 後，全部使用 Webpack 打包靜態資源

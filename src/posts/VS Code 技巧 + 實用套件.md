@@ -1,5 +1,5 @@
 ---
-title: VSCode 技巧 + 實用套件
+title: VS Code 技巧 + 實用套件
 date: 2024-01-02
 tags: ["CSS"]
 cover: "img-cover-css.png"
@@ -36,7 +36,7 @@ cover: "img-cover-css.png"
 ### 複製程式碼
 * 只要游標在程式碼尾端`command`＋`C`即可複製
 
-### 設定縮排為“2 空格”，點擊 vscode 最底下的按鈕調整
+### 設定縮排為“2 空格”，點擊 VS Code 最底下的按鈕調整
 1. 先將縮排轉換為定位點
 2. 使用空格進行縮排，調整為 2
 
@@ -56,13 +56,13 @@ cover: "img-cover-css.png"
 ## 實用的套件
 
 ### Chinese Language Pack for Visua
-* 說明：讓 vscode 介面變成繁體中文
+* 說明：讓 VS Code 介面變成繁體中文
 
 ### Live Server
 * 說明：能建立伺服器，在瀏覽器查看網頁
 * 用法：
-   1. 對 html 檔右鍵“Open with Live Server”
-   2. 點擊 vscode 最下方"Go Live"就可以每次編輯後存檔並自動刷新頁面
+   1. 對 HTML 檔右鍵“Open with Live Server”
+   2. 點擊 VS Code 最下方"Go Live"就可以每次編輯後存檔並自動刷新頁面
 
 ### Atom Keymap
 * 說明：可快速編寫 JS、切換視窗

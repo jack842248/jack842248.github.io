@@ -68,7 +68,7 @@ const signin = async () => {
 -----------------------------------------------
 ## 驗證
 
-在一進入頁面時把cookie拿去打api，看是否該Token是否還可通行
+在一進入頁面時把cookie拿去打API，看是否該Token是否還可通行
 
 ```vue
 <script setup>

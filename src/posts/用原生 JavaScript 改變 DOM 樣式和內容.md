@@ -1,5 +1,5 @@
 ---
-title: 用原生 Javascript 改變 DOM 樣式和內容
+title: 用原生 JavaScript 改變 DOM 樣式和內容
 date: 2021-02-04
 tags: ["JavaScript"]
 cover: 'img-cover-javascript.png'

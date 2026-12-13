@@ -1,5 +1,5 @@
 ---
-title: React 課程(18)：在 React 使用 BoostrapModal
+title: React 課程(18)：在 React 使用 Bootstrap Modal
 date: 2026-06-18
 tags: ["React"]
 cover: "img-cover-react.png"

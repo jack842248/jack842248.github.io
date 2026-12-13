@@ -62,7 +62,7 @@ console.log(fruitArr[0].name); //"蘋果"
 `從localStorage取出來的資料壹定都是字串`
 
 -----------------------------------------------
-## 實作todolist
+## 實作Todo List
 |Key|Value|
 |---|---|
 |todoItem|text.value(輸入框裡的值)|

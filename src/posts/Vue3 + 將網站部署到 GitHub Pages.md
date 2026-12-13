@@ -5,7 +5,7 @@ tags: ['Vue3', 'GitHub']
 cover: 'img-cover-vue3.png'
 ---
 
-## 在Github建立新的Repository
+## 在GitHub建立新的Repository
 
 1. 建立`repository`時，網址為`帳號`/`專案名稱`
 2. 若已經在`VSCode`，建立了`git`檔，可以選擇推送儲存庫
@@ -18,8 +18,8 @@ git branch -M main
 git push -u origin main
 ```
 
-3. 在專案中的終端機輸入以上指令，並且授權github允許存取vscode
-4. 回到github重整頁面，可以看到資料已上傳
+3. 在專案中的終端機輸入以上指令，並且授權GitHub允許存取VS Code
+4. 回到GitHub重整頁面，可以看到資料已上傳
 
 ---
 

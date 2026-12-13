@@ -5,7 +5,7 @@ tags: ['Webpack', 'Bootstrap']
 cover: 'img-cover-webpack.png'
 ---
 
-## 編譯css
+## 編譯CSS
 
 1. 安裝套件`style-loader`和`css-loader`套件
 
@@ -109,7 +109,7 @@ project/
 
 ---
 
-## 將css以獨立方式帶入html
+## 將CSS以獨立方式帶入HTML
 
 1. 安裝`mini-css-extract-plugin`套件
 
@@ -161,7 +161,7 @@ $ npm run start
 
 ---
 
-## 編譯scss檔案並將樣式帶入html
+## 編譯SCSS檔案並將樣式帶入HTML
 
 1. 安裝`sass`、`sass-loader`、`postcss`、`postcss-loader`、`postcss-preset-env`、
 
@@ -282,11 +282,11 @@ body {
 
 ---
 
-## 若要使用bootstrap(5.3.3)
+## 若要使用Bootstrap(5.3.3)
 
 1. 安裝`bootstrap`套件:
-    - `bootstrap`是css樣板套件
-    - `@popperjs/core`是bootstrap定位套件
+    - `bootstrap`是CSS樣板套件
+    - `@popperjs/core`是Bootstrap定位套件
 
 ```bash
 $ npm i bootstrap @popperjs/core
@@ -300,7 +300,7 @@ import '../scss/style.scss'; //自定義樣式
 import '../../node_modules/bootstrap/dist/js/bootstrap.bundle.min.js'; //bootstrap定位套件
 ```
 
-3. 自訂`bootstrap`方法，在scss裡的`style.scss`引入：
+3. 自訂`bootstrap`方法，在SCSS裡的`style.scss`引入：
 
 ```scss
 //bootstrap

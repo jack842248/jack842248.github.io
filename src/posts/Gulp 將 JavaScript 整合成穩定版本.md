@@ -1,5 +1,5 @@
 ---
-title: Gulp 將 javascript 整合成穩定版本
+title: Gulp 將 JavaScript 整合成穩定版本
 date: 2023-08-13
 tags: ["Gulp"]
 cover: "img-cover-gulp.png"
@@ -36,7 +36,7 @@ $ gulp babel
 ```
 
 -----------------------------------------------
-4. 執行結果會將src裡的所有js檔(ES5、ES6、ES7)編譯，生成到dist裡變成穩定的all.js
+4. 執行結果會將src裡的所有JS檔(ES5、ES6、ES7)編譯，生成到dist裡變成穩定的all.js
 ```text
 project/
 ├── node_modules/
@@ -52,7 +52,7 @@ project/
 ```
 
 -----------------------------------------------
-5. 回到index.html引入js
+5. 回到index.html引入JS
 ```html
 <body>
     <script src="js/all.js"></script>

@@ -5,7 +5,7 @@ tags: ["Webpack"]
 cover: 'img-cover-webpack.png'
 ---
 ## Webpack5 初步環境建置
-### 1.安裝node.js
+### 1.安裝Node.js
 1. `node.js`版本建議要18以上(可以使用nvm版本控制)
 * 查看已安裝的`node.js`版本
 ```bash
@@ -36,14 +36,14 @@ $ npm init -y
 
 2. 安裝`webpack`基本套件：
     * `webpack`是主要核心
-    * `webpack-cli`是webpack工具包
+    * `webpack-cli`是Webpack工具包
     * `webpack-dev-server`是執行環境工具
 ```bash
 $ npm i webpack webpack-cli webpack-dev-server -D
 ```
 
 3. 補充說明：`-D` 是 `--save-dev`的縮寫
-    * 沒有加-D的套件會安裝在package.json的"dependencies"底下，表示生產環境和開發環境都會使用到，例：bootstrap。
+    * 沒有加-D的套件會安裝在package.json的"dependencies"底下，表示生產環境和開發環境都會使用到，例：Bootstrap。
     * 有加-D的套件會安裝在package.json的放在"devDependencies"底下，表示開發期間的工具和插件，在生產環境下不需要運行，例：webpack-cli。
 ```text
 project/
@@ -134,7 +134,7 @@ project/
 ```bash
 $ npm i html-webpack-plugin -D
 ```
-2. 在`src`資料夾底下新增`index.html`，並簡單就夠基本html樣板：
+2. 在`src`資料夾底下新增`index.html`，並簡單就夠基本HTML樣板：
 ```html
 <!DOCTYPE html>
 <html lang="en">

@@ -1,5 +1,5 @@
 ---
-title: UIUX 核心觀念
+title: UI/UX 核心觀念
 date: 2023-04-24
 tags: ["Design"]
 cover: 'img-cover-design.png'

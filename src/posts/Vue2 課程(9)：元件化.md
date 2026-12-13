@@ -54,7 +54,7 @@ const app = new Vue({
 
 
 -----------------------------------------------
-## vue + ajax 載入api資料(一串純文字)
+## Vue + AJAX 載入API資料(一串純文字)
 ```html
 <div id="app">
   <p>{{text}}</p>
@@ -84,7 +84,7 @@ const app = new Vue({
 ```
 
 -----------------------------------------------
-## vue + ajax 載入api資料(JSON)
+## Vue + AJAX 載入API資料(JSON)
 ```html
 <div id="app">
   <h5 v-if="items.length==0">資料載入中...</h5>
@@ -112,7 +112,7 @@ const app = new Vue({
 `JSON.parse()是將JSON格式的字串解析為JavaScript物件或陣列`
 
 -----------------------------------------------
-## vue + ajax + new Date()日期格式計算
+## Vue + AJAX + new Date()日期格式計算
 * 若要計算出「倒數剩餘天數」，利用開始時間-結束時間
 ```html
 <div id="app">

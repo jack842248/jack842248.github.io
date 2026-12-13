@@ -1,5 +1,5 @@
 ---
-title: Vue 的 Todolist(Bootstrap 版)
+title: Vue 的 Todo List(Bootstrap 版)
 date: 2021-06-03
 tags: ["Vue2","Bootstrap"]
 cover: 'img-cover-vue2.png'

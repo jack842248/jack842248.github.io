@@ -1,11 +1,11 @@
 ---
-title: React 課程(17)：製作 unsplash 圖片搜尋
+title: React 課程(17)：製作 Unsplash 圖片搜尋
 date: 2026-06-17
 tags: ["React"]
 cover: "img-cover-react.png"
 ---
 ## 製作輸入框輸入關鍵字搜尋
-* 前置: 申請unsplash帳號，並取得api金鑰。
+* 前置: 申請Unsplash帳號，並取得API金鑰。
 ```js
 const { useState, useEffect } = React;
 const apiUrl = "https://api.unsplash.com/search/photos/?client_id="

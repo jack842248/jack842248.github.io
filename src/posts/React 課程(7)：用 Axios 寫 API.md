@@ -1,5 +1,5 @@
 ---
-title: React 課程(7)：用 axios 寫 API
+title: React 課程(7)：用 Axios 寫 API
 date: 2026-06-07
 tags: ["React"]
 cover: "img-cover-react.png"
@@ -35,7 +35,7 @@ axios.get("https://randomuser.me/api")
 
 -----------------------------------------------
 ## async function 
-* async function 本身就是一個promise
+* async function 本身就是一個Promise
 * 當還沒有接收到回傳時，處於pending狀態
 * await 運算子，他的後方需要加入的是Promise
 

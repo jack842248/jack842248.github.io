@@ -1,5 +1,5 @@
 ---
-title: 用原生 Javascript 抓取 DOM 元素方法
+title: 用原生 JavaScript 抓取 DOM 元素方法
 date: 2021-02-03
 tags: ["JavaScript"]
 cover: "img-cover-javascript.png"

@@ -1,11 +1,11 @@
 ---
-title: 使用 axios 串接 api
+title: 使用 Axios 串接 API
 date: 2024-12-06
 tags: ["Vue3"]
 cover: "img-cover-vue3.png"
 ---
-## axios
-* axios是promise的封裝套件
+## Axios
+* Axios是Promise的封裝套件
 ### 使用前先在head引入
 ```html
 <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>

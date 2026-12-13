@@ -1,5 +1,5 @@
 ---
-title: Vite + Vue3 + Tailwind4.1 環境
+title: Vite + Vue3 + Tailwind CSS 4.1 環境
 date: 2026-03-25
 tags: ["Vue3"]
 cover: "img-cover-vue3.png"
@@ -33,12 +33,12 @@ $ npm create vite@latest
 $ npm i
 ```
 -----------------------------------------------
-## 安裝tailwindcss
+## 安裝Tailwind CSS
 1. 在vite安裝`tailwindcss`
 ```bash
 $ npm i tailwindcss @tailwindcss/vite
 ```
-2. 引入tailwindcss到vite，在專案根目錄建立`vite.config.js`
+2. 引入Tailwind CSS到vite，在專案根目錄建立`vite.config.js`
 ```js
 //vite.config.js
 
@@ -53,13 +53,13 @@ export default defineConfig({
   ],
 })
 ```
-3. 在`style.css`寫上tailwindcss語法
+3. 在`style.css`寫上Tailwind CSS語法
 ```css
 /* style.css */
 
 @import "tailwindcss";
 ```
-4. 在`main.js`進入點引入css檔
+4. 在`main.js`進入點引入CSS檔
 ```js
 // main.js
 

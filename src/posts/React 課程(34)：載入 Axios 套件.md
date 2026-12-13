@@ -1,16 +1,16 @@
 ---
-title: React 課程(34)：載入 axios 套件
+title: React 課程(34)：載入 Axios 套件
 date: 2026-07-04
 tags: ["React"]
 cover: "img-cover-react.png"
 ---
-## 安裝axios套件
+## 安裝Axios套件
 ```bash
 npm i axios
 ```
 
 -----------------------------------------------
-* 在專案中import axios
+* 在專案中import Axios
 * 並且使用useEffect方法包覆
 ```js
 //App.js

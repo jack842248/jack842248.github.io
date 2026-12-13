@@ -1,10 +1,10 @@
 ---
-title: React 課程(24)：ReactHookForm 元件化
+title: React 課程(24)：React Hook Form 元件化
 date: 2026-06-24
 tags: ["React"]
 cover: "img-cover-react.png"
 ---
-## ReactHookForm元件化
+## React Hook Form元件化
 ```js
 const {useForm} = ReactHookForm;
 
@@ -97,7 +97,7 @@ const App = () => {
 
 
 -----------------------------------------------
-## ReactHookForm 驗證規則
+## React Hook Form 驗證規則
 * num 變數定義在元件外，資料更新不會被歸零。
 * total 會因為資料更新而即時更新，因此也會馬上算出正確總價。
 ```js

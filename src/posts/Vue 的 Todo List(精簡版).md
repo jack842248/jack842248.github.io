@@ -1,5 +1,5 @@
 ---
-title: Vue 的 Todolist(精簡版)
+title: Vue 的 Todo List(精簡版)
 date: 2021-06-02
 tags: ["Vue2"]
 cover: 'img-cover-vue2.png'
@@ -155,7 +155,7 @@ let app = new Vue({
 
 -----------------------------------------------
 ## 勾選checkbox會套用文字刪除線，並且點擊可以切換，[全部]、[未完成]、[已完成]。
-1. 在css新增[deleteLine]樣式。
+1. 在CSS新增[deleteLine]樣式。
 2. 在 ***\<label>*** 綁定 **:class** 判斷式，判斷[todos]的[checkbox]是否有勾選。
 3. 在 **data** 新增[tag]來切換頁籤用，預設是"全部"。
 4. 在三個頁籤上分別綁定 **@click** 點擊事件，並且直接改變[tag]的值:"all"、"undone"、"completed"。

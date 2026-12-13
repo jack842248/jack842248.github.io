@@ -1,5 +1,5 @@
 ---
-title: Gulp 將 css 樣式加上前綴增加瀏覽器兼容性
+title: Gulp 將 CSS 樣式加上前綴增加瀏覽器兼容性
 date: 2023-08-14
 tags: ["Gulp"]
 cover: "img-cover-gulp.png"
@@ -41,7 +41,7 @@ $ gulp sass
 ```
 
 -----------------------------------------------
-4. 執行結果會將css樣式加上前綴詞`-webkit-`讓瀏覽器兼容性更好
+4. 執行結果會將CSS樣式加上前綴詞`-webkit-`讓瀏覽器兼容性更好
 ```text
 project/
 ├── node_modules/
@@ -57,7 +57,7 @@ project/
 ```
 
 -----------------------------------------------
-5. 回到index.html引入css
+5. 回到index.html引入CSS
 ```html
 <head>
     <link rel="stylesheet" href="css/all.css">

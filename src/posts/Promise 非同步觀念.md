@@ -1,5 +1,5 @@
 ---
-title: promise 非同步觀念
+title: Promise 非同步觀念
 date: 2024-12-05
 tags: ["Vue3"]
 cover: "img-cover-vue3.png"
@@ -28,7 +28,7 @@ component.init();
 `重點結論：非同步事件一定是在事件都執行完之後才執行`
 
 -----------------------------------------------
-## promise基本用法
+## Promise基本用法
 * 成功：透過resolve回傳結果，使用.then做接收
 * 失敗：透過resolve回傳結果，使用.then和.catch接收
 ```js

@@ -7,7 +7,7 @@ cover: 'img-cover-vue2.png'
 ## v-text模板語法
 * 可以插入 **運算子** 來呈現結果。(範例一)
 * 使用 **v-once** 可以只綁定一次，之後在修改不會變更。(範例二)
-* 可以直接撰寫 **javascript** 。(範例三)
+* 可以直接撰寫 **JavaScript** 。(範例三)
 ```html
 <div id="app">
   <!-- ** 範例一 ** -->

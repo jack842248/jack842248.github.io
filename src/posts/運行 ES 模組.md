@@ -51,7 +51,7 @@ export default {
   }
 }
 ```
-2. 在html或js檔進行匯入
+2. 在HTML或JS檔進行匯入
 ```html
 <script type="module">
 
@@ -90,7 +90,7 @@ export function c(a,b){
   return a + b;
 }
 ```
-2. 在html或js檔進行匯入
+2. 在HTML或JS檔進行匯入
 ```html
 <script type="module">
 //單一匯入（建議寫法）
@@ -129,7 +129,7 @@ console.log($); //我是 jQuery
 ```
 
 -----------------------------------------------
-## 使用ESM方式匯入vue
+## 使用ESM方式匯入Vue
 ```html
 <div id="app">{{ apple }}</div>
 ```

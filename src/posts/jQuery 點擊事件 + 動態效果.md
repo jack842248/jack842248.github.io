@@ -6,14 +6,14 @@ cover: 'img-cover-jquery.png'
 ---
 ## animate用法介紹
 * $(selector).animate(properties, duration, easing, callback);
-  * properties(必填): {css樣式組}
+  * properties(必填): {CSS樣式組}
   * duration(可選): 持續時間
   * easing(可選): 動畫加速方式
   * callback(可選): function(){}
 
 -----------------------------------------------
 ## 動態樣式支援類型
-|類型|css|
+|類型|CSS|
 |---|---|
 |支援的屬性|height、width、opacity、margin、padding、left、top、right、bottom、fontSize、borderWidth、scrollTop、scrollLeft|
 |不支援的屬性|backgroundColor、color、borderColor、boxShadow、textShadow|

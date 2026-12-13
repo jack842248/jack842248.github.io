@@ -158,7 +158,7 @@ Promise.race([
 ```
 
 -----------------------------------------------
-## 用Promise打api
+## 用Promise打API
 ```js
 const apiUrl = 'https://jsonplaceholder.typicode.com/todos/1';
 

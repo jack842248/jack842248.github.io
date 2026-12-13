@@ -5,12 +5,12 @@ tags: ['Webpack', 'jQuery']
 cover: 'img-cover-webpack.png'
 ---
 
-## 轉譯js
+## 轉譯JS
 
 1. 安裝套件`babel-loader`和`@babel/core`和`@babel/preset-env`套件
-    - `babel-loader`是webpack的loader套件
-    - `@babel/core`調用babel的api編譯
-    - `@babel/preset-env`可以使用最新版本的javascript去編譯
+    - `babel-loader`是Webpack的loader套件
+    - `@babel/core`調用babel的API編譯
+    - `@babel/preset-env`可以使用最新版本的JavaScript去編譯
 
 ```bash
 $ npm i babel-loader @babel/core @babel/preset-env -D
@@ -100,7 +100,7 @@ eval('var greet = function greet() {\n  var name = arguments.length > 0 && argum
 
 ---
 
-## 若要使用jquery
+## 若要使用jQuery
 
 1. 安裝套件`jquery`：
 

@@ -1,10 +1,10 @@
 ---
-title: Gulp 安裝並建立 bootstrap 開發環境
+title: Gulp 安裝並建立 Bootstrap 開發環境
 date: 2023-08-11
 tags: ["Gulp"]
 cover: "img-cover-gulp.png"
 ---
-## gulp基本指令
+## Gulp基本指令
 |指令|一般|縮寫|
 |---|---|---|
 |安裝|npm install gulp-sass|npm i gulp-sass|
@@ -16,12 +16,12 @@ cover: "img-cover-gulp.png"
 |初始化(預設)|npm init -y|---|
 |顯示清單|npm list|---|
 |更新套件|npm update gulp-sass|---|
-|部署到github上|gulp deploy|---|
+|部署到GitHub上|Gulp deploy|---|
 
 -----------------------------------------------
-## 建立gulp環境
-1.下載node.js
-* [node.js下載網址](https://nodejs.org/en)
+## 建立Gulp環境
+1.下載Node.js
+* [Node.js下載網址](https://nodejs.org/en)
     * LTS：長期維護版(較穩定)
     * Current：目前最新版(較為不穩定)
 * 檢查node版本:
@@ -41,7 +41,7 @@ $ npm -v
 ```    
 
 -----------------------------------------------
-3.安裝gulp全域環境(每台電腦僅需執行一次)   
+3.安裝Gulp全域環境(每台電腦僅需執行一次)
 * 安裝Gulp4:
 ```bash
 $ npm install gulp-cli -g
@@ -68,12 +68,12 @@ project/
 ```
 
 -----------------------------------------------
-5.在專案安裝gulp套件
-* 安裝gulp套件:
+5.在專案安裝Gulp套件
+* 安裝Gulp套件:
 ```bash
 $ npm install gulp
 ```
-* 檢查gulp套件版本:
+* 檢查Gulp套件版本:
 ```bash
 $ gulp -v
 ```
@@ -142,12 +142,12 @@ project/
 ```
 
 -----------------------------------------------
-9.安裝gulp-sass編譯套件和sass(版本1.62.0)
+9.安裝gulp-sass編譯套件和Sass(版本1.62.0)
 * 安裝gulp-sass套件:
 ```bash
 $ npm install gulp-sass
 ```
-* 安裝sass套件:
+* 安裝Sass套件:
 ```bash
 $ npm install sass@1.62.0
 ```
@@ -172,7 +172,7 @@ gulp.task('sass', function(){
 ```
 
 -----------------------------------------------
-10.安裝bootstrap套件(版本4.6.2)
+10.安裝Bootstrap套件(版本4.6.2)
 ```bash
 $ npm install bootstrap@4.6.2
 ```
@@ -195,7 +195,7 @@ project/
 ```
 
 -----------------------------------------------
-12.將bootstrap的變數檔複製到本地
+12.將Bootstrap的變數檔複製到本地
 * 將node_modules/bootstrap/scss/_variables.scss複製到src/scss/helpers
 ```text
 project/
@@ -230,7 +230,7 @@ project/
 ```
 
 -----------------------------------------------
-14.回到index.html裡引用css
+14.回到index.html裡引用CSS
 ```html
 <head>
   <link rel="stylesheet" href="css/all.css">

@@ -1,5 +1,5 @@
 ---
-title: Javascript 監聽事件總整理
+title: JavaScript 監聽事件總整理
 date: 2021-02-06
 tags: ["JavaScript"]
 cover: "img-cover-javascript.png"

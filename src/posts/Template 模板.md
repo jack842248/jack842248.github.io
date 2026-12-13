@@ -114,7 +114,7 @@ app.mount("#app");
 
 -----------------------------------------------
 ## v-is＋table
-### 使用情境：在html結構下<tbody>裡只接受<tr>，因此<table-row>會跑版
+### 使用情境：在HTML結構下<tbody>裡只接受<tr>，因此<table-row>會跑版
 ```html
 <div id="app">
   <table>

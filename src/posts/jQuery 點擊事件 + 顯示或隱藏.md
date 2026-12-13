@@ -121,7 +121,7 @@ $("button").click(function(){
 
 -----------------------------------------------
 ## 切換顯示或隱藏(class)
-### html:
+### HTML:
 ```html
 <button type="button">按鈕</button>
 <p>這段文字會切換紅底背景</p>

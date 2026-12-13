@@ -1,10 +1,10 @@
 ---
-title: React 課程(23)：ReactHookForm 驗證回饋
+title: React 課程(23)：React Hook Form 驗證回饋
 date: 2026-06-23
 tags: ["React"]
 cover: "img-cover-react.png"
 ---
-## ReactHookForm 搭配 BS5 做出驗證回饋效果
+## React Hook Form 搭配 BS5 做出驗證回饋效果
 * 使用 useForm 裡的 formState: { errors } 監控表單有無錯誤。
 * 在 register 的第二個參數地方加上 { required: true } ，讓表單規則為必填。
 * 加入 mode: 'onTouched' 可以讓輸入完成後馬上進行驗證。
@@ -82,7 +82,7 @@ const App = () => {
 ```
 
 -----------------------------------------------
-## ReactHookForm 驗證規則
+## React Hook Form 驗證規則
 ```js
 const {useForm} = ReactHookForm;
 

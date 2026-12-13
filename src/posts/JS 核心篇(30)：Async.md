@@ -24,7 +24,7 @@ getData();
 ```
 
 -----------------------------------------------
-## axios
+## Axios
 ```js
 const apiUrl = 'https://jsonplaceholder.typicode.com/todos/1';
 
@@ -40,8 +40,8 @@ getData();
 ```
 
 -----------------------------------------------
-## 進階範例：axios + 閉包
-* 可支援打多種api
+## 進階範例：Axios + 閉包
+* 可支援打多種API
 ```js
 const createRequest = (url) => {    
     return async (id) => {
@@ -81,7 +81,7 @@ catchError(getData());
 ```
 
 -----------------------------------------------
-## 最終結合：執行多個api + 錯誤統一處理
+## 最終結合：執行多個API + 錯誤統一處理
 ```js
 const catchError = (fn) => {
     //用...arg來接收所有參數

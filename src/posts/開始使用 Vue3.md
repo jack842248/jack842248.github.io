@@ -4,7 +4,7 @@ date: 2024-12-08
 tags: ["Vue3"]
 cover: "img-cover-vue3.png"
 ---
-## 創建vue
+## 創建Vue
 ```html
 <div id="app">{{ count }}{{ text }}</div>
 ```

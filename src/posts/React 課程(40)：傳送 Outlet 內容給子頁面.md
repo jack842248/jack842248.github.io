@@ -5,7 +5,7 @@ tags: ['React']
 cover: 'img-cover-react.png'
 ---
 
-1. 安裝 axios 套件
+1. 安裝 Axios 套件
 
 ---
 

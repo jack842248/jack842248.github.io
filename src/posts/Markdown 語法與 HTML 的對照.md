@@ -8,7 +8,7 @@ cover: 'img-cover-html.png'
 ## 標題
 
 開頭用`#`撰寫，分別對應的是`<h1>`到`<h6>`標題
-|名稱|md寫法|對應html|
+|名稱|md寫法|對應HTML|
 |---|---|---|
 |一級標題|`# 文字內容`|`<h1>文字內容</h1>`|
 |二級標題|`## 文字內容`|`<h2>文字內容</h2>`|
@@ -22,7 +22,7 @@ cover: 'img-cover-html.png'
 ## 文字
 
 用`*`來包覆，分別是斜體、粗體、斜粗體
-|名稱|md寫法|對應html|
+|名稱|md寫法|對應HTML|
 |---|---|---|
 |斜體|`*文字內容*`|`<em>文字內容</em>`|
 |粗體|`**文字內容**`|`<strong>文字內容</strong>`|
@@ -38,7 +38,7 @@ cover: 'img-cover-html.png'
 [Google連結](https://www.google.com.tw/)
 ```
 
-對應html:
+對應HTML:
 
 ```markdown
 <a href="https://google.com">https://google.com</a>
@@ -54,7 +54,7 @@ cover: 'img-cover-html.png'
 ![圖片](/img/path.jpg)
 ```
 
-對應html:
+對應HTML:
 
 ```markdown
 <img src="/img/path.jpg" alt="圖片">
@@ -65,7 +65,7 @@ cover: 'img-cover-html.png'
 ## 刪除文字
 
 文字用2個`~`來包覆是刪除線(但不是所有`Markdown`引擎都支援)
-|名稱|md寫法|對應html|
+|名稱|md寫法|對應HTML|
 |---|---|---|
 |刪除線|`~~文字內容~~`|`<del>文字內容</del>`|
 
@@ -81,7 +81,7 @@ cover: 'img-cover-html.png'
 3. 有序序列
 ```
 
-對應html:
+對應HTML:
 
 ```markdown
 <ol>
@@ -103,7 +103,7 @@ cover: 'img-cover-html.png'
 - 無序序列
 ```
 
-對應html:
+對應HTML:
 
 ```markdown
 <ul>
@@ -127,7 +127,7 @@ cover: 'img-cover-html.png'
 > > > 第三層引言
 ```
 
-對應html:
+對應HTML:
 
 ```markdown
 <blockquote>第一層引言
@@ -147,7 +147,7 @@ cover: 'img-cover-html.png'
 - [x] 已勾選清單
 ```
 
-對應html:
+對應HTML:
 
 ```markdown
 <ul>
@@ -171,7 +171,7 @@ cover: 'img-cover-html.png'
 : 說明
 ```
 
-對應html:
+對應HTML:
 
 ```markdown
 <dl>
@@ -191,7 +191,7 @@ cover: 'img-cover-html.png'
 | 內容四 | 內容五 | 內容六 |
 ```
 
-對應html:
+對應HTML:
 
 ```markdown
 <table>
@@ -225,7 +225,7 @@ cover: 'img-cover-html.png'
 
 ## 程式碼片段
 
-| 名稱       | md寫法                           | 對應html                   |
+| 名稱       | md寫法                           | 對應HTML                   |
 | ---------- | -------------------------------- | -------------------------- |
 | 單行程式碼 | (反引號)程式碼(反引號)           | `<code></code>`            |
 | 多行程式碼 | (三個反引號)文字內容(三個反引號) | `<pre><code></code></pre>` |
@@ -235,7 +235,7 @@ cover: 'img-cover-html.png'
 ## 分隔線
 
 以下三種寫法都會產生分隔線
-|md寫法|對應html|
+|md寫法|對應HTML|
 |---|---|
 |`---`|`<hr>`|
 |`***`|`<hr>`|

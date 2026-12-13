@@ -1,10 +1,10 @@
 ---
-title: 在 VSCode 輸入指令直接將網站部署到 GitHub Pages 上
+title: 在 VS Code 輸入指令直接將網站部署到 GitHub Pages 上
 date: 2026-01-19
 tags: ["Vue3","GitHub"]
 cover: "img-cover-vue3.png"
 ---
-## 在Github建立新的Repository
+## 在GitHub建立新的Repository
 1. 建立`repository`時，網址為`帳號`/`專案名稱`
 2. 若已在`vscode`已經，建立了`git`檔，可以選擇推送儲存庫
 
@@ -14,8 +14,8 @@ git remote add origin https://github.com/帳號/vuetest.git
 git branch -M main
 git push -u origin main
 ```
-3. 在專案中的終端機輸入以上指令，並且授權github允許存取vscode
-4. 回到github重整頁面，可以看到資料已上傳
+3. 在專案中的終端機輸入以上指令，並且授權GitHub允許存取VS Code
+4. 回到GitHub重整頁面，可以看到資料已上傳
 
 -----------------------------------------------
 ## 將dist部署到GitHub Pages上

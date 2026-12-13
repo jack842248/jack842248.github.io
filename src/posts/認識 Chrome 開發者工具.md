@@ -32,7 +32,7 @@ Select an element in the page to inspect it : 可以尋找網頁上的元素。
 ![圖片](./images/認識ChromeDevtools開發者工具/認識ChromeDevtools開發者工具-7.png)
 
 -----------------------------------------------
-在[Elements]使用styles的Fliter，可搜尋css屬性名稱。
+在[Elements]使用styles的Fliter，可搜尋CSS屬性名稱。
 ![圖片](./images/認識ChromeDevtools開發者工具/認識ChromeDevtools開發者工具-8.png)
 
 -----------------------------------------------
@@ -56,7 +56,7 @@ transition: 1s cubic-bezier(.17,.67,.83,.67)
 * requests(請求): 請求回傳的檔案數量。
 * transferred(轉移): 壓縮過後的流量。
 * resources(資源): 未壓縮過的總資源。
-* Finish(結束): 整體包含ajax動態載入的時間。
+* Finish(結束): 整體包含AJAX動態載入的時間。
 * Load(加載): 靜態檔案載入的時間。
 ![圖片](./images/認識ChromeDevtools開發者工具/認識ChromeDevtools開發者工具-12.png)
 
