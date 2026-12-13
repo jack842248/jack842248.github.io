@@ -1,5 +1,5 @@
 ---
-title: Vue2 課程(8)：Watch 監控資料
+title: Vue2 課程(08)：Watch 監控資料
 date: 2021-06-08
 tags: ["Vue2"]
 cover: "img-cover-vue2.png"

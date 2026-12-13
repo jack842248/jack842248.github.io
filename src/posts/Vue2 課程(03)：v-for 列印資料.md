@@ -1,5 +1,5 @@
 ---
-title: Vue2 課程(3)：v-for 列印資料
+title: Vue2 課程(03)：v-for 列印資料
 date: 2021-06-03
 tags: ["Vue2"]
 cover: "img-cover-vue2.png"

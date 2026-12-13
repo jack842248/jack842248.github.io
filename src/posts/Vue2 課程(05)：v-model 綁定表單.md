@@ -1,5 +1,5 @@
 ---
-title: Vue2 課程(5)：v-model 綁定表單
+title: Vue2 課程(05)：v-model 綁定表單
 date: 2021-06-05
 tags: ["Vue2"]
 cover: "img-cover-vue2.png"

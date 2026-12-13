@@ -1,5 +1,5 @@
 ---
-title: React 課程(1)：開始使用 React
+title: React 課程(01)：開始使用 React
 date: 2026-06-01
 tags: ["React"]
 cover: "img-cover-react.png"

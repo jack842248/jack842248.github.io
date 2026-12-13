@@ -1,5 +1,5 @@
 ---
-title: Vue2 課程(6)：v-bind 動態切換屬性
+title: Vue2 課程(06)：v-bind 動態切換屬性
 date: 2021-06-06
 tags: ["Vue2"]
 cover: "img-cover-vue2.png"

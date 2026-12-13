@@ -1,5 +1,5 @@
 ---
-title: Vue2 課程(2)：Vue 模板語法
+title: Vue2 課程(02)：Vue 模板語法
 date: 2021-06-02
 tags: ["Vue2"]
 cover: "img-cover-vue2.png"

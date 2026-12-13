@@ -1,5 +1,5 @@
 ---
-title: React 課程(6)：用 map 列印資料在 JSX
+title: React 課程(06)：用 map 列印資料在 JSX
 date: 2026-06-06
 tags: ["React"]
 cover: "img-cover-react.png"

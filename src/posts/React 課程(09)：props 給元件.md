@@ -1,5 +1,5 @@
 ---
-title: React 課程(9)：props 給元件
+title: React 課程(09)：props 給元件
 date: 2026-06-09
 tags: ["React"]
 cover: "img-cover-react.png"

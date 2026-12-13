@@ -1,5 +1,5 @@
 ---
-title: React 課程(2)：JSX 大括弧規則
+title: React 課程(02)：JSX 大括弧規則
 date: 2026-06-02
 tags: ["React"]
 cover: "img-cover-react.png"

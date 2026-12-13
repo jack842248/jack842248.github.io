@@ -1,5 +1,5 @@
 ---
-title: React 課程(7)：用 Axios 寫 API
+title: React 課程(07)：用 Axios 寫 API
 date: 2026-06-07
 tags: ["React"]
 cover: "img-cover-react.png"

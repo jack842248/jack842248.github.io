@@ -1,5 +1,5 @@
 ---
-title: Vue2 課程(4)：v-on 綁定事件
+title: Vue2 課程(04)：v-on 綁定事件
 date: 2021-06-04
 tags: ["Vue2"]
 cover: "img-cover-vue2.png"

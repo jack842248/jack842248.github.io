@@ -1,5 +1,5 @@
 ---
-title: React 課程(8)：ES 模組
+title: React 課程(08)：ES 模組
 date: 2026-06-08
 tags: ["React"]
 cover: "img-cover-react.png"

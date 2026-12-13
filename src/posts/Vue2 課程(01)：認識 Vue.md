@@ -1,5 +1,5 @@
 ---
-title: Vue2 課程(1)：認識 Vue
+title: Vue2 課程(01)：認識 Vue
 date: 2021-06-01
 tags: ["Vue2"]
 cover: "img-cover-vue2.png"

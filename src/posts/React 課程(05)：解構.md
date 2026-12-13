@@ -1,5 +1,5 @@
 ---
-title: React 課程(5)：解構
+title: React 課程(05)：解構
 date: 2026-06-05
 tags: ["React"]
 cover: "img-cover-react.png"

@@ -1,5 +1,5 @@
 ---
-title: React 課程(4)：理解 JSX 運作
+title: React 課程(04)：理解 JSX 運作
 date: 2026-06-04
 tags: ["React"]
 cover: "img-cover-react.png"

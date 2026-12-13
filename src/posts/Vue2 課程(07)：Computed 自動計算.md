@@ -1,5 +1,5 @@
 ---
-title: Vue2 課程(7)：Computed 自動計算
+title: Vue2 課程(07)：Computed 自動計算
 date: 2021-06-07
 tags: ["Vue2"]
 cover: "img-cover-vue2.png"

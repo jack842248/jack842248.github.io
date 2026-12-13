@@ -1,5 +1,5 @@
 ---
-title: React 課程(3)：JSX 標籤屬性規則
+title: React 課程(03)：JSX 標籤屬性規則
 date: 2026-06-03
 tags: ["React"]
 cover: "img-cover-react.png"
