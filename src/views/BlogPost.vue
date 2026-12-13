@@ -165,6 +165,9 @@ onMounted( async() => {
 				theme: 'one-dark-pro',
 				transformers: [{
 					pre(node) {
+						if (lang === 'text' && /[├└]── /.test(code)) {
+							node.properties['data-tree'] = 'true';
+						}
 						node.children.push({
 							type: 'element',
 							tagName: 'button',

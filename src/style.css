@@ -161,11 +161,15 @@
     .markdown-body > ol > li > ol > li {
         @apply list-decimal!;
     }
+    .markdown-body pre {
+        background-color: #282c34 !important;
+        color: #ABB2BF !important;
+    }
     .markdown-body code:not(pre code) {
-        margin-inline: 0.2em !important;
-        padding: 0.15em 0.45em !important;
         background-color: #fff0f0 !important;
         color: #b42335;
+        margin-inline: 0.2em !important;
+        padding: 0.15em 0.45em !important;
     }
     .markdown-body pre code {
         tab-size: 4;
@@ -180,6 +184,10 @@
     }
     .markdown-body pre.shiki {
         position: relative;
+    }
+    .markdown-body pre code,
+    .markdown-body pre code span {
+        color: inherit;
     }
     .markdown-body .shiki > .copy-code {
         position: absolute;
@@ -242,6 +250,12 @@
         overflow-wrap: anywhere !important;
         word-spacing: 0.2em;
         display: block !important;
+    }
+    .markdown-body pre.shiki[data-tree] > code {
+        word-spacing: normal;
+        white-space: pre !important;
+        overflow-wrap: normal !important;
+        min-width: max-content;
     }
     .markdown-body pre.shiki > code:has(> .line + .line) {
         --line-gutter: calc(3ch + 1.5em);
