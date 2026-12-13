@@ -3,7 +3,7 @@
     <BlogNavbar></BlogNavbar>
     <BlogCarousel v-if="route.meta.showCarousel"></BlogCarousel>
   </header>
-  <main :class="route.meta.showSidebar ? 'sticky top-0' : 'relative'">
+  <main :class="route.meta.showSidebar ? 'sticky top-0 min-h-dvh' : 'relative'">
     <button
       v-if="route.meta.showSidebar"
       @click="toggleSidebar()"

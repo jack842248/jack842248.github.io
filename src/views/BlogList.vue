@@ -1,6 +1,6 @@
 <template>
     <div class="grow border-l border-l-neutral-200">
-        <div class="flex min-h-14 items-center justify-between gap-3 border-b border-neutral-200 px-3 py-2">
+        <div class="flex min-h-14 items-center justify-between gap-3 border-b border-neutral-200 pl-3 pr-16 py-2">
             <h2 class="shrink-0 font-medium">{{ activeTag || (query ? "搜尋結果" : "全部") }}（{{ postListData.length }} 篇）</h2>
             <RouterLink v-if="activeTag" to="/list/1" class="text-sm text-emerald-700">全部文章</RouterLink>
             <form v-else role="search" class="relative w-60 min-w-0" @submit.prevent="search()">
@@ -37,7 +37,7 @@
                         <Router-link
                             :to="{
                                 name: 'post',
-                                query: activeTag ? { tag: activeTag, page: currentRouteId } : {},
+                                query: { ...route.query, page: currentRouteId },
                                 params: {
                                     id: post.id,
                                 },
@@ -98,7 +98,7 @@
 </template>
 
 <script setup>
-import { computed, ref } from "vue";
+import { computed, ref, onMounted } from "vue";
 import { useRoute, useRouter } from "vue-router";
 import { getBlogPosts } from "@/blogPosts";
 import { ChevronLeftIcon, ChevronRightIcon, MagnifyingGlassIcon } from "@heroicons/vue/20/solid";
@@ -106,6 +106,7 @@ import { ChevronLeftIcon, ChevronRightIcon, MagnifyingGlassIcon } from "@heroico
 //取得當前route的id參數
 const { postData } = getBlogPosts()
 const route = useRoute();
+onMounted(() => route.meta.onListMounted?.());
 const currentRouteId = computed(() => {
     return Number(route.params.id);
 });

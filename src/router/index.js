@@ -2,17 +2,23 @@ import { createRouter, createWebHashHistory } from 'vue-router'
 
 const router = createRouter({
     history: createWebHashHistory(import.meta.env.BASE_URL),
-    scrollBehavior(to, from, savedPosition) {
-        if (savedPosition) return savedPosition
+    async scrollBehavior(to, from, savedPosition) {
+        const listTop = window.history.state?.listTop
+        const restoringList = to.name === 'list' && from.name === 'post' && listTop != null
 
-        const changedPage = to.name === 'list' && from.name === 'list'
-            && to.query.tag === from.query.tag && to.params.id !== from.params.id
+        if (savedPosition || restoringList) {
+            // out-in 轉場期間舊頁仍在畫面上，等新列表掛載後才有足夠高度。
+            await to.meta.listReady
+            if (router.currentRoute.value !== to) return false
+            return savedPosition ?? { top: listTop, left: 0 }
+        }
 
-        const openedCategory = to.name === 'list' && to.query.tag
-            && (from.name !== 'list' || to.query.tag !== from.query.tag)
-
-        if (changedPage || openedCategory || to.name === 'post') {
+        if (!from.name && to.name === 'list' && to.fullPath === '/list/1') {
             return { top: 0, left: 0 }
+        }
+
+        if (to.name === 'post' || (to.name === 'list' && (from.meta.showSidebar || to.query.tag || to.params.id !== '1'))) {
+            return { top: document.querySelector('header').offsetHeight, left: 0 }
         }
     },
     routes: [
@@ -133,6 +139,13 @@ const router = createRouter({
 });
 
 router.beforeEach((to, from, next) => {
+    if (to.name === 'list') {
+        to.meta.listReady = new Promise(resolve => { to.meta.onListMounted = resolve })
+    }
+    if (to.name === 'post') {
+        to.meta.listTop = from.name === 'list' ? window.scrollY : from.meta.listTop
+    }
+
     if (to.meta.requiresAuth) {
         const loggedIn = localStorage.getItem('loggedIn')
         if (loggedIn === 'true') next()

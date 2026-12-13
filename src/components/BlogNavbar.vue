@@ -1,9 +1,9 @@
 <template>
-    <div class="fixed left-0 right-0 z-3">
+    <div class="fixed left-0 right-0 z-3 pointer-events-none">
         <div class="@container flex justify-end">
             <button
                 type="button"
-                class="group navbar-toggler p-3 m-2"
+                class="group pointer-events-auto navbar-toggler p-3 m-2"
                 :class="[isScrolled?'scrolled':'',uiStore.menuShow?'active ':'']"
                 @click="uiStore.toggleMenu()"
                 ref="toggleButtonRef">
@@ -19,7 +19,7 @@
                 leave="transition-transform duration-500"
                 leaveFrom="translate-x-0"
                 leaveTo="translate-x-full"
-                class="fixed top-0 bottom-0 right-0 w-full md:w-64 transition-all">
+                class="pointer-events-auto fixed top-0 bottom-0 right-0 w-full md:w-64 transition-all">
                 <nav class="h-full bg-neutral-800/95 py-30 flex items-center flex-col" ref="menuRef">
                     <div class="lg:hidden flex flex-col items-center border-b pb-4 mb-4">
                         <div class="relative block w-20 h-20 rounded-full overflow-hidden border-3 border-white mb-3">

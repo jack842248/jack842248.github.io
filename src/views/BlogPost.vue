@@ -3,14 +3,15 @@
         v-if="postInfo"
         class="w-full grow border-l border-l-neutral-200 px-3 py-5 overflow-auto"
     >
-        <div class="flex flex-wrap items-center mb-2">
+        <div class="flex flex-wrap items-center mb-2 pr-16">
             <div class="w-1 h-6 rounded bg-emerald-700 shrink-0 m-1 mr-2"></div>
             <h1 class="text-xl font-bold sm:text-2xl">{{ postInfo.title }}</h1>
             <Router-link
                 :to="{
                     name: 'list',
-                    params: { id: route.query.page || 1 },
-                    query: route.query.tag ? { tag: route.query.tag } : {},
+                    params: { id: page || 1 },
+                    query: listQuery,
+                    state: { listTop: route.meta.listTop },
                 }"
                 class="group flex items-center text-neutral-600 bg-neutral-100 hover:bg-emerald-700 rounded p-2 ml-auto"
             >
@@ -139,6 +140,7 @@ async function copyCode(event) {
     }
 }
 const route = useRoute();
+const { page, ...listQuery } = route.query;
 const { postData } = getBlogPosts();
 const postInfo = postData.find((post) => post.id === route.params.id);
 const { prev, next } = getPostNavigation(postData, postInfo, route.query.tag);
