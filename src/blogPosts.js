@@ -1,3 +1,4 @@
+import { parseSeries } from "./postNavigation";
 import matter from "gray-matter";
 
 let cachedPosts;
@@ -35,6 +36,8 @@ export function getBlogPosts() {
             title: data.title,
             date: formattedDate,
             content: sliceContent,
+            markdown: content,
+            series: parseSeries(data.title),
             tags: data.tags,
             cover: data.cover || 'img-cover-bootstrap.png',
         };

@@ -34,6 +34,7 @@
                                             <Router-link
                                                 :to="{
                                                     name: 'post',
+                                                    query: { tag: tag.name },
                                                     params: {
                                                         id: post
                                                     }
