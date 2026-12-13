@@ -6,7 +6,7 @@
         </div>
         <ul>
             <li v-for="post in postsList" :key="post.id">
-                <article class="flex p-3 py-5 border-b border-b-neutral-200">
+                <article class="relative flex p-3 py-5 border-b border-b-neutral-200">
                     <div
                         class="mr-3 w-50 aspect-video overflow-hidden shrink-0 rounded-lg"
                     >
@@ -28,7 +28,7 @@
                                     id: post.id,
                                 },
                             }"
-                            class="group"
+                            class="group after:absolute after:inset-0"
                         >
                             <h4 class="article-title">{{ post.title }}</h4>
                             <p
@@ -47,7 +47,7 @@
                                     tag: tag,
                                 },
                             }"
-                            class="article-tag"
+                            class="article-tag relative"
                         >
                             #{{ tag }}
                         </Router-link>
@@ -55,54 +55,33 @@
                 </article>
             </li>
         </ul>
-        <nav v-if="totalPage > 1">
-            <ul
-                class="flex justify-center flex-wrap gap-1 py-5 text-neutral-500"
-            >
-                <li>
-                    <Router-link
-                        v-if="currentRouteId > 1"
-                        :to="{
-                            name: 'list',
-                            query: route.query,
-                            params: {
-                                id: currentRouteId - 1,
-                            },
-                        }"
-                        class="flex justify-center items-center w-8 aspect-square hover:text-emerald-700"
+        <nav v-if="totalPage > 1" aria-label="文章分頁">
+            <ul class="flex justify-center gap-1 py-5 text-neutral-500">
+                <li v-for="item in pagination" :key="item.label">
+                    <span
+                        v-if="item.ellipsis"
+                        aria-hidden="true"
+                        class="flex items-center justify-center w-5 h-8 text-neutral-400"
+                    >…</span>
+                    <span
+                        v-else-if="item.disabled"
+                        :aria-label="item.label"
+                        aria-disabled="true"
+                        role="link"
+                        class="flex items-center justify-center size-8 text-neutral-300"
                     >
-                        <ChevronLeftIcon class="w-5"></ChevronLeftIcon>
-                    </Router-link>
-                </li>
-                <li v-for="page in pagesList" :key="page">
-                    <Router-link
-                        :to="{
-                            name: 'list',
-                            query: route.query,
-                            params: {
-                                id: page,
-                            },
-                        }"
-                        active-class="text-emerald-700"
-                        class="flex justify-center items-center w-8 aspect-square"
+                        <component :is="item.icon" class="size-5" />
+                    </span>
+                    <RouterLink
+                        v-else
+                        :to="{ name: 'list', params: { id: item.page }, query: route.query }"
+                        :aria-label="item.label"
+                        active-class="text-emerald-700 font-semibold"
+                        class="flex items-center justify-center size-8 hover:text-emerald-700"
                     >
-                        {{ page }}
-                    </Router-link>
-                </li>
-                <li>
-                    <Router-link
-                        v-if="currentRouteId < totalPage"
-                        :to="{
-                            name: 'list',
-                            query: route.query,
-                            params: {
-                                id: currentRouteId + 1,
-                            },
-                        }"
-                        class="flex justify-center items-center w-8 aspect-square hover:text-emerald-700"
-                    >
-                        <ChevronRightIcon class="w-5"></ChevronRightIcon>
-                    </Router-link>
+                        <component v-if="item.icon" :is="item.icon" class="size-5" />
+                        <template v-else>{{ item.page }}</template>
+                    </RouterLink>
                 </li>
             </ul>
         </nav>
@@ -138,28 +117,27 @@ const postsList = computed(() => {
 
 //頁碼總數量
 const totalPage = computed(() => Math.ceil(postListData.value.length / pageSize));
-//頁碼顯示範圍
-const pagesList = computed(() => {
-    return getNearbyRange(currentRouteId.value, 1, totalPage.value);
-});
-//計算頁碼顯示範圍
-function getNearbyRange(current, min, max, size = 6) {
-    const half = Math.floor(size / 2);
+// 固定顯示首尾頁，連續頁碼與首尾之間有缺頁時才加省略號。
+const pagination = computed(() => {
+    const current = currentRouteId.value;
+    const last = totalPage.value;
+    const start = Math.max(1, Math.min(current - 1, last - 2));
+    const end = Math.min(start + 2, last);
+    const items = [
+        { label: "上一頁", page: current - 1, icon: ChevronLeftIcon, disabled: current === 1 },
+    ];
 
-    let start = Math.max(current - half, min);
-    let end = Math.min(current + half, max);
-
-    // 保證範圍長度 = size（如果不足，往前或往後補）
-    const rangeLength = end - start + 1;
-    if (rangeLength < size) {
-        if (start === min) {
-            end = Math.min(start + size - 1, max);
-        } else if (end === max) {
-            start = Math.max(end - size + 1, min);
-        }
+    function addPage(page) {
+        items.push({ label: `第 ${page} 頁`, page });
     }
 
-    return Array.from({ length: end - start + 1 }, (_, i) => start + i);
-}
+    if (start > 1) addPage(1);
+    if (start > 2) items.push({ label: "前方省略", ellipsis: true });
+    for (let page = start; page <= end; page++) addPage(page);
+    if (end < last - 1) items.push({ label: "後方省略", ellipsis: true });
+    if (end < last) addPage(last);
 
+    items.push({ label: "下一頁", page: current + 1, icon: ChevronRightIcon, disabled: current === last });
+    return items;
+});
 </script>

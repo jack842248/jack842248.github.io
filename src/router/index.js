@@ -2,6 +2,16 @@ import { createRouter, createWebHashHistory } from 'vue-router'
 
 const router = createRouter({
     history: createWebHashHistory(import.meta.env.BASE_URL),
+    scrollBehavior(to, from, savedPosition) {
+        if (savedPosition) return savedPosition
+
+        const changedPage = to.name === 'list' && from.name === 'list'
+            && to.query.tag === from.query.tag && to.params.id !== from.params.id
+
+        if (changedPage || to.name === 'post') {
+            return { top: 0, left: 0 }
+        }
+    },
     routes: [
         {
             path: '/',

@@ -73,7 +73,7 @@
 </template>
 
 <script setup>
-import { ref, computed, watch, onMounted } from 'vue'
+import { ref, computed, onMounted } from 'vue'
 import { createHighlighter } from 'shiki'
 import { useRoute } from 'vue-router'
 import matter from 'gray-matter'
@@ -149,14 +149,6 @@ const renderPost = () => {
     prevPost.value = postListData.value[currentIndex - 1] || null;
     nextPost.value = postListData.value[currentIndex + 1] || null;
 }
-
-//監聽路由id變化，重新渲染文章
-watch(currentPostId,(newId)=>{
-    if(newId){
-        renderPost();
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-    }
-})
 
 onMounted( async() => {
 	const highlighter = await createHighlighter({
