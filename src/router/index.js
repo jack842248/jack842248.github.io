@@ -8,7 +8,10 @@ const router = createRouter({
         const changedPage = to.name === 'list' && from.name === 'list'
             && to.query.tag === from.query.tag && to.params.id !== from.params.id
 
-        if (changedPage || to.name === 'post') {
+        const openedCategory = to.name === 'list' && to.query.tag
+            && (from.name !== 'list' || to.query.tag !== from.query.tag)
+
+        if (changedPage || openedCategory || to.name === 'post') {
             return { top: 0, left: 0 }
         }
     },
@@ -32,15 +35,6 @@ const router = createRouter({
             component: () => import('@/views/BlogPost.vue'),
             meta: {
                 showSidebar: true,
-                showCarousel: true
-            },
-        },
-        {
-            path: '/tags/:tag?',
-            name: 'tags',
-            component: () => import('@/views/BlogTags.vue'),
-            meta: {
-                showSidebar: false,
                 showCarousel: true
             },
         },

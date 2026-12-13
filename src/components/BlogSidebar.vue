@@ -9,19 +9,16 @@
                         v-for="(tag, index) in tagsData"
                         :key="tag.name"
                         class="mb-1">
-                        <Disclosure
-                            :key="activeTag === tag.name"
-                            :default-open="activeTag === tag.name"
-                            as="div">
-                            <DisclosureButton
-                                class="group flex justify-between w-full text-neutral-800 hover:text-emerald-700 py-1"
-                                :class="{ 'font-semibold text-emerald-700': activeTag === tag.name }"
-                                :aria-controls="`category-${index}`"
-                                @click="toggleTag(tag.name)">
-                                <span class="group-hover:pl-2 transition-all">{{ tag.name }}</span>
-                                <span class="group-hover:bg-emerald-700 group-hover:text-white flex justify-center items-center text-sm text-neutral-500 bg-neutral-100 rounded px-2 transition-all">{{ tag.count }}</span>
-                            </DisclosureButton>
-                        </Disclosure>
+                        <RouterLink
+                            :to="{ name: 'list', params: { id: 1 }, query: { tag: tag.name } }"
+                            class="group flex justify-between w-full text-neutral-800 hover:text-emerald-700 py-1"
+                            :class="{ 'font-semibold text-emerald-700': activeTag === tag.name }"
+                            :aria-controls="`category-${index}`"
+                            :aria-expanded="activeTag === tag.name"
+                            @click="$emit('showResults')">
+                            <span class="group-hover:pl-2 transition-all">{{ tag.name }}</span>
+                            <span class="group-hover:bg-emerald-700 group-hover:text-white flex justify-center items-center text-sm text-neutral-500 bg-neutral-100 rounded px-2 transition-all">{{ tag.count }}</span>
+                        </RouterLink>
                         <Transition
                             enter-active-class="transition-[grid-template-rows,opacity] duration-300 ease-out"
                             enter-from-class="grid-rows-[0fr] opacity-0"
@@ -31,9 +28,6 @@
                             leave-to-class="grid-rows-[0fr] opacity-0">
                             <div v-show="activeTag === tag.name" :id="`category-${index}`" class="grid overflow-hidden">
                                 <div class="min-h-0 text-sm text-neutral-500">
-                                    <button type="button" class="lg:hidden py-2 text-emerald-700" @click="$emit('showResults')">
-                                        查看此分類文章
-                                    </button>
                                     <ul class="flex flex-col gap-1">
                                         <li
                                             v-for="post in tag.posts"
@@ -64,9 +58,8 @@
 
 <script setup>
 import { ref, computed, onMounted, onBeforeUnmount } from 'vue'
-import { useRoute, useRouter } from 'vue-router';
+import { useRoute } from 'vue-router';
 import { getBlogPosts } from '@/blogPosts'
-import { Disclosure, DisclosureButton } from '@headlessui/vue';
 
 const sidebar = ref(null)
 const sidebarObserver = new ResizeObserver(([entry]) => {
@@ -80,14 +73,5 @@ onBeforeUnmount(() => sidebarObserver.disconnect())
 defineEmits(['showResults'])
 const { tagsData } = getBlogPosts()
 const route = useRoute()
-const router = useRouter()
 const activeTag = computed(() => route.query.tag)
-
-function toggleTag(tag) {
-    router.push({
-        name: 'list',
-        params: { id: 1 },
-        query: activeTag.value === tag ? {} : { tag },
-    })
-}
 </script>

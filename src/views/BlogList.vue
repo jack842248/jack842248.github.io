@@ -55,12 +55,7 @@
                         <Router-link
                             v-for="tag in post.tags"
                             :key="tag"
-                            :to="{
-                                name: 'tags',
-                                params: {
-                                    tag: tag,
-                                },
-                            }"
+                            :to="{ name: 'list', params: { id: 1 }, query: { tag } }"
                             class="article-tag relative"
                         >
                             #{{ tag }}
