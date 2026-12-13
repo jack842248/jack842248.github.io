@@ -19,7 +19,7 @@ tags: ["CSS"]
     color: #333333;
 }
 ```
-### scss樣式寫法
+### SCSS 樣式寫法
 ```scss
 .menu{
   display: flex;
@@ -32,34 +32,11 @@ tags: ["CSS"]
   }
 }
 ```
-`以縮排方式編譯`
-### sass樣式寫法
-```sass
-.menu
-  display: flex
-  flex-direction: column
-    li
-      padding: 4px 8px
-      a
-        color: #333333
-```
-`少了{}以及;，以縮排方式編譯`
+SCSS 用大括號界定巢狀規則，用分號分隔宣告。Sass 的縮排語法則用縮排和換行表示相同的結構。
 
 -----------------------------------------------
 ## @mixin自訂樣式組
-### sass樣式寫法
-```sass
-/*變數設定*/
-@mixin greenCube
-  width: 50px
-  height: 50px
-  background-color: #28DF99
-
-/*變數使用*/
-.box
-    +greenCube
-```
-### scss樣式寫法
+### SCSS 樣式寫法
 ```scss
 /*變數設定*/
 @mixin greenCube{
@@ -84,20 +61,7 @@ tags: ["CSS"]
 
 -----------------------------------------------
 ## $自訂常用變數
-### sass樣式寫法
-```sass
-/*變數設定*/
-$cube_width: 50px
-$cube_height: 50px
-$color_green: #28DF99
-
-/*變數使用*/
-.box
-  width: $cube_width
-  height: $cube_height
-  background-color: $color_green
-```
-### scss樣式寫法
+### SCSS 樣式寫法
 ```scss
 /*變數設定*/
 $cube_width: 50px;
@@ -106,9 +70,9 @@ $color_green: #28DF99;
 
 /*變數使用*/
 .box{
-  width: $cube_width
-  height: $cube_height
-  background-color: $color_green
+  width: $cube_width;
+  height: $cube_height;
+  background-color: $color_green;
 }
 ```
 ### css編譯結果
@@ -122,19 +86,7 @@ $color_green: #28DF99;
 
 -----------------------------------------------
 ## @mixin+$混合用法
-### sass樣式寫法
-```sass
-/*變數設定*/
-@mixin greenCube($width, $height, $color_green)
-  width: $width
-  height: $height
-  background-color: $color_green
-
-/*變數使用*/
-.box
-  +greenCube(50px,50px,#28DF99)
-```
-### scss樣式寫法
+### SCSS 樣式寫法
 ```scss
 /*變數設定*/
 @mixin greenCube($width, $height, $color_green){
@@ -159,22 +111,7 @@ $color_green: #28DF99;
 
 -----------------------------------------------
 ## @mixin+@media斷點用法
-### sass樣式寫法
-```sass
-/*變數設定*/
-@mixin X-Small
-  @media (max-width: 576px)
-    @content
-
-/*變數使用*/
-.box
-  width: 50px
-  height: 50px
-  background-color: green
-  +X-Small
-    background-color: red
-```
-### scss樣式寫法
+### SCSS 樣式寫法
 ```scss
 /*變數設定*/
 @mixin X-Small{
@@ -235,7 +172,7 @@ src/
 $primary-color: blue;
 
 /*all.scss*/
-@import 'custom'
+@import 'custom';
 
 .button {
   background-color: $primary-color;

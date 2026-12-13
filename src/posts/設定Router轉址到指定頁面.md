@@ -2,7 +2,7 @@
 cover: "img-cover-vue3.png"
 title: 設定Router轉址到指定頁面
 date: 2026-03-24
-tags: ["Vue"]
+tags: ["Vue2"]
 ---
 ## 404找不到頁面
 

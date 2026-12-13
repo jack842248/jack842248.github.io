@@ -29,6 +29,7 @@
             v-if="postContent"
             :source="postContent" 
             :options="markdownOptions"
+            @click="copyCode"
             class="markdown-body"/>
         <!-- 底部頁籤   -->
         <div class="flex justify-between items-center gap-3 py-3 mb-3">
@@ -82,6 +83,31 @@ import { ArrowLeftIcon, ArrowRightIcon, ChevronDoubleLeftIcon } from '@heroicons
 
 //文章格式選項
 const markdownOptions = ref({});
+const copyTimers = new WeakMap();
+
+async function copyCode(event) {
+    const button = event.target.closest('pre.shiki > button.copy-code');
+    if (!button || button.disabled) return;
+    const code = button.parentElement.querySelector('code');
+    if (!code) return;
+
+    clearTimeout(copyTimers.get(button));
+    button.disabled = true;
+    try {
+        await navigator.clipboard.writeText(code.textContent);
+        button.dataset.state = 'success';
+        button.ariaLabel = '已複製';
+    } catch {
+        button.dataset.state = 'error';
+        button.ariaLabel = '複製失敗';
+    } finally {
+        button.disabled = false;
+        copyTimers.set(button, setTimeout(() => {
+            delete button.dataset.state;
+            button.ariaLabel = '複製';
+        }, 2000));
+    }
+}
 //文章內容
 const postContent = ref('');
 //文章標題、日期等資訊
@@ -142,9 +168,19 @@ onMounted( async() => {
 		linkify: true,
 		typographer: true,
 		highlight: (code, lang) => {
-			return highlighter.codeToHtml(code,{
+			return highlighter.codeToHtml(code.replace(/\r?\n$/, ''),{
 				lang: lang || 'text',
-				theme: 'one-dark-pro'
+				theme: 'one-dark-pro',
+				transformers: [{
+					pre(node) {
+						node.children.push({
+							type: 'element',
+							tagName: 'button',
+							properties: { type: 'button', className: ['copy-code'], ariaLabel: '複製', ariaLive: 'polite' },
+							children: []
+						})
+					}
+				}]
 			})
 		}
 	}

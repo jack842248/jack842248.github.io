@@ -1,7 +1,7 @@
 ---
 title: Vue的Table排序(Bootstrap版)
 date: 2021-06-07
-tags: ["Vue","Bootstrap"]
+tags: ["Vue2","Bootstrap"]
 ---
 ## methods版
 1. 在\<tr>使用 **v-for** 將[a]資料列印出來。
@@ -13,35 +13,55 @@ tags: ["Vue","Bootstrap"]
 7. 並且在排序完之後，改變[c]的值。
 8. 在\<th>"價格"裡的\<span>上綁定 **:class** 判斷式，判斷[b]的值是(true/false)決定是否套用[rotate]樣式。
 9. 在\<th>"到期日"裡的\<span>上綁定 **:class** 判斷式，判斷[c]的值(true/false)決定是否套用[rotate]樣式。
+```html
+<div id="app">
+  <table class="table">
+    <thead>
+      <tr>
+        <th>品名</th>
+        <!-- 2. -->
+        <th class="click" @click="sortPrice">
+          價格
+          <!-- 8. -->
+          <span :class="{'rotate':b}">
+            <i class="fas fa-angle-up text-success"></i>
+          </span>
+        </th>
+        <!-- 5. -->
+        <th class="click" @click="sortDate">
+          到期日
+          <!-- 9. -->
+          <span :class="{'rotate':c}">
+            <i class="fas fa-angle-up text-success"></i>
+          </span>
+        </th>
+      </tr>
+      <!-- 1. -->
+      <tr v-for="item in a">
+        <td>{{ item.name }}</td>
+        <td>{{ item.price }}</td>
+        <td>{{ item.expiryDate }}</td>
+      </tr>
+    </thead>
+  </table>
+</div>
+```
+
+```scss
+.click {
+  cursor: pointer;
+}
+
+span {
+  display: inline-block;
+}
+
+.rotate {
+  transform: rotate(180deg);
+}
+```
+
 ```js
-// <-----html----->
-#app
-  table.table
-    thead
-      tr
-        th 品名
-        th.click(@click="sortPrice") 價格  //2.
-          span(:class="{'rotate':b}")  //8.
-            i.fas.fa-angle-up.text-success
-        th.click(@click="sortDate") 到期日  //5.
-          span(:class="{'rotate':c}")  //9.
-            i.fas.fa-angle-up.text-success
-      tr(v-for="item in a")  //1.
-        td {{ item.name }}
-        td {{ item.price }}
-        td {{ item.expiryDate }}
-
-// <-----css----->
-.click
-  cursor: pointer
-  
-span
-  display: inline-block
-  
-.rotate
-  transform: rotate(180deg)
-
-// <-----js----->
 let app = new Vue({
   el: '#app',
   data:{
@@ -108,35 +128,55 @@ let app = new Vue({
 6. 在<th>"價格"新增 **@click** 事件，並直接賦予[b]值，同時改變[c]的值。
 7. 在<th>"到期日"新增 **@click** 事件，並直接賦予[b]值，同時改變[c]的值。
 8. 在<th>"價格"裡的<span>綁定 **:class** 判斷式，判斷[b]的值是(true/false)，再判斷[b]的值是(true/false)決定是否套用[rotate]樣式。
+```html
+<div id="app">
+  <table class="table">
+    <thead>
+      <tr>
+        <th>品名</th>
+        <!-- 6. -->
+        <th class="click" @click=" b = true ; c = !c ">
+          價格
+          <!-- 8. -->
+          <span :class="{ 'rotate': b && c }">
+            <i class="fas fa-angle-up text-success"></i>
+          </span>
+        </th>
+        <!-- 7. -->
+        <th class="click" @click=" b = false ; c = !c ">
+          到期日
+          <!-- 8. -->
+          <span :class="{ 'rotate': !b && c }">
+            <i class="fas fa-angle-up text-success"></i>
+          </span>
+        </th>
+      </tr>
+      <!-- 1. -->
+      <tr v-for="item in sortArray">
+        <td>{{ item.name }}</td>
+        <td>{{ item.price }}</td>
+        <td>{{ item.expiryDate }}</td>
+      </tr>
+    </thead>
+  </table>
+</div>
+```
+
+```scss
+.click {
+  cursor: pointer;
+}
+
+span {
+  display: inline-block;
+}
+
+.rotate {
+  transform: rotate(180deg);
+}
+```
+
 ```js
-// <-----html----->
-#app
-  table.table
-    thead
-      tr
-        th 品名
-        th.click(@click=" b = true ; c = !c ") 價格  //6.
-          span(:class="{ 'rotate': b && c }")  //8.
-            i.fas.fa-angle-up.text-success
-        th.click(@click=" b = false ; c = !c ") 到期日  //7.
-          span(:class="{ 'rotate': !b && c }")  //8.
-            i.fas.fa-angle-up.text-success
-      tr(v-for="item in sortArray")  //1.
-        td {{ item.name }}
-        td {{ item.price }}
-        td {{ item.expiryDate }}
-
-// <-----css----->
-.click
-  cursor: pointer
-  
-span
-  display: inline-block
-  
-.rotate
-  transform: rotate(180deg)
-
-// <-----js----->
 let app = new Vue({
   el: '#app',
   data:{

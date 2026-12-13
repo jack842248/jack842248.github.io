@@ -6,14 +6,14 @@ tags: ["React"]
 ---
 ## 設置環境變數
 * 執行 npm run start 會跑以下檔案。
-```
+```bash
 .env
 .env.development
 .env.local
 .env.development.local
 ```
 * 執行 npm run build 會跑以下檔案。
-```
+```bash
 .env
 .env.production
 .env.local
@@ -55,7 +55,7 @@ const API_BASE = REACT_APP_PATH;
 -----------------------------------------------
 ## 版控設置
 * .gitignore 若有以下內容，.local檔結尾的檔案就不會被推進版控
-```
+```bash
 .env.local
 .env.*.local
 ```
@@ -65,7 +65,7 @@ const API_BASE = REACT_APP_PATH;
 1. 在 github 建立repo "react-cra"
 
 2. 將 clone 指令貼到 vscode 專案的終端機
-```
+```bash
 git remote add origin https://github.com/jack842248/react-cra.git
 git branch -M main
 git push -u origin main

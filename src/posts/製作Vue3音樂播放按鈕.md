@@ -2,7 +2,7 @@
 cover: "img-cover-vue3.png"
 title: 製作Vue3音樂播放按鈕
 date: 2026-02-02
-tags: ["Vue"]
+tags: ["Vue2"]
 ---
 
 只做一個最簡單的播放：

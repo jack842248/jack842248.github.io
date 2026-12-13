@@ -108,7 +108,7 @@ gulp.task('default', gulp.series('imagemin'));
 
 -----------------------------------------------
 7. 【補充】安裝`gulp-newer`套件：只針對新加入的檔案做動作
-```
+```bash
 $ npm install gulp-newer
 ```
 ```js

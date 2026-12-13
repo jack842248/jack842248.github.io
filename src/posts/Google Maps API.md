@@ -22,21 +22,25 @@ tags: ["JavaScript"]
 -----------------------------------------------
 ## 初始化地圖
 * 以夢時代為顯示中心。
+```html
+<div id="map">
+  <script src="https://maps.googleapis.com/maps/api/js?key={{{API金鑰}}}&callback=initMap&libraries=&v=weekly" defer></script>
+</div>
+```
+
+```scss
+#map {
+  height: 100%;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+```
+
 ```js
-// <-----html----->
-div#map
-  script(src="https://maps.googleapis.com/maps/api/js?key={{{API金鑰}}}&callback=initMap&libraries=&v=weekly" defer)
-
-// <-----css----->
-#map
-  height: 100%
-
-html,body
-  height: 100%
-  margin: 0
-  padding: 0
-
-// <-----js----->
 function initMap(){
 //初始化
    const map = new google.maps.Map(document.getElementById("map"), {
