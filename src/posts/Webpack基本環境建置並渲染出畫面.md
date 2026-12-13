@@ -1,5 +1,5 @@
 ---
-title: 【Webpack】基本環境建置並渲染出畫面
+title: Webpack基本環境建置並渲染出畫面
 date: 2024-05-01
 tags: ["Webpack"]
 ---

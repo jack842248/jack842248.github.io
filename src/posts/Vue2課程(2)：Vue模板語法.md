@@ -1,7 +1,7 @@
 ---
+cover: "img-cover-vue2.png"
 title: Vue2課程(2)：vue模板語法
 date: 2021-06-02
-cover: "img-cover-vue2.png"
 tags: ["Vue2"]
 ---
 ## v-text
@@ -91,14 +91,14 @@ const app = new Vue({
 const app = new Vue({
   el: '#app',
   data:{
-    apple: '<span>蘋果</span>'
+    apple:'<span class='apple'>蘋果</span>'
   }
 });
 ```
 輸出結果：
 ```html
 <div id="app">
-  <p><span>蘋果</span></p>
+  <p><span class="apple">蘋果</span></p>
 </div>
 ```
 

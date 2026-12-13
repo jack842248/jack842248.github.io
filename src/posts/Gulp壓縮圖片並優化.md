@@ -1,7 +1,7 @@
 ---
-title: 【Gulp】壓縮圖片並優化
-date: 2023-08-19
 cover: "img-cover-gulp.png"
+title: Gulp壓縮圖片並優化
+date: 2023-08-19
 tags: ["Gulp"]
 ---
 ## gulp-imagemin

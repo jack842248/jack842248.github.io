@@ -1,7 +1,7 @@
 ---
+cover: "img-cover-web.png"
 title: Chrome瀏覽器的內建截圖方法
 date: 2024-01-04
-cover: "img-cover-web.png"
 tags: ["Web"]
 ---
 ## Chrome 網頁長截圖方法

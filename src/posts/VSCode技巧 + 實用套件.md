@@ -1,7 +1,7 @@
 ---
+cover: "img-cover-css.png"
 title: VSCode技巧+實用套件
 date: 2024-01-02
-cover: "img-cover-css.png"
 tags: ["CSS"]
 ---
 ## 快捷鍵用法

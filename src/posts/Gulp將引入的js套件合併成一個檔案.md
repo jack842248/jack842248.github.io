@@ -1,7 +1,7 @@
 ---
-title: 【Gulp】將引入的js套件合併成一個檔案
-date: 2023-08-16
 cover: "img-cover-gulp.png"
+title: Gulp將引入的js套件合併成一個檔案
+date: 2023-08-16
 tags: ["Gulp"]
 ---
 ## gulp-concat

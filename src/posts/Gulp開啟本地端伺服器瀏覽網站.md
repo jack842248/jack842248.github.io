@@ -1,7 +1,7 @@
 ---
-title: 【Gulp】開啟本地端伺服器瀏覽網站
-date: 2023-08-17
 cover: "img-cover-gulp.png"
+title: Gulp開啟本地端伺服器瀏覽網站
+date: 2023-08-17
 tags: ["Gulp"]
 ---
 ## browser-sync

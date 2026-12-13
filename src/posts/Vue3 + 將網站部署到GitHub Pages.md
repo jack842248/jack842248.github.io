@@ -1,7 +1,7 @@
 ---
+cover: "img-cover-vue3.png"
 title: Vue3 + 將網站部署到GitHub Pages
 date: 2026-01-19
-cover: "img-cover-vue3.png"
 tags: ["Vue3","GitHub"]
 ---
 ## 在Github建立新的Repository

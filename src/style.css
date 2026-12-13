@@ -43,24 +43,11 @@
 		@apply sticky w-0 overflow-hidden top-0 left-0 shrink-0 -translate-x-full lg:w-60 lg:relative lg:translate-x-0 transition-all
 	}
 	aside.show{
-		@apply w-full md:w-75 shrink-0 translate-x-0 duration-500 transition-all
+		@apply w-full shrink-0 translate-x-0 duration-500 transition-all
 	}
-
 }
 
 @layer components {
-	.nav-link{
-		@apply text-neutral-200
-	}
-	.nav-link > span {
-		@apply text-neutral-200
-	}
-	.nav-link.router-link-active {
-		@apply text-emerald-700
-	}
-	.nav-link.router-link-active > span {
-		@apply text-emerald-700
-	}
 	.btn-fill-slide::before{
 		@apply content-[""] p-0 top-0 bottom-0 right-0 absolute w-0 h-full transition-all bg-emerald-700 -z-1
 	}

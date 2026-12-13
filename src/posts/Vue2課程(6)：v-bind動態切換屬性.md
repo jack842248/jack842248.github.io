@@ -1,40 +1,11 @@
 ---
+cover: "img-cover-vue2.png"
 title: Vue2課程(6)：v-bind動態切換屬性
 date: 2021-06-06
-cover: "img-cover-vue2.png"
 tags: ["Vue2"]
 ---
 ## v-bind
 * 使用`v-bind`可以動態載入屬性資料，縮寫：`:`。
-```html
-<div id="app">
-  <p :style="{'background-color': 'red'}">文字</p>
-</div>
-```
-
------------------------------------------------
-* 若樣式要取用data內的值。
-```html
-<div id="app">
-  <p :style="{'background-color': color}">文字</p>
-</div>
-```
-```js
-new Vue({
-  el: '#app',
-  data: {
-    color: 'blue'
-  }
-})
-```
-
------------------------------------------------
-* 多個樣式可以用陣列包裹。
-```html
-<div id="app">
-  <p :style="[{backgroundColor: 'red'},{transform: 'rotate(45deg)'}]">文字</p>
-</div>
-```
 
 -----------------------------------------------
 * 將圖片路徑綁定動態資料
@@ -116,26 +87,4 @@ const app = new Vue({
     isActive: false
   }
 });
-```
-
------------------------------------------------
-* 勾選checkbox，切換class樣式。
-```html
-<div id="app">
-  <input type="checkbox" v-model="isActive">
-  <p :class="isActive?'active':''">勾選後文字背景變紅色</p>
-</div>
-```
-```js
-const app = new Vue({
-  el: '#app',
-  data:{
-    isActive: false
-  }
-});
-```
-```css
-.active{
-  background-color: red;
-}
 ```

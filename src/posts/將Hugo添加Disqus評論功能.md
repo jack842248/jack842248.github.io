@@ -1,7 +1,7 @@
 ---
+cover: "img-cover-hugo.png"
 title: 將Hugo添加Disqus評論功能
 date: 2023-04-04
-cover: "img-cover-hugo.png"
 tags: ["Hugo"]
 ---
 ## 將Hugo添加Disqus評論功能

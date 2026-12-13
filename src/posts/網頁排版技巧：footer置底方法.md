@@ -1,7 +1,7 @@
 ---
+cover: "img-cover-css.png"
 title: 網頁排版技巧：footer置底方法
 date: 2024-01-01
-cover: "img-cover-css.png"
 tags: ["CSS"]
 ---
 ## 如何讓footer置底

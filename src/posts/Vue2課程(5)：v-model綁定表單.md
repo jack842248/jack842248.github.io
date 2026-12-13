@@ -1,14 +1,14 @@
 ---
+cover: "img-cover-vue2.png"
 title: Vue2課程(5)：v-model綁定表單
 date: 2021-06-05
-cover: "img-cover-vue2.png"
 tags: ["Vue2"]
 ---
 ## v-model
 * 使用 **v-model** 可將表單與資料進行雙向綁定。
 
 -----------------------------------------------
-## input
+* input輸入框
 ```html
 <div id="app">
   <input type="text" v-model="apple">
@@ -32,7 +32,7 @@ const app = new Vue({
 ```
 
 -----------------------------------------------
-* 如果在輸出標籤上加上 **v-onec** 只能初次綁定v-model的值，之後無法更改。
+* 如果在輸出標籤上加上 **v-onec** 只綁定初次綁定v-model的值。
 ```html
 <div id="app">
   <input type="text" v-model="apple">
@@ -49,7 +49,6 @@ const app = new Vue({
 ```
 
 -----------------------------------------------
-## textarea
 * 綁定textarea多行文字
 ```html
 <div id="app">
@@ -66,7 +65,6 @@ const app = new Vue({
 ```
 
 -----------------------------------------------
-## checkbox
 * 綁定checkbox單選
 ```html
 <div id="app">
@@ -87,11 +85,7 @@ const app = new Vue({
 * 綁定checkbox單選，並改變原有true和false結果。
 ```html
 <div id="app">
-  <input
-    type="checkbox"
-    v-model="isSubscription"
-    true-value="同意"
-    false-value="取消">
+  <input type="checkbox" v-model="isSubscription" true-value="同意" false-value="取消">
   {{ isSubscription }}訂閱電子報
 </div>
 ```
@@ -126,7 +120,6 @@ const app = new Vue({
 ```
 
 -----------------------------------------------
-## radio
 * 綁定radio單選
 ```html
 <div id="app">
@@ -147,7 +140,6 @@ const app = new Vue({
 ```
 
 -----------------------------------------------
-## select
 * 綁定select下拉選單
 ```html
 <div id="app">

@@ -1,7 +1,7 @@
 ---
-title: 【Gulp】自動刪除上一次的編譯結果
-date: 2023-08-18
 cover: "img-cover-gulp.png"
+title: Gulp自動刪除上一次的編譯結果
+date: 2023-08-18
 tags: ["Gulp"]
 ---
 ## del

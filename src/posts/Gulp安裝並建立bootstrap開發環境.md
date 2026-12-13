@@ -1,7 +1,7 @@
 ---
-title: 【Gulp】安裝並建立bootstrap開發環境
-date: 2023-08-11
 cover: "img-cover-gulp.png"
+title: Gulp安裝並建立bootstrap開發環境
+date: 2023-08-11
 tags: ["Gulp"]
 ---
 ## gulp基本指令

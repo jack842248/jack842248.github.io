@@ -1,25 +1,30 @@
 <template>
   <header>
-    <Navbar></Navbar>
-    <Carousel v-if="route.meta.carousel"></Carousel>
+    <BlogNavbar></BlogNavbar>
+    <BlogCarousel v-if="route.meta.showCarousel"></BlogCarousel>
   </header>
   <main class="relative">
-    <!-- 側選單開關 -->
     <button
-      v-if="route.meta.sidebar"
+      v-if="route.meta.showSidebar"
+      @click="toggleSidebar()"
       type="button"
-      @click="sidebarOpen = !sidebarOpen"
       class="lg:hidden absolute bg-emerald-700 text-neutral-100 text-nen -top-8 p-1 px-2 z-1">
-      <ChevronDoubleRightIcon v-if="!sidebarOpen" class="size-6"></ChevronDoubleRightIcon>
-      <ChevronDoubleLeftIcon v-else class="size-6"></ChevronDoubleLeftIcon>
+      <ChevronDoubleRightIcon
+        v-if="!sidebarOpen"
+        class="size-6">
+      </ChevronDoubleRightIcon>
+      <ChevronDoubleLeftIcon
+        v-else
+        class="size-6">
+      </ChevronDoubleLeftIcon>
     </button>
     <aside
-      v-if="route.meta.sidebar"
+      v-if="route.meta.showSidebar"
       :class="sidebarOpen?'show':''">
-      <Sidebar class="sticky top-0 h-screen overflow-y-auto"></Sidebar>
+      <BlogSidebar class="sticky top-0 h-screen overflow-y-auto"></BlogSidebar>
     </aside>
     <router-view
-      :class="{ hidden: sidebarOpen && !isDesktop }"
+      :class="sidebarOpen?'hidden':''"
       v-slot="{ Component }">
       <transition name="fade" mode="out-in">
         <component :is="Component" :key="route.fullPath"/>
@@ -29,34 +34,44 @@
 </template>
 
 <script setup>
-import { ref, onMounted, onBeforeUnmount } from 'vue';
+import { ref, watch, onMounted, onBeforeUnmount } from 'vue';
 import { ChevronDoubleRightIcon ,ChevronDoubleLeftIcon } from '@heroicons/vue/20/solid'
 import { useRoute } from 'vue-router';
-import Navbar from '@/components/Navbar.vue';
-import Sidebar from '@/components/Sidebar.vue';
-import Carousel from '@/components/Carousel.vue';
+import BlogNavbar from '@/components/BlogNavbar.vue';
+import BlogSidebar from '@/components/BlogSidebar.vue';
+import BlogCarousel from '@/components/BlogCarousel.vue';
 
 const route = useRoute();
 
-//側選單開關
 const sidebarOpen = ref(false);
 
-//螢幕寬度是否為寬
-const isDesktop = ref(window.matchMedia('(min-width: 640px)').matches);
+const toggleSidebar = ()=> {
+  sidebarOpen.value = !sidebarOpen.value;
+}
 
-const handleResize = (event) => {
-  isDesktop.value = event.matches
-  if (event.matches) {
+
+
+watch(
+  () => route.fullPath,
+  () => {
+    sidebarOpen.value = false
+  }
+)
+
+const mediaQuery = window.matchMedia('(min-width: 1024px)')
+
+const handleResize = (e) => {
+  if (e.matches) {
     sidebarOpen.value = false
   }
 }
 
 onMounted(() => {
-  window.matchMedia('(min-width: 640px)').addEventListener('change', handleResize)
+  mediaQuery.addEventListener('change', handleResize)
 })
 
 onBeforeUnmount(() => {
-  window.matchMedia('(min-width: 640px)').removeEventListener('change', handleResize)
+  mediaQuery.removeEventListener('change', handleResize)
 })
 </script>
 

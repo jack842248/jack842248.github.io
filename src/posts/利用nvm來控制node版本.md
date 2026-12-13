@@ -1,7 +1,7 @@
 ---
+cover: "img-cover-node.png"
 title: 利用nvm來控制node版本
 date: 2024-04-30
-cover: "img-cover-node.png"
 tags: ["node","Web"]
 ---
 ## 安裝nvm

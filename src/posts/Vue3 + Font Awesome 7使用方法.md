@@ -1,8 +1,8 @@
 ---
+cover: "img-cover-vue3.png"
 title: Vue3 + Font Awesome 7 使用方法
 date: 2026-02-05
-cover: "img-cover-vue3.png"
-tags: ["Vue3"]
+tags: ["Web"]
 ---
 
 #### 1.新增Vue組件

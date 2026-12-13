@@ -1,7 +1,7 @@
 ---
+cover: "img-cover-vue3.png"
 title: Vue3 props資料由外傳內
 date: 2026-03-30
-cover: "img-cover-vue3.png"
 tags: ["Vue3"]
 ---
 ## 把卡片資料由外傳入內
@@ -39,12 +39,14 @@ const cardData = ref({
     <div class="card-body">
       <h5 class="card-title">{{ content.title }}</h5>
       <p class="card-text">{{ content.content }}</p>
-      <a :href="content.link" class="btn btn-primary">Go somewhere</a>
+      <a href="content.link" class="btn btn-primary">Go somewhere</a>
     </div>
   </div>
 </template>
 
 <script setup>
+import Card from '@/component/Card.vue';
+
 defineProps(['content'])
 
 //也可寫成

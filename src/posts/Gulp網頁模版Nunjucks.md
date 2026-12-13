@@ -1,7 +1,7 @@
 ---
-title: 【Gulp】網頁模版Nunjucks
-date: 2023-08-20
 cover: "img-cover-gulp.png"
+title: Gulp網頁模版Nunjucks
+date: 2023-08-20
 tags: ["Gulp"]
 ---
 ## gulp-nunjucks-render

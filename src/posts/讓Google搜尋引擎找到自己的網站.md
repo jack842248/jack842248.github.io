@@ -1,7 +1,7 @@
 ---
+cover: "img-cover-web.png"
 title: 讓Google搜尋引擎找到自己的網站
 date: 2023-04-06
-cover: "img-cover-web.png"
 tags: ["Web"]
 ---
 ## 檢測自己網站是否可被搜尋

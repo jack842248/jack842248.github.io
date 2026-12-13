@@ -1,5 +1,5 @@
 ---
-title: 【Webpack】複製檔案+自動壓縮圖片
+title: Webpack複製檔案+自動壓縮圖片
 date: 2024-05-04
 tags: ["Webpack"]
 ---

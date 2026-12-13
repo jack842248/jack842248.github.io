@@ -1,7 +1,7 @@
 ---
+cover: "img-cover-hugo.png"
 title: Hugo Blog建立成功
 date: 2021-01-22
-cover: "img-cover-hugo.png"
 tags: ["Hugo"]
 ---
 ## 前言

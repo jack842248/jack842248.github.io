@@ -1,5 +1,5 @@
 ---
-title: 【jQuery】用JS+CSS實作常用元件
+title: jQuery用JS+CSS實作常用元件
 date: 2024-02-09
 tags: ["jQuery"]
 ---

@@ -1,7 +1,7 @@
 ---
+cover: "img-cover-vue2.png"
 title: Vue2課程(7)：Computed自動計算
 date: 2021-06-07
-cover: "img-cover-vue2.png"
 tags: ["Vue2"]
 ---
 ## computed
@@ -45,7 +45,7 @@ const app = new Vue({
 ```
 
 -----------------------------------------------
-* 自動篩選輸入框裡的值，並顯示對應價錢。
+* 搜尋資料名稱，自動顯示對應價錢。
 ```html
 <div id="app">
   <input type="text" v-model="filterText">

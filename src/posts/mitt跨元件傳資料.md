@@ -1,7 +1,7 @@
 ---
+cover: "img-cover-vue3.png"
 title: mitt跨元件傳資料
 date: 2024-12-30
-cover: "img-cover-vue3.png"
 tags: ["Vue3"]
 ---
 ## 使用mitt套件

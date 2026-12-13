@@ -1,7 +1,7 @@
 ---
+cover: "img-cover-web.png"
 title: 使用Devtools找出api資料
 date: 2024-01-05
-cover: "img-cover-web.png"
 tags: ["Web"]
 ---
 ## 使用Devtools找出api資料

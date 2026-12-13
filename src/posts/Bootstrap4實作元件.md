@@ -1,7 +1,7 @@
 ---
+cover: "img-cover-css.png"
 title: Bootstrap4實作元件
 date: 2022-04-07
-cover: "img-cover-css.png"
 tags: ["CSS"]
 ---
 ## 提示訊息(Alert)

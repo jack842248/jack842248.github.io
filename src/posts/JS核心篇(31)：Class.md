@@ -6,14 +6,14 @@ tags: ["JavaScript"]
 ## ES6 class與傳統建立原型比較
 ```js
 class Animal {
-    constructor() {
+    constructor(f) {
         this.kingdom = '動物界';
     }
     move() {
         console.log(this.name + '移動')
     }
-}
 
+}
 class Dog extends Animal {
     constructor(name, color, size){
         super(this);

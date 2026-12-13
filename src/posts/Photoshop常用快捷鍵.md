@@ -1,7 +1,7 @@
 ---
-title: 【Photoshop】常用快捷鍵
-date: 2021-05-01
 cover: "img-cover-photoshop.png"
+title: 常用快捷鍵
+date: 2021-05-01
 tags: ["Photoshop"]
 ---
 ## 常用快捷鍵

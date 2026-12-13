@@ -1,7 +1,7 @@
 ---
+cover: "img-cover-hugo.png"
 title: 建立Hugo部落格
 date: 2023-04-02
-cover: "img-cover-hugo.png"
 tags: ["Hugo"]
 ---
 ## 首先需要先安裝Homebrew

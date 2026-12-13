@@ -1,7 +1,7 @@
 ---
+cover: "img-cover-vue2.png"
 title: Vue2課程(3)：v-for列印資料
 date: 2021-06-03
-cover: "img-cover-vue2.png"
 tags: ["Vue2"]
 ---
 ## v-for
@@ -167,8 +167,6 @@ const app = new Vue({
       //   name: '青森蘋果',
       //   price: 40
       // }
-
-      //Vue.set( 傳入的目標 , key , 傳入的東西 )
       Vue.set(this.fruits,0,{
         name: '青森蘋果',
         price: 40

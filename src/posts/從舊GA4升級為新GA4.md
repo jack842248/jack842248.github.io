@@ -1,7 +1,7 @@
 ---
+cover: "img-cover-web.png"
 title: 從舊GA4升級為新GA4
 date: 2023-04-05
-cover: "img-cover-web.png"
 tags: ["Web"]
 ---
 ## 將Google Analytics升級成GA4

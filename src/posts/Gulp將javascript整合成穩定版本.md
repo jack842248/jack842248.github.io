@@ -1,7 +1,7 @@
 ---
-title: 【Gulp】將javascript整合成穩定版本
-date: 2023-08-13
 cover: "img-cover-gulp.png"
+title: Gulp將javascript整合成穩定版本
+date: 2023-08-13
 tags: ["Gulp"]
 ---
 ## gulp-babel

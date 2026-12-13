@@ -1,7 +1,7 @@
 ---
+cover: "img-cover-hugo.png"
 title: 將Hugo上傳到GitHub
 date: 2023-04-03
-cover: "img-cover-hugo.png"
 tags: ["Hugo"]
 ---
 ## 首先需要先安裝VScode

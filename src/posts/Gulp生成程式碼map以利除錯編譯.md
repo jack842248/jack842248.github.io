@@ -1,7 +1,7 @@
 ---
-title: 【Gulp】生成程式碼map以利除錯編譯
-date: 2023-08-15
 cover: "img-cover-gulp.png"
+title: Gulp生成程式碼map以利除錯編譯
+date: 2023-08-15
 tags: ["Gulp"]
 ---
 ## gulp-sourcemaps

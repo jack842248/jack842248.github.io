@@ -1,7 +1,7 @@
 ---
+cover: "img-cover-web.png"
 title: 進入Bluehost的主機
 date: 2023-04-08
-cover: "img-cover-web.png"
 tags: ["Web"]
 ---
 ## 購買Bluehost主機並登入伺服器

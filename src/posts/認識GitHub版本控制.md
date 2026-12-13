@@ -1,7 +1,7 @@
 ---
+cover: "img-cover-hugo.png"
 title: 認識GitHub版本控制
 date: 2023-04-01
-cover: "img-cover-hugo.png"
 tags: ["Hugo","GitHub"]
 ---
 ## 什麼是GitHub

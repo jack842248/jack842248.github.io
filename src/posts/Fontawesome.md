@@ -1,7 +1,7 @@
 ---
+cover: "img-cover-css.png"
 title: Fontawesome
 date: 2022-04-09
-cover: "img-cover-css.png"
 tags: ["CSS"]
 ---
 ## Font Awesome 5

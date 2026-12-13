@@ -1,7 +1,7 @@
 ---
+cover: "img-cover-web.png"
 title: 認識Chrome開發者工具
 date: 2021-01-24
-cover: "img-cover-web.png"
 tags: ["Web"]
 ---
 對著圖片→"右鍵"→"複製圖片位置"。可複製該圖片的路徑，貼到src上。

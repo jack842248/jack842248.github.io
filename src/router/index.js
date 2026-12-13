@@ -10,28 +10,28 @@ const router = createRouter({
         {
             path: '/list/:id',
             name: 'list',
-            component: () => import('@/views/blog/BlogList.vue'),
+            component: () => import('@/views/BlogList.vue'),
             meta: {
-                sidebar: true,
-                carousel: true
+                showSidebar: true,
+                showCarousel: true
             },
         },
         {
             path: '/post/:id',
             name: 'post',
-            component: () => import('@/views/blog/BlogPost.vue'),
+            component: () => import('@/views/BlogPost.vue'),
             meta: {
-                sidebar: true,
-                carousel: true
+                showSidebar: true,
+                showCarousel: true
             },
         },
         {
             path: '/tags/:tag?',
             name: 'tags',
-            component: () => import('@/views/blog/BlogTags.vue'),
+            component: () => import('@/views/BlogTags.vue'),
             meta: {
-                sidebar: false,
-                carousel: true
+                showSidebar: false,
+                showCarousel: true
             },
         },
         {
@@ -39,92 +39,89 @@ const router = createRouter({
             name: 'about',
             component: () => import('@/views/AboutView.vue'),
             meta: {
-                sidebar: false,
-                carousel: true
+                showSidebar: false,
+                showCarousel: true
             },
         },
         {
             path: '/login',
             name: 'login',
-            component: () => import('@/views/LoginView.vue'),
-            meta: {
-                sidebar: false,
-                carousel: false
-            },
+            component: () => import('@/views/LoginView.vue')
         },
         {
             path: '/project',
-            component: () => import('@/views/projects/ProjectLayout.vue'),
+            name: 'project',
+            component: () => import('@/views/ProjectList.vue'),
             meta: {
                 requiresAuth: true,
-                sidebar: false,
-                carousel: false
+                showSidebar: false,
+                showCarousel: false
             },
             children:[
                 {
                     path: '',
-                    name: 'project-list',
-                    component: () => import('@/views/projects/ProjectList.vue'),
+                    name: 'project-overview',
+                    component: () => import('@/views/ProjectOverview.vue'),
                 },
                 {
                     path: 'yocue',
                     name: 'project-yocue',
-                    component: () => import('@/views/projects/Yocue.vue'),
+                    component: () => import('@/views/YocueProject.vue'),
                 },
                 {
                     path: 'dprc',
                     name: 'project-dprc',
-                    component: () => import('@/views/projects/Dprc.vue'),
+                    component: () => import('@/views/DprcProject.vue'),
                 },
                 {
                     path: 'tjcos',
                     name: 'project-tjcos',
-                    component: () => import('@/views/projects/Tjcos.vue'),
+                    component: () => import('@/views/TjcosProject.vue'),
                 },
                 {
                     path: 'king-shield',
                     name: 'project-king-shield',
-                    component: () => import('@/views/projects/KingShield.vue'),
+                    component: () => import('@/views/KingShieldProject.vue'),
                 },
                 {
                     path: 'house579',
                     name: 'project-house579',
-                    component: () => import('@/views/projects/House579.vue'),
+                    component: () => import('@/views/House579Project.vue'),
                 },
                 {
                     path: 'home-service',
                     name: 'project-home-service',
-                    component: () => import('@/views/projects/HomeService.vue'),
+                    component: () => import('@/views/HomeServiceProject.vue'),
                 },
                 {
                     path: 'ciazhan',
                     name: 'project-ciazhan',
-                    component: () => import('@/views/projects/Ciazhan.vue'),
+                    component: () => import('@/views/CiazhanProject.vue'),
                 },
                 {
                     path: 'kumon',
                     name: 'project-kumon',
-                    component: () => import('@/views/projects/Kumon.vue'),
+                    component: () => import('@/views/KumonProject.vue'),
                 },
                 {
                     path: 'magic-abc',
                     name: 'project-magic-abc',
-                    component: () => import('@/views/projects/MagicAbc.vue'),
+                    component: () => import('@/views/MagicAbcProject.vue'),
                 },
                 {
                     path: 'cycac',
                     name: 'project-cycac',
-                    component: () => import('@/views/projects/Cycac.vue'),
+                    component: () => import('@/views/CycacProject.vue'),
                 },
                 {
                     path: 'digital-travel',
                     name: 'project-digital-travel',
-                    component: () => import('@/views/projects/DigitalTravel.vue'),
+                    component: () => import('@/views/DigitalTravelProject.vue'),
                 },
                 {
                     path: 'ikea',
                     name: 'project-ikea',
-                    component: () => import('@/views/projects/Ikea.vue'),
+                    component: () => import('@/views/IkeaProject.vue'),
                 },
             ]
         }

@@ -9,6 +9,7 @@
                     除了視覺設計能力外，我也持續精進 <strong>Vue.js 前端框架與 RWD 響應式網頁設計</strong>，並具備與後端工程師協作、API 串接與專案開發流程經驗。
                     我希望能持續深化前端技術能力，將 <strong>設計思維與工程技術結合</strong>，打造良好的使用體驗與高品質的網頁產品。</p>
             </div>
+            
         </div>
         <div class="container mx-auto my-5">
             <ul class="relative flex flex-col timeline">

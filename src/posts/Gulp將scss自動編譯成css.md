@@ -1,7 +1,7 @@
 ---
-title: 【Gulp】將scss自動編譯成css
-date: 2023-08-12
 cover: "img-cover-gulp.png"
+title: Gulp將scss自動編譯成css
+date: 2023-08-12
 tags: ["Gulp"]
 ---
 ## gulp-sass

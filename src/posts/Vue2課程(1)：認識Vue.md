@@ -1,14 +1,11 @@
 ---
+cover: "img-cover-vue2.png"
 title: Vue2課程(1)：認識Vue
 date: 2021-06-01
-cover: "img-cover-vue2.png"
 tags: ["Vue2"]
 ---
 ## 認識Vue
-* 是 Javascript 為主的 Library 。
-* 前端的函式庫(可掛載插件)。
-* Vue.js是以資料狀態操作畫面，偏向 MVVM 軟體設計模式。
-* 是使用資料狀態來操作畫面。
+* Vue.js是以資料狀態操作畫面，偏向MVVM軟體設計模式。
 
 -----------------------------------------------
 * MVVM(Model View ViewModel)
