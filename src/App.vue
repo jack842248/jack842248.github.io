@@ -1,14 +1,14 @@
 <template>
-  <header>
+  <header class="relative">
     <BlogNavbar></BlogNavbar>
     <BlogCarousel v-if="route.meta.showCarousel"></BlogCarousel>
-  </header>
-  <main :class="route.meta.showSidebar ? 'sticky top-0 min-h-dvh' : 'relative'">
     <button
       v-if="route.meta.showSidebar"
       @click="toggleSidebar()"
       type="button"
-      class="lg:hidden absolute bg-emerald-700 text-neutral-100 text-nen -top-8 p-1 px-2 z-1">
+      :aria-expanded="sidebarOpen"
+      :aria-label="sidebarOpen ? '收合分類側欄' : '展開分類側欄'"
+      class="lg:hidden absolute bottom-0 left-0 z-2 bg-emerald-700 text-neutral-100 py-1 px-2">
       <ChevronDoubleRightIcon
         v-if="!sidebarOpen"
         class="size-6">
@@ -18,6 +18,8 @@
         class="size-6">
       </ChevronDoubleLeftIcon>
     </button>
+  </header>
+  <main :class="route.meta.showSidebar ? 'sticky top-0 min-h-dvh' : 'relative'">
     <BlogSidebar
       v-if="route.meta.showSidebar"
       @show-results="sidebarOpen = false"
