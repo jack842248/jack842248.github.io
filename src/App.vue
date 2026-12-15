@@ -28,7 +28,7 @@
       <transition name="fade" mode="out-in">
         <component
           :is="Component"
-          :key="route.fullPath" />
+          :key="route.name === 'list' ? 'list' : route.fullPath" />
       </transition>
     </router-view>
   </main>

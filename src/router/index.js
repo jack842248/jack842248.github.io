@@ -13,6 +13,10 @@ const router = createRouter({
             return savedPosition ?? { top: listTop, left: 0 }
         }
 
+        if (from.name === 'list' && to.name === 'list' && !from.query.tag && !to.query.tag && to.query.q !== from.query.q) {
+            return false
+        }
+
         if (!from.name && to.name === 'list' && to.fullPath === '/list/1') {
             return { top: 0, left: 0 }
         }
@@ -139,7 +143,7 @@ const router = createRouter({
 });
 
 router.beforeEach((to, from, next) => {
-    if (to.name === 'list') {
+    if (to.name === 'list' && from.name !== 'list') {
         to.meta.listReady = new Promise(resolve => { to.meta.onListMounted = resolve })
     }
     if (to.name === 'post') {

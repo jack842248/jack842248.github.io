@@ -10,7 +10,6 @@
                     placeholder="搜尋標題或標籤"
                     aria-label="搜尋標題或標籤"
                     class="h-9 w-full rounded-lg border border-neutral-300 pl-3 pr-9 text-sm focus:outline-emerald-700"
-                    @input="!$event.target.value && query && search('')"
                 />
                 <button type="submit" aria-label="搜尋" class="absolute inset-y-0 right-0 px-2 text-emerald-700">
                     <MagnifyingGlassIcon class="size-5" />
@@ -98,7 +97,7 @@
 </template>
 
 <script setup>
-import { computed, ref, onMounted } from "vue";
+import { computed, onMounted } from "vue";
 import { useRoute, useRouter } from "vue-router";
 import { getPostExcerpt } from "@/postExcerpt";
 import { getBlogPosts } from "@/blogPosts";
@@ -117,18 +116,21 @@ const pageSize = 5;
 //文章列表
 const activeTag = computed(() => route.query.tag);
 const router = useRouter();
-const query = typeof route.query.q === "string" ? route.query.q.trim() : "";
-const keyword = ref(query);
+const keyword = computed({
+    get: () => typeof route.query.q === "string" ? route.query.q : "",
+    set: search,
+});
+const query = computed(() => keyword.value.trim());
 
-function search(value = keyword.value.trim()) {
-    router.push({ name: "list", params: { id: 1 }, query: value ? { q: value } : {} });
+function search(value = keyword.value) {
+    router.replace({ name: "list", params: { id: 1 }, query: value ? { q: value } : {} });
 }
 
 const postListData = computed(() => {
     if (activeTag.value) return postData.filter(post => post.tags.includes(activeTag.value));
-    if (!query) return postData;
+    if (!query.value) return postData;
 
-    const term = query.toLowerCase();
+    const term = query.value.toLowerCase();
     return postData.filter(post =>
         post.title.toLowerCase().includes(term) ||
         post.tags.some(tag => tag.toLowerCase().includes(term))

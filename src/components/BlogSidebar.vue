@@ -10,7 +10,11 @@
                         :key="tag.name"
                         class="mb-1">
                         <RouterLink
-                            :to="{ name: 'list', params: { id: 1 }, query: { tag: tag.name } }"
+                            :to="{
+                                name: 'list',
+                                params: { id: 1 },
+                                query: activeTag === tag.name ? {} : { tag: tag.name }
+                            }"
                             class="group flex justify-between w-full text-neutral-800 hover:text-emerald-700 py-1"
                             :class="{ 'font-semibold text-emerald-700': activeTag === tag.name }"
                             :aria-controls="`category-${index}`"
