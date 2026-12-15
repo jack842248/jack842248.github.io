@@ -3,9 +3,11 @@
         v-if="postInfo"
         class="w-full grow border-l border-l-neutral-200 px-3 py-5 overflow-auto"
     >
-        <div class="flex flex-wrap items-center mb-2">
+        <div class="flex items-start mb-2">
             <div class="w-1 h-6 rounded bg-emerald-700 shrink-0 m-1 mr-2"></div>
-            <h1 class="text-xl font-bold sm:text-2xl">{{ postInfo.title }}</h1>
+            <h1 class="min-w-0 flex-1 wrap-anywhere text-xl font-bold leading-8 sm:text-2xl">
+                {{ postInfo.title }}
+            </h1>
             <Router-link
                 :to="{
                     name: 'list',
@@ -13,7 +15,7 @@
                     query: listQuery,
                     state: { listTop: route.meta.listTop },
                 }"
-                class="group flex items-center text-neutral-600 bg-neutral-100 hover:bg-emerald-700 rounded p-2 ml-auto"
+                class="group flex items-center text-neutral-600 bg-neutral-100 hover:bg-emerald-700 rounded p-2 ml-3 shrink-0"
             >
                 <ChevronDoubleLeftIcon
                     class="size-4 group-hover:text-neutral-100"
