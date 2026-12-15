@@ -3,13 +3,25 @@
         <div class="@container flex justify-end">
             <button
                 type="button"
-                class="group pointer-events-auto navbar-toggler p-3 m-2"
-                :class="[isScrolled?'scrolled':'',uiStore.menuShow?'active ':'']"
+                aria-label="切換導覽選單"
+                class="group floating-button navbar-toggler relative"
+                :class="{ scrolled: isScrolled, active: uiStore.menuShow, 'invisible opacity-0': showBackToTop }"
                 @click="uiStore.toggleMenu()"
                 ref="toggleButtonRef">
                 <span class="navbar-toggler-line"></span>
-                <span class="navbar-toggler-line group-hover:w-5 group-hover:bg-emerald-700"></span>
+                <span class="navbar-toggler-line group-hover:w-5"></span>
                 <span class="navbar-toggler-line group-hover:w-6"></span>
+            </button>
+            <button
+                type="button"
+                aria-label="回到頂部"
+                class="floating-button fixed right-0 bg-emerald-700 text-white"
+                :class="[
+                    route.name === 'post' ? 'bottom-[calc(3.5rem+env(safe-area-inset-bottom))]' : 'bottom-[env(safe-area-inset-bottom)]',
+                    { 'invisible opacity-0': !showBackToTop }
+                ]"
+                @click="scrollToTop">
+                <ArrowUpIcon class="size-6" />
             </button>
             <TransitionRoot
                 :show="uiStore.menuShow"
@@ -94,7 +106,8 @@
 </template>
 
 <script setup>
-import { ref, watch, onMounted, onUnmounted } from 'vue'
+import { ArrowUpIcon } from '@heroicons/vue/24/outline'
+import { computed, ref, watch, onMounted, onUnmounted } from 'vue'
 import { TransitionRoot } from '@headlessui/vue';
 import { useUIStore } from '@/stores/menu';
 import { useRoute } from 'vue-router';
@@ -104,14 +117,23 @@ const route = useRoute();
 
 //監聽滾動事件以改變選單按鈕的樣式
 const isScrolled = ref(false);
-const onScroll = () => {    
+const hideToggle = ref(false)
+const showBackToTop = computed(() => hideToggle.value && !uiStore.menuShow)
+const scrollToTop = () => window.scrollTo({ top: 0, behavior: 'smooth' })
+
+const updateToggle = () => {
     isScrolled.value = window.scrollY > 100
+    const button = toggleButtonRef.value
+    const header = button?.closest('header')
+    hideToggle.value = !!route.meta.showCarousel && !!header &&
+        header.getBoundingClientRect().bottom < button.getBoundingClientRect().bottom
 }
 
 //觀察路由如果變換就關閉menu
 watch(() => route.fullPath, () => {
     uiStore.closeMenu()
-})
+    updateToggle()
+}, { flush: 'post' })
 
 //點擊選單以外的區域就關閉選單
 const menuRef = ref(null)
@@ -123,13 +145,15 @@ const onClickOutside = (event) => {
     uiStore.closeMenu()
 }
 onMounted(() => {
-        
+    updateToggle()
+    window.addEventListener('resize', updateToggle)
     document.addEventListener('click', onClickOutside);
-    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('scroll', updateToggle, { passive: true });
 
 })
 onUnmounted(() => {
+    window.removeEventListener('resize', updateToggle)
     document.removeEventListener('click', onClickOutside);
-    window.removeEventListener('scroll', onScroll);
+    window.removeEventListener('scroll', updateToggle);
 })
 </script>

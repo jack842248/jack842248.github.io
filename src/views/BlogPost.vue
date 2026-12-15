@@ -3,7 +3,7 @@
         v-if="postInfo"
         class="w-full grow border-l border-l-neutral-200 px-3 py-5 overflow-auto"
     >
-        <div class="flex flex-wrap items-center mb-2 pr-16">
+        <div class="flex flex-wrap items-center mb-2">
             <div class="w-1 h-6 rounded bg-emerald-700 shrink-0 m-1 mr-2"></div>
             <h1 class="text-xl font-bold sm:text-2xl">{{ postInfo.title }}</h1>
             <Router-link

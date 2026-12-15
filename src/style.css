@@ -97,9 +97,14 @@
     .article-content {
         @apply text-sm text-neutral-500 line-clamp-2 min-h-[2lh] break-all mb-3;
     }
-    /* 切換選單按鈕 */
-    .navbar-toggler {
-        @apply relative flex flex-col justify-center items-center aspect-square rounded-md transition-all duration-1000 z-50;
+    /* 選單與回到頂部按鈕 */
+    .floating-button {
+        @apply pointer-events-auto p-3 m-2 flex flex-col justify-center items-center aspect-square rounded-md z-50;
+        transition: background-color 1s ease, opacity 300ms ease, visibility 0s;
+    }
+    .floating-button.invisible {
+        pointer-events: none;
+        transition-delay: 0s, 0s, 300ms;
     }
     .navbar-toggler.scrolled {
         @apply bg-emerald-700;
@@ -108,7 +113,7 @@
         @apply bg-transparent;
     }
     .navbar-toggler-line {
-        @apply block bg-white w-6 h-0 pb-0.5 rounded-full mb-1.5 self-end hover:w-5 transition-all duration-500;
+        @apply block bg-white w-6 h-0 pb-0.5 rounded-full mb-1.5 self-end hover:w-5 transition-[width,rotate,translate,opacity] duration-500;
     }
     .navbar-toggler-line:last-child {
         @apply mb-0 w-5;
