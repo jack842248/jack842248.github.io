@@ -45,7 +45,7 @@
         <nav
             v-if="prev || next"
             aria-label="文章導覽"
-            class="fixed inset-x-0 bottom-0 z-2 lg:left-60 flex justify-between items-center gap-3 border-t border-neutral-200 bg-white/95 px-3 h-[calc(3.5rem+env(safe-area-inset-bottom))] pb-[env(safe-area-inset-bottom)] shadow-[0_-4px_16px_rgba(0,0,0,0.06)] backdrop-blur-sm"
+            class="fixed left-(--sidebar-width) right-0 bottom-0 z-2 flex justify-between items-center gap-3 border-t border-neutral-200 bg-white/95 px-3 h-[calc(3.5rem+env(safe-area-inset-bottom))] pb-[env(safe-area-inset-bottom)] shadow-[0_-4px_16px_rgba(0,0,0,0.06)] backdrop-blur-sm"
         >
             <router-link
                 v-if="prev"

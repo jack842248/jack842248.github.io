@@ -1,5 +1,5 @@
 <template>
-    <aside ref="sidebar" class="flex px-3 py-5 mb-3 max-lg:not-[.show]:p-0 max-lg:not-[.show]:mb-0">
+    <aside ref="sidebar" class="flex px-3 py-5 mb-3 not-[.show,.docked]:p-0 not-[.show,.docked]:mb-0">
         <div class="w-1 h-4 rounded bg-emerald-700 shrink-0 m-1 mr-2"></div>
         <div class="grow">
             <div class="text-neutral-900 font-medium mb-5">Categories</div>

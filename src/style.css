@@ -50,7 +50,7 @@
     aside {
         /* 長分類清單先隨頁面捲動，直到最後一項進入視窗。 */
         top: min(0px, 100dvh - var(--sidebar-height, 0px));
-        @apply sticky self-start min-h-dvh w-0 overflow-hidden left-0 shrink-0 -translate-x-full lg:w-60 lg:translate-x-0 transition-[width,translate];
+        @apply sticky self-start min-h-dvh w-0 overflow-hidden left-0 shrink-0 -translate-x-full transition-[width,translate];
     }
     @media (max-height: 750px) {
         aside {
@@ -58,10 +58,11 @@
             @apply top-0 max-h-dvh overflow-y-auto;
         }
     }
-    @media (width < 64rem) {
-        aside:not(.show) {
-            @apply h-0 min-h-0;
-        }
+    aside:not(.show):not(.docked) {
+        @apply h-0 min-h-0;
+    }
+    aside.docked {
+        @apply w-(--sidebar-width) translate-x-0;
     }
     aside.show {
         @apply w-full shrink-0 translate-x-0 duration-500;

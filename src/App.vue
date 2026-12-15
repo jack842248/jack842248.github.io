@@ -3,12 +3,12 @@
     <BlogNavbar></BlogNavbar>
     <BlogCarousel v-if="route.meta.showCarousel"></BlogCarousel>
     <button
-      v-if="route.meta.showSidebar"
+      v-if="route.meta.showSidebar && !sidebarDocked"
       @click="toggleSidebar()"
       type="button"
       :aria-expanded="sidebarOpen"
       :aria-label="sidebarOpen ? '收合分類側欄' : '展開分類側欄'"
-      class="lg:hidden absolute bottom-0 left-0 z-2 bg-emerald-700 text-neutral-100 py-1 px-2">
+      class="absolute bottom-0 left-0 z-2 bg-emerald-700 text-neutral-100 py-1 px-2">
       <ChevronDoubleRightIcon
         v-if="!sidebarOpen"
         class="size-6">
@@ -19,11 +19,13 @@
       </ChevronDoubleLeftIcon>
     </button>
   </header>
-  <main :class="route.meta.showSidebar ? 'sticky top-0 min-h-dvh' : 'relative'">
+  <main
+    :style="{ '--sidebar-width': sidebarDocked ? '15rem' : '0px' }"
+    :class="route.meta.showSidebar ? 'sticky top-0 min-h-dvh' : 'relative'">
     <BlogSidebar
       v-if="route.meta.showSidebar"
       @show-results="sidebarOpen = false"
-      :class="{ show: sidebarOpen }" />
+      :class="{ show: sidebarOpen, docked: sidebarDocked }" />
     <router-view
       :class="sidebarOpen?'hidden':''"
       v-slot="{ Component }">
@@ -61,20 +63,25 @@ watch(
   }
 )
 
-const mediaQuery = window.matchMedia('(min-width: 1024px)')
+// 中間區間保留上一次的側欄狀態，首次載入預設收合。
+const narrow = window.matchMedia('(width < 48rem)')
+const wide = window.matchMedia('(width > 64rem)')
+const sidebarDocked = ref(wide.matches)
 
-const handleResize = (e) => {
-  if (e.matches) {
-    sidebarOpen.value = false
-  }
+function updateSidebar() {
+  if (!narrow.matches && !wide.matches) return
+  sidebarDocked.value = wide.matches
+  sidebarOpen.value = false
 }
 
 onMounted(() => {
-  mediaQuery.addEventListener('change', handleResize)
+  narrow.addEventListener('change', updateSidebar)
+  wide.addEventListener('change', updateSidebar)
 })
 
 onBeforeUnmount(() => {
-  mediaQuery.removeEventListener('change', handleResize)
+  narrow.removeEventListener('change', updateSidebar)
+  wide.removeEventListener('change', updateSidebar)
 })
 </script>
 
