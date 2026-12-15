@@ -1,7 +1,7 @@
 ---
 title: Markdown 語法與 HTML 的對照
 date: 2021-01-23
-tags: ['Markdown', 'HTML']
+tags: ['HTML']
 cover: 'img-cover-html.png'
 ---
 

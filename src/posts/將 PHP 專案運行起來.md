@@ -1,7 +1,7 @@
 ---
 title: 將 PHP 專案運行起來
 date: 2024-07-01
-tags: ['PHP']
+tags: ['Web']
 cover: 'img-cover-php.png'
 ---
 

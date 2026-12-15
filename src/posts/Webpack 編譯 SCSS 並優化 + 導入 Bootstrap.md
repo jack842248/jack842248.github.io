@@ -1,7 +1,7 @@
 ---
 title: Webpack 編譯 SCSS 並優化 + 導入 Bootstrap
 date: 2024-05-02
-tags: ['Webpack', 'Bootstrap']
+tags: ['Webpack']
 cover: 'img-cover-webpack.png'
 ---
 
